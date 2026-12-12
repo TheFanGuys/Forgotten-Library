@@ -598,6 +598,406 @@ export const cards = [
     "anchor": "the square soon falls to the ground",
     "section": 18,
     "paragraph": 10
+  },
+  {
+    "book": "20772",
+    "id": "teach-farming",
+    "source": "Preface",
+    "title": "Why the authors put agriculture in the classroom",
+    "summary": "The authors argue that agriculture can be taught scientifically without separating it from practical work. They want students to build the habit of careful observation while they are young, especially those unlikely to receive more formal schooling.",
+    "anchor": "no line of separation",
+    "section": 1,
+    "paragraph": 17
+  },
+  {
+    "book": "20772",
+    "id": "cotton-cover",
+    "source": "Chapter VIII · § XXXV",
+    "title": "Why the cotton chapter objects to bare winter ground",
+    "summary": "The authors describe winter rain washing soil and nutrients from ground left bare until spring. They propose a cover crop such as crimson clover to protect the surface and leave organic matter behind.",
+    "anchor": "then let it lie naked until planting-time",
+    "section": 18,
+    "paragraph": 45
+  },
+  {
+    "book": "20772",
+    "id": "wheat-heads",
+    "source": "Chapter VIII · § XXXVII",
+    "title": "A bigger wheat head doesn’t tell the whole story",
+    "summary": "The textbook has students thresh wheat heads individually and count and compare the kernels. Planting samples of different kernel sizes lets them compare what actually grows instead of judging the heads by appearance alone.",
+    "anchor": "The grains should then be counted",
+    "section": 19,
+    "paragraph": 41
+  },
+  {
+    "book": "20772",
+    "id": "corn-roots",
+    "source": "Chapter VIII · § XXXVIII",
+    "title": "Corn roots spread where a cultivator can cut them",
+    "summary": "Young corn roots spread near the surface. The authors compare plots treated with mulch, shallow cultivation, deep cultivation, and root pruning, alongside a plot left to weeds. They tell students to check the effect at harvest rather than judge from how tidy each plot looks.",
+    "anchor": "The cultivation that destroys or disturbs the roots",
+    "section": 20,
+    "paragraph": 6
+  },
+  {
+    "book": "20772",
+    "id": "peanut-peg",
+    "source": "Chapter VIII · § XXXIX",
+    "title": "How a peanut pod gets underground",
+    "summary": "After the flower drops, a stalk-like peg grows down into the ground, and the pod develops below the surface. The book uses this to explain why loose enough soil matters for a peanut crop.",
+    "anchor": "where the nut develops",
+    "section": 20,
+    "paragraph": 18
+  },
+  {
+    "book": "20772",
+    "id": "oat-harvest",
+    "source": "Chapter VIII · § XLII",
+    "title": "Oats for hay and oats for grain are cut at different stages",
+    "summary": "The authors cut oats for hay while the kernels are milky and the leaves are green. For grain they wait until the kernels reach a harder stage. Waiting too long can let the grain fall from the heads before harvest.",
+    "anchor": "while the grains are still in the milk",
+    "section": 21,
+    "paragraph": 9
+  },
+  {
+    "book": "20772",
+    "id": "beet-sugar",
+    "source": "Chapter VIII · § XLV",
+    "title": "A bigger sugar beet isn’t necessarily a sweeter beet",
+    "summary": "The book separates root size from sugar concentration. It describes excess nitrogen favoring big roots with less concentrated sugar and considers beets as one crop in a rotation rather than in isolation.",
+    "anchor": "an excess of nitrogen makes a beet",
+    "section": 21,
+    "paragraph": 37
+  },
+  {
+    "book": "20772",
+    "id": "flax-spacing",
+    "source": "Chapter VIII · § XLVI",
+    "title": "Flax spacing depends on whether you want seed or fiber",
+    "summary": "Cotton fiber grows around the seed, while flax fiber comes from the stem. The book describes wider spacing for a flaxseed crop and closer spacing for fiber, where crowding limits branching and favors long stems.",
+    "anchor": "but from the stem",
+    "section": 22,
+    "paragraph": 7
+  },
+  {
+    "book": "20772",
+    "id": "rice-silt",
+    "source": "Chapter VIII · § XLVIII",
+    "title": "Flooding a rice field doesn’t always feed the soil",
+    "summary": "The book distinguishes water that deposits silt from clear floodwater that leaves little behind. Water control is vital for lowland rice, but flooding is not itself a guarantee of nutrient replacement.",
+    "anchor": "if the flooding-water deposits much silt",
+    "section": 22,
+    "paragraph": 32
+  },
+  {
+    "book": "20772",
+    "id": "garden-long-rows",
+    "source": "Chapter VIII · § L",
+    "title": "The farm garden was laid out around the tools",
+    "summary": "The authors put vegetables and small fruits in long rows rather than little patches, reducing the turns a horse-drawn cultivator has to make. The layout reflects the equipment available and can be adapted to what a family grows.",
+    "anchor": "not in little patches",
+    "section": 23,
+    "paragraph": 1
+  },
+  {
+    "book": "20772",
+    "id": "pasture-and-hay",
+    "source": "Chapter IX · § LI",
+    "title": "Pasture and hay need different grass mixes",
+    "summary": "Pasture benefits from grasses that green up at different times, so animals have forage through the season. A hay meadow is normally cut as a stand, so the book favors grasses that reach the right stage at the same time.",
+    "anchor": "as ripen about the same time",
+    "section": 23,
+    "paragraph": 23
+  },
+  {
+    "book": "20772",
+    "id": "firm-grass-bed",
+    "source": "Chapter IX · § LI",
+    "title": "Why small grass seeds need a firm seedbed",
+    "summary": "The authors prefer a firm bed with a loose surface over deeply fluffy ground. The firmer layer can draw moisture upward, while a light covering protects the small seeds. They warn that harrowing after germination can hurt seedlings.",
+    "anchor": "A firm soil draws moisture up",
+    "section": 23,
+    "paragraph": 27
+  },
+  {
+    "book": "20772",
+    "id": "new-grass-trampling",
+    "source": "Chapter IX · § LI",
+    "title": "A wet new meadow is vulnerable to trampling",
+    "summary": "The book describes livestock feet crushing plant crowns on wet ground or in a young stand. It distinguishes protecting grass during establishment from carefully grazing the thicker stand later.",
+    "anchor": "the tramping of animals crushes",
+    "section": 23,
+    "paragraph": 32
+  },
+  {
+    "book": "20772",
+    "id": "legumes-open-soil",
+    "source": "Chapter IX · § LII",
+    "title": "Legumes affect soil structure as well as nitrogen",
+    "summary": "The authors tie nitrogen fixation to the root bacteria. They describe another contribution from the roots themselves: deep roots leave channels and add organic matter as they decay. Neither effect means a phosphorus shortage disappears.",
+    "anchor": "their decay, at the end",
+    "section": 23,
+    "paragraph": 43
+  },
+  {
+    "book": "20772",
+    "id": "alfalfa-fits-soil",
+    "source": "Chapter IX · § LII",
+    "title": "Alfalfa lasts, but it needs the right ground",
+    "summary": "The book values a persistent alfalfa stand for its forage, but describes success on deep, fertile, moist ground where roots do not sit in water. It contrasts alfalfa with the warm-season cowpea used on poorer soil.",
+    "anchor": "one seeding lasts a long time",
+    "section": 23,
+    "paragraph": 46
+  },
+  {
+    "book": "20772",
+    "id": "soybean-harvest",
+    "source": "Chapter IX · § LII",
+    "title": "Soybeans for hay and for seed are cut at different stages",
+    "summary": "For hay, the authors aim to keep nutritious leaves and avoid woody stems, so they cut after pods form but before full ripeness. For seed they let most pods ripen, while watching for shattering.",
+    "anchor": "the pods are well formed",
+    "section": 24,
+    "paragraph": 37
+  },
+  {
+    "book": "20772",
+    "id": "horses-for-work",
+    "source": "Chapter X · § LIII",
+    "title": "A horse built to pull looks different from a horse built for the road",
+    "summary": "The authors connect stockier draft animals with pulling and lighter roadsters with a longer stride. They ask students to compare shoulder, body, and leg measurements rather than infer an animal’s movement from its breed name alone.",
+    "anchor": "Climate, food, and natural surroundings",
+    "section": 25,
+    "paragraph": 8
+  },
+  {
+    "book": "20772",
+    "id": "weigh-milk",
+    "source": "Chapter X · § LIV",
+    "title": "Measure each cow, not just the herd",
+    "summary": "The authors distinguish cattle bred for milk and meat, then recommend recording each cow’s milk quantity and quality before making breeding decisions. One herd total can hide which animals are actually producing well.",
+    "anchor": "the milk should be weighed",
+    "section": 26,
+    "paragraph": 9
+  },
+  {
+    "book": "20772",
+    "id": "wool-fiber",
+    "source": "Chapter X · § LV",
+    "title": "What makes wool valuable besides its weight?",
+    "summary": "The book distinguishes sheep kept for fine wool, meat, or both. Fleece assessment includes the length, evenness, and density of the fibers, not just how much the whole fleece weighs.",
+    "anchor": "the length and evenness of the fiber",
+    "section": 26,
+    "paragraph": 28
+  },
+  {
+    "book": "20772",
+    "id": "pig-rations",
+    "source": "Chapter X · § LVI",
+    "title": "Weight gain and meat quality are different goals",
+    "summary": "The authors describe corn-only feeding producing hogs with proportionally more fat, while different feed mixes can change the lean-to-fat balance. They separate gaining weight from producing the kind of carcass a buyer wants.",
+    "anchor": "Where only corn is fed",
+    "section": 26,
+    "paragraph": 48
+  },
+  {
+    "book": "20772",
+    "id": "poultry-purpose",
+    "source": "Chapter X · § LVII",
+    "title": "Pick a chicken for what the flock needs to do",
+    "summary": "The text discusses Leghorns as layers, Brahmas and Cochins as larger birds, and Plymouth Rocks and Wyandottes as general farm birds. A bird’s size alone does not tell the farmer how well it lays or raises chicks.",
+    "anchor": "good layers, tame, and good mothers",
+    "section": 27,
+    "paragraph": 9
+  },
+  {
+    "book": "20772",
+    "id": "incubator-brooder",
+    "source": "Chapter X · § LVII",
+    "title": "Hatching and brooding are two different jobs",
+    "summary": "An incubator takes over the work of hatching eggs. A brooder takes over care after hatching. The book links the separate tools to raising larger numbers of birds and discusses the need for good housing as a separate concern.",
+    "anchor": "as soon as they leave the incubator",
+    "section": 27,
+    "paragraph": 27
+  },
+  {
+    "book": "20772",
+    "id": "hive-honey",
+    "source": "Chapter X · § LVIII",
+    "title": "How bees turn nectar into honey",
+    "summary": "The authors distinguish nectar gathering from the work inside the hive. Workers help remove water from the nectar, then seal the concentrated honey in comb. Pollen has a separate role feeding the young.",
+    "anchor": "water to evaporate from the nectar",
+    "section": 27,
+    "paragraph": 37
+  },
+  {
+    "book": "20772",
+    "id": "hive-defense",
+    "source": "Chapter X · § LVIII",
+    "title": "Why weak hives need an entrance they can defend",
+    "summary": "The book distinguishes neighboring bees robbing honey from wax moth larvae damaging comb. It explains that exposed honey attracts robbers and that a smaller entrance gives a weak colony less space to guard.",
+    "anchor": "leaving no honey about",
+    "section": 27,
+    "paragraph": 43
+  },
+  {
+    "book": "20772",
+    "id": "animal-maintenance",
+    "source": "Chapter X · § LIX",
+    "title": "Maintenance comes before growth or work",
+    "summary": "Food first supports basic functions and body heat. The book explains that a ration covering only maintenance leaves nothing for added growth or work, then distinguishes the roles of protein, energy, water, minerals, and vitamins.",
+    "anchor": "food is required to keep the body",
+    "section": 28,
+    "paragraph": 0
+  },
+  {
+    "book": "20772",
+    "id": "dairy-ration",
+    "source": "Chapter XI · § LX · pp. 293–296",
+    "title": "Cheap feed isn’t cheap if the mix is unbalanced",
+    "summary": "The book compares inexpensive home-grown feeds but asks what digestible dry matter they provide and whether their protein and energy complement one another. The examples teach how to judge a mix, rather than prescribing one ration for every animal.",
+    "anchor": "bulk of dry matter",
+    "section": 28,
+    "paragraph": 31
+  },
+  {
+    "book": "20772",
+    "id": "colostrum",
+    "source": "Chapter XI · § LXI · pp. 297–298",
+    "title": "The first milk after calving has a different composition",
+    "summary": "The historical table distinguishes colostrum from later whole milk by its higher protein and total solids. The skim-milk column illustrates a different change: reduced fat after cream is removed.",
+    "anchor": "her milk is called",
+    "section": 29,
+    "paragraph": 1
+  },
+  {
+    "book": "20772",
+    "id": "cream-separation",
+    "source": "Chapter XI · § LXI · pp. 298–301",
+    "title": "What skimming and churning each do to milk fat",
+    "summary": "Fat globules are less dense than the surrounding liquid and concentrate toward the top. Skimming collects the cream; churning brings the globules together into butter granules and separates much of the liquid.",
+    "anchor": "they rise to the",
+    "section": 29,
+    "paragraph": 7
+  },
+  {
+    "book": "20772",
+    "id": "milk-acid",
+    "source": "Chapter XI · § LXII · pp. 302–304",
+    "title": "What makes milk go sour and curdle?",
+    "summary": "The authors explain that microbes turn milk sugar into acid, which can cause curdling. Their distinction is between useful flavor development in cultured dairy and uncontrolled spoilage. Sourness alone does not establish whether milk is safe.",
+    "anchor": "change the sugar of the milk",
+    "section": 29,
+    "paragraph": 36
+  },
+  {
+    "book": "20772",
+    "id": "babcock-test",
+    "source": "Chapter XI · § LXIII · pp. 304–305",
+    "title": "The cow that gives more milk may give less butterfat",
+    "summary": "The 1890 Babcock test made it possible to compare butterfat concentration. The book contrasts 6,000 pounds of milk at 3 percent fat, yielding 180 pounds of fat, with 5,000 pounds at 4 percent, yielding 200 pounds.",
+    "anchor": "by the amount of butter-fat",
+    "section": 29,
+    "paragraph": 44
+  },
+  {
+    "book": "20772",
+    "id": "butterfat-butter",
+    "source": "Chapter XI · § LXIII · pp. 307–308",
+    "title": "Why a butterfat test doesn’t tell you the finished butter weight",
+    "summary": "From 600 pounds of milk at 4 percent fat, the exercise calculates 24 pounds of butterfat. Finished butter also contains moisture and salt, so the book estimates a higher finished weight; that estimate depends on composition and losses.",
+    "anchor": "the fat shown by the tester",
+    "section": 30,
+    "paragraph": 4
+  },
+  {
+    "book": "20772",
+    "id": "homegrown-feed",
+    "source": "Chapter XII · § LXIV · pp. 309–312",
+    "title": "A feed crop has to suit the farm and the herd",
+    "summary": "The textbook considers climate, livestock needs, yield, feed value, and what the crop leaves in the soil. A forage that grows heavily is not automatically the best choice for the animals being raised or for the next crop.",
+    "anchor": "bulky food, like hay",
+    "section": 30,
+    "paragraph": 12
+  },
+  {
+    "book": "20772",
+    "id": "tool-house",
+    "source": "Chapter XII · § LXV · pp. 313–315",
+    "title": "A farm machine needs a place to live between jobs",
+    "summary": "Horse- and steam-powered equipment reduced hand labor but introduced questions about cost, upkeep, and storage. The authors want tools sheltered and cared for at the end of the season so the investment keeps working.",
+    "anchor": "a separate tool-house",
+    "section": 30,
+    "paragraph": 36
+  },
+  {
+    "book": "20772",
+    "id": "lime-not-fertilizer",
+    "source": "Chapter XII · § LXVI · pp. 315–318",
+    "title": "Correcting acid soil doesn’t supply every missing nutrient",
+    "summary": "The book describes litmus and field observations as clues to acidity. It distinguishes the effect of lime on acidity from the role of nutrients and organic matter in supporting crops.",
+    "anchor": "cannot take the place",
+    "section": 30,
+    "paragraph": 42
+  },
+  {
+    "book": "20772",
+    "id": "bird-habitats",
+    "source": "Chapter XII · § LXVII · pp. 318–323",
+    "title": "What a woodpecker’s tongue tells you about its job",
+    "summary": "The authors follow birds through different habitats, describing how woodpeckers reach borers in trunks. Their larger point is to observe what birds actually eat and where they nest rather than treat every bird as either friend or pest.",
+    "anchor": "barbed tongues bring them",
+    "section": 31,
+    "paragraph": 14
+  },
+  {
+    "book": "20772",
+    "id": "dryland-water",
+    "source": "Chapter XII · § LXVIII · pp. 323–326",
+    "title": "Dryland farming has two separate water problems",
+    "summary": "The authors distinguish getting scarce rainfall into the ground from slowing its loss afterward. They discuss organic matter, crop choice, and historical tillage as ways farmers tried to manage the same limited supply.",
+    "anchor": "thirsty soil",
+    "section": 31,
+    "paragraph": 30
+  },
+  {
+    "book": "20772",
+    "id": "irrigation-flume",
+    "source": "Chapter XII · § LXIX · pp. 326–330",
+    "title": "How irrigation water traveled from source to field",
+    "summary": "The book follows water from a stream, well, or reservoir into canals and across obstructions in flumes. It distinguishes furrows and broad flooding, showing that field shape and the intended crop affected how the water could be distributed.",
+    "anchor": "a trough called a flume",
+    "section": 31,
+    "paragraph": 41
+  },
+  {
+    "book": "20772",
+    "id": "country-schools",
+    "source": "Chapter XII · § LXX · pp. 330–338",
+    "title": "The school grounds were part of the lesson",
+    "summary": "The authors treat country schools, roads, homes, and shared reading as community projects. Improving school grounds is an example of students and neighbors learning practical care by changing the places they use every day.",
+    "anchor": "a silent teacher",
+    "section": 32,
+    "paragraph": 23
+  },
+  {
+    "book": "20772",
+    "id": "layering-vs-cutting",
+    "source": "Glossary",
+    "title": "Layering roots first and separates second",
+    "summary": "In the glossary, a layered plant forms roots while still attached to its parent. A cutting reverses the order: it is detached first and roots later. That timing is what distinguishes the methods.",
+    "anchor": "young plant takes root before it is separated",
+    "section": 35,
+    "paragraph": 2
+  },
+  {
+    "book": "20772",
+    "id": "rose-as-weed",
+    "source": "Glossary",
+    "title": "A rose can be a weed",
+    "summary": "The glossary treats a weed as a plant growing where it is not wanted. Its examples work both ways: wheat in a rose bed is a weed, and a rose growing in a wheat field is a weed too.",
+    "anchor": "A wheat plant in a rose bed",
+    "section": 36,
+    "paragraph": 25
   }
 ];
-export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "20772": {"chapters_read": 7, "chapters_total": 12, "full_text_reviewed": false}};
+export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}};

@@ -1,5 +1,5 @@
 
-import {cards,coverage} from './research-cards.js?v=research-3';
+import {cards,coverage} from './research-cards.js?v=research-4';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -99,9 +99,11 @@ const researchLink = (card, label) => {
 };
 const chapterTitles={
  '4525':['What Goes to Make Up Permanent Fertility','The Nitrogen Problem and Its Economical Solution','Phosphorus: The Master Key to Permanent Agriculture','Permanent Soil Fertility: Profits and Future Values'],
- '20772':['The Soil','The Soil and the Plant','The Plant','How to Raise a Fruit Tree','Horticulture','The Diseases of Plants','Orchard, Garden, and Field Insects']
+ '20772':['The Soil','The Soil and the Plant','The Plant','How to Raise a Fruit Tree','Horticulture','The Diseases of Plants','Orchard, Garden, and Field Insects','Farm Crops','Feed Stuffs','Domestic Animals','Farm Dairying','Miscellaneous']
 };
 const chapterOrder=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+const groupRank=chapter=>chapter==='Preface'?-1:chapter==='Glossary'?12:chapterOrder.indexOf(chapter.replace('Chapter ',''));
+const noteGroups=notes=>[...new Set(notes.map(c=>c.source.split(' · ')[0]))].sort((a,b)=>groupRank(a)-groupRank(b));
 const chapterTitle=(id,chapter)=>chapterTitles[id]?.[chapterOrder.indexOf(chapter.replace('Chapter ',''))];
 for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_read-a[1].chapters_read)){
  const book=rows.find(r=>r.id===id);if(!book)continue;
@@ -109,7 +111,7 @@ for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_r
  const group=by('details','');group.className='research-book';
  const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+' chapters read'));
  const list=by('div','');list.className='research-chapters';
- for(const chapter of [...new Set(notes.map(c=>c.source.split(' · ')[0]))]){
+ for(const chapter of noteGroups(notes)){
   const subset=notes.filter(c=>c.source.split(' · ')[0]===chapter);
   const chapterPanel=by('details','');chapterPanel.className='research-chapter';chapterPanel.open=chapter==='Chapter I';
   chapterPanel.append(by('summary',chapter+(chapterTitle(id,chapter)?': '+chapterTitle(id,chapter):'')+' · '+subset.length+' cards'));
@@ -172,7 +174,7 @@ async function route(){
  if(notes.length){
   guide.querySelector('summary').textContent='Research notes for this book ('+notes.length+')';
   const links=guide.querySelector('.entries');links.replaceChildren();
-  for(const chapter of [...new Set(notes.map(c=>c.source.split(' · ')[0]))]){
+  for(const chapter of noteGroups(notes)){
    const group=by('details','');group.className='reader-note-group';
    group.open=notes.some(c=>c.source.split(' · ')[0]===chapter&&c.section===part);
    group.append(by('summary',chapter+(chapterTitle(r.id,chapter)?': '+chapterTitle(r.id,chapter):'')));
