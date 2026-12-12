@@ -1,5 +1,5 @@
 
-import {cards,coverage} from './research-cards.js?v=research-2';
+import {cards,coverage} from './research-cards.js?v=research-3';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -97,6 +97,12 @@ const researchLink = (card, label) => {
  a.href='#read/'+card.book+'/'+card.section+'/'+card.id;
  return a;
 };
+const chapterTitles={
+ '4525':['What Goes to Make Up Permanent Fertility','The Nitrogen Problem and Its Economical Solution','Phosphorus: The Master Key to Permanent Agriculture','Permanent Soil Fertility: Profits and Future Values'],
+ '20772':['The Soil','The Soil and the Plant','The Plant','How to Raise a Fruit Tree','Horticulture','The Diseases of Plants','Orchard, Garden, and Field Insects']
+};
+const chapterOrder=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+const chapterTitle=(id,chapter)=>chapterTitles[id]?.[chapterOrder.indexOf(chapter.replace('Chapter ',''))];
 for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_read-a[1].chapters_read)){
  const book=rows.find(r=>r.id===id);if(!book)continue;
  const notes=cards.filter(c=>c.book===id);
@@ -106,7 +112,7 @@ for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_r
  for(const chapter of [...new Set(notes.map(c=>c.source.split(' · ')[0]))]){
   const subset=notes.filter(c=>c.source.split(' · ')[0]===chapter);
   const chapterPanel=by('details','');chapterPanel.className='research-chapter';chapterPanel.open=chapter==='Chapter I';
-  chapterPanel.append(by('summary',chapter+' · '+subset.length+' cards'));
+  chapterPanel.append(by('summary',chapter+(chapterTitle(id,chapter)?': '+chapterTitle(id,chapter):'')+' · '+subset.length+' cards'));
   const chapterGrid=by('div','');chapterGrid.className='research-notes';
   for(const card of subset){
   const item=by('article','');item.append(by('small',card.source),by('h3',card.title),by('p',card.summary),researchLink(card,'Read the original passage →'));chapterGrid.append(item);
@@ -165,7 +171,13 @@ async function route(){
  guide.hidden=!notes.length;guide.open=false;
  if(notes.length){
   guide.querySelector('summary').textContent='Research notes for this book ('+notes.length+')';
-  guide.querySelector('.entries').replaceChildren(...notes.map(c=>researchLink(c,c.title)));
+  const links=guide.querySelector('.entries');links.replaceChildren();
+  for(const chapter of [...new Set(notes.map(c=>c.source.split(' · ')[0]))]){
+   const group=by('details','');group.className='reader-note-group';
+   group.open=notes.some(c=>c.source.split(' · ')[0]===chapter&&c.section===part);
+   group.append(by('summary',chapter+(chapterTitle(r.id,chapter)?': '+chapterTitle(r.id,chapter):'')));
+   group.append(...notes.filter(c=>c.source.split(' · ')[0]===chapter).map(c=>researchLink(c,c.title)));links.append(group);
+  }
  }
  const selected=notes.find(c=>c.id===note&&c.section===part);
  let sourceParagraph;

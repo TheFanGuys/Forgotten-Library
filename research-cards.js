@@ -358,6 +358,246 @@ export const cards = [
     "anchor": "the root is two years old",
     "section": 11,
     "paragraph": 20
+  },
+  {
+    "book": "20772",
+    "id": "railroad-produce",
+    "source": "Chapter V · § XXV · pp. 90–91",
+    "title": "Railroads changed when cities could buy fresh vegetables",
+    "summary": "Rail transport and commercial fertilizers loosened the tie between vegetable farms and city stables. In winter the book describes cities buying from frost-free regions; as the growing season advanced, shipments came from closer by. Some northern growers competed with heated glasshouses.",
+    "anchor": "the building of railroads enabled",
+    "section": 11,
+    "paragraph": 34
+  },
+  {
+    "book": "20772",
+    "id": "hotbed-coldframe",
+    "source": "Chapter V · § XXV · pp. 92–94",
+    "title": "A hotbed starts plants and a cold frame hardens them",
+    "summary": "The historical hotbed used decomposition for heat under glass. The colder, sheltered frame let seedlings get used to outdoor conditions in stages. The text warns that a sunny day can overheat a frame even in cool weather.",
+    "anchor": "used for hardening the plants sowed",
+    "section": 11,
+    "paragraph": 44
+  },
+  {
+    "book": "20772",
+    "id": "seed-temperatures",
+    "source": "Chapter V · § XXV · pp. 94–96",
+    "title": "Not every vegetable wants the same planting date",
+    "summary": "Peas and parsnips can begin in cooler soil than corn, snap beans, and squash. The authors treat warmth, moisture, and air as separate requirements for germination. They also adjust planting depth for seed size and warn against compacting damp soil.",
+    "anchor": "a proper degree of heat, moisture, and air",
+    "section": 11,
+    "paragraph": 49
+  },
+  {
+    "book": "20772",
+    "id": "pack-market",
+    "source": "Chapter V · § XXV · pp. 96–98",
+    "title": "Growing a market crop includes packing it",
+    "summary": "The authors tie profitability to early sales and yield per acre, but they do not stop at harvest. Gathering, bundling, crating, and shipping determine whether customers receive vegetables in good condition.",
+    "anchor": "Gathering, bundling, crating, and shipping",
+    "section": 12,
+    "paragraph": 13
+  },
+  {
+    "book": "20772",
+    "id": "green-tomatoes",
+    "source": "Chapter V · § XXV",
+    "title": "How growers stretched the tomato season past frost",
+    "summary": "The authors describe gathering sound green tomatoes before frost, wrapping the fruits separately, and keeping them in an above-freezing cellar. They moved only the tomatoes they wanted to ripen to a warmer room.",
+    "anchor": "green tomatoes can easily be preserved",
+    "section": 13,
+    "paragraph": 3
+  },
+  {
+    "book": "20772",
+    "id": "bulbs-corms",
+    "source": "Chapter V · § XXVI · pp. 110–112",
+    "title": "A bulb, a corm, and a dahlia root are not the same",
+    "summary": "A bulb stores food in layered leaf bases, while the gladiolus corm is solid stem tissue. Dahlia storage roots have no eyes along their length; the viable buds are where the roots join the stem.",
+    "anchor": "the stem of the plant reduced",
+    "section": 13,
+    "paragraph": 20
+  },
+  {
+    "book": "20772",
+    "id": "flower-seed",
+    "source": "Chapter V · § XXVI · pp. 113–115",
+    "title": "Dust-fine flower seeds go on the surface",
+    "summary": "The book groups seeds of similar size so a tray can be covered evenly. It describes sowing begonia, petunia, and Chinese primrose on a moist surface without burying them, then lifting the seedlings individually when they are large enough.",
+    "anchor": "begonias, petunias, and Chinese primroses",
+    "section": 13,
+    "paragraph": 30
+  },
+  {
+    "book": "20772",
+    "id": "window-garden",
+    "source": "Chapter V · § XXVI · pp. 119–122",
+    "title": "Match the plant to the window, not the other way around",
+    "summary": "The book separates plants by warmth and shade. It suggests primroses and geraniums for cooler rooms, coleus and fuchsia for warmer ones, and ferns for shaded windows.",
+    "anchor": "The window-garden may vary in size",
+    "section": 13,
+    "paragraph": 48
+  },
+  {
+    "book": "20772",
+    "id": "bruised-apples",
+    "source": "Chapter VI · § XXVII · pp. 125–126",
+    "title": "Why small bruises matter in a box of apples",
+    "summary": "The authors describe blue mold starting where fruit skin is damaged. A bruise gives decay a foothold, while an affected fruit can expose its neighbors. The defect in the skin and the damp conditions that favor decay are distinct factors.",
+    "anchor": "been slightly bruised",
+    "section": 14,
+    "paragraph": 25
+  },
+  {
+    "book": "20772",
+    "id": "prevention-not-cure",
+    "source": "Chapter VI · § XXVII · pp. 126–127",
+    "title": "Protecting a surface isn’t curing an infection",
+    "summary": "The authors distinguish spores on the outside of a leaf from disease already growing inside it. A surface protectant was meant to prevent the first from taking hold rather than reverse the second.",
+    "anchor": "not to cure, except",
+    "section": 14,
+    "paragraph": 31
+  },
+  {
+    "book": "20772",
+    "id": "yeast-and-vinegar",
+    "source": "Chapter VI · § XXVIII · pp. 127–129",
+    "title": "Fermentation and souring are two different steps",
+    "summary": "The cider example distinguishes yeast producing alcohol and gas from a later process that turns alcohol into the acid in vinegar. The book connects gas from yeast to the bubbles in juice and the rise of bread dough.",
+    "anchor": "It is this same little yeast",
+    "section": 14,
+    "paragraph": 40
+  },
+  {
+    "book": "20772",
+    "id": "disease-persistence",
+    "source": "Chapter VI · § XXIX · pp. 129–130",
+    "title": "Where a plant disease persists changes how growers respond",
+    "summary": "The book distinguishes infection carried on old growth, a crop variety’s susceptibility, and problems that remain in soil. It uses cotton wilt to explain why rotating crops addresses a different problem from protecting foliage.",
+    "anchor": "resistant form to great advantage",
+    "section": 15,
+    "paragraph": 1
+  },
+  {
+    "book": "20772",
+    "id": "fire-blight",
+    "source": "Chapter VI · § XXX · pp. 130–133",
+    "title": "Fire blight: the dead leaves can point to the twig",
+    "summary": "The authors describe pears and apples with blackened boughs and wilted leaves that remain attached. In their account, the symptom seen in the leaves reflects injury under the bark, which may extend beyond the obvious discoloration.",
+    "anchor": "with withered, blackened leaves",
+    "section": 15,
+    "paragraph": 6
+  },
+  {
+    "book": "20772",
+    "id": "oat-smut",
+    "source": "Chapter VI · § XXX · pp. 134–136",
+    "title": "Why a quick look can miss oat smut",
+    "summary": "The textbook asks readers to inspect a measured patch carefully because some blackened heads are low enough to miss. It distinguishes when the damage becomes visible in grain heads from the much earlier stage when infection begins.",
+    "anchor": "blackened heads of grain",
+    "section": 15,
+    "paragraph": 18
+  },
+  {
+    "book": "20772",
+    "id": "potato-diseases",
+    "source": "Chapter VI · § XXX · pp. 136–140",
+    "title": "Potato scab and late blight don’t damage the same part",
+    "summary": "The book distinguishes surface scab on the tuber, which affects sale quality, from late blight of the leaves, which can destroy much of a crop. These are separate problems even though both show up in the same crop.",
+    "anchor": "quite a different disease",
+    "section": 15,
+    "paragraph": 35
+  },
+  {
+    "book": "20772",
+    "id": "brown-rot",
+    "source": "Chapter VI · § XXX · pp. 142–143",
+    "title": "A shriveled peach can be the last stage of brown rot",
+    "summary": "The book describes soft brown decay with fuzzy growth, followed by shriveling. The dried fruit can remain attached to the branch. Soft rot and those dried fruits are two stages of the same disorder.",
+    "anchor": "shrivel up and become",
+    "section": 16,
+    "paragraph": 0
+  },
+  {
+    "book": "20772",
+    "id": "insect-anatomy",
+    "source": "Chapter VII · § XXXI",
+    "title": "Six legs separate insects from their eight-legged neighbors",
+    "summary": "The textbook distinguishes insects by six legs attached to the thorax and three body regions. Spiders, ticks, and mites have eight legs. It also distinguishes plant damage caused by chewing from damage caused by piercing and feeding on sap.",
+    "anchor": "head, thorax, and abdomen",
+    "section": 16,
+    "paragraph": 7
+  },
+  {
+    "book": "20772",
+    "id": "insect-stage",
+    "source": "Chapter VII · § XXXI",
+    "title": "The adult isn’t always the stage that damages the crop",
+    "summary": "Some insects pass through an actively feeding larva and a pupa before adulthood. Young grasshoppers instead resemble the adults. The book teaches readers to match what they see to the life stage rather than look only for adult insects.",
+    "anchor": "do not completely change their form",
+    "section": 16,
+    "paragraph": 21
+  },
+  {
+    "book": "20772",
+    "id": "codling-moth",
+    "source": "Chapter VII · § XXXII",
+    "title": "The apple that falls isn’t the end of the codling moth story",
+    "summary": "Larvae tunnel into apples, some of which drop while others stay on the tree. The larvae can leave fallen fruit, find shelter under bark, and overwinter in cocoons. That connects damaged fruit with evidence elsewhere in the orchard.",
+    "anchor": "ripen too soon and drop",
+    "section": 16,
+    "paragraph": 40
+  },
+  {
+    "book": "20772",
+    "id": "plum-curculio",
+    "source": "Chapter VII · § XXXII",
+    "title": "A crescent-shaped scar can identify plum curculio injury",
+    "summary": "The book describes an egg placed beneath the fruit skin next to a crescent cut that can ooze gum. A larva later tunnels inside; fallen fruit can carry it to the soil, where it pupates. The scar offers a clue before the larva is visible.",
+    "anchor": "crescent-shaped cut in the skin",
+    "section": 16,
+    "paragraph": 45
+  },
+  {
+    "book": "20772",
+    "id": "cankerworm",
+    "source": "Chapter VII · § XXXII",
+    "title": "Why the wingless cankerworm climbs the trunk",
+    "summary": "The flightless female climbs to lay eggs on twigs. Later, looping larvae strip leaves and may drop on silk when disturbed. The authors also describe chickadees eating adults and eggs.",
+    "anchor": "wingless female to crawl up",
+    "section": 17,
+    "paragraph": 4
+  },
+  {
+    "book": "20772",
+    "id": "aphids",
+    "source": "Chapter VII · § XXXIII",
+    "title": "A trail of ants can lead to aphids",
+    "summary": "The book describes ants collecting honeydew from aphids. In summer, aphid populations can increase rapidly, and winged forms move to new plants. Ant activity is a useful cue to inspect nearby stems and leaves, not proof on its own.",
+    "anchor": "and start new colonies",
+    "section": 17,
+    "paragraph": 32
+  },
+  {
+    "book": "20772",
+    "id": "hessian-fly",
+    "source": "Chapter VII · § XXXIII",
+    "title": "The timing of wheat seedlings and Hessian fly matters",
+    "summary": "Larvae hatch on leaves and move down toward the crown; another generation feeds near lower joints. The authors connect fall planting dates to when adult flies emerge and young wheat is exposed.",
+    "anchor": "move down into the crown",
+    "section": 17,
+    "paragraph": 45
+  },
+  {
+    "book": "20772",
+    "id": "boll-weevil",
+    "source": "Chapter VII · § XXXIV",
+    "title": "Why cotton flower buds drop with boll weevils",
+    "summary": "A cotton square is a flower bud. Early larvae feed inside these buds, which can drop; later generations can develop in bolls. The text links the timing of damage to which part of the plant is available.",
+    "anchor": "the square soon falls to the ground",
+    "section": 18,
+    "paragraph": 10
   }
 ];
-export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "20772": {"chapters_read": 4, "chapters_total": 12, "full_text_reviewed": false}};
+export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "20772": {"chapters_read": 7, "chapters_total": 12, "full_text_reviewed": false}};

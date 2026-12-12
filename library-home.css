@@ -27,3 +27,4 @@
 .reader-research{margin:0 0 18px}
 .source-passage{background:#f9e6a8;color:#272218;scroll-margin-top:24px}
 .research-chapters{border-top:1px solid var(--line)}.research-chapter{border-bottom:1px solid var(--line)}.research-chapter:last-child{border-bottom:0}.research-chapter summary{font-weight:bold}.research-chapter .research-notes{border-top:0;padding-top:0}
+.reader-note-group{border-top:1px solid var(--line)}.reader-note-group summary{font-weight:bold}.reader-note-group a{padding-left:12px}
