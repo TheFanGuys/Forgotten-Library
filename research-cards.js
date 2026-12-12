@@ -998,6 +998,146 @@ export const cards = [
     "anchor": "A wheat plant in a rose bed",
     "section": 36,
     "paragraph": 25
+  },
+  {
+    "book": "5350",
+    "id": "japan-winter",
+    "source": "Chapter I",
+    "title": "February crops outside Yokohama",
+    "summary": "King finds wheat, barley, and onions already green on the plain in winter. The contrast with nearby uncultivated hills catches his attention before he has even left Yokohama by tram.",
+    "anchor": "green with wheat",
+    "section": 2,
+    "paragraph": 25
+  },
+  {
+    "book": "5350",
+    "id": "seaweed-pear",
+    "source": "Chapter I",
+    "title": "Seaweed screens and pear arbors",
+    "summary": "Coastal growers dry seaweed on straw screens. Pear growers train branches overhead, protect individual fruits, and use straw on the orchard floor. King notices how growers make use of both water and land.",
+    "anchor": "varieties of delicate seaweed",
+    "section": 2,
+    "paragraph": 29
+  },
+  {
+    "book": "5350",
+    "id": "rice-ridges",
+    "source": "Chapter I",
+    "title": "Rice-paddy ridges grew soybeans, too",
+    "summary": "King distinguishes a single flooded plot from the scattered land one family works. The paddy ridges hold water and mark boundaries, but they are not wasted space: he records soybeans growing along the raised edges.",
+    "anchor": "lands worked by one family",
+    "section": 2,
+    "paragraph": 37
+  },
+  {
+    "book": "5350",
+    "id": "kobe-winter",
+    "source": "Chapter I",
+    "title": "A straw screen sheltered winter violets",
+    "summary": "Between Kobe and Osaka, King sees violets in east–west beds screened with inclined straw. The screens reflect sunlight, hold warmth and break the wind close to the plants.",
+    "anchor": "a garden of nearly an acre",
+    "section": 2,
+    "paragraph": 45
+  },
+  {
+    "book": "5350",
+    "id": "nagasaki-terrace",
+    "source": "Chapter I",
+    "title": "Nagasaki’s hillside gardens had places to catch runoff",
+    "summary": "Vegetables travel down from short, stone-walled terraces to streetside markets. King describes drainage furrows and catch basins built into the terraces, making water management part of the garden’s layout.",
+    "anchor": "a narrow drain or furrow",
+    "section": 3,
+    "paragraph": 0
+  },
+  {
+    "book": "34192",
+    "id": "slate-field",
+    "source": "§ 1 · Introductory",
+    "title": "A quarry habit becomes a scientific question",
+    "summary": "At Penrhyn, Tyndall watches workers split familiar slate into sheets. The striking detail is that the planes along which it splits easily remain parallel across the quarry.",
+    "anchor": "and there cloven into thin plates",
+    "section": 4,
+    "paragraph": 15
+  },
+  {
+    "book": "34192",
+    "id": "slate-cleavage",
+    "source": "§ 1 · Introductory",
+    "title": "Cleavage is not bedding",
+    "summary": "Sedgwick distinguished the layers formed when sediment settled from the planes along which slate splits. The splitting planes cut across the layers, sometimes steeply. Tilting the layers cannot explain the angle between them.",
+    "anchor": "passing through them at a high angle",
+    "section": 4,
+    "paragraph": 18
+  },
+  {
+    "book": "34192",
+    "id": "mica-analogy",
+    "source": "§ 1 · Introductory",
+    "title": "Mica gave an analogy, not a mechanism",
+    "summary": "Crystals can split along regular planes, so they offered a way to think about slate. But slate contains older mineral fragments that keep their own properties. A common direction of splitting does not mean the whole rock grew as one crystal.",
+    "anchor": "mica is still mica",
+    "section": 4,
+    "paragraph": 24
+  },
+  {
+    "book": "34192",
+    "id": "stress-model",
+    "source": "§ 1 · Introductory",
+    "title": "Fossils suggested pressure; a model put it to a test",
+    "summary": "Sharpe compared flattened fossils with specimens from other rocks. Sorby then compressed a mixture containing iron-oxide scales and watched them align across the direction of compression. That offered a way to test the pressure idea without claiming to reproduce every feature of slate.",
+    "anchor": "mixtures of gypsum and oxide",
+    "section": 4,
+    "paragraph": 29
+  },
+  {
+    "book": "34192",
+    "id": "slate-to-ice",
+    "source": "§ 1 · Introductory",
+    "title": "How slate took Tyndall to the Alps",
+    "summary": "Huxley saw a possible parallel between slate cleavage and the layers reported in glacier ice. He and Tyndall arranged to examine the ice together. At this point the comparison is a question, not an answer about how ice veins form.",
+    "anchor": "arrange a joint excursion over",
+    "section": 4,
+    "paragraph": 32
+  },
+  {
+    "book": "34192",
+    "id": "ice-minaret",
+    "source": "§ 2 · The Oberland",
+    "title": "The Ice Minaret at Grindelwald",
+    "summary": "Tyndall describes a white tower of ice below the cliffs of the Lower Grindelwald Glacier, with blue light deepening into its fissures. A fallen block nearby measured 10 by 8 by 6 feet, making the scale of the icefall easier to picture.",
+    "anchor": "issued a delicate blue light",
+    "section": 5,
+    "paragraph": 4
+  },
+  {
+    "book": "34192",
+    "id": "alpine-echoes",
+    "source": "§ 2 · The Oberland",
+    "title": "How a hidden horn made several echoes",
+    "summary": "A hill blocked the direct sound, but cliffs sent weaker echoes back to the listener. Tyndall compares the effect to angled mirrors making repeated images of a candle. The diagram shows why there can be several paths back, not how many echoes a mountain will make.",
+    "anchor": "echoes talked down to me",
+    "section": 5,
+    "paragraph": 9
+  },
+  {
+    "book": "34192",
+    "id": "glacier-grooves",
+    "source": "§ 2 · The Oberland",
+    "title": "Dark surface grooves suggested structure deeper in the ice",
+    "summary": "Tyndall notices dark bands that follow grooves on the Rhône Glacier and align with layers in deeper ice. He also describes intermittent sounds he attributes to moving air and water inside it. A wide crevasse ultimately forces his party to turn back.",
+    "anchor": "a kind of intermittent snore",
+    "section": 5,
+    "paragraph": 26
+  },
+  {
+    "book": "34192",
+    "id": "still-glacier-end",
+    "source": "§ 2 · The Oberland",
+    "title": "How a glacier’s end can stay put while ice keeps moving",
+    "summary": "Tyndall watches fog vanish in sunlight as quickly as new fog flows down the slope. Its visible edge barely moves even though fog keeps passing through it. He uses that observation to explain how a glacier can have a stationary front without stationary ice.",
+    "anchor": "consumption was equal to supply",
+    "section": 5,
+    "paragraph": 30
   }
 ];
-export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}};
+export const coverage = {"4525":{"chapters_read":4,"chapters_total":4,"full_text_reviewed":true},"5350":{"chapters_read":1,"chapters_total":17,"full_text_reviewed":false},"20772":{"chapters_read":12,"chapters_total":12,"full_text_reviewed":true},"34192":{"chapters_read":2,"chapters_total":60,"full_text_reviewed":false}};
