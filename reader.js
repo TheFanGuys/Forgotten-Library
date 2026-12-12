@@ -3,15 +3,25 @@ import {plates} from './research-plates.js?v=strahleck-daphnae-1';
 import {cards,coverage} from './research-cards.js?v=strahleck-daphnae-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
-const text={}, originals={}, cache=new Map();
+const cache=new Map();
+const maxCachedBooks=8;
+function trimBooks(){while(cache.size>maxCachedBooks){const id=cache.keys().next().value;cache.delete(id);}}
 function load(r){
- if(!cache.has(r.id))cache.set(r.id,(async()=>{
-  const f=await fetch('./books/pg'+r.id+'.txt.gz');if(!f.ok)throw Error('Book not available');
-  const raw=await new Response(f.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-  const s=new TextDecoder().decode(raw), a=s.match(/^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$/m),b=s.match(/^\*\*\* END OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$/m);
+ if(cache.has(r.id)){const v=cache.get(r.id);cache.delete(r.id);cache.set(r.id,v);return v;}
+ cache.set(r.id,(async()=>{
+  const files=r.parts||['pg'+r.id+'.txt.gz'];
+  const partsData=[];
+  for(const file of files){
+   const f=await fetch('./books/'+file);
+   if(!f.ok)throw Error('Book not available');
+   partsData.push(await f.blob());
+  }
+  const raw=await new Response(new Blob(partsData).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const s=new TextDecoder().decode(raw), a=s.match(/^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$/m),b=s.match(/^[ \t]*\*\*\* END OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$/m);
   if(!a||!b)throw Error('Missing book markers');
   const parts=s.slice(a.index+a[0].length,b.index).trim().split(/\r?\n\s*\r?\n/).filter(x=>x.trim());
-  text[r.id]=[];for(let i=0;i<parts.length;i+=50)text[r.id].push(parts.slice(i,i+50).join('\n\n')); originals[r.id]=raw;
+  const chunks=[];for(let i=0;i<parts.length;i+=50)chunks.push(parts.slice(i,i+50).join('\n\n'));
+  return {chunks,raw};
  })().catch(e=>{cache.delete(r.id);throw e}));
  return cache.get(r.id);
 }
@@ -158,35 +168,53 @@ function setPlateFilter(on){
  }
 }
 $('platesOnly').onclick=()=>setPlateFilter($('platesOnly').getAttribute('aria-pressed')!=='true');
+let visibleResults=[], shelfPage=0;
+const shelfSize=30;
+function drawShelf(){
+ const pageCount=Math.max(1,Math.ceil(visibleResults.length/shelfSize));
+ shelfPage=Math.min(shelfPage,pageCount-1);
+ $('cards').replaceChildren(...visibleResults.slice(shelfPage*shelfSize,(shelfPage+1)*shelfSize).map(([r,p,excerpt])=>{
+  const b=by('button','');b.className='card';b.append(by('small',r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year)),by('strong',r.title),by('span',r.author));
+  if(excerpt){const x=by('p',excerpt);x.className='match';b.append(x);}
+  b.onclick=()=>{location.hash='read/'+r.id+'/'+(p||1);};return b;
+ }));
+ $('shelfPager').hidden=pageCount<2;
+ $('shelfPageLabel').textContent='Page '+(shelfPage+1)+' of '+pageCount;
+ $('shelfPrev').disabled=shelfPage===0;
+ $('shelfNext').disabled=shelfPage>=pageCount-1;
+}
+for(const [id,offset] of [['shelfPrev',-1],['shelfNext',1]])$(id).onclick=()=>{shelfPage+=offset;drawShelf();$('shelf').scrollIntoView();};
 async function render(){
  const epoch=++searchEpoch;let failed=0;
  const q=$('query').value.trim().toLowerCase(), filters={subject,era,author};
- const bookMatches=r=>catalog.matches(r,subject==='physics-chemistry'?{era,author}:filters)&&(subject!=='physics-chemistry'||r.subjectTags.some(t=>t===subject||t==='natural-history'));
- if(q){
-  const eligible=rows.filter(bookMatches);
-  $('summary').textContent='Searching book text…';
-  for(let i=0;i<eligible.length&&epoch===searchEpoch;i+=5)await Promise.all(eligible.slice(i,i+5).map(r=>load(r).catch(()=>failed++)));
-  if(epoch!==searchEpoch)return;
- }
- const results=[];
- for(const r of rows){
-   if(!bookMatches(r))continue;
-   let found=0, excerpt='';
-   if(q&&!(r.title+' '+r.author+' '+r.subject+' '+r.year).toLowerCase().includes(q)){
-     const chunks=text[r.id]||[];found=chunks.findIndex(c=>c.toLowerCase().includes(q))+1;
-     if(!found)continue;
-     const c=chunks[found-1], k=c.toLowerCase().indexOf(q);excerpt='…'+c.slice(Math.max(0,k-45),k+q.length+75).replace(/\s+/g,' ')+'…';
-   }
-   results.push([r,found,excerpt]);
- }
+ const eligible=rows.filter(r=>catalog.matches(r,subject==='physics-chemistry'?{era,author}:filters)&&(subject!=='physics-chemistry'||r.subjectTags.some(t=>t===subject||t==='natural-history')));
  for(const b of $('subjects').children)b.setAttribute('aria-pressed',String(b.dataset.subject===subject));
  for(const b of $('eras').children)b.setAttribute('aria-pressed',String(b.dataset.era===era));
  $('clearFilters').hidden=!(subject||era||author||q);
  $('shelfTitle').textContent=subject?displaySubject(subjects.find(s=>s.id===subject)):author?authors.find(a=>a.id===author).label:era?eras.find(e=>e.id===era).label:'Browse the shelves';
- $('summary').textContent=results.length+' matching '+(results.length===1?'book':'books')+(failed?' · '+failed+' texts unavailable':'')+(results.length?'':' · Try a different search or clear the filters.');
- $('cards').replaceChildren(...results.map(([r,p,excerpt])=>{
-  const b=by('button','');b.className='card';b.append(by('small',r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year)),by('strong',r.title),by('span',r.author));if(excerpt){const x=by('p',excerpt);x.className='match';b.append(x);}b.onclick=()=>{location.hash='read/'+r.id+'/'+(p||1);};return b;
- }));
+ const metadata=r=>(r.title+' '+r.author+' '+r.subject+' '+r.year).toLowerCase().includes(q);
+ const hits=eligible.filter(metadata).map(r=>[r,0,'']);
+ const others=q?eligible.filter(r=>!metadata(r)):[];
+ visibleResults=hits.slice();shelfPage=0;drawShelf();
+ $('summary').textContent=others.length?'Searching book text… '+hits.length+' title, author or subject matches':hits.length+' matching '+(hits.length===1?'book':'books');
+ for(let i=0;i<others.length&&epoch===searchEpoch;i+=5){
+  const group=await Promise.all(others.slice(i,i+5).map(async r=>{
+   try{
+    const {chunks}=await load(r);
+    const found=chunks.findIndex(c=>c.toLowerCase().includes(q))+1;
+    if(!found)return null;
+    const c=chunks[found-1],k=c.toLowerCase().indexOf(q);
+    return [r,found,'…'+c.slice(Math.max(0,k-45),k+q.length+75).replace(/\s+/g,' ')+'…'];
+   }catch{failed++;return null;}
+  }));
+  trimBooks();
+  if(epoch!==searchEpoch)return;
+  hits.push(...group.filter(Boolean));
+  $('summary').textContent='Searching book text… '+Math.min(i+5,others.length)+' of '+others.length;
+ }
+ if(epoch!==searchEpoch)return;
+ visibleResults=hits;drawShelf();
+ $('summary').textContent=hits.length+' matching '+(hits.length===1?'book':'books')+(failed?' · '+failed+' texts unavailable':'')+(hits.length?'':' · Try a different search or clear the filters.');
 }
 $('lookup').onsubmit=e=>{e.preventDefault();render();shelf();};
 $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(render,200);};
@@ -197,13 +225,14 @@ async function route(){
  $('home').hidden=!!active;$('reader').hidden=!active;
  if(!active){render();if(action==='illustrations'){setPlateFilter(true);$('research').scrollIntoView();}else if(action)document.getElementById(action)?.scrollIntoView();return;}
  const chosen=active;$('readerResearch').hidden=true;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
- try{await load(chosen);}catch(e){if(epoch===readEpoch)$('body').textContent=e.message+'. Reopen to retry.';return;}
+ let bookData;
+ try{bookData=await load(chosen);trimBooks();}catch(e){if(epoch===readEpoch)$('body').textContent=e.message+'. Reopen to retry.';return;}
  if(epoch!==readEpoch)return;
  part=Math.max(1,Math.min(active.sections,Math.floor(Number(num))||1));const r=active;
  $('title').textContent=r.title;$('eyebrow').textContent=r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year);
  $('edition').textContent=r.author+(r.edition_year?' · Edition: '+r.edition_year:'')+(r.note?' · '+r.note:'')+(r.edition_check?' '+r.edition_check:'')+' Reading sections are not printed pages.';
  $('part').replaceChildren(...Array.from({length:r.sections},(_,i)=>new Option('Section '+(i+1),i+1)));$('part').value=part;
- const section=text[r.id]?.[part-1]||'Text not available.';
+ const section=bookData.chunks[part-1]||'Text not available.';
  const notes=cards.filter(c=>c.book===r.id), guide=$('readerResearch');
  guide.hidden=!notes.length;guide.open=false;
  if(notes.length){
@@ -234,7 +263,7 @@ async function route(){
    $('body').replaceChildren(before?before+'\n\n':'',passageStart||sourceParagraph,after?'\n\n'+after:'');
   }else $('body').textContent=section;
  }else $('body').textContent=section;
- const blob=new Blob([originals[r.id]||text[r.id].join('\n\n')],{type:'text/plain;charset=utf-8'});
+ const blob=new Blob([bookData.raw],{type:'text/plain;charset=utf-8'});
  if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);
  $('download').href=URL.createObjectURL(blob);$('download').download='pg'+r.id+'.txt';$('source').href=r.edition_source||r.source;
  $('prev').disabled=part===1;$('next').disabled=part===r.sections;if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else window.scrollTo(0,0);

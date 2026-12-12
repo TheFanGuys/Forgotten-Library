@@ -37,3 +37,5 @@
 .plates-filter{font:600 14px system-ui,sans-serif;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer}
 .plates-filter[aria-pressed=true]{background:#53351c;color:#fff3da}
 .plates-only article:not([data-illustrated]),.plates-only details:not(:has([data-illustrated])){display:none}
+
+#shelfPager{justify-content:center;align-items:center;gap:14px}#shelfPager[hidden]{display:none}#shelfPageLabel{color:#54422d;font:600 14px system-ui,sans-serif}

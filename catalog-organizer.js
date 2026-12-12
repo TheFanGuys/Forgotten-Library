@@ -62,7 +62,7 @@ great-works-history|Great Works of History|world-history,ancient-civilizations|E
   const tidy = s => String(s || '').normalize('NFD').replace(/\p{Mark}/gu,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
   const subjectMap = Object.fromEntries(subjects.map(s=>[tidy(s.label),s.id]));
   Object.assign(subjectMap,{
-    'herbal medicine':'botanical-medicine','botany':'natural-history','natural history':'natural-history','physics':'physics-chemistry','chemistry':'physics-chemistry','construction and crafts':'construction'
+    'reference':'reference','herbal medicine':'botanical-medicine','botany':'natural-history','natural history':'natural-history','physics':'physics-chemistry','chemistry':'physics-chemistry','construction and crafts':'construction'
   });
   const science = {'1228':'natural-history','73563':'natural-history','34192':'physics-chemistry'};
   const authorOverrides = {
