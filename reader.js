@@ -1,4 +1,5 @@
 
+import {cards,coverage} from './research-cards.js';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -91,6 +92,22 @@ for(const item of authors)$('authorIndex').append(authorLink(item));
 for(const args of [['1228','Evolution by natural selection','Darwin makes the case in On the Origin of Species (1859).'],['34192','How glaciers move','Tyndall brings field observations and experiment together in The Glaciers of the Alps (1860).'],['52570','Excavating ancient Egypt','Petrie describes a decade of digs and what they uncovered.']]){
  const a=bookLink(...args);if(a)$('discoveries').append(a);
 }
+const researchLink = (card, label) => {
+ const a=by('a',label);
+ a.href='#read/'+card.book+'/'+card.section+'/'+card.id;
+ return a;
+};
+for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_read-a[1].chapters_read)){
+ const book=rows.find(r=>r.id===id);if(!book)continue;
+ const notes=cards.filter(c=>c.book===id);
+ const group=by('details','');group.className='research-book';
+ const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+' chapters read'));
+ const list=by('div','');list.className='research-notes';
+ for(const card of notes){
+  const item=by('article','');item.append(by('small',card.source),by('h3',card.title),by('p',card.summary),researchLink(card,'Read the original passage →'));list.append(item);
+ }
+ group.append(heading,list);$('researchBooks').append(group);
+}
 async function render(){
  const epoch=++searchEpoch;let failed=0;
  const q=$('query').value.trim().toLowerCase(), filters={subject,era,author};
@@ -125,22 +142,40 @@ $('lookup').onsubmit=e=>{e.preventDefault();render();shelf();};
 $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(render,200);};
 async function route(){
  const epoch=++readEpoch;
- const [action,id,num]=location.hash.slice(1).split('/');
+ const [action,id,num,note]=location.hash.slice(1).split('/');
  active=action==='read'?rows.find(r=>r.id===id):null;
  $('home').hidden=!!active;$('reader').hidden=!active;
  if(!active){render();if(action)document.getElementById(action)?.scrollIntoView();return;}
- const chosen=active;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
+ const chosen=active;$('readerResearch').hidden=true;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
  try{await load(chosen);}catch(e){if(epoch===readEpoch)$('body').textContent=e.message+'. Reopen to retry.';return;}
  if(epoch!==readEpoch)return;
  part=Math.max(1,Math.min(active.sections,Math.floor(Number(num))||1));const r=active;
  $('title').textContent=r.title;$('eyebrow').textContent=r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year);
  $('edition').textContent=r.author+(r.edition_year?' · Edition: '+r.edition_year:'')+(r.note?' · '+r.note:'')+(r.edition_check?' '+r.edition_check:'')+' Reading sections are not printed pages.';
  $('part').replaceChildren(...Array.from({length:r.sections},(_,i)=>new Option('Section '+(i+1),i+1)));$('part').value=part;
- $('body').textContent=text[r.id]?.[part-1]||'Text not available.';
+ const section=text[r.id]?.[part-1]||'Text not available.';
+ const notes=cards.filter(c=>c.book===r.id), guide=$('readerResearch');
+ guide.hidden=!notes.length;guide.open=false;
+ if(notes.length){
+  guide.querySelector('summary').textContent='Research notes for this book ('+notes.length+')';
+  guide.querySelector('.entries').replaceChildren(...notes.map(c=>researchLink(c,c.title)));
+ }
+ const selected=notes.find(c=>c.id===note&&c.section===part);
+ let sourceParagraph;
+ if(selected){
+  const parts=section.split(/\r?\n\s*\r?\n/), passage=parts[selected.paragraph];
+  if(passage?.replace(/\s+/g,' ').includes(selected.anchor)){
+   const isHeading=passage.split(/\r?\n/).length===1&&passage.trim()===selected.anchor;
+   const end=selected.paragraph+(isHeading&&parts[selected.paragraph+1]?2:1);
+   sourceParagraph=by('span',parts.slice(selected.paragraph,end).join('\n\n'));sourceParagraph.className='source-passage';sourceParagraph.tabIndex=-1;
+   const before=parts.slice(0,selected.paragraph).join('\n\n'), after=parts.slice(end).join('\n\n');
+   $('body').replaceChildren(before?before+'\n\n':'',sourceParagraph,after?'\n\n'+after:'');
+  }else $('body').textContent=section;
+ }else $('body').textContent=section;
  const blob=new Blob([originals[r.id]||text[r.id].join('\n\n')],{type:'text/plain;charset=utf-8'});
  if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);
  $('download').href=URL.createObjectURL(blob);$('download').download='pg'+r.id+'.txt';$('source').href=r.edition_source||r.source;
- $('prev').disabled=part===1;$('next').disabled=part===r.sections;window.scrollTo(0,0);
+ $('prev').disabled=part===1;$('next').disabled=part===r.sections;if(sourceParagraph){sourceParagraph.focus({preventScroll:true});sourceParagraph.scrollIntoView({block:'start'});}else window.scrollTo(0,0);
 }
 const go=i=>{if(!active)return;location.hash='read/'+active.id+'/'+i;};
 $('prev').onclick=()=>go(part-1);$('next').onclick=()=>go(part+1);$('part').onchange=e=>go(e.target.value);addEventListener('hashchange',route);route();
