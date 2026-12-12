@@ -1,5 +1,6 @@
 
-const $=x=>document.getElementById(x), rows=await fetch('./catalog.json').then(x=>x.json());
+const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
+const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
 function load(r){
  if(!cache.has(r.id))cache.set(r.id,(async()=>{
@@ -14,25 +15,95 @@ function load(r){
 }
 let searchEpoch=0,readEpoch=0,timer;
 const by=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
-let subject='', era='', active, part=1;
-const eras=[['All eras',-9999,1919],['Ancient',-9999,499],['500–1699',500,1699],['1700–1799',1700,1799],['1800–1899',1800,1899],['1900–1919',1900,1919]];
-const subjects=[...new Set(rows.map(r=>r.subject))].sort();
-const buttons=(target,labels,run)=>labels.forEach(label=>{const b=by('button',label);b.type='button';b.onclick=()=>{run(label);render();};$(target).append(b);});
-buttons('subjects',['All subjects',...subjects],l=>subject=l==='All subjects'?'':l);
-buttons('eras',eras.map(e=>e[0]),l=>era=l==='All eras'?'':l);
-$('count').textContent=rows.length+' books';$('fieldCount').textContent=subjects.length+' subjects';
+
+let subject='', era='', author='', active, part=1;
+const pretty={
+ medicine:'Medicine & Health','botanical-medicine':'Herbal Remedies',nutrition:'Nutrition & Digestion',christianity:'Christianity & Theology',philosophy:'Philosophy & Wisdom',psychology:'Psychology & Human Nature','personal-development':'Personal Development','government-law':'Government & Law',economics:'Economics & Money',business:'Business & Industry',engineering:'Engineering & Inventions','physics-chemistry':'Science & Chemistry','astronomy-mathematics':'Astronomy & Mathematics',agriculture:'Agriculture & Soil',gardening:'Gardening & Plants',homesteading:'Homesteading & Self-Sufficiency',cooking:'Cooking & Preservation',construction:'Construction & Craftsmanship',strategy:'Warfare & Strategy','world-history':'World History','ancient-civilizations':'Ancient Civilizations',exploration:'Exploration & Geography',mythology:'Mythology & Folklore',literature:'Literature & Arts',reference:'Encyclopedias & Reference'
+};
+const marks={
+ medicine:['#246467','M12 2v20M7 8c0-3 10-3 10 0 0 4-10 2-10 6 0 3 10 2 10 5M4 5h16M5 3l-3 2 3 2m14-4 3 2-3 2'],
+ 'botanical-medicine':['#437627','M3 21l13-13M5 17C1 8 12 7 20 4c-1 8-2 17-14 14M12 12l1-4m-3 7h5'],
+ nutrition:['#9b3028','M12 7c-8-6-13 7-6 13 3 2 5 0 6 0s4 2 6 0c7-6 2-19-6-13m0-1c0-3 1-5 4-5m-4 5C10 4 8 3 7 4'],
+ christianity:['#86501a','M10 2h4v6h6v4h-6v10h-4V12H4V8h6z'],
+ philosophy:['#33564f','M2 7l10-5 10 5zM4 19h16m-17 3h18M6 8v9m4-9v9m4-9v9m4-9v9'],
+ psychology:['#375f79','M14 22v-5h4v-5h3l-2-4c-.3-4-3-6-7-6a8 8 0 0 0-5 14v6m2-13c0-4 6-4 6 0 0 2-2 3-3 3'],
+ 'personal-development':['#78549a','M5 22V11m0 0c0-4 4-6 8-6 0 4-3 6-8 6m0 0c0-5-1-7-4-8 0 5 1 7 4 8m5 11h12m-9-4 3-4 2 2 4-6'],
+ 'government-law':['#294f85','M12 3v18m-6 0h12M3 7h18M5 7l-4 6h8L5 7m14 0-4 6h8l-4-6'],
+ economics:['#966018','M3 10a5 2 0 1 0 10 0 5 2 0 1 0-10 0m0 0v8c0 3 10 3 10 0v-8M3 14c0 3 10 3 10 0m0-8a5 2 0 1 0 10 0 5 2 0 1 0-10 0m0 0v10c0 3 10 3 10 0V6m-10 4c0 3 10 3 10 0m-10 3c0 3 10 3 10 0'],
+ business:['#32617e','M2 22h20V8l-6 4V7l-6 5V8l-5 3V2H2zM6 16h2m3 0h2m3 0h2'],
+ engineering:['#315875','M8 9a5 5 0 1 0 8 6l4-6-2-2-3 2-2-2 2-3-2-2-6 4zm0 6-6 6 2 2 6-6'],
+ 'physics-chemistry':['#514780','M9 3h6m-5 0v7L4 20c0 1 1 2 2 2h12c1 0 2-1 2-2l-6-10V3M7 16h10m-7 3h1m3-5h1'],
+ 'astronomy-mathematics':['#285d67','m2 12 13-9 4 5-13 9zM14 3l2-2 6 7-3 2M6 17l-2 4-2-1 3-5m7-1 4 8m-7 0 3-8'],
+ agriculture:['#557334','M2 19h20m-17 3 3-3m4 3 3-3m4 3 3-3m-10 0V9m0 4C6 13 4 10 4 6c4 0 8 2 8 7Zm0 2c6 0 8-4 8-8-5 0-8 4-8 8'],
+ gardening:['#447437','M10 9h9v10H8v-5l-5-3-2 2 6 5m3-9c0-7 9-7 9 0m-2 3c8-2 8 7 2 7M4 22h18'],
+ homesteading:['#4a6d38','m2 11 10-8 10 8M5 10v11h14V10m-10 11v-7h6v7M3 13v6m18-6v6'],
+ cooking:['#7b4420','M3 11h18l-2 9H5zm0 3H1m20 0h2M4 8q8-5 16 0zm7-4h2'],
+ construction:['#886129','M3 22l13-13 4-1 2-3-5-2-5 3 1 4L1 20zM4 4l4 1 11 13-3 3L5 9 2 8Z'],
+ strategy:['#7b4931','M3 3l4 1 15 16-2 2L4 7zm19 0-4 1-7 8m-3 4-6 4 2 2 6-5m5 2 4-4m-15 1 4 3'],
+ 'world-history':['#246688','M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18m0 0c-5 5-5 13 0 18 5-5 5-13 0-18M3 12h18M5 7q7 3 14 0M5 17q7-3 14 0'],
+ 'ancient-civilizations':['#94702c','M1 21 10 4l9 17zm9-17 1 17m4-11 3-4 5 15h-4'],
+ exploration:['#8b6331','M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18m4 5-2 6-6 2 2-6zM12 1v3m0 16v3'],
+ mythology:['#826239','M12 22C5 20 2 13 4 4c4 3 5 5 4 8m-4-2c4 0 6 3 6 6m2 6c7-2 10-9 8-18-4 3-5 5-4 8m4-2c-4 0-6 3-6 6'],
+ literature:['#884e36','M12 4C8 2 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-6-2-10 0v17m-7-13 4 1m6 0 4-1'],
+ reference:['#98712d','m3 6 9-4 9 4-9 4zm0 0v4l9 4 9-4V6M3 12v3l9 4 9-4v-3M3 17v2l9 4 9-4v-2']
+};
+const svg=(id)=>{
+ const [color,path]=marks[id]||marks.literature, ns='http://www.w3.org/2000/svg', s=document.createElementNS(ns,'svg'), p=document.createElementNS(ns,'path');
+ s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');s.style.color=color;
+ p.setAttribute('d',path);s.append(p);return s;
+};
+const shelf=()=>{if(location.hash!=='#shelf')location.hash='shelf';$('shelf').scrollIntoView();};
+const displaySubject=item=>pretty[item?.id]||item?.label||'Browse the shelves';
+for(const item of subjects){
+ if(item.id==='physics-chemistry')item.count+=rows.filter(r=>r.subjectTags.includes('natural-history')&&!r.subjectTags.includes(item.id)).length;
+ const b=by('button','');b.type='button';b.dataset.subject=item.id;
+ const emblem=by('span','');emblem.className='emblem';emblem.append(svg(item.id));
+ const l=by('span',displaySubject(item));const count=by('small',item.count?item.count+' '+(item.count===1?'book':'books'):'No books yet');
+ b.append(emblem,l,count);b.onclick=()=>{subject=item.id;era='';author='';$('query').value='';render();shelf();};$('subjects').append(b);
+}
+const reset=()=>{subject=era=author='';$('query').value='';render();};
+const allButton=by('button','Explore All '+subjects.length+' Subjects →');allButton.className='all';allButton.type='button';allButton.dataset.subject='';allButton.onclick=()=>{reset();shelf()};$('subjects').append(allButton);
+const eraArt=['ancient','medieval','early-modern','enlightenment','industrial','early-20th'];
+for(const item of eras.filter(e=>e.id!=='undated'||e.count)){
+ const b=by('button','');b.type='button';b.dataset.era=item.id;
+ const art=eraArt.indexOf(item.id);if(art>=0){const image=by('img',''); image.src='./assets/era-'+art+'.webp';image.alt='';image.loading='lazy';image.width=384;image.height=240;b.append(image);}
+ b.append(by('span',item.label),by('small',item.min===-Infinity?'Before 500':item.min===null?'Undated':item.min+'–'+item.max));
+ b.onclick=()=>{era=item.id;subject='';author='';$('query').value='';render();shelf();};$('eras').append(b);
+}
+$('count').textContent=rows.length.toLocaleString();$('fieldCount').textContent=subjects.filter(s=>s.count).length.toLocaleString();
+$('clearFilters').onclick=reset;for(const link of document.querySelectorAll('[data-show-all]'))link.addEventListener('click',reset);
+const bookLink=(id,label,detail)=>{
+ const row=rows.find(r=>r.id===id);if(!row)return;
+ const a=by('a','');a.href='#read/'+id+'/1';a.dataset.book=id;a.append(by('strong',label||row.title),by('small',detail||row.year+' · '+row.author));return a;
+};
+for(const args of [['49513',"Culpeper’s Complete Herbal",'1653'],['3300','The Wealth of Nations','1776'],['2701','Moby-Dick','1851']]){
+ const a=bookLink(...args);if(a)$('featured').append(a);
+}
+const authorLink=(item,detail)=>{
+ const a=by('a','');a.href='#shelf';a.dataset.author=item.id;a.append(by('strong',item.label),by('small',detail||item.count+' '+(item.count===1?'book':'books')));
+ a.addEventListener('click',()=>{author=item.id;subject='';era='';$('query').value='';render();shelf();});
+ return a;
+};
+for(const [id,note] of [['charles darwin','Naturalist · On the Origin of Species'],['adam smith','Philosopher and economist · 2 works'],['w m flinders petrie','Archaeologist · 2 works']]){
+ const item=authors.find(a=>a.id===id);if(item)$('authors').append(authorLink(item,note.replace('2 works',item.count+' works')));
+}
+for(const item of authors)$('authorIndex').append(authorLink(item));
+for(const args of [['1228','Evolution by natural selection','Darwin makes the case in On the Origin of Species (1859).'],['34192','How glaciers move','Tyndall brings field observations and experiment together in The Glaciers of the Alps (1860).'],['52570','Excavating ancient Egypt','Petrie describes a decade of digs and what they uncovered.']]){
+ const a=bookLink(...args);if(a)$('discoveries').append(a);
+}
 async function render(){
  const epoch=++searchEpoch;let failed=0;
- const q=$('query').value.trim().toLowerCase(), bounds=eras.find(e=>e[0]===era);
+ const q=$('query').value.trim().toLowerCase(), filters={subject,era,author};
+ const bookMatches=r=>catalog.matches(r,subject==='physics-chemistry'?{era,author}:filters)&&(subject!=='physics-chemistry'||r.subjectTags.some(t=>t===subject||t==='natural-history'));
  if(q){
-  const eligible=rows.filter(r=>(!subject||r.subject===subject)&&(!bounds||r.year>=bounds[1]&&r.year<=bounds[2]));
+  const eligible=rows.filter(bookMatches);
   $('summary').textContent='Searching book text…';
   for(let i=0;i<eligible.length&&epoch===searchEpoch;i+=5)await Promise.all(eligible.slice(i,i+5).map(r=>load(r).catch(()=>failed++)));
   if(epoch!==searchEpoch)return;
  }
  const results=[];
  for(const r of rows){
-   if(subject&&r.subject!==subject||bounds&&(r.year<bounds[1]||r.year>bounds[2]))continue;
+   if(!bookMatches(r))continue;
    let found=0, excerpt='';
    if(q&&!(r.title+' '+r.author+' '+r.subject+' '+r.year).toLowerCase().includes(q)){
      const chunks=text[r.id]||[];found=chunks.findIndex(c=>c.toLowerCase().includes(q))+1;
@@ -41,24 +112,27 @@ async function render(){
    }
    results.push([r,found,excerpt]);
  }
- for(const b of $('subjects').children)b.setAttribute('aria-pressed',String(b.textContent===(subject||'All subjects')));
- $('shelfTitle').textContent=subject||'Browse the shelves';$('summary').textContent=results.length+' matching '+(results.length===1?'book':'books')+(era?' · '+era:'')+(failed?' · '+failed+' texts unavailable':'');
+ for(const b of $('subjects').children)b.setAttribute('aria-pressed',String(b.dataset.subject===subject));
+ for(const b of $('eras').children)b.setAttribute('aria-pressed',String(b.dataset.era===era));
+ $('clearFilters').hidden=!(subject||era||author||q);
+ $('shelfTitle').textContent=subject?displaySubject(subjects.find(s=>s.id===subject)):author?authors.find(a=>a.id===author).label:era?eras.find(e=>e.id===era).label:'Browse the shelves';
+ $('summary').textContent=results.length+' matching '+(results.length===1?'book':'books')+(failed?' · '+failed+' texts unavailable':'')+(results.length?'':' · Try a different search or clear the filters.');
  $('cards').replaceChildren(...results.map(([r,p,excerpt])=>{
   const b=by('button','');b.className='card';b.append(by('small',r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year)),by('strong',r.title),by('span',r.author));if(excerpt){const x=by('p',excerpt);x.className='match';b.append(x);}b.onclick=()=>{location.hash='read/'+r.id+'/'+(p||1);};return b;
  }));
 }
-$('lookup').onsubmit=e=>{e.preventDefault();render();$('shelf').scrollIntoView();};
+$('lookup').onsubmit=e=>{e.preventDefault();render();shelf();};
 $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(render,200);};
 async function route(){
  const epoch=++readEpoch;
- const [,id,num]=location.hash.slice(1).split('/');
- active=rows.find(r=>r.id===id);
+ const [action,id,num]=location.hash.slice(1).split('/');
+ active=action==='read'?rows.find(r=>r.id===id):null;
  $('home').hidden=!!active;$('reader').hidden=!active;
- if(!active){render();return;}
- const chosen=active;$('body').textContent='Opening book…';$('download').removeAttribute('href');
+ if(!active){render();if(action)document.getElementById(action)?.scrollIntoView();return;}
+ const chosen=active;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
  try{await load(chosen);}catch(e){if(epoch===readEpoch)$('body').textContent=e.message+'. Reopen to retry.';return;}
  if(epoch!==readEpoch)return;
- part=Math.max(1,Math.min(active.sections,Number(num)||1));const r=active;
+ part=Math.max(1,Math.min(active.sections,Math.floor(Number(num))||1));const r=active;
  $('title').textContent=r.title;$('eyebrow').textContent=r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year);
  $('edition').textContent=r.author+(r.edition_year?' · Edition: '+r.edition_year:'')+(r.note?' · '+r.note:'')+(r.edition_check?' '+r.edition_check:'')+' Reading sections are not printed pages.';
  $('part').replaceChildren(...Array.from({length:r.sections},(_,i)=>new Option('Section '+(i+1),i+1)));$('part').value=part;
@@ -68,5 +142,5 @@ async function route(){
  $('download').href=URL.createObjectURL(blob);$('download').download='pg'+r.id+'.txt';$('source').href=r.edition_source||r.source;
  $('prev').disabled=part===1;$('next').disabled=part===r.sections;window.scrollTo(0,0);
 }
-const go=i=>{location.hash='read/'+active.id+'/'+i;};
+const go=i=>{if(!active)return;location.hash='read/'+active.id+'/'+i;};
 $('prev').onclick=()=>go(part-1);$('next').onclick=()=>go(part+1);$('part').onchange=e=>go(e.target.value);addEventListener('hashchange',route);route();
