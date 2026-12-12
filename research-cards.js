@@ -168,6 +168,196 @@ export const cards = [
     "anchor": "Clover can follow corn or cotton or wheat",
     "section": 5,
     "paragraph": 25
+  },
+  {
+    "book": "20772",
+    "id": "root-hairs",
+    "source": "Chapter II · § VIII · pp. 25–27",
+    "title": "Why root hairs are easy to miss",
+    "summary": "Pulling a plant from the ground can tear off its fine root hairs. The authors grow oats against glass to see the hairs intact, near the tips. They distinguish the absorptive hairs from older, coarser roots that conduct water and dissolved nutrients.",
+    "anchor": "sprout some oats in a germinator",
+    "section": 5,
+    "paragraph": 43
+  },
+  {
+    "book": "20772",
+    "id": "transplant-wilt",
+    "source": "Chapter II · § VIII · pp. 27–29",
+    "title": "What makes a transplant wilt?",
+    "summary": "Transplanting can damage the root hairs before they can replace the water the leaves lose. The authors use the same principle to explain why deep cultivation can injure corn after its roots have reached between the rows.",
+    "anchor": "The fine, delicate root-hairs",
+    "section": 5,
+    "paragraph": 48
+  },
+  {
+    "book": "20772",
+    "id": "osmosis",
+    "source": "Chapter II · § IX · pp. 29–30",
+    "title": "A molasses experiment makes osmosis visible",
+    "summary": "The book separates molasses in a narrow tube from surrounding water with a thin membrane. Water moves into the tube and the liquid level rises. This illustrates how water can cross a membrane, not everything a root does to take up minerals.",
+    "anchor": "Partly fill the tube with molasses",
+    "section": 6,
+    "paragraph": 11
+  },
+  {
+    "book": "20772",
+    "id": "legume-nodules",
+    "source": "Chapter II · § X · pp. 30–33",
+    "title": "What the bumps on clover roots do",
+    "summary": "The text describes nitrogen-fixing bacteria living in nodules on clover and other legumes. One illustration compares clover grown with and without soil from an old clover field; an exercise asks students to dig plants and count the nodules themselves.",
+    "anchor": "The one at the left was grown",
+    "section": 6,
+    "paragraph": 18
+  },
+  {
+    "book": "20772",
+    "id": "wheat-to-cowpeas",
+    "source": "Chapter II · § XI · pp. 34–36",
+    "title": "How cowpeas fit between wheat crops",
+    "summary": "The authors give a seasonal example: harvest autumn-sown wheat, then sow cowpeas on the same ground. The cowpea’s root bacteria can draw on nitrogen from the air, making it a different kind of crop from wheat in the rotation.",
+    "anchor": "disk the wheat stubble",
+    "section": 6,
+    "paragraph": 34
+  },
+  {
+    "book": "20772",
+    "id": "rotation-jobs",
+    "source": "Chapter II · § XI · pp. 37–39",
+    "title": "Give every crop in a rotation a job",
+    "summary": "The sample rotations balance crops for cash, forage or pasture, legumes for nitrogen, and cultivated crops that let a farmer control weeds. The authors ask readers to adapt the examples to crops that actually grow in their area.",
+    "anchor": "Money crops for cash income",
+    "section": 6,
+    "paragraph": 46
+  },
+  {
+    "book": "20772",
+    "id": "plant-currents",
+    "source": "Chapter III · §§ XII–XIII",
+    "title": "Why a girdled tree can stay green for a while",
+    "summary": "Leaves make sugars using light and carbon dioxide. Water can still rise through the wood after a ring of bark is removed, but the living tissue that carries sugars to the roots is cut. Root decline can come before the leaves show the damage.",
+    "anchor": "two currents to carry them",
+    "section": 7,
+    "paragraph": 8
+  },
+  {
+    "book": "20772",
+    "id": "corn-pollination",
+    "source": "Chapter III · §§ XIV–XV",
+    "title": "What tassels and silks each do",
+    "summary": "The tassel sheds pollen and the ear silks receive it. An isolated plant may have poorly filled ears if wind carries pollen away. The authors contrast this with plants that attract pollen-carrying insects using scent, nectar, or flower shape.",
+    "anchor": "the long silky threads of the ear",
+    "section": 7,
+    "paragraph": 27
+  },
+  {
+    "book": "20772",
+    "id": "plant-crosses",
+    "source": "Chapter III · § XVI",
+    "title": "How breeders keep track of both parents",
+    "summary": "The authors remove unopened anthers, bag a flower against stray pollen, hand-transfer pollen from a chosen plant, and label the resulting seed. This identifies both parents so breeders can test which traits show up in the offspring.",
+    "anchor": "you know both parents of your seed",
+    "section": 7,
+    "paragraph": 47
+  },
+  {
+    "book": "20772",
+    "id": "seed-potatoes",
+    "source": "Chapter III · § XVII",
+    "title": "Pick seed potatoes by the whole hill, not one tuber",
+    "summary": "A potato is an underground stem and its eyes are buds. Before harvest mixes the crop, the authors choose planting stock from healthy, productive hills. The biggest loose potato might have been the only tuber its plant produced.",
+    "anchor": "select our seed potatoes in the field",
+    "section": 8,
+    "paragraph": 27
+  },
+  {
+    "book": "20772",
+    "id": "wheat-seed-plot",
+    "source": "Chapter III · § XVIII",
+    "title": "A small seed plot makes wheat selection practical",
+    "summary": "The authors select whole plants for traits such as early ripening, plump grain, and resistance to shattering. The best heads renew a small seed plot, while seed from that plot can supply the main field. Farmers need not inspect every plant in the main crop.",
+    "anchor": "Use the unculled seed from plat _B_",
+    "section": 9,
+    "paragraph": 17
+  },
+  {
+    "book": "20772",
+    "id": "corn-ear-count",
+    "source": "Chapter III · § XIX",
+    "title": "More corn ears don’t always mean more corn",
+    "summary": "The book compares two-ear plants in the South with one-ear varieties suited to shorter Northern seasons. It proposes equal plots with the same soil and fertilizer: count the ears, then weigh the harvest. Weight answers a question ear count alone cannot.",
+    "anchor": "whether the stalk had two or more",
+    "section": 9,
+    "paragraph": 35
+  },
+  {
+    "book": "20772",
+    "id": "weed-life-cycles",
+    "source": "Chapter III · § XX",
+    "title": "The weed’s life cycle changes how you attack it",
+    "summary": "The text distinguishes annual pigweed, which must be stopped from setting seed, from biennial wild carrot, which can be cut below the crown before its second-year seed crop. Perennial weeds can return from underground parts even if they never set seed.",
+    "anchor": "means of running rootstocks as well",
+    "section": 10,
+    "paragraph": 0
+  },
+  {
+    "book": "20772",
+    "id": "seed-test",
+    "source": "Chapter III · § XXI",
+    "title": "Seed purity and germination measure different things",
+    "summary": "A clean-looking bag of seed can still germinate poorly after damp storage. The textbook has readers count sprouts from 100 seeds kept warm and moist. It treats that as a separate test from looking for weed seed mixed into the bag.",
+    "anchor": "place them between moist pieces of flannel",
+    "section": 10,
+    "paragraph": 11
+  },
+  {
+    "book": "20772",
+    "id": "apple-seedling",
+    "source": "Chapter IV · § XXII · pp. 76–79",
+    "title": "An apple seed doesn’t make a copy of the tree",
+    "summary": "The authors start an apple seedling for the rootstock, not to reproduce the fruit variety. A twig from a known cultivar is grafted onto it. The seedling supplies the roots, while the graft supplies the branches that bear the chosen apples.",
+    "anchor": "from seed will not be",
+    "section": 10,
+    "paragraph": 24
+  },
+  {
+    "book": "20772",
+    "id": "graft-cambium",
+    "source": "Chapter IV · § XXII · pp. 79–80",
+    "title": "What actually has to touch in a graft",
+    "summary": "The authors align the thin growing tissues just beneath the bark, not simply the centers of the wood. In their tongue-graft example, they use similar diameters and work while both pieces are dormant. Shoots below the join are still from the original stock.",
+    "anchor": "cambium meets cambium",
+    "section": 10,
+    "paragraph": 32
+  },
+  {
+    "book": "20772",
+    "id": "fruit-budding",
+    "source": "Chapter IV · § XXIII · pp. 81–83",
+    "title": "Budding uses one bud instead of a twig",
+    "summary": "For peaches and plums, the authors describe slipping a single bud under the bark of a compatible seedling when the bark lifts easily. After the tissue joins, they remove the wrap so it does not cut into the growing bark.",
+    "anchor": "one-year-old peach seedling",
+    "section": 10,
+    "paragraph": 43
+  },
+  {
+    "book": "20772",
+    "id": "tree-pruning",
+    "source": "Chapter IV · § XXIV · pp. 83–86",
+    "title": "Cutting the tip changes where a tree branches",
+    "summary": "The text explains how removing a terminal shoot favors growth from buds below it, while removing side buds favors growth at the tip. It wants light inside the canopy without exposing the trunk too much and warns that loaded limbs can split weak forks.",
+    "anchor": "Cutting an end bud",
+    "section": 11,
+    "paragraph": 8
+  },
+  {
+    "book": "20772",
+    "id": "nursery-tree-age",
+    "source": "Chapter IV · § XXIV · pp. 86–88",
+    "title": "How a one-year peach tree can have two-year roots",
+    "summary": "The seedling is budded in its first August. The selected bud makes a new top the following spring after the stock is cut back. When the tree is sold that autumn, the nursery age describes the new top, not when the roots began growing.",
+    "anchor": "the root is two years old",
+    "section": 11,
+    "paragraph": 20
   }
 ];
-export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "20772": {"chapters_read": 1, "chapters_total": 12, "full_text_reviewed": false}};
+export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "20772": {"chapters_read": 4, "chapters_total": 12, "full_text_reviewed": false}};

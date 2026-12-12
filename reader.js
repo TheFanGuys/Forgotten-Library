@@ -1,5 +1,5 @@
 
-import {cards,coverage} from './research-cards.js';
+import {cards,coverage} from './research-cards.js?v=research-2';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -102,9 +102,16 @@ for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_r
  const notes=cards.filter(c=>c.book===id);
  const group=by('details','');group.className='research-book';
  const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+' chapters read'));
- const list=by('div','');list.className='research-notes';
- for(const card of notes){
-  const item=by('article','');item.append(by('small',card.source),by('h3',card.title),by('p',card.summary),researchLink(card,'Read the original passage →'));list.append(item);
+ const list=by('div','');list.className='research-chapters';
+ for(const chapter of [...new Set(notes.map(c=>c.source.split(' · ')[0]))]){
+  const subset=notes.filter(c=>c.source.split(' · ')[0]===chapter);
+  const chapterPanel=by('details','');chapterPanel.className='research-chapter';chapterPanel.open=chapter==='Chapter I';
+  chapterPanel.append(by('summary',chapter+' · '+subset.length+' cards'));
+  const chapterGrid=by('div','');chapterGrid.className='research-notes';
+  for(const card of subset){
+  const item=by('article','');item.append(by('small',card.source),by('h3',card.title),by('p',card.summary),researchLink(card,'Read the original passage →'));chapterGrid.append(item);
+  }
+  chapterPanel.append(chapterGrid);list.append(chapterPanel);
  }
  group.append(heading,list);$('researchBooks').append(group);
 }
