@@ -1338,6 +1338,346 @@ export const cards = [
     "anchor": "filled with innumerable air-cells",
     "section": 7,
     "paragraph": 45
+  },
+  {
+    "book": "34192",
+    "id": "geant-meltwater-shaft",
+    "source": "§ 8 · The Glacier du Géant",
+    "title": "Where meltwater goes inside a glacier",
+    "summary": "Small channels meet in two green pools. The combined stream follows the floor of a crevasse, then plunges down a shaft toward the glacier bed. The surface stream was only the visible part of its route.",
+    "anchor": "plunge into a shaft",
+    "section": 8,
+    "paragraph": 0
+  },
+  {
+    "book": "34192",
+    "id": "tacul-lake-outburst",
+    "source": "§ 8 · The Glacier du Géant",
+    "title": "A torrent bursts out of a glacier and subsides within minutes",
+    "summary": "An avalanche-like roar lasted about a quarter of an hour. Looking toward the Tacul, Tyndall saw a torrent carrying stones and mud out of a small glacier before the normal trickle returned. He interpreted the surge as a hidden lake bursting free.",
+    "anchor": "subglacial lake had burst its boundary",
+    "section": 8,
+    "paragraph": 3
+  },
+  {
+    "book": "34192",
+    "id": "ice-tectonics-analogy",
+    "source": "§ 8 · The Glacier du Géant",
+    "title": "A shattered icefall does not require one disaster",
+    "summary": "Isolated falls littered the terraces, but Tyndall argued that the jumble of slabs, faults and seams built up gradually. He used glacier ice to illustrate how slow processes can make structures that look as if they formed in one upheaval.",
+    "anchor": "throes of spasmodic energy",
+    "section": 8,
+    "paragraph": 5
+  },
+  {
+    "book": "34192",
+    "id": "talefre-snow-reservoir",
+    "source": "§ 9 · The Jardin",
+    "title": "How a broad basin feeds a narrow icefall",
+    "summary": "The grassy Jardin sits amid ice collected in a bowl-shaped basin. Tyndall quotes Forbes’s estimate of 4,200 yards across at its widest; the outlet gorge is only about 700 yards wide. Ice descending through that opening forms the Talèfre icefall.",
+    "anchor": "greatest diameter is 4200 yards",
+    "section": 8,
+    "paragraph": 13
+  },
+  {
+    "book": "34192",
+    "id": "talefre-moraine-returns",
+    "source": "§ 9 · The Jardin",
+    "title": "The moraine that disappears into an icefall",
+    "summary": "Rockfall from a promontory supplies most of a central debris stripe. The blocks vanish where deep crevasses break up the stripe at the lip of the Talèfre icefall; the debris line reappears below. A thinner parallel line begins at the Jardin.",
+    "anchor": "the lost moraine is",
+    "section": 8,
+    "paragraph": 16
+  },
+  {
+    "book": "34192",
+    "id": "spherical-hail-oolite",
+    "source": "§ 10 · Storms and preparations",
+    "title": "Hail that looked like limestone grains",
+    "summary": "Tyndall squeezed several round hailstones together and recognized the look of a piece of oolitic limestone he had collected in the Harz. The likeness was in shape and texture, not an explanation of how the limestone formed.",
+    "anchor": "being perfect spheres",
+    "section": 8,
+    "paragraph": 24
+  },
+  {
+    "book": "34192",
+    "id": "changing-mont-blanc-route",
+    "source": "§ 11 · First ascent of Mont Blanc",
+    "title": "Why knowing the route wasn’t enough",
+    "summary": "The party turned back from an impassable junction of crevasses and eventually found a snow bridge. An hour of travel put them within a stone’s throw of where they turned back. Tyndall notes that changing ice gives a guide only a general idea of a route; he also explains where the party went wrong.",
+    "anchor": "glacier, however, changes",
+    "section": 8,
+    "paragraph": 45
+  },
+  {
+    "book": "34192",
+    "id": "annual-layers-ice-towers",
+    "source": "§ 11 · First ascent of Mont Blanc",
+    "title": "Yearly snow layers on the walls of ice towers",
+    "summary": "Above the Petit Plateau, three towers stood apart at deep vertical cracks. Horizontal lines Tyndall interpreted as annual layers crossed their smooth faces. Fallen blocks below showed him where these towers and nearby cliffs had shed pieces onto the plateau.",
+    "anchor": "courses of masonry",
+    "section": 8,
+    "paragraph": 47
+  },
+  {
+    "book": "34192",
+    "id": "summit-twenty-steps",
+    "source": "§ 11 · First ascent of Mont Blanc",
+    "title": "The last climb in twenty-step stretches",
+    "summary": "After more than twelve hours of climbing with little sleep and no food or wine left, Tyndall counted only 15–20 steps between stops. He waited for his pounding heart to settle before starting again. The party reached the summit at 3:30 p.m.",
+    "anchor": "my heart throbbed audibly",
+    "section": 9,
+    "paragraph": 8
+  },
+  {
+    "book": "34192",
+    "id": "talefre-glacier-blower",
+    "source": "§ 12 · Final days at the Montanvert",
+    "title": "A hissing crack blew air out of the ice",
+    "summary": "A crack too narrow for a fingernail blew hard enough to lift a veil. Tyndall suspected that air trapped as broken ice compacted below the cascade was forced out through the crack. He compared it with bubbles escaping from mud in his flow experiments.",
+    "anchor": "corner of a gauze veil",
+    "section": 9,
+    "paragraph": 28
+  },
+  {
+    "book": "34192",
+    "id": "crevasse-strain-survey",
+    "source": "§ 12 · Final days at the Montanvert",
+    "title": "Using two stake lines to test why ice cracks",
+    "summary": "Tyndall linked crevasses crossing the glacier to tension along its length. He compared ice movement at two lines of stakes, one in fractured ice and one upstream. Deep chasms defeated his first route, so he set the line across a less broken stretch.",
+    "anchor": "line set out across the fissured portion",
+    "section": 9,
+    "paragraph": 31
+  },
+  {
+    "book": "34192",
+    "id": "old-moraine-chamouni",
+    "source": "§ 12 · Final days at the Montanvert",
+    "title": "A ridge marks the reach of an older glacier",
+    "summary": "Near the end of the expedition the party inspected an old moraine. Tyndall took this ridge of debris as evidence that the Mer de Glace once crossed the valley of Chamouni and pressed against the opposite mountainside.",
+    "anchor": "opposite mountain-wall",
+    "section": 9,
+    "paragraph": 36
+  },
+  {
+    "book": "52570",
+    "id": "petrie-tomb-quarters",
+    "source": "Chapter I · The Pyramids of Gizeh",
+    "title": "Why Petrie lived in a tomb at Giza",
+    "summary": "Petrie slept and worked in upper offering chambers, not burial vaults. Openings cut between three neighboring chambers made a living room, bedroom and storeroom. The rock kept the rooms comfortable in both heat and cold.",
+    "anchor": "the actual sepulchre",
+    "section": 4,
+    "paragraph": 37
+  },
+  {
+    "book": "52570",
+    "id": "petrie-measurement-precision",
+    "source": "Chapter I · The Pyramids of Gizeh",
+    "title": "A survey must be more precise than the work it measures",
+    "summary": "To tell whether ancient builders worked to a hundredth of an inch, Petrie argued that his team needed to measure to a thousandth. Otherwise the survey’s own error could be mistaken for an error in the masonry.",
+    "anchor": "we must go to the nearest thousandth",
+    "section": 4,
+    "paragraph": 42
+  },
+  {
+    "book": "52570",
+    "id": "petrie-giza-triangulation",
+    "source": "Chapter I · The Pyramids of Gizeh",
+    "title": "How Petrie surveyed three pyramids as one site",
+    "summary": "Petrie used repeated theodolite readings to build a network of reference marks in the rock. He reported fixing most marks to within a tenth of an inch. Only then did the team measure from those marks to the surviving stonework.",
+    "anchor": "arbitrary marks put on suitable spots",
+    "section": 4,
+    "paragraph": 45
+  },
+  {
+    "book": "52570",
+    "id": "petrie-unfinished-granite",
+    "source": "Chapter I · The Pyramids of Gizeh",
+    "title": "Unfinished granite shows how Menkaure’s casing was dressed",
+    "summary": "Rough granite still protrudes from the outer face of Menkaure’s pyramid. Petrie interpreted it as extra stone that protected the blocks in transit from Aswan and was meant to be trimmed after installation. In the finished granite temple, blocks at the corners wrap around both faces.",
+    "anchor": "in order to protect them in transport from Assuan",
+    "section": 4,
+    "paragraph": 49
+  },
+  {
+    "book": "52570",
+    "id": "petrie-plumb-lines",
+    "source": "Chapter I · The Pyramids of Gizeh",
+    "title": "Plumb lines show which wall is out of true",
+    "summary": "Measuring wall to wall gives a room’s width, but cannot show which face leans. Petrie hung a line in each corner and measured from the lines to the stone at several heights. The fixed vertical references let him locate the discrepancies.",
+    "anchor": "a plumb-line in each corner",
+    "section": 5,
+    "paragraph": 2
+  },
+  {
+    "book": "52570",
+    "id": "petrie-sarcophagi-in-place",
+    "source": "Chapter I · The Pyramids of Gizeh",
+    "title": "Sarcophagi too large to enter through the passages",
+    "summary": "Petrie found that the sarcophagi of Khufu’s and Khafra’s pyramids could not pass through their narrow corridors. He concluded they were put in place during construction, not carried through the finished passages at burial.",
+    "anchor": "and must have been built in",
+    "section": 5,
+    "paragraph": 12
+  },
+  {
+    "book": "52570",
+    "id": "petrie-granite-drill-core",
+    "source": "Chapter I · The Pyramids of Gizeh",
+    "title": "A spiral groove on an ancient granite drill core",
+    "summary": "A tubular drill cut a ring and left a solid core behind. Petrie described a surviving red granite core with spiral grooves crossing individual mineral crystals. He interpreted the marks as evidence for fixed hard cutting points; the marks themselves do not identify the cutter material.",
+    "anchor": "core from inside a drill hole",
+    "section": 5,
+    "paragraph": 20
+  },
+  {
+    "book": "5350",
+    "id": "wuchow-floating-dock",
+    "source": "Chapter IV",
+    "title": "A floating dock accommodated a 26-foot rise",
+    "summary": "At Wuchow (Wuzhou), anchor chains extended up the slope to hold a floating landing in place as the West River rose. King reports that seasonal depth changed the maximum draft of vessels that could travel upriver from 6½ to 16 feet.",
+    "anchor": "providing for a rise of twenty-six feet",
+    "section": 3,
+    "paragraph": 49
+  },
+  {
+    "book": "5350",
+    "id": "west-river-silt-dikes",
+    "source": "Chapter IV",
+    "title": "New river dikes looked like stone but were built from silt",
+    "summary": "King found that some apparently stone walls were built from cut blocks of river silt with gently sloped faces. As the blocks weathered, the dikes rounded into earthen banks.",
+    "anchor": "blocks of the river silt",
+    "section": 4,
+    "paragraph": 2
+  },
+  {
+    "book": "5350",
+    "id": "mulberry-drainage",
+    "source": "Chapter IV",
+    "title": "Mulberry beds had separate channels for watering and drainage",
+    "summary": "Shallow irrigation furrows ran along the tops of the beds; deeper ditches drained water between them. Soil dug from the ditches was spread around the existing mulberry plants.",
+    "anchor": "much deeper drainage ditches",
+    "section": 4,
+    "paragraph": 4
+  },
+  {
+    "book": "5350",
+    "id": "rush-matting-trade",
+    "source": "Chapter IV",
+    "title": "A steamer supplied villages with rushes and came back for mats",
+    "summary": "Village boats received bundles of raw rushes on the upstream trip and returned with woven matting on the trip back. Workers used tally sticks to count the loads. The photo shows a rush field in Japan, not the Chinese village.",
+    "anchor": "a pair of tally sticks",
+    "section": 4,
+    "paragraph": 10
+  },
+  {
+    "book": "5350",
+    "id": "steam-shaped-fork",
+    "source": "Chapter IV",
+    "title": "A wooden pitchfork was grown, then shaped with steam",
+    "summary": "King describes shaping a selected growth of wood so its three branches could spread into the prongs of a fork. His interpreter holds an example used for turning wheat.",
+    "anchor": "a wooden fork shaped in the manner described",
+    "section": 4,
+    "paragraph": 13
+  },
+  {
+    "book": "5350",
+    "id": "rice-field-flooding",
+    "source": "Chapter IV",
+    "title": "What workers added to flooded fields before planting rice",
+    "summary": "At Samshui, King saw flooded paddies being fertilized by hand. Workers brought stable manure into the water and scattered it, while winter peas still stood on other ground behind them.",
+    "anchor": "bringing stable manure, wading into the water",
+    "section": 4,
+    "paragraph": 16
+  },
+  {
+    "book": "5350",
+    "id": "ginger-ridges",
+    "source": "Chapter IV",
+    "title": "The same field could be raised for ginger and flattened for rice",
+    "summary": "Workers grew ginger on high straw-covered ridges, then could flatten the ridges by hand for flooded rice. Alternating ridge and furrow positions also worked soil deeper than the plow alone reached.",
+    "anchor": "planted to ginger and covered with straw",
+    "section": 4,
+    "paragraph": 17
+  },
+  {
+    "book": "5350",
+    "id": "seasonal-fish-ponds",
+    "source": "Chapter IV",
+    "title": "Shallow ponds grew fish in the rains and crops after draining",
+    "summary": "Around Tungkun (Dongguan), King learned that shallow basins raised fish in the rainy season and crops after the water was removed. Fish stayed in deeper ponds year-round, but growers periodically pumped them out and sold the accumulated mud as fertilizer.",
+    "anchor": "The shallow basins which can be drained",
+    "section": 4,
+    "paragraph": 19
+  },
+  {
+    "book": "5350",
+    "id": "counting-delta-canals",
+    "source": "Chapter V",
+    "title": "King counted 324 side canals along 62 miles",
+    "summary": "From a houseboat between Kashing (Jiaxing) and Hangchow (Hangzhou), King counted 134 connections on the west side and 190 on the coastal side. Comparing those counts with his maps helped him estimate how much of the network the maps missed.",
+    "anchor": "there entered from the west 134",
+    "section": 4,
+    "paragraph": 25
+  },
+  {
+    "book": "5350",
+    "id": "grand-canal-spillways",
+    "source": "Chapter V",
+    "title": "Grand Canal floodwaters had a second line of defense",
+    "summary": "The eastern bank held back water from the west and directed it south. In heavy floods, spillways let excess water pass east, where another dike and a chain of lakes held it until it could drain.",
+    "anchor": "provided with spillways for use",
+    "section": 4,
+    "paragraph": 31
+  },
+  {
+    "book": "5350",
+    "id": "canal-mud-raised-fields",
+    "source": "Chapter V",
+    "title": "Canal mud raised low fields and returned nutrients",
+    "summary": "Farmers spread canal sediment over fields, building up the surface so it drained better. King argues that the same operation returned plant nutrients carried downstream instead of letting the sediment wash out to sea.",
+    "anchor": "raising the level of the low lying fields",
+    "section": 4,
+    "paragraph": 36
+  },
+  {
+    "book": "5350",
+    "id": "level-field-water",
+    "source": "Chapter V",
+    "title": "Level fields held rainfall evenly but could still drain",
+    "summary": "King saw land in Jiangsu and Zhejiang graded nearly flat. He argues that leveling reduced runoff and erosion, let more rain soak in, and made it easier to add irrigation water or remove surplus rain.",
+    "anchor": "compel a much larger proportion",
+    "section": 4,
+    "paragraph": 48
+  },
+  {
+    "book": "5350",
+    "id": "sediment-catch-basins",
+    "source": "Chapter V",
+    "title": "Linked basins caught soil that washed off the fields",
+    "summary": "Three reservoirs linked by ditches and a canal received runoff from furrows. Suspended soil settled in the basins and was returned to fields as mud or mixed into compost.",
+    "anchor": "three of these reservoirs in tandem",
+    "section": 4,
+    "paragraph": 49
+  },
+  {
+    "book": "5350",
+    "id": "compost-pits",
+    "source": "Chapter V",
+    "title": "Canal mud and plant waste went into the same compost pits",
+    "summary": "King describes composting vegetation with dredged mud rather than discarding either material. The photograph shows two pits dug along a canal with plant material and mud inside.",
+    "anchor": "shows two such pits on the bank of a canal",
+    "section": 5,
+    "paragraph": 0
+  },
+  {
+    "book": "5350",
+    "id": "shantung-rain-trenches",
+    "source": "Chapter V",
+    "title": "Trenches held downpours for a region with little yearly rain",
+    "summary": "King saw broad, leveled strips separated by trenches that took runoff from storms. With no visible outlets, the stored water could seep into surrounding soil or be pumped back for irrigation.",
+    "anchor": "bounded by deep and wide trenches",
+    "section": 5,
+    "paragraph": 1
   }
 ];
-export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 3, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 7, "chapters_total": 60, "full_text_reviewed": false}};
+export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 5, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 12, "chapters_total": 60, "full_text_reviewed": false}, "52570": {"chapters_read": 1, "chapters_total": 14, "full_text_reviewed": false}};

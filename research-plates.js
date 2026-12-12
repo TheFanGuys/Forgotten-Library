@@ -360,5 +360,145 @@ export const plates = {
     "alt": "Map of tributary glaciers showing where their debris lines converge.",
     "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig07.jpg",
     "credit": "1896 new edition"
+  },
+  "34192/crevasse-strain-survey": {
+    "path": "assets/plates/pg34192-crevasse-strain-survey.webp",
+    "width": 600,
+    "height": 399,
+    "fig": null,
+    "caption": "Frontispiece: Mer de Glace and its tributaries",
+    "alt": "Engraved view of the Mer de Glace, the Trélaporte station and the mountains surrounding its tributaries.",
+    "source": "https://www.gutenberg.org/files/34192/34192-h/34192-h.htm#frontispiece",
+    "credit": "John Tyndall, The Glaciers of the Alps (1896 edition); Project Gutenberg"
+  },
+  "52570/petrie-tomb-quarters": {
+    "path": "assets/plates/pg52570-petrie-tomb-quarters.webp",
+    "width": 880,
+    "height": 532,
+    "fig": 2,
+    "caption": "My Tomb at Gizeh",
+    "alt": "Illustration of the rock-cut tomb chambers Petrie occupied at Giza.",
+    "source": "https://www.gutenberg.org/files/52570/52570-h/images/ill_pg_012_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg"
+  },
+  "52570/petrie-giza-triangulation": {
+    "path": "assets/plates/pg52570-petrie-giza-triangulation.webp",
+    "width": 744,
+    "height": 760,
+    "fig": 3,
+    "caption": "Triangulation of Pyramids, Gizeh",
+    "alt": "A survey diagram connecting reference marks around the three Giza pyramids.",
+    "source": "https://www.gutenberg.org/files/52570/52570-h/images/ill_pg_015_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg"
+  },
+  "52570/petrie-unfinished-granite": {
+    "path": "assets/plates/pg52570-petrie-unfinished-granite.webp",
+    "width": 859,
+    "height": 659,
+    "fig": 4,
+    "caption": "Granite casing of the third pyramid",
+    "alt": "An illustration contrasting the rough and finished portions of the granite casing.",
+    "source": "https://www.gutenberg.org/files/52570/52570-h/images/ill_pg_017_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg"
+  },
+  "52570/petrie-granite-drill-core": {
+    "path": "assets/plates/pg52570-petrie-granite-drill-core.webp",
+    "width": 754,
+    "height": 760,
+    "fig": 12,
+    "caption": "Granite drill core",
+    "alt": "An engraved view of a tapered granite core left by a tubular drill.",
+    "source": "https://www.gutenberg.org/files/52570/52570-h/images/ill_pg_026_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg"
+  },
+  "5350/mulberry-drainage": {
+    "path": "assets/plates/pg5350-mulberry-drainage.webp",
+    "width": 880,
+    "height": 623,
+    "fig": 43,
+    "caption": "Mulberry plants on raised beds",
+    "alt": "Rows of small mulberry plants with fertilized beds and deeper ditches between them.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Field_of_mulberry.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 84; Wikimedia Commons"
+  },
+  "5350/rush-matting-trade": {
+    "path": "assets/plates/pg5350-rush-matting-trade.webp",
+    "width": 880,
+    "height": 426,
+    "fig": 45,
+    "caption": "Rice and matting rush in Japan",
+    "alt": "A field of rushes used in mat weaving beside a rice field in Japan.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Fields_of_rice_and_matting_rush_%28Japan%29.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 88; Wikimedia Commons"
+  },
+  "5350/steam-shaped-fork": {
+    "path": "assets/plates/pg5350-steam-shaped-fork.webp",
+    "width": 880,
+    "height": 600,
+    "fig": 46,
+    "caption": "A wooden fork for turning wheat",
+    "alt": "King’s interpreter holds a three-pronged wooden fork.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Wooden_fork_%28China%29.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 89; Wikimedia Commons"
+  },
+  "5350/rice-field-flooding": {
+    "path": "assets/plates/pg5350-rice-field-flooding.webp",
+    "width": 880,
+    "height": 476,
+    "fig": 49,
+    "caption": "Workers fertilizing flooded fields",
+    "alt": "Workers cross a flooded field and distribute manure before the rice crop.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Flooded_fields_being_fertilized.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 94; Wikimedia Commons"
+  },
+  "5350/ginger-ridges": {
+    "path": "assets/plates/pg5350-ginger-ridges.webp",
+    "width": 720,
+    "height": 760,
+    "fig": 50,
+    "caption": "Straw-covered ginger ridges",
+    "alt": "High, narrow straw-covered rows where ginger had just been planted.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Fields_of_ginger_just_planted.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 95; Wikimedia Commons"
+  },
+  "5350/level-field-water": {
+    "path": "assets/plates/pg5350-level-field-water.webp",
+    "width": 880,
+    "height": 434,
+    "fig": 56,
+    "caption": "Fields graded nearly level",
+    "alt": "A rural landscape with cultivated plots graded to help manage irrigation and drainage.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Fields_graded.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 111; Wikimedia Commons"
+  },
+  "5350/sediment-catch-basins": {
+    "path": "assets/plates/pg5350-sediment-catch-basins.webp",
+    "width": 880,
+    "height": 448,
+    "fig": 58,
+    "caption": "A reservoir for collecting soil from runoff",
+    "alt": "A collecting pond and a round compost pit, connected to fields by drainage channels.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Collecting_reservoir.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 115; Wikimedia Commons"
+  },
+  "5350/compost-pits": {
+    "path": "assets/plates/pg5350-compost-pits.webp",
+    "width": 880,
+    "height": 519,
+    "fig": 59,
+    "caption": "Compost pits along a canal",
+    "alt": "Two pits by a canal, containing layers of plant waste and dredged mud.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Two_compost_pits.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 116; Wikimedia Commons"
+  },
+  "5350/shantung-rain-trenches": {
+    "path": "assets/plates/pg5350-shantung-rain-trenches.webp",
+    "width": 880,
+    "height": 452,
+    "fig": 60,
+    "caption": "Trenches between level farms in Shantung",
+    "alt": "Long drainage trenches run between broad level strips of cultivated fields.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Treadling_of_fields.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 117; Wikimedia Commons"
   }
 };
