@@ -1,6 +1,6 @@
-import {plates} from './research-plates.js?v=tanis-farm-1';
+import {plates} from './research-plates.js?v=strahleck-daphnae-1';
 
-import {cards,coverage} from './research-cards.js?v=tanis-farm-1';
+import {cards,coverage} from './research-cards.js?v=strahleck-daphnae-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -217,7 +217,7 @@ async function route(){
   }
  }
  const selected=notes.find(c=>c.id===note&&c.section===part);
- let sourceParagraph;
+ let sourceParagraph, passageStart;
  if(selected){
   const parts=section.split(/\r?\n\s*\r?\n/), passage=parts[selected.paragraph];
   if(passage?.replace(/\s+/g,' ').includes(selected.anchor)){
@@ -225,13 +225,19 @@ async function route(){
    const end=selected.paragraph+(isHeading&&parts[selected.paragraph+1]?2:1);
    sourceParagraph=by('span',parts.slice(selected.paragraph,end).join('\n\n'));sourceParagraph.className='source-passage';sourceParagraph.tabIndex=-1;
    const before=parts.slice(0,selected.paragraph).join('\n\n'), after=parts.slice(end).join('\n\n');
-   $('body').replaceChildren(before?before+'\n\n':'',sourceParagraph,after?'\n\n'+after:'');
+   const art=plateFigure(selected);
+   if(art){
+    art.classList.add('passage-plate');art.style.whiteSpace='normal';
+    const entry=by('div','');entry.className='illustrated-passage';entry.append(art,sourceParagraph);
+    passageStart=entry;
+   }
+   $('body').replaceChildren(before?before+'\n\n':'',passageStart||sourceParagraph,after?'\n\n'+after:'');
   }else $('body').textContent=section;
  }else $('body').textContent=section;
  const blob=new Blob([originals[r.id]||text[r.id].join('\n\n')],{type:'text/plain;charset=utf-8'});
  if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);
  $('download').href=URL.createObjectURL(blob);$('download').download='pg'+r.id+'.txt';$('source').href=r.edition_source||r.source;
- $('prev').disabled=part===1;$('next').disabled=part===r.sections;if(sourceParagraph){sourceParagraph.focus({preventScroll:true});sourceParagraph.scrollIntoView({block:'start'});}else window.scrollTo(0,0);
+ $('prev').disabled=part===1;$('next').disabled=part===r.sections;if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else window.scrollTo(0,0);
 }
 const go=i=>{if(!active)return;location.hash='read/'+active.id+'/'+i;};
 $('prev').onclick=()=>go(part-1);$('next').onclick=()=>go(part+1);$('part').onchange=e=>go(e.target.value);addEventListener('hashchange',route);route();

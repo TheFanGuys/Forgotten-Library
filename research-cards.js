@@ -1968,6 +1968,236 @@ export const cards = [
     "anchor": "a puddle hole filled up with chips",
     "section": 6,
     "paragraph": 14
+  },
+  {
+    "book": "34192",
+    "id": "glaciers-as-experiments",
+    "source": "§ 13 · Expedition of 1858",
+    "title": "Different glaciers made a natural experiment",
+    "summary": "Tyndall could not reshape the Mer de Glace to test how compression and strain affected its layered ice. In 1858 he and Professor Ramsay instead visited glaciers with differing shapes and conditions, looking for observations that might distinguish rival explanations.",
+    "anchor": "twist the same glacier into various shapes",
+    "section": 9,
+    "paragraph": 42
+  },
+  {
+    "book": "34192",
+    "id": "strahleck-dirt-bands",
+    "source": "§ 14 · Passage of the Strahleck",
+    "title": "Dirt bands stayed visible after the ridges flattened",
+    "summary": "Near the base of the Strahleck icefall, debris collected in hollows between crosswise ice ridges. Dark bands remained after the ridges lost their relief. Tyndall argued that faster flow in the center drew the bands into longer loops.",
+    "anchor": "after the swellings had disappeared",
+    "section": 10,
+    "paragraph": 0
+  },
+  {
+    "book": "34192",
+    "id": "ice-ridge-stake-test",
+    "source": "§ 14 · Passage of the Strahleck",
+    "title": "Three stakes could test how an ice ridge deforms",
+    "summary": "Tyndall proposed comparing stakes at the crest, front slope and base of one ice ridge. Different speeds would point to local deformation within the glacier’s larger downhill flow. He proposed the test but did not report carrying it out.",
+    "anchor": "Three stakes, placed",
+    "section": 10,
+    "paragraph": 0
+  },
+  {
+    "book": "34192",
+    "id": "lauener-catches-ramsay",
+    "source": "§ 14 · Passage of the Strahleck",
+    "title": "A guide caught Ramsay on a steep snow slope",
+    "summary": "Tyndall reported slipping on a 45-degree slope and stopping himself with his staff. When Ramsay fell just afterward, Christian Lauener threw himself toward him and brought him to a stop before the bottom.",
+    "anchor": "looking round when Ramsay",
+    "section": 10,
+    "paragraph": 1
+  },
+  {
+    "book": "34192",
+    "id": "grimsel-ancient-ice-line",
+    "source": "§ 15 · Grimsel and the Aletsch Glacier",
+    "title": "A boundary in the rock marked the height of ancient ice",
+    "summary": "Across the Aar near the Grimsel hospice, polished, rounded granite gave way to sharp crags. Tyndall estimated that the old glacier’s abrasion reached nearly 2,000 feet above the valley floor.",
+    "anchor": "trace with the utmost precision",
+    "section": 10,
+    "paragraph": 15
+  },
+  {
+    "book": "34192",
+    "id": "grimsel-tributary-scratches",
+    "source": "§ 15 · Grimsel and the Aletsch Glacier",
+    "title": "Scratches on the pass recorded two directions of flow",
+    "summary": "Ramsay noticed that glacial scratches changed direction high on the Grimsel pass. He suggested that higher marks were made by a tributary, while those lower down followed the ice that filled the main valley.",
+    "anchor": "their direction changed high up the pass",
+    "section": 10,
+    "paragraph": 16
+  },
+  {
+    "book": "34192",
+    "id": "marjelen-calving",
+    "source": "§ 15 · Grimsel and the Aletsch Glacier",
+    "title": "An ice wall shed floating icebergs into a lake",
+    "summary": "Tyndall described the Märjelen See bounded by an ice wall about sixty feet high. As its base melted away, overhanging ice broke off, floated into the lake and whitened in the sun and air.",
+    "anchor": "a roof of crystal being formed",
+    "section": 10,
+    "paragraph": 19
+  },
+  {
+    "book": "34192",
+    "id": "aletsch-band-limit",
+    "source": "§ 15 · Grimsel and the Aletsch Glacier",
+    "title": "Snow hid the origins of the Aletsch dirt bands",
+    "summary": "Tyndall saw conspicuously twisted debris bands from the glacier’s center but could not follow them to their beginnings under the snow. Farther up he reached the junction of four tributary valleys feeding the trunk glacier.",
+    "anchor": "most singularly contorted dirt-bands",
+    "section": 10,
+    "paragraph": 22
+  },
+  {
+    "book": "34192",
+    "id": "viescher-map-correction",
+    "source": "§ 16 · Ascent of the Finsteraarhorn",
+    "title": "A map corrected the impression of a vast ice field",
+    "summary": "The broad snowfield feeding the Viescher Glacier made Tyndall think it might discharge as much ice as the Aletsch. The map showed that the Aletsch drew from a much larger mountain catchment than he could see from his vantage point.",
+    "anchor": "extent of _neve_ which is here",
+    "section": 10,
+    "paragraph": 42
+  },
+  {
+    "book": "34192",
+    "id": "finsteraarhorn-boiling-points",
+    "source": "§ 16 · Ascent of the Finsteraarhorn",
+    "title": "Water boiled at 187°F on the summit",
+    "summary": "Tyndall and Ramsay planned to compare solar heating at the summit and in the valley, but clouds spoiled the test. Tyndall did measure boiling water: 199.29°F at the hotel, 196°F in the Faulberg cave and 187°F on the summit.",
+    "anchor": "boiling point to be 187",
+    "section": 11,
+    "paragraph": 2
+  },
+  {
+    "book": "34192",
+    "id": "finsteraarhorn-thermometer",
+    "source": "§ 16 · Ascent of the Finsteraarhorn",
+    "title": "The summit thermometer left an uncertain winter reading",
+    "summary": "Tyndall left a minimum thermometer on a sheltered ledge. The next party read −32°C, but moving the instrument might have shifted its indicator. The alcohol column had separated, and an attempted repair burst the bulb.",
+    "anchor": "gives us no certain information",
+    "section": 11,
+    "paragraph": 16
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-desert-mound",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "A desert mound had three names",
+    "summary": "From Tell Ginn, Petrie spotted a low mound on the horizon. People knew it as Tell Defenneh and called the ruins the palace of the Jew’s daughter. Petrie compared the name with Jeremiah’s account of refugees from Judah and identified the site with the Daphnae described by Herodotus.",
+    "anchor": "a shimmering grey swell on the horizon",
+    "section": 6,
+    "paragraph": 26
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-foundation-plaques",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "Corner deposits named the fort’s founder",
+    "summary": "Petrie found plaques of metal and stone beneath all four corners of the fort, bearing the name of Psamtik I. The southwest corner also held animal bones and other ceremonial deposits. The inscriptions identify the builder more directly than the Greek pottery scattered around the site.",
+    "anchor": "bones of a sacrifice",
+    "section": 6,
+    "paragraph": 31
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-entrance-platform",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "A brick platform recalled Jeremiah’s account",
+    "summary": "Opposite the fort entrance, Petrie found a brick platform large enough for loading goods or pitching tents. He compared it with the pavement at Pharaoh’s house in Jeremiah 43:9. The comparison does not establish that Jeremiah stood on this particular platform.",
+    "anchor": "opposite side of its roadway",
+    "section": 6,
+    "paragraph": 32
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-local-pottery",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "Greek potters borrowed the shape of Egyptian metal vessels",
+    "summary": "Greek vases at Daphnae copied an Egyptian metal vessel but replaced its pointed base with a circular foot. The painted styles differed from those at nearby Naukratis. Petrie took the contrast as evidence that local workshops supplied much of the pottery.",
+    "anchor": "pointed base replaced",
+    "section": 6,
+    "paragraph": 33
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-early-ornament",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "One vase put two decorative traditions side by side",
+    "summary": "A vase carried a band of squared spirals and another of lotus-like palmettes. Petrie noted that their presence together placed the palmette motif earlier than he would have dated it from style alone.",
+    "anchor": "archaic square volute",
+    "section": 6,
+    "paragraph": 35
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-demotic-vase",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "A Greek-painted vase also carried Egyptian writing",
+    "summary": "The excavators recovered 99 pieces of a painted vase north of the fort. It showed Boreas and Typhon and retained traces of ink in Demotic, a form of Egyptian writing. Petrie suggested it might have been a gift to an Egyptian ruler or official, but the recipient is unknown.",
+    "anchor": "ninety-nine pieces in all",
+    "section": 6,
+    "paragraph": 39
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-surface-finds",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "Erosion exposed small finds across the camp",
+    "summary": "Excavating every acre of the camp was impractical. Weather had stripped away much of the soil, so workers searched the surface and recovered arrowheads, fragments of scale armor and other objects. Petrie’s plate also records chisels, horse bits and a fishhook.",
+    "anchor": "surface-dust was rich",
+    "section": 6,
+    "paragraph": 41
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-gold-handle",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "A torn gold handle suggested broken luxury tableware",
+    "summary": "On the last afternoon, workers recovered cut-up silver and a gold tray handle with a lotus-like pattern. The handle appeared to have been torn from its vessel. Petrie thought it might have come from looted royal plate, but the find does not identify its owner.",
+    "anchor": "massive gold handle",
+    "section": 6,
+    "paragraph": 41
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-ra-pendant",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "A wearable silver shrine held a gold figure of Ra",
+    "summary": "A worker found a tiny silver case with a sliding lid. Petrie opened it to reveal a gold figure of hawk-headed Ra. A loop on the back led him to interpret it as a shrine worn on a necklace.",
+    "anchor": "loop at the back of the box",
+    "section": 6,
+    "paragraph": 41
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-wine-seals",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "Royal wine seals dated rooms and revealed tampering",
+    "summary": "Royal names on discarded plaster jar caps helped Petrie date parts of the fort. A cap covered a tied pottery stopper, with seals added to the clay over its string. One neck had a hole bored through the cap and stopper, then plugged with fresh plaster.",
+    "anchor": "plaster sealings of the wine jars",
+    "section": 6,
+    "paragraph": 45
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-pottery-ends",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "An abrupt change in pottery marked the camp’s decline",
+    "summary": "Petrie found that the sequence of Greek pottery stopped before red-figure vessels appeared. He connected the break with Amasis’s rise and the transfer of Greek trade to Naukratis. The surviving pottery does not date the takeover to a particular year by itself.",
+    "anchor": "sudden cessation of Greek pottery",
+    "section": 6,
+    "paragraph": 46
+  },
+  {
+    "book": "52570",
+    "id": "daphnae-goldsmiths",
+    "source": "Chapter IV · Daphnae—Tahpanhes",
+    "title": "Gold scraps and tiny weights pointed to local goldsmiths",
+    "summary": "Petrie recorded partly worked pieces, droplets, scraps and minute weights suited to precious metals. Together the finds indicate metalworking at Daphnae. He proposed that its workshops supplied some Egyptian-style jewelry found in Greece.",
+    "anchor": "profusion of minute weights",
+    "section": 6,
+    "paragraph": 47
   }
 ];
-export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 7, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 12, "chapters_total": 60, "full_text_reviewed": false}, "52570": {"chapters_read": 3, "chapters_total": 14, "full_text_reviewed": false}};
+export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 7, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 16, "chapters_total": 60, "full_text_reviewed": false}, "52570": {"chapters_read": 4, "chapters_total": 14, "full_text_reviewed": false}};

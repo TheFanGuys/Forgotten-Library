@@ -670,5 +670,115 @@ export const plates = {
     "alt": "The mould impression and the small scarab figure pictured side by side.",
     "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_045a_lg.jpg",
     "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/daphnae-desert-mound": {
+    "path": "assets/plates/pg52570-daphnae-desert-mound.webp",
+    "width": 880,
+    "height": 216,
+    "fig": 37,
+    "caption": "Ruins of Daphnae in the desert",
+    "alt": "Low ruined mounds rising above the flat desert.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_050_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-entrance-platform": {
+    "path": "assets/plates/pg52570-daphnae-entrance-platform.webp",
+    "width": 880,
+    "height": 475,
+    "fig": 38,
+    "caption": "Reconstruction of the fort and its entrance platform",
+    "alt": "Petrie’s reconstruction drawing shows a broad raised platform beside the fort entrance.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_052_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-foundation-plaques": {
+    "path": "assets/plates/pg52570-daphnae-foundation-plaques.webp",
+    "width": 880,
+    "height": 495,
+    "fig": 39,
+    "caption": "Objects from a foundation deposit",
+    "alt": "Small plaques and other objects from one deposit, shown in a numbered drawing.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_053_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-local-pottery": {
+    "path": "assets/plates/pg52570-daphnae-local-pottery.webp",
+    "width": 752,
+    "height": 760,
+    "fig": 40,
+    "caption": "Greek vase in the shape of an Egyptian metal vessel",
+    "alt": "Archaeological illustration of a vase with a handle, narrow neck and broad body.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_055_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-early-ornament": {
+    "path": "assets/plates/pg52570-daphnae-early-ornament.webp",
+    "width": 662,
+    "height": 760,
+    "fig": 41,
+    "caption": "Vase with several contrasting patterns",
+    "alt": "A vase decorated with successive bands of ornament.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_056_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-demotic-vase": {
+    "path": "assets/plates/pg52570-daphnae-demotic-vase.webp",
+    "width": 407,
+    "height": 760,
+    "fig": 42,
+    "caption": "Large vase showing Boreas and Typhon",
+    "alt": "Drawings of the decorated vase and its mythological scenes.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_057_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-surface-finds": {
+    "path": "assets/plates/pg52570-daphnae-surface-finds.webp",
+    "width": 880,
+    "height": 579,
+    "fig": 43,
+    "caption": "Iron implements from Daphnae",
+    "alt": "Petrie’s drawing of finds including blades, horse bits, a hook and arrowheads.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_058_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-gold-handle": {
+    "path": "assets/plates/pg52570-daphnae-gold-handle.webp",
+    "width": 358,
+    "height": 760,
+    "fig": 44,
+    "caption": "Gold handle found at Daphnae",
+    "alt": "An elongated decorated gold handle.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_059_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-wine-seals": {
+    "path": "assets/plates/pg52570-daphnae-wine-seals.webp",
+    "width": 659,
+    "height": 760,
+    "fig": 45,
+    "caption": "Sealed jar neck bearing the name of Amasis",
+    "alt": "A neck fragment and the seal naming Amasis.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_060_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-goldsmiths": {
+    "path": "assets/plates/pg52570-daphnae-goldsmiths.webp",
+    "width": 654,
+    "height": 760,
+    "fig": 46,
+    "caption": "Goldwork from Daphnae",
+    "alt": "A group of small gold objects drawn for Petrie’s chapter.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_062_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
+  },
+  "52570/daphnae-ra-pendant": {
+    "path": "assets/plates/pg52570-daphnae-ra-pendant.webp",
+    "width": 756,
+    "height": 419,
+    "fig": 47,
+    "caption": "Silver shrine and gold figure of Ra",
+    "alt": "Two small pieces illustrated alongside one another, a shrine and a figure of Ra.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_063_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
   }
 };
