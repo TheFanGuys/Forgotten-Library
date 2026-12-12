@@ -500,5 +500,175 @@ export const plates = {
     "alt": "Long drainage trenches run between broad level strips of cultivated fields.",
     "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Treadling_of_fields.jpg",
     "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 117; Wikimedia Commons"
+  },
+  "5350/early-morning-warp": {
+    "path": "assets/plates/pg5350-early-morning-warp.webp",
+    "width": 880,
+    "height": 534,
+    "fig": "Fig. 65",
+    "caption": "Workers lay warp outdoors for four bolts of cotton cloth.",
+    "alt": "Workers lay warp outdoors for four bolts of cotton cloth.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Laying_warp.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 124; Wikimedia Commons (public domain)"
+  },
+  "5350/shanghai-rape-trade": {
+    "path": "assets/plates/pg5350-shanghai-rape-trade.webp",
+    "width": 880,
+    "height": 702,
+    "fig": "Fig. 68",
+    "caption": "Salted rape greens displayed at Shanghai’s Boone Road market.",
+    "alt": "Salted rape greens displayed at Shanghai’s Boone Road market.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_%E2%80%9CSalted_cabbage,%E2%80%9D_prepared_from_young_rape,_displayed_for_sale.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 129; Wikimedia Commons (public domain)"
+  },
+  "5350/lotus-permanent-ponds": {
+    "path": "assets/plates/pg5350-lotus-permanent-ponds.webp",
+    "width": 880,
+    "height": 629,
+    "fig": "Fig. 71",
+    "caption": "Flowering lotus grown in a permanent pond for its edible rhizomes.",
+    "alt": "Flowering lotus grown in a permanent pond for its edible rhizomes.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Lotus_pond_with_plant_in_bloom.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 133; Wikimedia Commons (public domain)"
+  },
+  "5350/charcoal-briquettes": {
+    "path": "assets/plates/pg5350-charcoal-briquettes.webp",
+    "width": 880,
+    "height": 223,
+    "fig": "Fig. 72",
+    "caption": "A row of hand-formed charcoal fuel balls.",
+    "alt": "A row of hand-formed charcoal fuel balls.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Charcoal_balls.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 139; Wikimedia Commons (public domain)"
+  },
+  "5350/stalks-as-fuel": {
+    "path": "assets/plates/pg5350-stalks-as-fuel.webp",
+    "width": 880,
+    "height": 720,
+    "fig": "Fig. 75",
+    "caption": "Bundles of cotton stalks are conveyed from canals to city market stalls as fuel.",
+    "alt": "Bundles of cotton stalks are conveyed from canals to city market stalls as fuel.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Cotton_stem_fuel_being_conveyed.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 145; Wikimedia Commons (public domain)"
+  },
+  "5350/pine-nursery": {
+    "path": "assets/plates/pg5350-pine-nursery.webp",
+    "width": 880,
+    "height": 641,
+    "fig": "Fig. 84",
+    "caption": "Small pines among forest ferns, raised for replanting cut-over hillsides.",
+    "alt": "Small pines among forest ferns, raised for replanting cut-over hillsides.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Tiny_nursery_of_small_pines_growing_among_ferns.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 156; Wikimedia Commons (public domain)"
+  },
+  "5350/sorghum-stalk-building": {
+    "path": "assets/plates/pg5350-sorghum-stalk-building.webp",
+    "width": 880,
+    "height": 495,
+    "fig": "Fig. 88",
+    "caption": "Earth-plastered thatched roofs, mud chimneys and winter vegetable storage pits.",
+    "alt": "Earth-plastered thatched roofs, mud chimneys and winter vegetable storage pits.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Millet-thatched_roofs_plastered_with_earth.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 161; Wikimedia Commons (public domain)"
+  },
+  "5350/sun-dried-earth-brick": {
+    "path": "assets/plates/pg5350-sun-dried-earth-brick.webp",
+    "width": 880,
+    "height": 515,
+    "fig": "Fig. 90",
+    "caption": "A house under construction with a fired-brick foundation beneath its planned sun-dried brick walls.",
+    "alt": "A house under construction with a fired-brick foundation beneath its planned sun-dried brick walls.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Foundation_of_dwelling,_consisting_of_hard-burned_brick.jpg",
+    "credit": "F. H. King, Farmers of Forty Centuries (1911), p. 163; Wikimedia Commons (public domain)"
+  },
+  "52570/tanis-stele-shrine": {
+    "path": "assets/plates/pg52570-tanis-stele-shrine.webp",
+    "width": 758,
+    "height": 760,
+    "fig": 18,
+    "caption": "Stele of Ptolemy II",
+    "alt": "A carved stele featuring a royal scene over rows of hieroglyphs.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_031_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/tanis-bakakhuiu": {
+    "path": "assets/plates/pg52570-tanis-bakakhuiu.webp",
+    "width": 221,
+    "height": 760,
+    "fig": 20,
+    "caption": "Statuette of Bakakhuiu",
+    "alt": "Petrie’s figure of a standing man named Bakakhuiu.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_034_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/tanis-signs-schoolbook": {
+    "path": "assets/plates/pg52570-tanis-signs-schoolbook.webp",
+    "width": 880,
+    "height": 417,
+    "fig": 21,
+    "caption": "Hieroglyphs with their hieratic forms and names",
+    "alt": "An excerpt of the papyrus with columns of Egyptian signs.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_035_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/naukratis-soldier-clue": {
+    "path": "assets/plates/pg52570-naukratis-soldier-clue.webp",
+    "width": 512,
+    "height": 760,
+    "fig": 23,
+    "caption": "Fragment of the figure Petrie called a Cypriot soldier",
+    "alt": "The upper fragment of a helmeted figure, with its arms raised.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_037_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/naukratis-town-name": {
+    "path": "assets/plates/pg52570-naukratis-town-name.webp",
+    "width": 880,
+    "height": 410,
+    "fig": 24,
+    "caption": "A second inscription naming the Naukratites",
+    "alt": "The inscribed dedication of a statue to Heliodoros by the Naukratites.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_038_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/naukratis-apollo-sherds": {
+    "path": "assets/plates/pg52570-naukratis-apollo-sherds.webp",
+    "width": 880,
+    "height": 196,
+    "fig": 26,
+    "caption": "An early Ionic dedication from Naukratis",
+    "alt": "Incised Greek letters reproduced across a narrow fragment.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_041a_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/naukratis-aphrodite-cups": {
+    "path": "assets/plates/pg52570-naukratis-aphrodite-cups.webp",
+    "width": 803,
+    "height": 570,
+    "fig": 27,
+    "caption": "A cup from Naukratis",
+    "alt": "Drawing of a cup with a tall upright rim, shallow bowl and handles.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_041b_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/naukratis-foundation-models": {
+    "path": "assets/plates/pg52570-naukratis-foundation-models.webp",
+    "width": 880,
+    "height": 600,
+    "fig": 29,
+    "caption": "Foundation deposits with miniature tools and vessels",
+    "alt": "Numbered drawings of models and materials found in the foundation deposits.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_043_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
+  },
+  "52570/naukratis-scarab-workshop": {
+    "path": "assets/plates/pg52570-naukratis-scarab-workshop.webp",
+    "width": 782,
+    "height": 401,
+    "fig": 31,
+    "caption": "Scarab mould and scarab",
+    "alt": "The mould impression and the small scarab figure pictured side by side.",
+    "source": "https://github.com/GITenberg/Ten-years-digging-in-Egypt-1881-1891_52570/blob/98fd14bc7f5287da90aafb6cbd9b2294f6760984/52570-h/images/ill_pg_045a_lg.jpg",
+    "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893), via Project Gutenberg."
   }
 };

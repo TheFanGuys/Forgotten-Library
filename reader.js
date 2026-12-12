@@ -1,6 +1,6 @@
-import {plates} from './research-plates.js?v=canals-ice-egypt-1';
+import {plates} from './research-plates.js?v=tanis-farm-1';
 
-import {cards,coverage} from './research-cards.js?v=canals-ice-egypt-1';
+import {cards,coverage} from './research-cards.js?v=tanis-farm-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();

@@ -1678,6 +1678,296 @@ export const cards = [
     "anchor": "bounded by deep and wide trenches",
     "section": 5,
     "paragraph": 1
+  },
+  {
+    "book": "5350",
+    "id": "indigo-stencil",
+    "source": "Chapter VI",
+    "title": "Soy paste kept the white pattern from turning blue",
+    "summary": "At a family workshop a printer spread lime-and-soybean paste through a lacquered stencil over white cotton. The dried paste blocked the blue dye, leaving the pattern white. King recognized the same dye-resist principle in mechanized calico printing.",
+    "anchor": "thoroughly lacquered sheet of tough cardboard",
+    "section": 5,
+    "paragraph": 9
+  },
+  {
+    "book": "5350",
+    "id": "early-morning-warp",
+    "source": "Chapter VI",
+    "title": "Weavers laid out their warp threads in the still morning air",
+    "summary": "King saw long warp threads arranged by roadsides and in open spaces. Workers rolled the prepared threads onto a stretcher and carried them home to weave.",
+    "anchor": "when the air was still",
+    "section": 5,
+    "paragraph": 10
+  },
+  {
+    "book": "5350",
+    "id": "cotton-mattress-bows",
+    "source": "Chapter VI",
+    "title": "Two bowstrings spread cotton into an even mattress",
+    "summary": "A father and son plucked loose cotton with vibrating bowstrings to build an even layer on a table made from shutters. They pressed crossing strands into the cotton, stitched the edges and compressed the mattress before wrapping it.",
+    "anchor": "snapping the lint from the wads of cotton",
+    "section": 5,
+    "paragraph": 12
+  },
+  {
+    "book": "5350",
+    "id": "shanghai-rape-trade",
+    "source": "Chapter VI",
+    "title": "Canal boats and wheelbarrows carried greens into Shanghai",
+    "summary": "King counted as many as fifty barrows, each carrying an estimated 300 to 500 pounds of tender rape shoots from country boats. People steamed or boiled the shoots, or bought them salted as a relish for plain rice.",
+    "anchor": "each carrying 300 to 500 pounds",
+    "section": 5,
+    "paragraph": 15
+  },
+  {
+    "book": "5350",
+    "id": "buyers-own-scales",
+    "source": "Chapter VI",
+    "title": "Shoppers brought scales to check the seller’s weights",
+    "summary": "Nearly everything King saw in Boone Road market sold by weight. A buyer checked two live roosters on his own portable balance and asked a bystander to read it before settling on a price.",
+    "anchor": "called a bystander to read the weight",
+    "section": 5,
+    "paragraph": 21
+  },
+  {
+    "book": "5350",
+    "id": "lotus-permanent-ponds",
+    "source": "Chapter VI",
+    "title": "Lotus provided a harvest from ponds that were hard to drain",
+    "summary": "King describes lotus growing in ponds not readily drained for rice. Its edible underground stems were widely shipped, and King reports lotus as food from Canton to Tokyo.",
+    "anchor": "permanent ponds not readily drained",
+    "section": 5,
+    "paragraph": 23
+  },
+  {
+    "book": "5350",
+    "id": "charcoal-briquettes",
+    "source": "Chapter VII",
+    "title": "Charcoal dust became briquettes a pinch at a time",
+    "summary": "A Nanking craftsman mixed powdered charcoal with a by-product from rice syrup, then rammed successive small charges into an iron mold. King compared the staged compression to making denser hay or cotton bales.",
+    "anchor": "compressing the charge of moistened",
+    "section": 5,
+    "paragraph": 34
+  },
+  {
+    "book": "5350",
+    "id": "heated-kang",
+    "source": "Chapter VII",
+    "title": "A kitchen flue warmed the sleeping platforms",
+    "summary": "At a Shantung farmhouse, the kitchen flue passed beneath two masonry sleeping platforms on the way to the roof. The bricks absorbed heat during cooking and released it later. Aging brickwork could also leak smoke and need replacement.",
+    "anchor": "passed horizontally under the kangs",
+    "section": 5,
+    "paragraph": 38
+  },
+  {
+    "book": "5350",
+    "id": "stalks-as-fuel",
+    "source": "Chapter VII",
+    "title": "Crop residues fired homes, kilns and workshops",
+    "summary": "Rice straw and stalks of cotton, beans, rape and millet were sold in bundles as fuel after harvest. They fired kilns for lime, bricks, tile and pottery. A bellows helped keep a kitchen stove burning on the bulky fuel.",
+    "anchor": "the stems of all agricultural crops",
+    "section": 5,
+    "paragraph": 41
+  },
+  {
+    "book": "5350",
+    "id": "cottonseed-pressing",
+    "source": "Chapter VII",
+    "title": "A family mill turned cottonseed into oil and livestock feed",
+    "summary": "Buffalo turned granite mills to grind seed. Workers steamed the meal and used wedge-driven presses to squeeze out oil. The pressed cakes went to livestock, including a nearby water-buffalo dairy.",
+    "anchor": "Six hundred and forty cakes",
+    "section": 5,
+    "paragraph": 45
+  },
+  {
+    "book": "5350",
+    "id": "credit-by-lots",
+    "source": "Chapter VII",
+    "title": "Neighbors drew lots to take turns receiving a pooled loan",
+    "summary": "Twenty friends each contributed 1,000 cash, a unit of currency, to the organizer. They drew lots for the order of subsequent payouts. The organizer was responsible for seeing that payments were made.",
+    "anchor": "draw lots as to which member",
+    "section": 6,
+    "paragraph": 2
+  },
+  {
+    "book": "5350",
+    "id": "pine-nursery",
+    "source": "Chapter VII",
+    "title": "Small nurseries filled the gaps on hillsides cut for fuel",
+    "summary": "Near Soochow, King found narrow hillside plots at different stages of tree regrowth. Where young pines were too sparse after cutting, growers filled gaps from small nurseries in the woods.",
+    "anchor": "where the volunteer growth has not",
+    "section": 6,
+    "paragraph": 6
+  },
+  {
+    "book": "5350",
+    "id": "sorghum-stalk-building",
+    "source": "Chapter VII",
+    "title": "Sorghum stems went into walls as well as roofs",
+    "summary": "At Chiao Tou, King saw long kaoliang stalks tied over rafters beneath clay and millet thatch. Upright, plastered stalks on both sides of the wall framing enclosed a still-air space.",
+    "anchor": "formed the inner face of the wall",
+    "section": 6,
+    "paragraph": 16
+  },
+  {
+    "book": "5350",
+    "id": "sun-dried-earth-brick",
+    "source": "Chapter VII",
+    "title": "Fired bricks protected an unfired wall from rising damp",
+    "summary": "Builders set their sun-dried soil bricks on hard-fired brick to keep damp from the ground from softening them. Firing only what was needed saved scarce fuel.",
+    "anchor": "soften the earth brick",
+    "section": 6,
+    "paragraph": 17
+  },
+  {
+    "book": "5350",
+    "id": "japans-fiber-acreage",
+    "source": "Chapter VII",
+    "title": "Japan’s fields supplied paper, textiles, matting and silk",
+    "summary": "King reports about 141,000 acres in paper mulberry and mitsumata in 1906, and more than 957,000 acres in mulberry for silkworms. His figures show how much farmland served manufacturing as well as food production.",
+    "anchor": "materials used in the manufacture of paper",
+    "section": 6,
+    "paragraph": 20
+  },
+  {
+    "book": "52570",
+    "id": "tanis-stele-shrine",
+    "source": "Chapter II · Tanis",
+    "title": "The gilt stele lay outside the main temple",
+    "summary": "Trenching produced little inside the already-excavated temple. Outside it, Petrie’s team found a Ptolemaic shrine containing a stele of Ptolemy II and Arsinoe. Petrie says the stele was still entirely gilt when exposed, and that two sphinxes flanked its recess.",
+    "anchor": "which was entirely gilt when discovered",
+    "section": 5,
+    "paragraph": 28
+  },
+  {
+    "book": "52570",
+    "id": "tanis-colossus-fragments",
+    "source": "Chapter II · Tanis",
+    "title": "A giant statue survived in reused gateway blocks",
+    "summary": "Earlier sculptures had supplied the granite for the temple gateway. Without lifting gear, Petrie dug a trench and rolled the fallen blocks into it to see the hidden sides. Among the fragments he identified a red granite Ramesses II colossus, which he estimated to have stood about 80 feet tall.",
+    "anchor": "the enormous colossus of Ramessu II",
+    "section": 5,
+    "paragraph": 31
+  },
+  {
+    "book": "52570",
+    "id": "tanis-numbered-stone-plan",
+    "source": "Chapter II · Tanis",
+    "title": "A numbered map let later readers reconstruct the ruins",
+    "summary": "Petrie recorded the location of each scattered block and copied its inscription where enough survived. Using matching numbers on the plan and inscription records, readers could study where monuments might once have stood without relying on his reconstruction alone.",
+    "anchor": "with numbers affixed referring to the inscriptions",
+    "section": 5,
+    "paragraph": 31
+  },
+  {
+    "book": "52570",
+    "id": "tanis-burned-houses",
+    "source": "Chapter II · Tanis",
+    "title": "Burned houses held finds the temple trenches missed",
+    "summary": "Reddish soil led the excavators to houses where goods remained after a fire. In one house a painted glass zodiac survived in about 150 fragments, and exposing them caused some gold foil to flake away. Papyrus rolls found with it broke apart at a touch.",
+    "anchor": "the reddened patches of earth",
+    "section": 5,
+    "paragraph": 34
+  },
+  {
+    "book": "52570",
+    "id": "tanis-bakakhuiu",
+    "source": "Chapter II · Tanis",
+    "title": "A statuette gave a household a name",
+    "summary": "A Demotic inscription on a limestone statuette named Bakakhuiu. Petrie inferred that he might have been a lawyer or notary from the documents found in the house. The cellar also held everyday pottery, stone mortars and an intact blue-glazed jar.",
+    "anchor": "Bakakhuiu, inscribed in demotic on the base",
+    "section": 5,
+    "paragraph": 34
+  },
+  {
+    "book": "52570",
+    "id": "tanis-carbonized-papyrus",
+    "source": "Chapter II · Tanis",
+    "title": "Charred papyri could still be read in reflected light",
+    "summary": "A carbonized basket under the cellar stairs yielded more than 150 documents after painstaking separation. Both ink and papyrus looked black, but reflected light made the papyrus shine more than the ink, revealing the writing.",
+    "anchor": "the duller surface of the ink",
+    "section": 5,
+    "paragraph": 38
+  },
+  {
+    "book": "52570",
+    "id": "tanis-signs-schoolbook",
+    "source": "Chapter II · Tanis",
+    "title": "A teaching text paired hieroglyphs with their cursive forms",
+    "summary": "One papyrus sets hieroglyphs beside their corresponding hieratic signs and gives the names by which students learned them. It preserves evidence for how one Egyptian teaching text organized the signs, beyond simply showing what they looked like.",
+    "anchor": "the school-name by which they were learned",
+    "section": 5,
+    "paragraph": 36
+  },
+  {
+    "book": "52570",
+    "id": "naukratis-soldier-clue",
+    "source": "Chapter III · Naukratis",
+    "title": "An alabaster soldier pointed Petrie toward Nebireh",
+    "summary": "An alabaster figure with a helmet and armlets looked early Greek or Cypriot to Petrie. Its seller named Nebireh, where digging for soil had exposed the mound’s lowest town levels. Petrie found early Greek pottery there, placing activity centuries before Alexander.",
+    "anchor": "I trod on pieces of archaic Greek pottery",
+    "section": 5,
+    "paragraph": 43
+  },
+  {
+    "book": "52570",
+    "id": "naukratis-town-name",
+    "source": "Chapter III · Naukratis",
+    "title": "A reused stone revealed the town’s name",
+    "summary": "While looking for somewhere to live, Petrie turned over a stone beside the entrance to a country house and recognized the heading of a decree naming Naukratis. Subsequent excavation strengthened the identification. The figure shown is a different city inscription reproduced nearby in the book.",
+    "anchor": "a decree of the city of Naukratis",
+    "section": 5,
+    "paragraph": 46
+  },
+  {
+    "book": "52570",
+    "id": "naukratis-apollo-sherds",
+    "source": "Chapter III · Naukratis",
+    "title": "Temple refuse preserved early Greek writing",
+    "summary": "A refuse trench near Apollo’s temple held layers of broken bowls and large mixing vessels, hundreds of them inscribed as offerings. The layers helped place changes in pottery and lettering in sequence. Petrie considered some examples among the earliest Ionic writing then known.",
+    "anchor": "dedications inscribed on the pottery",
+    "section": 6,
+    "paragraph": 0
+  },
+  {
+    "book": "52570",
+    "id": "naukratis-aphrodite-cups",
+    "source": "Chapter III · Naukratis",
+    "title": "A painted name showed that some cups were made as offerings",
+    "summary": "Excavation at Aphrodite’s shrine produced white-coated cups with rims taller than the bowls beneath them. Aphrodite’s name had been painted on one before firing, evidence that at least some cups were intended for the goddess when they were made.",
+    "anchor": "being painted on one before the baking",
+    "section": 6,
+    "paragraph": 3
+  },
+  {
+    "book": "52570",
+    "id": "naukratis-foundation-models",
+    "source": "Chapter III · Naukratis",
+    "title": "Miniature tools were buried beneath a building",
+    "summary": "At the former camp entrance, Petrie found deposits in the corners of the sand bed beneath a building’s foundations. The groups included miniature tools in iron and bronze, samples of materials and ritual vessels. A lapis-lazuli piece names Ptolemy II.",
+    "anchor": "each corner of the bed of sand",
+    "section": 6,
+    "paragraph": 7
+  },
+  {
+    "book": "52570",
+    "id": "naukratis-scarab-workshop",
+    "source": "Chapter III · Naukratis",
+    "title": "Moulds pinpointed a scarab workshop",
+    "summary": "Hundreds of pottery moulds and finished scarabs identified a local workshop that made Egyptian-style pieces known from Greek cemeteries. The names on those Petrie found ran through Apries but not Amasis, a clue he used to place the workshop’s activity in time.",
+    "anchor": "Hundreds of earthenware moulds",
+    "section": 6,
+    "paragraph": 12
+  },
+  {
+    "book": "52570",
+    "id": "naukratis-street-layers",
+    "source": "Chapter III · Naukratis",
+    "title": "Food scraps and patched puddles traced the old streets",
+    "summary": "Shells and bones dumped along early streets helped Petrie follow their paths. Later streets had been repaired with limestone chips and dust. The cross-section of a filled puddle sometimes showed exactly where a low spot had been patched.",
+    "anchor": "a puddle hole filled up with chips",
+    "section": 6,
+    "paragraph": 14
   }
 ];
-export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 5, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 12, "chapters_total": 60, "full_text_reviewed": false}, "52570": {"chapters_read": 1, "chapters_total": 14, "full_text_reviewed": false}};
+export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 7, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 12, "chapters_total": 60, "full_text_reviewed": false}, "52570": {"chapters_read": 3, "chapters_total": 14, "full_text_reviewed": false}};
