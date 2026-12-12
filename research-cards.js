@@ -1138,6 +1138,206 @@ export const cards = [
     "anchor": "consumption was equal to supply",
     "section": 5,
     "paragraph": 30
+  },
+  {
+    "book": "5350",
+    "id": "delta-grave-mounds",
+    "source": "Chapter II",
+    "title": "What the Shanghai riverbank revealed about the mounds",
+    "summary": "King initially mistook grass-covered burial mounds for farm features. Erosion had exposed brick vaults along the river, and he thought some were periodically underwater. His suggestion that the delta had subsided was an inference, not a measurement.",
+    "anchor": "the river had cut into",
+    "section": 3,
+    "paragraph": 5
+  },
+  {
+    "book": "5350",
+    "id": "graves-high-ground",
+    "source": "Chapter II",
+    "title": "Graves on high ground left lower land for crops",
+    "summary": "Near the Canton Christian College on Honam, King observed graves on drier heights and crops in better-watered ravines. He contrasts the excavated shelves of hillside burials with the mounds he saw on plains.",
+    "anchor": "marked by excavated shelves",
+    "section": 3,
+    "paragraph": 7
+  },
+  {
+    "book": "5350",
+    "id": "grave-land-grazing",
+    "source": "Chapter II",
+    "title": "Land out of the plow could still support livestock",
+    "summary": "The chapter documents livestock grazing among burial plots. King records grass being cut for fodder, fuel, and other uses. A buffalo on a mound makes his point plainly: land that wasn't plowed was not necessarily idle.",
+    "anchor": "pastures for geese, sheep, goats and cattle",
+    "section": 3,
+    "paragraph": 7
+  },
+  {
+    "book": "5350",
+    "id": "family-burial-plots",
+    "source": "Chapter II",
+    "title": "Family burial grounds drew relatives back home",
+    "summary": "Near Tientsin, a large central grave and smaller adjacent graves marked family groups. King describes families bringing relatives back for burial, maintaining mounds, and using colored streamers at observances. He interprets those acts as signs of family loyalty.",
+    "anchor": "to take the bodies back for interment",
+    "section": 3,
+    "paragraph": 11
+  },
+  {
+    "book": "5350",
+    "id": "shanghai-wheelbarrows",
+    "source": "Chapter II",
+    "title": "Shanghai’s wheelbarrows moved freight and passengers",
+    "summary": "King compares loads carried on bamboo poles with heavy freight moved by wheelbarrow. Some wheelbarrows also carried groups of passengers. He describes up to eight riders with one operator, an observed example rather than a typical capacity.",
+    "anchor": "propelled by a single wheelbarrow man",
+    "section": 3,
+    "paragraph": 15
+  },
+  {
+    "book": "5350",
+    "id": "yangtze-silt",
+    "source": "Chapter III",
+    "title": "How the Yangtze built farmland at its mouth",
+    "summary": "King describes a sharp boundary where muddy river water met the sea. He points to Chongming Island and its fields of rice, wheat, cotton, and sweet potatoes as an example of farms occupying land built up by river sediment.",
+    "anchor": "Chungming island has grown in length",
+    "section": 3,
+    "paragraph": 20
+  },
+  {
+    "book": "5350",
+    "id": "bamboo-staging",
+    "source": "Chapter III",
+    "title": "Hong Kong’s bamboo staging was built to come apart",
+    "summary": "At multistory worksites, workers lashed overlapping bamboo poles instead of cutting them to length or nailing them together. That let them dismantle and reuse the poles. Moving mortar up the staging was still hard manual work.",
+    "anchor": "lashed together with overlapping ends",
+    "section": 3,
+    "paragraph": 26
+  },
+  {
+    "book": "5350",
+    "id": "happy-valley-water",
+    "source": "Chapter III",
+    "title": "Happy Valley sent surplus water to the next terrace",
+    "summary": "Hillside channels supplied small reservoirs at the corners of gardens. Surplus water could run down to lower terraces, where King saw watercress. He also spotted a galvanized pipe, evidence of multiple ways to move water in the same area.",
+    "anchor": "surplus led down from terrace to terrace",
+    "section": 3,
+    "paragraph": 31
+  },
+  {
+    "book": "5350",
+    "id": "honam-three-crops",
+    "source": "Chapter III",
+    "title": "Honam fields could support three crops in a year",
+    "summary": "The photograph and passage show fields that had already grown two rice crops being reshaped into raised rows for winter vegetables. King describes the extra labor and attention to fertility needed to get that third harvest from the same ground.",
+    "anchor": "permit still a third winter crop",
+    "section": 3,
+    "paragraph": 35
+  },
+  {
+    "book": "5350",
+    "id": "canton-canal-shops",
+    "source": "Chapter III",
+    "title": "Canton’s canals doubled as streets and shops",
+    "summary": "King describes houseboats and the people who rowed them, including several generations of women. Trading boats sold food and water to passing customers. The waterway carried the traffic of a working neighborhood, not just through-travel.",
+    "anchor": "both home and business boat as well",
+    "section": 3,
+    "paragraph": 38
+  },
+  {
+    "book": "5350",
+    "id": "canton-foot-power",
+    "source": "Chapter III",
+    "title": "Foot power did more than lift irrigation water",
+    "summary": "King pictures a father and sons powering an irrigation lift. He also reports foot-driven equipment moving passenger boats and clearing canal beds. The same source of power could serve very different machines.",
+    "anchor": "father and his two sons are driving",
+    "section": 3,
+    "paragraph": 44
+  },
+  {
+    "book": "34192",
+    "id": "telescope-limits",
+    "source": "§ 3 · Tyrol",
+    "title": "A telescope view wasn’t enough to settle a key question",
+    "summary": "Tyndall thought he could see cleavage cutting across glacier bedding from a distance. The ice was inaccessible and the distinction mattered, so he withheld that observation from his report. He did record where veining looked clearest and how he thought pressure was being redirected.",
+    "anchor": "observe the cleavage",
+    "section": 5,
+    "paragraph": 44
+  },
+  {
+    "book": "34192",
+    "id": "snow-blue",
+    "source": "§ 3 · Tyrol",
+    "title": "Blue light appeared in cracks in fresh snow",
+    "summary": "Near the snow line, Tyndall saw little color in coarse, partly melted snow. Higher on the Stelvio, he opened cracks in finer snow and saw deep blue light. Snow clinging to his staff looked pinkish-yellow by contrast.",
+    "anchor": "flashes of blue",
+    "section": 6,
+    "paragraph": 4
+  },
+  {
+    "book": "34192",
+    "id": "lake-color-test",
+    "source": "§ 4 · Lake of Geneva",
+    "title": "How Tyndall proposed separating the color of water from the color of sediment",
+    "summary": "The Rhône looked pale with suspended particles, while the lake farther out looked deep blue. Tyndall proposed comparing equal lengths of different water samples, including lake water before and after distillation. He describes a test, not a result.",
+    "anchor": "careful distillation",
+    "section": 6,
+    "paragraph": 24
+  },
+  {
+    "book": "34192",
+    "id": "inverted-sails",
+    "source": "§ 4 · Lake of Geneva",
+    "title": "How the air turned distant sails upside down",
+    "summary": "Viewed across the lake, distant sails appeared lifted with inverted images beneath. As boats approached, the apparent inversion involved the hull instead. Tyndall’s sketches record atmospheric refraction, not a reflection in the surface of the water.",
+    "anchor": "sails seemed lifted",
+    "section": 6,
+    "paragraph": 29
+  },
+  {
+    "book": "34192",
+    "id": "green-snow-shadows",
+    "source": "§ 5 · Chamouni and the Montanvert",
+    "title": "Why snow shadows looked green at sunset",
+    "summary": "Against strongly red-lit snow, shadows appeared vivid green. Tyndall relates the effect to a complementary afterimage and an experiment with two lights. The unusual color was a contrast effect in vision, not a claim that the shadow emitted green light.",
+    "anchor": "surrounding red illumination was strong",
+    "section": 6,
+    "paragraph": 35
+  },
+  {
+    "book": "34192",
+    "id": "glacier-waves",
+    "source": "§ 6 · Mer de Glace",
+    "title": "How sunlight reshaped the crests between ice cracks",
+    "summary": "Tyndall describes ridges between fractures rounding on the side more exposed to sunlight while the shaded side stayed steeper. His figure compares the altered shape with the original outline and marks the direction of sunlight.",
+    "anchor": "hindmost angles wasted",
+    "section": 7,
+    "paragraph": 1
+  },
+  {
+    "book": "34192",
+    "id": "glacier-table",
+    "source": "§ 6 · Mer de Glace",
+    "title": "Flat rocks stood on columns of glacier ice",
+    "summary": "Tyndall saw stone slabs perched on ice columns and watched some fall. On a freshly exposed ice surface he saw bubbles burst through a film of water and produce tiny glints. He distinguished that observation from his unconfirmed explanation of the ice’s crackling.",
+    "anchor": "sparkled with minute stars",
+    "section": 7,
+    "paragraph": 8
+  },
+  {
+    "book": "34192",
+    "id": "tributary-moraines",
+    "source": "§ 7 · Mer de Glace continued",
+    "title": "Debris lines show where glacier tributaries meet",
+    "summary": "The rocky material carried along the sides of neighboring ice streams joins into a line in the middle when the streams merge. Tyndall’s diagram traces separate lines formed at the junctions of the Périades, Léchaud and Talèfre glaciers.",
+    "anchor": "At the promontory of the Tacul",
+    "section": 7,
+    "paragraph": 37
+  },
+  {
+    "book": "34192",
+    "id": "ice-seams",
+    "source": "§ 7 · Mer de Glace continued",
+    "title": "What looked like isolated snow became long seams at a distance",
+    "summary": "Close up, white material between ice ridges turned out to be compact, bubbly ice. Farther away, the patches lined up into seams crossing the glacier. Tyndall describes the change in what he could see without claiming he knew what formed it.",
+    "anchor": "filled with innumerable air-cells",
+    "section": 7,
+    "paragraph": 45
   }
 ];
-export const coverage = {"4525":{"chapters_read":4,"chapters_total":4,"full_text_reviewed":true},"5350":{"chapters_read":1,"chapters_total":17,"full_text_reviewed":false},"20772":{"chapters_read":12,"chapters_total":12,"full_text_reviewed":true},"34192":{"chapters_read":2,"chapters_total":60,"full_text_reviewed":false}};
+export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 3, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 7, "chapters_total": 60, "full_text_reviewed": false}};

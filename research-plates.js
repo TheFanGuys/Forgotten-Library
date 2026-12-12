@@ -290,5 +290,75 @@ export const plates = {
     "alt": "Diagram of two angled mirrors showing the repeated images of a candle.",
     "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig02.jpg",
     "credit": "1896 new edition"
+  },
+  "5350/delta-grave-mounds": {
+    "path": "assets/plates/king-24.webp",
+    "width": 880,
+    "height": 541,
+    "fig": 24,
+    "caption": "Views of grave lands in the Yangtse delta",
+    "alt": "Views of burial mounds and grave plots among cultivated fields.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_grave_lands_in_the_delta_region_of_the_Yangtse-kiang.jpg",
+    "credit": "1911 first edition, p. 49"
+  },
+  "5350/happy-valley-water": {
+    "path": "assets/plates/king-36.webp",
+    "width": 880,
+    "height": 468,
+    "fig": 36,
+    "caption": "Garden culture in Happy Valley, Hongkong",
+    "alt": "Rows of market vegetables in the closely tended gardens of Happy Valley.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Garden_culture_seen_in_Happy_Valley.jpg",
+    "credit": "1911 first edition, p. 66"
+  },
+  "5350/honam-three-crops": {
+    "path": "assets/plates/king-40.webp",
+    "width": 880,
+    "height": 708,
+    "fig": 40,
+    "caption": "Fields ridged for a winter crop after two crops of rice",
+    "alt": "Raised rows across fields prepared for winter vegetables.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Looking_across_fields_ridged_for_a_winter_crop.jpg",
+    "credit": "1911 first edition"
+  },
+  "34192/inverted-sails": {
+    "path": "assets/plates/tyndall-03-04.webp",
+    "width": 600,
+    "height": 393,
+    "fig": "3–4",
+    "caption": "Boats’ sails inverted by atmospheric refraction",
+    "alt": "Two drawings showing how a sailboat’s apparent shape changed as it sailed closer.",
+    "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig03-04.jpg",
+    "credit": "1896 new edition"
+  },
+  "34192/glacier-waves": {
+    "path": "assets/plates/tyndall-05.webp",
+    "width": 600,
+    "height": 405,
+    "fig": 5,
+    "caption": "Wave-like forms on the Mer de Glace",
+    "alt": "A side-view diagram of the glacier’s uneven ridges and the direction of sunlight.",
+    "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig05.jpg",
+    "credit": "1896 new edition"
+  },
+  "34192/glacier-table": {
+    "path": "assets/plates/tyndall-06.webp",
+    "width": 400,
+    "height": 391,
+    "fig": 6,
+    "caption": "Glacier table",
+    "alt": "A flat slab rests on a narrow column of glacier ice.",
+    "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig06.jpg",
+    "credit": "1896 new edition"
+  },
+  "34192/tributary-moraines": {
+    "path": "assets/plates/tyndall-07.webp",
+    "width": 374,
+    "height": 600,
+    "fig": 7,
+    "caption": "Tributaries of the Mer de Glace",
+    "alt": "Map of tributary glaciers showing where their debris lines converge.",
+    "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig07.jpg",
+    "credit": "1896 new edition"
   }
 };

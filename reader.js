@@ -1,6 +1,6 @@
-import {plates} from './research-plates.js?v=japan-alps-1';
+import {plates} from './research-plates.js?v=china-alps-2';
 
-import {cards,coverage} from './research-cards.js?v=japan-alps-1';
+import {cards,coverage} from './research-cards.js?v=china-alps-2';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -103,7 +103,7 @@ const plateFigure=(card)=>{
  if('IntersectionObserver' in window){plateObserver.observe(image);image.addEventListener('platevisible',loadImage,{once:true});}
  else loadImage();
  link.append(image);
- const caption=by('figcaption','Fig. '+p.fig+' · '+p.caption);
+ const caption=by('figcaption',(String(p.fig).includes('–')?'Figs. ':'Fig. ')+p.fig+' · '+p.caption);
  const source=by('a',(p.credit||'1914 edition')+' · Source scan');source.className='plate-source';source.href=p.source;caption.append(source);
  figure.append(link,caption);return figure;
 };
