@@ -1,5 +1,6 @@
+import {plates} from './research-plates.js?v=illustrated-1';
 
-import {cards,coverage} from './research-cards.js?v=research-4';
+import {cards,coverage} from './research-cards.js?v=illustrated-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -92,6 +93,24 @@ for(const item of authors)$('authorIndex').append(authorLink(item));
 for(const args of [['1228','Evolution by natural selection','Darwin makes the case in On the Origin of Species (1859).'],['34192','How glaciers move','Tyndall brings field observations and experiment together in The Glaciers of the Alps (1860).'],['52570','Excavating ancient Egypt','Petrie describes a decade of digs and what they uncovered.']]){
  const a=bookLink(...args);if(a)$('discoveries').append(a);
 }
+const plateFigure=(card)=>{
+ const p=card.book==='20772'?plates[card.id]:null;if(!p)return null;
+ const figure=by('figure','');figure.className='research-plate';
+ const link=by('a','');link.href='./'+p.path;link.setAttribute('aria-label','Open larger image: '+p.caption);
+ const image=by('img','');image.width=p.width;image.height=p.height;image.alt=p.alt;image.decoding='async';image.loading='lazy';
+ image.onerror=()=>{image.remove();link.append(by('span','Image unavailable'));};
+ const loadImage=()=>{if(!image.src)image.src='./'+p.path;};
+ if('IntersectionObserver' in window){plateObserver.observe(image);image.addEventListener('platevisible',loadImage,{once:true});}
+ else loadImage();
+ link.append(image);
+ const caption=by('figcaption','Fig. '+p.fig+' · '+p.caption);
+ const source=by('a','1914 edition · Source scan');source.className='plate-source';source.href=p.source;caption.append(source);
+ figure.append(link,caption);return figure;
+};
+const plateObserver='IntersectionObserver' in window?new IntersectionObserver((entries,observer)=>{
+ for(const e of entries)if(e.isIntersecting){observer.unobserve(e.target);e.target.dispatchEvent(new Event('platevisible'));}
+},{rootMargin:'120px'}):null;
+$('platesOnly').hidden=!Object.keys(plates).length;
 const researchLink = (card, label) => {
  const a=by('a',label);
  a.href='#read/'+card.book+'/'+card.section+'/'+card.id;
@@ -108,8 +127,8 @@ const chapterTitle=(id,chapter)=>chapterTitles[id]?.[chapterOrder.indexOf(chapte
 for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_read-a[1].chapters_read)){
  const book=rows.find(r=>r.id===id);if(!book)continue;
  const notes=cards.filter(c=>c.book===id);
- const group=by('details','');group.className='research-book';
- const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+' chapters read'));
+ const group=by('details','');group.className='research-book';group.dataset.book=id;
+ const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+' chapters read'+(id==='20772'?' · '+Object.keys(plates).length+' illustrations':'')));
  const list=by('div','');list.className='research-chapters';
  for(const chapter of noteGroups(notes)){
   const subset=notes.filter(c=>c.source.split(' · ')[0]===chapter);
@@ -117,12 +136,28 @@ for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_r
   chapterPanel.append(by('summary',chapter+(chapterTitle(id,chapter)?': '+chapterTitle(id,chapter):'')+' · '+subset.length+' cards'));
   const chapterGrid=by('div','');chapterGrid.className='research-notes';
   for(const card of subset){
-  const item=by('article','');item.append(by('small',card.source),by('h3',card.title),by('p',card.summary),researchLink(card,'Read the original passage →'));chapterGrid.append(item);
+  const item=by('article','');item.append(by('small',card.source),by('h3',card.title),by('p',card.summary));
+  const plate=plateFigure(card);if(plate){item.dataset.illustrated='true';item.append(plate);}
+  item.append(researchLink(card,'Read the original passage →'));chapterGrid.append(item);
   }
   chapterPanel.append(chapterGrid);list.append(chapterPanel);
  }
  group.append(heading,list);$('researchBooks').append(group);
 }
+let unfilteredDisclosure;
+function setPlateFilter(on){
+ $('platesOnly').setAttribute('aria-pressed',String(on));$('platesOnly').textContent=on?'Show all cards':'Show illustrated cards';
+ const panel=$('researchBooks'), disclosures=[...panel.querySelectorAll('details')];
+ if(on&&!unfilteredDisclosure)unfilteredDisclosure=disclosures.map(e=>[e,e.open]);
+ panel.classList.toggle('plates-only',on);
+ if(on){
+  for(const e of disclosures)e.open=!!e.querySelector('[data-illustrated]');
+ }else if(unfilteredDisclosure){
+  for(const [e,open] of unfilteredDisclosure)e.open=open;
+  unfilteredDisclosure=null;
+ }
+}
+$('platesOnly').onclick=()=>setPlateFilter($('platesOnly').getAttribute('aria-pressed')!=='true');
 async function render(){
  const epoch=++searchEpoch;let failed=0;
  const q=$('query').value.trim().toLowerCase(), filters={subject,era,author};
@@ -160,7 +195,7 @@ async function route(){
  const [action,id,num,note]=location.hash.slice(1).split('/');
  active=action==='read'?rows.find(r=>r.id===id):null;
  $('home').hidden=!!active;$('reader').hidden=!active;
- if(!active){render();if(action)document.getElementById(action)?.scrollIntoView();return;}
+ if(!active){render();if(action==='illustrations'){setPlateFilter(true);$('research').scrollIntoView();}else if(action)document.getElementById(action)?.scrollIntoView();return;}
  const chosen=active;$('readerResearch').hidden=true;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
  try{await load(chosen);}catch(e){if(epoch===readEpoch)$('body').textContent=e.message+'. Reopen to retry.';return;}
  if(epoch!==readEpoch)return;
