@@ -250,5 +250,45 @@ export const plates = {
     "caption": "An improved schoolhouse",
     "alt": "The textbook’s example of a schoolhouse after improvements.",
     "source": "https://www.gutenberg.org/files/20772/20772-h/images/img359b.jpg"
+  },
+  "5350/rice-ridges": {
+    "path": "assets/plates/king-15.webp",
+    "width": 880,
+    "height": 503,
+    "fig": 15,
+    "caption": "The entire field completely occupied by crops",
+    "alt": "Rice paddies bounded by raised strips bearing soybeans and a narrow pear orchard.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Entire_field_completely_occupied_by_crops.jpg",
+    "credit": "1911 first edition, p. 33"
+  },
+  "5350/nagasaki-terrace": {
+    "path": "assets/plates/king-23.webp",
+    "width": 880,
+    "height": 468,
+    "fig": 23,
+    "caption": "Terraced gardens on hillside at Nagasaki, Japan",
+    "alt": "A hillside crossed by short stone-walled garden terraces at Nagasaki.",
+    "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Terraced_gardens_on_hillside_at_Nagasaki.jpg",
+    "credit": "1911 first edition, p. 46"
+  },
+  "34192/ice-minaret": {
+    "path": "assets/plates/tyndall-01.webp",
+    "width": 461,
+    "height": 600,
+    "fig": 1,
+    "caption": "Ice Minaret",
+    "alt": "An engraving of a pointed tower of ice below the glacier cliffs.",
+    "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig01.jpg",
+    "credit": "1896 new edition"
+  },
+  "34192/alpine-echoes": {
+    "path": "assets/plates/tyndall-02.webp",
+    "width": 352,
+    "height": 400,
+    "fig": 2,
+    "caption": "Angular reflector",
+    "alt": "Diagram of two angled mirrors showing the repeated images of a candle.",
+    "source": "https://www.gutenberg.org/files/34192/34192-h/images/fig02.jpg",
+    "credit": "1896 new edition"
   }
 };

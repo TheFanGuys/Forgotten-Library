@@ -1,6 +1,6 @@
-import {plates} from './research-plates.js?v=illustrated-1';
+import {plates} from './research-plates.js?v=japan-alps-1';
 
-import {cards,coverage} from './research-cards.js?v=illustrated-1';
+import {cards,coverage} from './research-cards.js?v=japan-alps-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const text={}, originals={}, cache=new Map();
@@ -94,7 +94,7 @@ for(const args of [['1228','Evolution by natural selection','Darwin makes the ca
  const a=bookLink(...args);if(a)$('discoveries').append(a);
 }
 const plateFigure=(card)=>{
- const p=card.book==='20772'?plates[card.id]:null;if(!p)return null;
+ const p=plates[card.book+'/'+card.id]||(card.book==='20772'?plates[card.id]:null);if(!p)return null;
  const figure=by('figure','');figure.className='research-plate';
  const link=by('a','');link.href='./'+p.path;link.setAttribute('aria-label','Open larger image: '+p.caption);
  const image=by('img','');image.width=p.width;image.height=p.height;image.alt=p.alt;image.decoding='async';image.loading='lazy';
@@ -104,7 +104,7 @@ const plateFigure=(card)=>{
  else loadImage();
  link.append(image);
  const caption=by('figcaption','Fig. '+p.fig+' · '+p.caption);
- const source=by('a','1914 edition · Source scan');source.className='plate-source';source.href=p.source;caption.append(source);
+ const source=by('a',(p.credit||'1914 edition')+' · Source scan');source.className='plate-source';source.href=p.source;caption.append(source);
  figure.append(link,caption);return figure;
 };
 const plateObserver='IntersectionObserver' in window?new IntersectionObserver((entries,observer)=>{
@@ -121,14 +121,14 @@ const chapterTitles={
  '20772':['The Soil','The Soil and the Plant','The Plant','How to Raise a Fruit Tree','Horticulture','The Diseases of Plants','Orchard, Garden, and Field Insects','Farm Crops','Feed Stuffs','Domestic Animals','Farm Dairying','Miscellaneous']
 };
 const chapterOrder=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
-const groupRank=chapter=>chapter==='Preface'?-1:chapter==='Glossary'?12:chapterOrder.indexOf(chapter.replace('Chapter ',''));
+const groupRank=chapter=>chapter==='Preface'?-1:chapter==='Glossary'?12:(/^§ /.test(chapter)?Number(chapter.slice(2).split(' ')[0]):chapterOrder.indexOf(chapter.replace('Chapter ','')));
 const noteGroups=notes=>[...new Set(notes.map(c=>c.source.split(' · ')[0]))].sort((a,b)=>groupRank(a)-groupRank(b));
 const chapterTitle=(id,chapter)=>chapterTitles[id]?.[chapterOrder.indexOf(chapter.replace('Chapter ',''))];
 for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_read-a[1].chapters_read)){
  const book=rows.find(r=>r.id===id);if(!book)continue;
- const notes=cards.filter(c=>c.book===id);
+ const notes=cards.filter(c=>c.book===id); const illustrations=notes.filter(c=>plates[c.book+'/'+c.id]||(id==='20772'&&plates[c.id])).length;
  const group=by('details','');group.className='research-book';group.dataset.book=id;
- const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+' chapters read'+(id==='20772'?' · '+Object.keys(plates).length+' illustrations':'')));
+ const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+' chapters read'+(illustrations?' · '+illustrations+' illustrations':'')));
  const list=by('div','');list.className='research-chapters';
  for(const chapter of noteGroups(notes)){
   const subset=notes.filter(c=>c.source.split(' · ')[0]===chapter);
