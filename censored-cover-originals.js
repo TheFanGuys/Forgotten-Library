@@ -1,4 +1,4 @@
-// Edition-specific public-domain scans. Keep source and rights with each image.
+// Edition-specific public-domain scans with source and rights.
 window.ForgottenCensoredOriginals={
   "london-iron-heel": {
     "row": 204,
@@ -56,12 +56,13 @@ window.ForgottenCensoredOriginals={
   },
   "twain-tom-sawyer": {
     "row": 482,
-    "edition": "1876 edition scans",
+    "file": "twain-tom-sawyer-ucla.webp",
+    "backFile": "twain-tom-sawyer-ucla-back.webp",
+    "edition": "Hartford: American Publishing Co., 1876. UCLA copy (second issue per its copy note).",
     "kind": "original front binding",
-    "file": "twain-tom-sawyer.webp",
-    "front": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tom_Sawyer_-_bookcover.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Tom_Sawyer_-_bookcover.jpg",
-    "rights": "Public-domain Project Gutenberg scans"
+    "source": "https://commons.wikimedia.org/wiki/File:Adventures_of_Tom_Sawyer-front_cover.png",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Adventures_of_Tom_Sawyer-back_cover.png",
+    "rights": "Public domain. Both sides come from UCLA copy adventuresoftoms00twaiiala."
   },
   "stowe-uncle-toms-cabin": {
     "row": 483,
@@ -360,5 +361,25 @@ window.ForgottenCensoredOriginals={
     "front": "https://upload.wikimedia.org/wikipedia/commons/0/01/Black_Boy_%281945%29_1st_edition_front_cover.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Black_Boy_(1945)_1st_edition_front_cover.jpg",
     "rights": "Commons US public domain; no jacket notice"
+  },
+  "salinger-catcher-in-rye": {
+    "row": 486,
+    "file": "salinger-catcher-in-rye.webp",
+    "backFile": "salinger-catcher-in-rye-back.webp",
+    "edition": "1951 Little, Brown first dust jacket; archival spread digitally retouched at source",
+    "kind": "original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Catcher_in_the_Rye_(1951,_first_edition_dust_jacket).jpg",
+    "backSource": "https://commons.wikimedia.org/wiki/File:The_Catcher_in_the_Rye_(1951,_first_edition_dust_jacket).jpg",
+    "rights": "U.S. public-domain jacket; both panels cut from the same spread."
+  },
+  "school-index-308791": {
+    "row": 500,
+    "file": "school-index-308791.webp",
+    "backFile": "school-index-308791-back.webp",
+    "edition": "1969 Random House first dust jacket",
+    "kind": "original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
+    "rights": "U.S. public-domain jacket; both panels cut from the same spread."
   }
 };
