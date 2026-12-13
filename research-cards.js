@@ -434,7 +434,7 @@ export const cards = [
     "id": "window-garden",
     "source": "Chapter V · § XXVI · pp. 119–122",
     "title": "Match the plant to the window, not the other way around",
-    "summary": "The book separates plants by warmth and shade. It suggests primroses and geraniums for cooler rooms, coleus and fuchsia for warmer ones, and ferns for shaded windows.",
+    "summary": "The authors sort window plants by temperature and shade. They give about 55°F as the average for a cool room and suggest primroses or geraniums there; for a room averaging 70°F, they suggest coleus or fuchsia. Their separate list for windows shaded much of the day includes ferns and camellias. The same section shows both an indoor window box and shelves outside a window under glazed sashes.",
     "anchor": "The window-garden may vary in size",
     "section": 13,
     "paragraph": 48
@@ -1814,7 +1814,7 @@ export const cards = [
     "id": "sun-dried-earth-brick",
     "source": "Chapter VII",
     "title": "Fired bricks protected an unfired wall from rising damp",
-    "summary": "Builders set their sun-dried soil bricks on hard-fired brick to keep damp from the ground from softening them. Firing only what was needed saved scarce fuel.",
+    "summary": "King describes earth bricks held together with chaff and short straw and dried in the sun. At the dwelling under construction in Figure 90, builders used hard-fired brick for the foundation so moisture rising from the ground would not soften the earth walls. King links the selective use of fired brick to scarce fuel and describes bundles of kaoliang stalks stacked as kiln fuel along the Pei Ho.",
     "anchor": "soften the earth brick",
     "section": 6,
     "paragraph": 17
@@ -3231,5 +3231,137 @@ Object.assign(coverage, {
     "chapters_total": 15,
     "full_text_reviewed": false,
     "scope": "Selected passages from the preface and Chapters I, IV, VIII, XII, XIV, and XV checked against the full 1908 edition transcription; this is not a whole-book review."
+  }
+});
+
+cards.push(...[
+  {
+    "book": "39329",
+    "id": "39329-museum-engine",
+    "source": "Company history · Peale’s model railway, p. 6",
+    "title": "Baldwin’s first locomotive was a museum exhibit",
+    "summary": "Philadelphia Museum proprietor Franklin Peale commissioned a working model. Baldwin built it from published descriptions and sketches of the English Rainhill competitors. In April 1831 it carried riders in small cars on a circular track of pine boards faced with hoop iron. Its exhaust went up the chimney to pull more air through the fire. The museum model helped win Baldwin an order for a full-size engine.",
+    "anchor": "the miniature locomotive was put in motion on a circular track made of pine boards",
+    "section": 1,
+    "paragraph": 14
+  },
+  {
+    "book": "39329",
+    "id": "39329-old-ironsides",
+    "source": "Company history · Old Ironsides, p. 7 (Figure 1)",
+    "title": "Old Ironsides had wood-spoked wheels and no cab",
+    "summary": "Baldwin’s first full-size locomotive, tested in November 1832, had one pair of driving wheels behind a pair of carrying wheels. It combined a wooden frame and wheel spokes with cast-iron hubs and wrought-iron tires. One exhaust pipe joined both cylinders, which exhausted against each other. Turning each pipe upward separately into the chimney corrected the problem.",
+    "anchor": "The wheels were made with heavy cast-iron hubs, wooden spokes and rims, and wrought-iron tires.",
+    "section": 1,
+    "paragraph": 18
+  },
+  {
+    "book": "39329",
+    "id": "39329-rainy-days",
+    "source": "Company history · 1832 service advertisement, p. 9",
+    "title": "In 1832, the steam train ran only when the weather was fair",
+    "summary": "The Philadelphia, Germantown and Norristown Railroad announced steam service on fair days and said horses would be attached on rainy days. The catalogue clarifies that the horses drew the usual horse-cars instead of helping the locomotive pull its train. For passengers, steam and horse operation were still alternatives on the same line.",
+    "anchor": "will depart daily, _when the weather is fair_",
+    "section": 1,
+    "paragraph": 27
+  },
+  {
+    "book": "39329",
+    "id": "39329-first-service-failure",
+    "source": "Company history · First Germantown passenger run, p. 9",
+    "title": "A wheel slipped on the first passenger run to Germantown",
+    "summary": "One driving wheel moved inward on its axle, narrowing the spacing enough to drop the wheels between the rails. The shift also jammed part of the reversing gear, and a separate defect left the boiler feed pumps unable to supply water. The crew did not reach Germantown. Baldwin corrected those faults, but the company history says the engine was still too light for the grades.",
+    "anchor": "one of the drivers slipped upon the axle",
+    "section": 1,
+    "paragraph": 29
+  },
+  {
+    "book": "39329",
+    "id": "39329-flexible-truck",
+    "source": "Company history · Flexible-beam truck, pp. 20–21 (Figures 6–7)",
+    "title": "Six driven wheels could take a curve without turning their axles",
+    "summary": "Coupling more wheels let a freight engine use more of its weight for grip, but a rigid set of wheels could bind on tight curves. Baldwin’s 1842 design fixed the rear axle and carried the two forward axles on independently pivoting side beams. The forward axles could shift in opposite directions while staying parallel; jointed coupling rods accommodated that movement.",
+    "anchor": "the middle pair of drivers could move laterally in one direction",
+    "section": 2,
+    "paragraph": 38
+  },
+  {
+    "book": "39329",
+    "id": "39329-actual-duty",
+    "source": "Company history · Nicolls’s letter, August 1844, p. 22",
+    "title": "A 100-car coal train carried 360 tons of coal, not 575",
+    "summary": "In a letter quoted by Baldwin, G. A. Nicolls described the usual load of each of two six-coupled engines in 1844. The cars themselves weighed 215 gross tons, so a 360-ton coal load made a 575-ton train. The reported speed was 12 mph over the 94-mile route, compared with 14–15 mph on level track. The letter’s 800-ton figure was Nicolls’s estimate under better conditions, not the documented daily assignment.",
+    "anchor": "making a net weight of three hundred and sixty tons of coal carried",
+    "section": 2,
+    "paragraph": 44
+  },
+  {
+    "book": "39329",
+    "id": "39329-rack-rail",
+    "source": "Company history · Madison incline, p. 28 (Figure 9)",
+    "title": "A second set of cylinders drove a gear for the Madison incline",
+    "summary": "Ordinary drivers propelled the M. G. Bright on regular track. On the steep climb from the Ohio River at Madison, an engineer could lower a gear into a toothed rail laid between the running rails. Separate vertical cylinders drove that gear. Andrew Cathcart, the railroad’s master mechanic, designed the arrangement; the line later replaced the rack incline with an easier route.",
+    "anchor": "a rack-rail placed in the centre of the track",
+    "section": 3,
+    "paragraph": 17
+  },
+  {
+    "book": "39329",
+    "id": "39329-interchangeable-parts",
+    "source": "Company history · Department of Standard Gauges, pp. 40–41",
+    "title": "Baldwin kept its master gauges off the shop floor",
+    "summary": "As production increased, Baldwin organized a standards department. It kept master templates separate from daily work, issued duplicates to shop foremen, and checked those working copies against the masters. Frames, cylinders, axle fittings, bolt holes and more were made against gauges or templates. The aim was to make replacements fit engines of the same class without hand-fitting every part.",
+    "anchor": "The working gauges are compared with the standards at regular intervals",
+    "section": 4,
+    "paragraph": 19
+  },
+  {
+    "book": "39329",
+    "id": "39329-consolidation",
+    "source": "Company history · Lehigh Valley Consolidation, pp. 42–43",
+    "title": "The Consolidation put most of its weight on four driven axles",
+    "summary": "Alexander Mitchell supplied the plan for the Lehigh Valley Railroad’s 1866 engine, built to work the Mahanoy grade. Four pairs of coupled 48-inch drivers carried about 80,000 of its 90,000 pounds in working order; a small leading truck carried roughly the remaining 10,000. The first engine gave its name to the larger class that followed.",
+    "anchor": "The \"Consolidation\" had cylinders twenty by twenty-four",
+    "section": 4,
+    "paragraph": 24
+  },
+  {
+    "book": "39329",
+    "id": "39329-class-code",
+    "source": "Explanation of Terms · How to read class codes, p. 48",
+    "title": "Baldwin’s class letters tell you how many axles are driven",
+    "summary": "B, C, D and E mean one, two, three and four pairs of driving wheels respectively. The figures before the letter narrow down the design. The 27½ C, for example, had two driven axles, a four-wheeled leading truck and 16-inch cylinders. The 34 E had four driven axles, a leading pony truck and 20-inch cylinders. Count driven wheels separately from the small wheels that help guide the engine.",
+    "anchor": "27-1/2 C designates the class of eight-wheeled locomotives",
+    "section": 4,
+    "paragraph": 44
+  },
+  {
+    "book": "39329",
+    "id": "39329-rating-load",
+    "source": "Division I · Class 27½ C load table, p. 62",
+    "title": "The catalogue rated one engine at 1,000 tons on level track and 120 on a grade",
+    "summary": "The figures are for the Class 27½ C and exclude the engine and tender. They compare level track with a 100-foot-per-mile rise. Baldwin’s opening notes define each gross ton as 2,240 pounds and include both cars and their cargo. The guarantee applied to straight track in good condition. These figures show how much a grade changes a rating, not how much every train could carry.",
+    "anchor": "On a level 1000 gross tons.",
+    "section": 7,
+    "paragraph": 33
+  },
+  {
+    "book": "39329",
+    "id": "39329-narrow-gauge",
+    "source": "Division VII · Class 8½ C, p. 125 (plate on p. 124)",
+    "title": "Baldwin offered a road engine for rails as close as three feet apart",
+    "summary": "The Division VII Class 8½ C could be adapted for a track gauge of three feet or wider, rather than the four feet eight and a half inches assumed elsewhere in the catalogue. The narrow-gauge design weighed about 25,000 pounds in working order: 20,000 on two pairs of drivers and 5,000 on a small two-wheeled truck. It was offered for passenger and freight service.",
+    "anchor": "On drivers 20,000 pounds. On truck 5,000",
+    "section": 20,
+    "paragraph": 16
+  }
+]);
+
+Object.assign(coverage, {
+  "39329": {
+    "chapters_read": 0,
+    "chapters_total": null,
+    "full_text_reviewed": false,
+    "scope": "Selected passages from the company history, class-code key, prefatory specifications, and Divisions I and VII of the M. Baird & Co. catalogue transcription checked. The 22 numbered reader sections are transcription chunks, not chapters. This is not a whole-book review."
   }
 });

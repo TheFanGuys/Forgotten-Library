@@ -64,7 +64,7 @@ great-works-history|Great Works of History|world-history,ancient-civilizations|E
   const tidy = s => String(s || '').normalize('NFD').replace(/\p{Mark}/gu,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
   const subjectMap = Object.fromEntries(subjects.map(s=>[tidy(s.label),s.id]));
   Object.assign(subjectMap,{
-    'music':'literature','earth science':'science','arts and crafts':'construction','horticulture':'gardening','zoology':'natural-history','transportation':'engineering','architecture':'construction','printing':'construction','education':'reference','schools':'reference','geography':'exploration','astronomy':'astronomy-mathematics','reference':'reference','science':'science','herbal medicine':'botanical-medicine','botany':'natural-history','natural history':'natural-history','physics':'physics-chemistry','chemistry':'physics-chemistry','construction and crafts':'construction'
+    'music':'literature','earth science':'science','fine arts':'literature','arts and crafts':'construction','horticulture':'gardening','zoology':'natural-history','transportation':'engineering','architecture':'construction','printing':'construction','education':'reference','schools':'reference','geography':'exploration','astronomy':'astronomy-mathematics','reference':'reference','science':'science','herbal medicine':'botanical-medicine','botany':'natural-history','natural history':'natural-history','physics':'physics-chemistry','chemistry':'physics-chemistry','construction and crafts':'construction'
   });
   // Preserve the legacy cross-listings. The Science shelf does not assume that
   // a general history of science, meteorology or forensic work is chemistry.

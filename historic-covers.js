@@ -342,5 +342,20 @@ export const historicCovers = {
     "backWidth": 533,
     "backHeight": 820,
     "backSource": "https://adventr.in/books/ACanyonVoyage.pdf#page=420"
+  },
+  "39329": {
+    "path": "assets/covers/pg39329-historical.webp",
+    "width": 694,
+    "height": 1000,
+    "date": 1872,
+    "kind": "historical",
+    "credit": "Baldwin Locomotive Works · The Bancroft Library, University of California, Berkeley; Internet Archive digitization",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Baldwin_locomotive_works._Illustrated_catalogue_of_locomotives_%28IA_baldwinlocomotiv00baldrich%29.pdf#page=1",
+    "rights": "Public domain in the U.S.",
+    "edition": "Philadelphia: M. Baird & Co., Press of J. B. Lippincott & Co., 1872. Original gilt-lettered dark cloth binding; the front board retains library label remnants.",
+    "backPath": "assets/covers/pg39329-historical-back.webp",
+    "backWidth": 700,
+    "backHeight": 996,
+    "backSource": "https://upload.wikimedia.org/wikipedia/commons/6/66/Baldwin_locomotive_works._Illustrated_catalogue_of_locomotives_%28IA_baldwinlocomotiv00baldrich%29.pdf#page=146"
   }
 };

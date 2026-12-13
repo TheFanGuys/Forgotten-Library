@@ -1123,3 +1123,60 @@ Object.assign(plates, {
     "path": "assets/figures/dellenbaugh-20667-map-b.webp"
   }
 });
+
+Object.assign(plates, {
+  "39329/39329-old-ironsides": {
+    "width": 500,
+    "height": 347,
+    "caption": "Fig. 1. Old Ironsides, 1832",
+    "alt": "Engraved side view of Baldwin’s 1832 Old Ironsides locomotive.",
+    "credit": "Baldwin Locomotive Works · M. Baird & Co., Philadelphia, 1872",
+    "source": "https://www.gutenberg.org/cache/epub/39329/pg39329-images.html#img002",
+    "path": "assets/figures/baldwin-39329-img002.webp"
+  },
+  "39329/39329-flexible-truck": {
+    "width": 400,
+    "height": 196,
+    "caption": "Fig. 7. Baldwin flexible-beam truck, 1842: elevation",
+    "alt": "Side elevation of the 1842 flexible-beam engine truck, showing its pair of wheels and load-carrying linkage.",
+    "credit": "Baldwin Locomotive Works · M. Baird & Co., Philadelphia, 1872",
+    "source": "https://www.gutenberg.org/cache/epub/39329/pg39329-images.html#img008",
+    "path": "assets/figures/baldwin-39329-img008.webp"
+  },
+  "39329/39329-rack-rail": {
+    "width": 400,
+    "height": 219,
+    "caption": "Fig. 9. Baldwin engine for rack rail, 1847",
+    "alt": "Side view of Baldwin’s 1847 rack-rail engine and its central cog wheel.",
+    "credit": "Baldwin Locomotive Works · M. Baird & Co., Philadelphia, 1872",
+    "source": "https://www.gutenberg.org/cache/epub/39329/pg39329-images.html#img011",
+    "path": "assets/figures/baldwin-39329-img011.webp"
+  },
+  "39329/39329-class-code": {
+    "width": 600,
+    "height": 376,
+    "caption": "Road locomotive for passenger or freight service (catalogue p. 60)",
+    "alt": "The road engine print on page 60 is one of two general-design illustrations the catalogue cites for Class 27½ C.",
+    "credit": "Baldwin Locomotive Works · M. Baird & Co., Philadelphia, 1872",
+    "source": "https://www.gutenberg.org/cache/epub/39329/pg39329-images.html#img016",
+    "path": "assets/figures/baldwin-39329-img016.webp"
+  },
+  "39329/39329-consolidation": {
+    "width": 600,
+    "height": 369,
+    "caption": "Consolidation-pattern locomotive, Class 34 E (catalogue p. 80)",
+    "alt": "The catalogue’s Class 34 E Consolidation-pattern locomotive, not a verified depiction of the original 1866 engine.",
+    "credit": "Baldwin Locomotive Works · M. Baird & Co., Philadelphia, 1872",
+    "source": "https://www.gutenberg.org/cache/epub/39329/pg39329-images.html#img020",
+    "path": "assets/figures/baldwin-39329-img020.webp"
+  },
+  "39329/39329-narrow-gauge": {
+    "width": 600,
+    "height": 372,
+    "caption": "Narrow-gauge passenger and freight locomotive (catalogue p. 124)",
+    "alt": "A narrow-gauge passenger and freight locomotive in the catalogue’s Division VII.",
+    "credit": "Baldwin Locomotive Works · M. Baird & Co., Philadelphia, 1872",
+    "source": "https://www.gutenberg.org/cache/epub/39329/pg39329-images.html#img028",
+    "path": "assets/figures/baldwin-39329-img028.webp"
+  }
+});
