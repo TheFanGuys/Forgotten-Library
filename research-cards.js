@@ -4405,3 +4405,113 @@ Object.assign(coverage,{
     "full_text_reviewed": false
   }
 });
+
+cards.push(...[
+  {
+    "book": "66668",
+    "id": "66668-peacock-folded-wings",
+    "source": "Plate III · The Peacock",
+    "title": "A peacock butterfly closes its wings and its eyespots disappear",
+    "summary": "Kelman paints the four large eyespots that give the peacock its name. Wood directs attention to a different view: the undersides are almost charcoal-black. When the butterfly folds its wings on a tree trunk, the dark surface it shows is so different from the bright upper surface that it can be difficult to pick out against the bark.",
+    "anchor": "the under-side of the wings is quite differently coloured",
+    "section": 4,
+    "paragraph": 23
+  },
+  {
+    "book": "66668",
+    "id": "66668-painted-lady-channel",
+    "source": "Plate IV · The Painted Lady",
+    "title": "Wood records a mass Channel crossing by painted ladies",
+    "summary": "Wood singles out 1877 as a year when a swarm crossed the Strait of Dover and spread across England. He also warns readers not to expect equal numbers every summer. The caterpillar, meanwhile, stays close to its food: he describes one that draws together thistle leaf tips with silk to make a shelter. The two observations show how differently the adult and young use the landscape.",
+    "anchor": "a vast swarm of Painted Ladies came flying across",
+    "section": 4,
+    "paragraph": 33
+  },
+  {
+    "book": "66668",
+    "id": "66668-marbled-white-local",
+    "source": "Plate IV · The Marbled White",
+    "title": "A butterfly could be plentiful in one field and absent for miles",
+    "summary": "Wood calls the marbled white ‘local’: he says a single grassy patch might have fifteen or twenty adults while neighboring ground had none. He describes the young feeding on grasses before and after winter. His account distinguishes being abundant at one suitable site from being widespread, so a report of many butterflies is not necessarily a report of a large range.",
+    "anchor": "because it is so very “local.”",
+    "section": 4,
+    "paragraph": 37
+  },
+  {
+    "book": "66668",
+    "id": "66668-brimstone-adult-winter",
+    "source": "Plate XII · The Brimstone Butterfly",
+    "title": "An adult brimstone can appear on a sunny winter day",
+    "summary": "Wood describes the brimstone emerging from its chrysalis in summer or early autumn, then spending winter as an adult rather than waiting until spring to emerge. A mild spell can bring it briefly out of shelter. He distinguishes the daffodil-yellow male from the pale greenish-yellow female and records buckthorn as the caterpillar’s food plant.",
+    "anchor": "it is one of those butterflies which “hibernate”",
+    "section": 6,
+    "paragraph": 21
+  },
+  {
+    "book": "66668",
+    "id": "66668-orange-tip-pair",
+    "source": "Plate XV · The Orange Tip",
+    "title": "Only one of Kelman’s orange tips has orange wing tips",
+    "summary": "The male’s orange patches make him easy to recognize, but Wood says a female may be mistaken for another small white butterfly. He points to a dark crescent-shaped spot on the front wings and green marbling on the underside of the hind wings. Plate XV puts the sexes side by side, so the name doesn’t become a misleading rule for identification.",
+    "anchor": "But the female is without this orange patch",
+    "section": 6,
+    "paragraph": 43
+  },
+  {
+    "book": "66668",
+    "id": "66668-elephant-hawk-caterpillar",
+    "source": "Plate XXIII · The Elephant Hawk",
+    "title": "The elephant hawk gets its name from the caterpillar, not the moth",
+    "summary": "Wood explains that the slender front of the caterpillar’s body suggested an elephant’s trunk. Just behind it are two conspicuous spots he likens to eyes. He reports the larvae on willowherb and bedstraw, and occasionally on garden fuchsias. Kelman’s plate lets a reader compare the oddly shaped larva with the rose-and-green adult that gives no obvious clue to the name.",
+    "anchor": "long and slender that it really does remind one rather of an elephant’s",
+    "section": 8,
+    "paragraph": 12
+  },
+  {
+    "book": "66668",
+    "id": "66668-hummingbird-hawk",
+    "source": "Plate XXIV · The Humming-Bird Hawk",
+    "title": "A moth can hover at a flower in broad daylight",
+    "summary": "Wood describes a hummingbird hawk-moth hovering in front of garden flowers with its feeding tube down in a blossom. Its rapid wings make an audible hum. He recalls travelers mistaking the moth for the birds they had seen abroad. The example shows why flight behavior and body shape may be more useful than a rule that all moths fly at night.",
+    "anchor": "It looks and sounds, in fact, very much like a humming-bird",
+    "section": 8,
+    "paragraph": 22
+  },
+  {
+    "book": "66668",
+    "id": "66668-currant-clearwing",
+    "source": "Plate XXIV · The Currant Clearwing",
+    "title": "The clearwing’s larva makes a home inside a currant shoot",
+    "summary": "Wood contrasts nearly transparent adult wings with a larval stage that is easy to overlook. Instead of chewing exposed leaves, the currant clearwing caterpillar eats pith inside young shoots. In his account a row of tiny hooks even lets the chrysalis shift along the old tunnel. On Plate XXIV the adult sits among several day-flying moths that can resemble other insects.",
+    "anchor": "pith in the young shoots of currant bushes",
+    "section": 8,
+    "paragraph": 32
+  },
+  {
+    "book": "66668",
+    "id": "66668-garden-tiger-woolly-bear",
+    "source": "Plate XXIX · The Garden Tiger",
+    "title": "The familiar woolly bear belongs to a moth Wood seldom saw by day",
+    "summary": "Wood thinks many children will know the shaggy caterpillar better than the garden tiger adult. He saw larvae feeding on a variety of plants and describes their long hairs caught in the finished cocoon. The striking adult flies at night and varies in its wing markings, making the illustrated specimen an example rather than the only pattern.",
+    "anchor": "It is called the “woolly bear,” because",
+    "section": 9,
+    "paragraph": 32
+  },
+  {
+    "book": "66668",
+    "id": "66668-vapourer-two-forms",
+    "source": "Plate XXXI · The Vapourer",
+    "title": "Two very different insects on the plate are one moth species",
+    "summary": "Wood identifies the male vapourer by its zigzag daytime flight, chestnut wings, and pale crescents. The female is wingless and remains near her cocoon, where she deposits her eggs. Kelman shows an adult of each sex alongside the caterpillar; the three figures make sense together even though the two adults would be hard to associate by sight alone.",
+    "anchor": "has to spend her whole life clinging to the cocoon",
+    "section": 10,
+    "paragraph": 8
+  }
+]);
+
+Object.assign(coverage,{
+  "66668": {
+    "scope": "10 selected source-linked passages on the book’s natural-history observations.",
+    "full_text_reviewed": false
+  }
+});
