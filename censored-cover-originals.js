@@ -625,5 +625,100 @@ window.ForgottenCensoredOriginals={
     "front": "https://upload.wikimedia.org/wikipedia/commons/3/38/Georges_Sorel%2C_R%C3%A9flexions_sur_la_violence%2C_couv.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Georges_Sorel,_R%C3%A9flexions_sur_la_violence,_couv.jpg",
     "rights": "Public Domain Mark and explicit US public domain."
+  },
+  "wilde-salome": {
+    "row": 365,
+    "file": "wilde-salome-1907.webp",
+    "edition": "1907 John Lane illustrated English edition (not the 1893 French first)",
+    "kind": "Historical publisher binding · later illustrated edition",
+    "source": "https://commons.wikimedia.org/wiki/File:Salome_-_a_tragedy_in_one_act_(IA_salometragedyino00wildrich).pdf",
+    "rights": "U.S. public domain; matching publisher cloth from the same Clark Library/UCLA copy.",
+    "backFile": "wilde-salome-1907-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Salome_-_a_tragedy_in_one_act_(IA_salometragedyino00wildrich).pdf"
+  },
+  "ellison-invisible-man": {
+    "row": 497,
+    "file": "ellison-invisible-man.webp",
+    "edition": "1952 Random House first U.S. edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:Invisible_Man_(1952_1st_ed_jacket_cover).jpg",
+    "rights": "Wikimedia Commons documents U.S. public-domain status for the first-edition jacket as issued without a separate notice."
+  },
+  "school-index-12087037": {
+    "file": "school-index-12087037.webp",
+    "edition": "1937 J. B. Lippincott first edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:Their_Eyes_Were_Watching_God_(1937)_front_cover,_first_edition.jpg",
+    "rights": "Wikimedia Commons documents no separate U.S. copyright notice on the Smithsonian scan of the full jacket."
+  },
+  "veblen-leisure-class": {
+    "row": 466,
+    "file": "veblen-leisure-class.webp",
+    "edition": "1899 Macmillan first edition",
+    "kind": "Historical publisher binding · front board",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Theory_of_the_Leisure_Class.pdf",
+    "rights": "U.S. public-domain scan; dark ruled publisher board matches independently documented copies."
+  },
+  "joyce-dubliners": {
+    "row": 361,
+    "file": "joyce-dubliners.webp",
+    "edition": "1914 Grant Richards first edition, London",
+    "kind": "Historical publisher binding · front board",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubliners_(IA_dubliners00joycrich).pdf",
+    "rights": "U.S. public-domain scan from California Digital Library; gilt title on burgundy publisher cloth."
+  },
+  "cia-cult-of-intelligence": {
+    "row": 1,
+    "file": "cia-cult-of-intelligence-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#cia-cult-of-intelligence",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Galley proof with passages lifted from the paper, leaving visible gaps."
+  },
+  "bamford-puzzle-palace": {
+    "row": 10,
+    "file": "bamford-puzzle-palace-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bamford-puzzle-palace",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Copper signal lines disappearing into a cutaway of a faceless office block."
+  },
+  "ronson-men-who-stare-at-goats": {
+    "row": 34,
+    "file": "ronson-men-who-stare-at-goats-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#ronson-men-who-stare-at-goats",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An unimpressed goat looks back from an observation window."
+  },
+  "forster-machine-stops": {
+    "row": 205,
+    "file": "forster-machine-stops-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#forster-machine-stops",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Underground cells, a lone occupant, and a luminous communications plate."
+  },
+  "big-short": {
+    "row": 478,
+    "file": "big-short-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#big-short",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A suburban house balanced on buckling stacks of mortgage papers."
+  },
+  "cormier-chocolate-war": {
+    "row": 499,
+    "file": "cormier-chocolate-war-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#cormier-chocolate-war",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A lone fundraiser carton breaks the repetition of the school locker room."
   }
 };
