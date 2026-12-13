@@ -2321,3 +2321,115 @@ Object.assign(coverage, {
     "scope": "editor’s introduction sampled"
   }
 });
+
+cards.push(...[
+  {
+    "book": "32823",
+    "id": "letter-to-pamphlet",
+    "source": "Preface · Publication",
+    "title": "A letter to friends became an 1821 book",
+    "summary": "Howard wrote his account a few days after the climb, while recovering in his room. Friends allowed it to appear in the May 1820 Analectic Magazine while he was away. The Baltimore edition in the app is the version he revised after that unexpected reception. Its 1821 title-page date is not the date of the expedition, which took place in July 1819.",
+    "anchor": "to appear in the Analectic Magazine, for May 1820",
+    "section": 1,
+    "paragraph": 8
+  },
+  {
+    "book": "32823",
+    "id": "balmat-found-way",
+    "source": "Before the climb · Earlier ascents",
+    "title": "A night out alone helped Balmat spot a route",
+    "summary": "In Howard’s account, Jacques Balmat became separated from his companions while looking for crystals in June 1786. A storm forced him to spend the night on the snow. From his position the next morning, he could study an approach that looked more accessible. He later shared it with Dr. Michel Paccard, who climbed with him that August. This episode is Howard’s retelling, not eyewitness evidence from 1786.",
+    "anchor": "separating from his companions to search for crystals",
+    "section": 1,
+    "paragraph": 20
+  },
+  {
+    "book": "32823",
+    "id": "nine-guides-carried-supplies",
+    "source": "Before the climb · Preparations",
+    "title": "Why two climbers hired nine guides",
+    "summary": "The guides refused to take Howard and Dr. Van Rensselaer up with a smaller group. Their supplies included a ladder for gaps, cords, provisions, and charcoal to melt snow for water. Marie Coutet, their leader, had already reached the summit three times. The number of guides tells you something about the amount of equipment the party had to carry, not just the route’s difficulty.",
+    "anchor": "They refused to undertake the journey with a smaller party",
+    "section": 1,
+    "paragraph": 34
+  },
+  {
+    "book": "32823",
+    "id": "ladder-across-ice",
+    "source": "July 11 · The Boissons glacier",
+    "title": "The same ladder could climb a bank or bridge a crevasse",
+    "summary": "The party carried a ladder light enough to haul onto the glacier. Howard crawled over it when it was placed across deep cracks; the guides also used it upright to climb steep snowbanks. Cracks wider than the ladder forced the group to double back. A lightweight tool made some obstacles passable, but its reach still determined which direction the party could go.",
+    "anchor": "we made a bridge of the ladder",
+    "section": 1,
+    "paragraph": 41
+  },
+  {
+    "book": "32823",
+    "id": "grand-mulet-bivouac",
+    "source": "July 11 · The Grand Mulet",
+    "title": "A ledge and two sheets made a shelter",
+    "summary": "Howard chose a narrow niche near the top of the Grand Mulet for the night because it was the only nearly level spot he saw. The guides set their ladder between two points on the rock and draped sheets over it for Howard and Van Rensselaer. One blanket lay beneath them on the rock; the guides’ other loads had left no room for an extra blanket or coat to cover the pair.",
+    "anchor": "throwing over it a couple of sheets",
+    "section": 1,
+    "paragraph": 46
+  },
+  {
+    "book": "32823",
+    "id": "comet-over-grand-mulet",
+    "source": "July 11 · Night above the valley",
+    "title": "At midnight, clouds hid the valley below the party",
+    "summary": "Howard checked his watch by moonlight and later climbed out onto the rock because he could not get warm. He watched a bright-tailed comet to the northwest while clouds beneath him screened the valley. His description separates what he saw above from what he could no longer see below. The occasional rumble of an avalanche interrupted the stillness.",
+    "anchor": "the comet, with its bright tail",
+    "section": 1,
+    "paragraph": 48
+  },
+  {
+    "book": "32823",
+    "id": "short-steps-high-altitude",
+    "source": "July 12 · Above the Grand Plateau",
+    "title": "Even the seasoned guides had to stop for breath",
+    "summary": "After leaving the Grand Plateau, the party began stopping to catch its breath after twenty or thirty steps. Howard says even the strongest guide managed only twelve to fifteen steps at a time nearer the summit. Pausing let the party recover briefly; one guide, who had summited before, had to stay behind. The contrast with his performance lower on the mountain shows why fitness alone did not settle the question.",
+    "anchor": "could not take more than twelve, or at most fifteen steps",
+    "section": 1,
+    "paragraph": 49
+  },
+  {
+    "book": "32823",
+    "id": "saussure-pressure-reading",
+    "source": "July 12 · The summit",
+    "title": "The summit barometer figures belonged to Saussure",
+    "summary": "Howard quotes earlier readings of 16½ inches on the summit and 28 inches at Geneva. A mercury barometer measures pressure; these figures put the summit reading at about 59 percent of the Geneva reading. They are not measurements of air density, and Howard did not take the pair of readings himself. He separately regrets reaching the summit without the instruments for a fuller set of experiments.",
+    "anchor": "was sixteen and a half inches, while that of a corresponding one",
+    "section": 2,
+    "paragraph": 15
+  },
+  {
+    "book": "32823",
+    "id": "broken-summit-sample",
+    "source": "July 12 · Return to the Grand Mulet",
+    "title": "A fall ended Howard’s plan to study summit air",
+    "summary": "Howard had carefully sealed a bottle of air at the summit to examine later. Back on the Grand Mulet he discovered that it had broken during one of his falls; his thermometer broke too. The reported collection therefore did not lead to the tests he planned. The account preserves what he tried to measure as well as what he managed to bring back.",
+    "anchor": "the bottle which I had so carefully filled with the air of the summit",
+    "section": 2,
+    "paragraph": 17
+  },
+  {
+    "book": "32823",
+    "id": "snow-bridge-collapsed",
+    "source": "July 12 · A second night",
+    "title": "The glacier slowed the party even after the summit",
+    "summary": "Where the party had cut steps into hard snow in the morning, the sun had softened it enough by afternoon that climbers sometimes sank to their middles. Back on the Grand Mulet, two guides saw a snow bridge the party had used the day before collapse. Though the climbers had enough time and strength to continue, the changing snow convinced them to spend another night on the rock.",
+    "anchor": "they saw a bridge of snow which we all crossed the day before",
+    "section": 2,
+    "paragraph": 18
+  }
+]);
+
+Object.assign(coverage, {
+  "32823": {
+    "chapters_read": 1,
+    "chapters_total": 1,
+    "full_text_reviewed": true,
+    "scope": "Complete narrative read"
+  }
+});

@@ -815,3 +815,35 @@ Object.assign(plates, {
     "source": "#read/4204/7/oxbow-cutoff"
   }
 });
+
+Object.assign(plates, {
+  "32823/ladder-across-ice": {
+    "path": "assets/plates/pg32823-1821-frontispiece.webp",
+    "width": 1100,
+    "height": 752,
+    "caption": "Passing a crevice in the Glacier of Boissons, the frontispiece from the 1821 Baltimore edition.",
+    "alt": "A historical print shows a climber crawling over a narrow wooden ladder across a dark glacial crevasse, with guides holding long poles on the banks.",
+    "credit": "AC8 H8374 821n, Houghton Library, Harvard University",
+    "source": "https://commons.wikimedia.org/wiki/File:Houghton_AC8_H8374_821n_-_Mont_Blanc,_title.jpg"
+  },
+  "32823/grand-mulet-bivouac": {
+    "path": "assets/plates/howard-grand-mulet-bivouac.webp",
+    "width": 1100,
+    "height": 733,
+    "caption": "At Grand Mulet, the guides stretched the same ladder between two points of rock and draped sheets over it to make a shelter for two.",
+    "alt": "An interpretive alpine scene shows a low linen shelter draped over a wooden ladder supported by rocks, with two travelers beneath.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/32823/1/grand-mulet-bivouac"
+  },
+  "32823/comet-over-grand-mulet": {
+    "path": "assets/plates/howard-grand-mulet-comet.webp",
+    "width": 1100,
+    "height": 733,
+    "caption": "Howard describes seeing the comet’s bright tail to the northwest while clouds hid the valley below Grand Mulet.",
+    "alt": "An interpretive scene shows a small comet above a dark sky, white glacial snow, clouds below the rock ledge, and sleeping guides in the shadows.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/32823/1/comet-over-grand-mulet"
+  }
+});
