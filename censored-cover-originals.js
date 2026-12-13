@@ -445,5 +445,95 @@ window.ForgottenCensoredOriginals={
     "front": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Robert_Moses_with_Battery_Bridge_model.jpg",
     "source": "https://hdl.loc.gov/loc.pnp/cph.3c36079",
     "rights": "Public-domain gift documentation: https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model.jpg"
+  },
+  "bernays-crystallizing-public-opinion": {
+    "row": 102,
+    "file": "bernays-crystallizing-public-opinion.webp",
+    "edition": "1923 Boni and Liveright",
+    "kind": "title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/0/03/Crystallizing_Public_Opinion.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Crystallizing_Public_Opinion.png",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "lippmann-public-opinion": {
+    "row": 104,
+    "file": "lippmann-public-opinion.webp",
+    "edition": "1922 first edition",
+    "kind": "title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lippmann_Public_Opinion_title_page.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Lippmann_Public_Opinion_title_page.png",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "hobbes-leviathan": {
+    "row": 143,
+    "file": "hobbes-leviathan.webp",
+    "edition": "1651 edition",
+    "kind": "engraved frontispiece used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Leviathan_frontispiece.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece.jpg",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "social-contract": {
+    "row": 144,
+    "file": "social-contract.webp",
+    "edition": "1762 first octavo, first state",
+    "kind": "title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Social_contract_rousseau_page.jpg",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "paine": {
+    "row": 146,
+    "file": "paine.webp",
+    "edition": "1776 pamphlet",
+    "kind": "title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Commonsense.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Commonsense.jpg",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "machiavelli-prince": {
+    "row": 142,
+    "file": "machiavelli-prince.webp",
+    "edition": "1532 Il principe",
+    "kind": "title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Machiavelli_Il_principe_1532_title_page.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Machiavelli_Il_principe_1532_title_page.jpg",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "thoreau-civil-disobedience": {
+    "row": 147,
+    "file": "thoreau-civil-disobedience.webp",
+    "edition": "1849 first printing, Aesthetic Papers",
+    "kind": "essay opening page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Thoreau_Resistance_%28first_printing%2C_1849%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thoreau_Resistance_%28first_printing%2C_1849%29.jpg",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "boccaccio-decameron": {
+    "row": 367,
+    "file": "boccaccio-decameron.webp",
+    "edition": "ca. 1460 illuminated witness, Harvard MS Richardson 31",
+    "kind": "manuscript illustration used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Houghton_MS_Richardson_31_-_Le_d%C3%A9cameron.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Houghton_MS_Richardson_31_-_Le_d%C3%A9cameron.jpg",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "school-index-5906120": {
+    "row": 368,
+    "file": "school-index-5906120.webp",
+    "edition": "Early 15th-century Ellesmere manuscript",
+    "kind": "author portrait from manuscript used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Chaucer_ellesmere_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaucer_ellesmere_%28cropped%29.jpg",
+    "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "bacon-new-atlantis": {
+    "row": 425,
+    "file": "bacon-new-atlantis.webp",
+    "edition": "1628 edition (not the 1627 first publication)",
+    "kind": "title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bacon_1628_New_Atlantis_title_page.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Bacon_1628_New_Atlantis_title_page.png",
+    "rights": "Public-domain historical image; linked source records provenance."
   }
 };
