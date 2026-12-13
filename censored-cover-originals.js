@@ -556,12 +556,12 @@ window.ForgottenCensoredOriginals={
   },
   "school-index-2823020": {
     "row": 197,
-    "file": "school-index-2823020-illustrated.webp",
-    "edition": "New artwork for the library",
-    "kind": "Illustrated cover · not an original jacket",
-    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-2823020",
-    "rights": "Newly generated illustration with separately typeset title and author; no original jacket reproduced.",
-    "interpretation": "Erased chalk marks on a barn wall above animal footprints evoke the changing rules."
+    "file": "school-index-2823020-original.webp",
+    "edition": "1945 first U.K.",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Animal_Farm_-_1st_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Animal_Farm_-_1st_edition.jpg",
+    "rights": "The archive classifies this typographic and geometric cover design as copyright-ineligible; this claim does not cover the novel."
   },
   "bradbury-fahrenheit-451": {
     "row": 200,
@@ -580,5 +580,23 @@ window.ForgottenCensoredOriginals={
     "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#golding-lord-of-flies",
     "rights": "Newly generated illustration with separately typeset title and author; no original jacket reproduced.",
     "interpretation": "A shell on a beach with a circle of footprints breaking away from it."
+  },
+  "lewis-it-cant-happen-here": {
+    "row": 203,
+    "file": "lewis-it-cant-happen-here-original.webp",
+    "edition": "1935 first U.S. jacket",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/64/%22It_Can%27t_Happen_Here%22%2C_by_Sinclair_Lewis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22It_Can%27t_Happen_Here%22%2C_by_Sinclair_Lewis.jpg",
+    "rights": "Commons U.S. public-domain jacket; no notice on separate jacket"
+  },
+  "dick-man-high-castle": {
+    "row": 209,
+    "file": "dick-man-high-castle-original.webp",
+    "edition": "1962 Putnam first jacket",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Man_in_the_High_Castle_%281962%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Man_in_the_High_Castle_%281962%29.jpg",
+    "rights": "Commons PD-US nonrenewal for jacket"
   }
 };
