@@ -817,5 +817,67 @@ window.ForgottenCensoredOriginals={
     "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#kazantzakis-last-temptation",
     "rights": "Newly generated art; no original book jacket reproduced.",
     "interpretation": "The shadow of a cross stretches across an ordinary domestic doorway."
+  },
+  "snepp-decent-interval": {
+    "row": 3,
+    "file": "snepp-decent-interval-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#snepp-decent-interval",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An empty embassy looking out over late-war Saigon."
+  },
+  "condon-manchurian-candidate": {
+    "row": 45,
+    "file": "condon-manchurian-candidate-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#condon-manchurian-candidate",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A parade figure with a reflection facing the wrong way."
+  },
+  "atwood-handmaids-tale": {
+    "row": 202,
+    "file": "atwood-handmaids-tale-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#atwood-handmaids-tale",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An empty red garment under shadows from a sealed window."
+  },
+  "burgess-wanting-seed": {
+    "row": 214,
+    "file": "burgess-wanting-seed-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#burgess-wanting-seed",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "One grain in a bowl encircled by ration coupons."
+  },
+  "brunner-sheep-look-up": {
+    "row": 215,
+    "file": "brunner-sheep-look-up-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#brunner-sheep-look-up",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A bell jar protects a tuft of grass from industrial haze."
+  },
+  "goldman-living-my-life": {
+    "row": 137,
+    "file": "goldman-living-my-life-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#goldman-living-my-life",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A battered traveling trunk beneath a platform spotlight."
+  },
+  "road-serfdom": {
+    "row": 148,
+    "file": "hayek-road-to-serfdom.webp",
+    "edition": "1944 George Routledge & Sons first British edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:The-Road-to-Serfdom-First-Edition1.jpg",
+    "rights": "Wikimedia Commons marks the typography and simple rules as ineligible for copyright."
   }
 };
