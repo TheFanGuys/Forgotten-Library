@@ -1654,3 +1654,78 @@ Object.assign(plates, {
     "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
   }
 });
+
+Object.assign(plates,{
+  "71669/71669-same-scale": {
+    "path": "assets/figures/violletleduc-71669-i_p037.webp",
+    "width": 1000,
+    "height": 568,
+    "caption": "Fig. 5. The Entrance Front",
+    "alt": "Fig. 5. The Entrance Front",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p037.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  },
+  "71669/71669-kitchen-and-dining": {
+    "path": "assets/figures/violletleduc-71669-i_p022.webp",
+    "width": 1000,
+    "height": 880,
+    "caption": "Fig. 1. Plan of the Ground Floor. A, entrance-hall; B, drawing-room; C, dining-room; D, billiard-room; E, study; F, conservatory inclosing flight of steps; G, butler’s pantry; H, kitchen; I, serving-room; K, L, bakehouse and wash-house; M, office-yard; N, S, poultry-yard; O, stable; P, coach-house; R, harness-room; a, servants’ staircase; b, cellar steps; c, groom’s staircase; V, W, water-closets.",
+    "alt": "Fig. 1. Plan of the Ground Floor. A, entrance-hall; B, drawing-room; C, dining-room; D, billiard-room; E, study; F, conservatory inclosing flight of steps; G, butler’s pantry; H, kitchen; I, serving-room; K, L, bakehouse and wash-house; M, office-yard; N, S, poultry-yard; O, stable; P, coach-house; R, harness-room; a, servants’ staircase; b, cellar steps; c, groom’s staircase; V, W, water-closets.",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p022.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  },
+  "71669/71669-covered-garden-route": {
+    "path": "assets/figures/violletleduc-71669-i_p022.webp",
+    "width": 1000,
+    "height": 880,
+    "caption": "Fig. 1. Plan of the Ground Floor. A, entrance-hall; B, drawing-room; C, dining-room; D, billiard-room; E, study; F, conservatory inclosing flight of steps; G, butler’s pantry; H, kitchen; I, serving-room; K, L, bakehouse and wash-house; M, office-yard; N, S, poultry-yard; O, stable; P, coach-house; R, harness-room; a, servants’ staircase; b, cellar steps; c, groom’s staircase; V, W, water-closets.",
+    "alt": "Fig. 1. Plan of the Ground Floor. A, entrance-hall; B, drawing-room; C, dining-room; D, billiard-room; E, study; F, conservatory inclosing flight of steps; G, butler’s pantry; H, kitchen; I, serving-room; K, L, bakehouse and wash-house; M, office-yard; N, S, poultry-yard; O, stable; P, coach-house; R, harness-room; a, servants’ staircase; b, cellar steps; c, groom’s staircase; V, W, water-closets.",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p022.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  },
+  "71669/71669-facade-from-plan": {
+    "path": "assets/figures/violletleduc-71669-i_p037.webp",
+    "width": 1000,
+    "height": 568,
+    "caption": "Fig. 5. The Entrance Front",
+    "alt": "Fig. 5. The Entrance Front",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p037.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  },
+  "71669/71669-worksite-forge": {
+    "path": "assets/figures/violletleduc-71669-i_p120.webp",
+    "width": 611,
+    "height": 1000,
+    "caption": "Fig. 35. View of the building operations.",
+    "alt": "Fig. 35. View of the building operations.",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p120.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  },
+  "71669/71669-cardboard-model": {
+    "path": "assets/figures/violletleduc-71669-i_p129.webp",
+    "width": 1000,
+    "height": 493,
+    "caption": "Fig. 38.",
+    "alt": "Fig. 38.",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p129.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  },
+  "71669/71669-lincoln-oriel": {
+    "path": "assets/figures/violletleduc-71669-i_p166.webp",
+    "width": 980,
+    "height": 1000,
+    "caption": "Fig. 43. An Oriel Window.",
+    "alt": "Fig. 43. An Oriel Window.",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p166.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  },
+  "71669/71669-housewarming": {
+    "path": "assets/figures/violletleduc-71669-i_p258.webp",
+    "width": 667,
+    "height": 1000,
+    "caption": "Fig. 62.",
+    "alt": "Fig. 62.",
+    "source": "https://www.gutenberg.org/cache/epub/71669/pg71669-images.html#img_images_i_p258.jpg",
+    "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
+  }
+});

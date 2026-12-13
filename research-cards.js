@@ -4005,3 +4005,113 @@ Object.assign(coverage, {
     "scope": "12 selected studies from Chapters I–VII on Vanderpoel’s color theory and practical examples, checked against the historical edition. Reader pages do not correspond to printed pages."
   }
 });
+
+cards.push(...[
+  {
+    "book": "71669",
+    "id": "71669-dowry-and-home",
+    "source": "Chapter I · Paul Gets an Idea",
+    "title": "Marie’s country house begins as a family argument",
+    "summary": "Marie’s father wants to build on land that forms part of her dowry; her mother would rather the young couple live at the family château. His argument is that Marie would remain a guest in her parents’ house but could manage her own affairs in a home of her own. The exchange shows both the scope of that independence and how narrowly it was defined by the family’s ideas about marriage.",
+    "anchor": "A married woman in her mother’s house",
+    "section": 4,
+    "paragraph": 15
+  },
+  {
+    "book": "71669",
+    "id": "71669-same-scale",
+    "source": "Chapter II · With a Little Help, Paul’s Idea Is Developed",
+    "title": "Paul’s handsome elevation turns the entrance hall into a well",
+    "summary": "Eugène checks Paul’s façade against the floor plan and discovers that the drawing implies an entrance hall more than twice as high as it is wide. Nothing in the elevation looked wrong in isolation: the error appears when he brings the plan and the front view to the same scale. The exercise turns proportion from a matter of taste into a check Paul can actually perform.",
+    "anchor": "Your elevation therefore is not on the same scale as your plan",
+    "section": 5,
+    "paragraph": 13
+  },
+  {
+    "book": "71669",
+    "id": "71669-kitchen-and-dining",
+    "source": "Chapter II · With a Little Help, Paul’s Idea Is Developed",
+    "title": "The kitchen has to be both near and apart",
+    "summary": "Marie rules out an underground kitchen. Eugène therefore puts the kitchen on the dining room’s level, keeping the route for meals short without opening the rooms directly into one another. The plan groups the kitchen with a serving room, work spaces and a yard. The arrangement also preserves the distinction between household and servants’ routes built into this country house.",
+    "anchor": "then the serving-room; then the kitchen in the wing",
+    "section": 5,
+    "paragraph": 16
+  },
+  {
+    "book": "71669",
+    "id": "71669-covered-garden-route",
+    "source": "Chapter II · With a Little Help, Paul’s Idea Is Developed",
+    "title": "A conservatory makes the garden reachable in bad weather",
+    "summary": "Instead of leaving the garden steps exposed, Eugène places a glazed conservatory between the drawing room and the billiard room. Either room can lead to the garden through it. It is also a place to take coffee when it rains, and plants along the glazed side are meant to enliven the billiard room without darkening it. Fig. 1 labels this space F.",
+    "anchor": "and could take coffee there in wet weather",
+    "section": 5,
+    "paragraph": 21
+  },
+  {
+    "book": "71669",
+    "id": "71669-facade-from-plan",
+    "source": "Chapter IV · Paul’s Ideas Respecting Art, and How They Were Modified",
+    "title": "Eugène draws the entrance front after settling the rooms",
+    "summary": "Eugène does not start with a symmetrical picture and then squeeze the rooms behind it. He sets the levels and transfers the positions of corners, doors, and windows from the plan to the entrance elevation. The finished sketch is sent to Marie with the other drawings before work is to proceed, giving her a chance to respond.",
+    "anchor": "Taking the entrance front we project the angles of the building",
+    "section": 6,
+    "paragraph": 14
+  },
+  {
+    "book": "71669",
+    "id": "71669-master-branchu",
+    "source": "Chapter IV · Paul’s Ideas Respecting Art, and How They Were Modified",
+    "title": "A mason’s questions expose what a drawing has left out",
+    "summary": "Paul wonders how Master Branchu could have built a good-looking house despite little schooling. Eugène points to the mason’s apprenticeship, observation, and habit of returning to explain what he understood when an instruction is unclear. What some patrons find troublesome is precisely what Eugène values: it puts vague directions back in front of the person who gave them.",
+    "anchor": "I like Branchu because of his persistent determination",
+    "section": 6,
+    "paragraph": 20
+  },
+  {
+    "book": "71669",
+    "id": "71669-worksite-forge",
+    "source": "Chapter XIII · The Visit to the Building",
+    "title": "The country building site included a forge and timber sawyers",
+    "summary": "When Paul visits, the plan has begun to emerge above ground. Masons, stonecutters, and carpenters work while carts bring bricks, sand, and lime. Timber sawyers cut planks on site, and a small movable forge repairs tools. Fig. 35 and the narrative show the house as the work of several trades rather than the execution of one architect’s drawing.",
+    "anchor": "a small movable forge had been lighted",
+    "section": 10,
+    "paragraph": 34
+  },
+  {
+    "book": "71669",
+    "id": "71669-cardboard-model",
+    "source": "Chapter XIV · Paul Feels the Necessity of Improving Himself in the Art of Drawing",
+    "title": "A cardboard stone teaches Paul to draw what he can’t see",
+    "summary": "Eugène rotates a wooden solid to show how one view hides faces that another reveals; dotted lines show the hidden edges. Paul tries the exercise with a cardboard model of a stone where an arch begins. Drawing it from different angles helps him connect perspective to the shape of a real piece of masonry, rather than treating geometry as a separate school subject.",
+    "anchor": "he began to construct a little model of one of the stones",
+    "section": 11,
+    "paragraph": 16
+  },
+  {
+    "book": "71669",
+    "id": "71669-lincoln-oriel",
+    "source": "Chapter XVIII · Theoretical Studies",
+    "title": "A Lincoln oriel is a precedent, not a design to copy",
+    "summary": "Eugène shows Paul a sixteenth-century Lincoln oriel from his notebook. In his account, stone was reserved for the projecting window and selected openings because brick was more common locally. He admires the older design without copying it for Marie’s house: the proposed bays serve a different purpose and, he says, would cost less if they rose from the ground.",
+    "anchor": "here I have a sketch in my note-book of such a window",
+    "section": 14,
+    "paragraph": 1
+  },
+  {
+    "book": "71669",
+    "id": "71669-housewarming",
+    "source": "Chapter XXVIII · The House-Warming",
+    "title": "Paul can barely keep the new house a secret",
+    "summary": "The family lets Marie think Paul has been amusing himself with a schoolboy’s model. Meanwhile, the people who helped build the real house have been invited to the celebration. When Marie wants to rest after her journey, Paul races ahead on his pony to warn the waiting guests, who mistake his breathless arrival for news of an accident.",
+    "anchor": "It is impossible to say what the pony thought",
+    "section": 19,
+    "paragraph": 45
+  }
+]);
+
+Object.assign(coverage,{
+  "71669": {
+    "scope": "Ten source-linked studies on family, design, and the practice of architecture in the 1874 novel; not a chapter-by-chapter commentary.",
+    "full_text_reviewed": false
+  }
+});

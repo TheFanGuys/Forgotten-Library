@@ -614,3 +614,21 @@ Object.assign(historicCovers, {
     "backSource": "https://archive.org/details/howtobuildhousea00viol/page/n299/mode/1up"
   }
 });
+
+Object.assign(historicCovers, {
+  "34192": {
+    "path": "assets/covers/pg34192-historical.webp",
+    "width": 597,
+    "height": 1000,
+    "date": 1896,
+    "credit": "Gerstein Science Information Centre, University of Toronto · Internet Archive digitization",
+    "source": "https://archive.org/details/glaciersofalpsbe00tynduoft/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London, New York, and Bombay: Longmans, Green, and Co., 1896 new edition. Matching blank cloth boards with blind-stamped borders from the same University of Toronto copy; this is not the 1860 first printing.",
+    "backPath": "assets/covers/pg34192-historical-back.webp",
+    "backWidth": 627,
+    "backHeight": 1000,
+    "backSource": "https://archive.org/details/glaciersofalpsbe00tynduoft/page/n487/mode/1up"
+  }
+});
