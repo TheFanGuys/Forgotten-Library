@@ -359,3 +359,21 @@ export const historicCovers = {
     "backSource": "https://upload.wikimedia.org/wikipedia/commons/6/66/Baldwin_locomotive_works._Illustrated_catalogue_of_locomotives_%28IA_baldwinlocomotiv00baldrich%29.pdf#page=146"
   }
 };
+
+Object.assign(historicCovers, {
+  "78611": {
+    "path": "assets/covers/pg78611-historical.webp",
+    "width": 510,
+    "height": 856,
+    "date": 1897,
+    "kind": "historical",
+    "credit": "Félix Dubois · University of Toronto Libraries, Robarts Library · Internet Archive digitization",
+    "source": "https://archive.org/details/timbuctoomysteri00dubouoft/page/n0/mode/1up",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: William Heinemann, 1897. Translated by Diana White. Original illustrated green cloth binding; the front retains the library’s barcode label.",
+    "backPath": "assets/covers/pg78611-historical-back.webp",
+    "backWidth": 488,
+    "backHeight": 843,
+    "backSource": "https://archive.org/details/timbuctoomysteri00dubouoft/page/n399/mode/1up"
+  }
+});

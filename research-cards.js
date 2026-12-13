@@ -3497,3 +3497,125 @@ Object.assign(coverage, {
     "scope": "Twelve selected passages on Egyptian, Mesopotamian, Persian, Greek, Roman, Gothic, Islamic, and Renaissance architecture checked against the 1891 Stokes edition. The reader section numbers refer to text chunks, not printed chapters."
   }
 });
+
+cards.push(...[
+  {
+    "book": "78611",
+    "id": "78611-inner-niger-flood",
+    "source": "Chapter III · The Valley of the Niger",
+    "title": "The Niger’s annual flood watered far more than its banks",
+    "summary": "Dubois describes branches, winding channels and lakes filling as the Niger rises. Near Mopti he reports that September floods could spread across a plain some ninety miles wide. His period map helps explain why crops and boat traffic extended well beyond the main channel.",
+    "anchor": "Thus a most thorough and complete system of",
+    "section": 7,
+    "paragraph": 34
+  },
+  {
+    "book": "78611",
+    "id": "78611-indigo-cloth",
+    "source": "Chapter IV · The Towns of the Niger",
+    "title": "Indigo cloth from the Niger found buyers as far away as the coast",
+    "summary": "Dubois found extensive cotton fields between Nyamina and Sansanding. He describes deep-indigo cloth sold as pagnes de Segu, with buyers in Senegal, Timbuktu and coastal markets. Some preferred it to imported European cloth.",
+    "anchor": "Further on, with Nyamina and Sansanding we reach",
+    "section": 8,
+    "paragraph": 27
+  },
+  {
+    "book": "78611",
+    "id": "78611-djenne-bricks",
+    "source": "Chapter VIII · Jenne—Yesterday and To-Day",
+    "title": "Djenné’s sun-dried bricks depended on a renewable outer coat",
+    "summary": "Dubois describes long, rounded clay bricks dried in the sun, laid in mortar and protected by a rough outer coating. Renewing the coat helped buildings endure seasonal rain. The resemblance to Egyptian buildings that he notes does not establish their origin.",
+    "anchor": "They were enabled to make regular bricks from",
+    "section": 13,
+    "paragraph": 33
+  },
+  {
+    "book": "78611",
+    "id": "78611-djenne-freight",
+    "source": "Chapter VIII · Jenne—Yesterday and To-Day",
+    "title": "Djenné’s freight boats carried passengers above the cargo",
+    "summary": "Wealthier merchants owned transport boats; others shipped on vessels that charged a fixed rate. Water-resistant cargo went below, sacks of grain and delicate goods went higher, and passengers rode on the resulting deck under an awning. An opening amidships left room for bailing and cooking.",
+    "anchor": "Its great merchants have their own boats devoted",
+    "section": 14,
+    "paragraph": 32
+  },
+  {
+    "book": "78611",
+    "id": "78611-kabara-seasonal-ports",
+    "source": "Chapter IX · From Jenne to Timbuctoo",
+    "title": "Timbuktu’s river landing moved with the seasons",
+    "summary": "Dubois describes boats using Kabara during high water, roughly November to March. As levels fell, large boats stopped at Dai and smaller boats carried the cargo on. By July, larger vessels had to stop farther out on the Niger at Koriouma-Djitafa.",
+    "anchor": "Kabara is not the only port of Timbuctoo.",
+    "section": 16,
+    "paragraph": 10
+  },
+  {
+    "book": "78611",
+    "id": "78611-saharan-salt",
+    "source": "Chapter XII · The Commerce and Life of Timbuctoo",
+    "title": "Saharan salt traveled in blocks large enough to load like timber",
+    "summary": "Dubois describes enslaved workers extracting rock salt at Taoudenni. The salt was cut into long slabs, stamped with contractors’ marks and loaded several to a camel. In Timbuktu, leather strips held cracked blocks together for the next leg.",
+    "anchor": "Under a thin covering of sand the mineral",
+    "section": 19,
+    "paragraph": 23
+  },
+  {
+    "book": "78611",
+    "id": "78611-borrowed-manuscripts",
+    "source": "Chapter XIII · The University of Sankoré",
+    "title": "Timbuktu’s book owners lent Dubois pages before trusting him with volumes",
+    "summary": "Dubois says owners first lent him a few loose pages, then whole volumes once he returned what he had borrowed. They still refused to sell, so he copied selected works. The account shows how personal trust shaped what a visiting writer was allowed to see.",
+    "anchor": "In spite of this I found it very",
+    "section": 21,
+    "paragraph": 12
+  },
+  {
+    "book": "78611",
+    "id": "78611-washable-writing-tablets",
+    "source": "Chapter XIII · The University of Sankoré",
+    "title": "Students washed their wooden writing tablets and used them again",
+    "summary": "Dubois describes students reciting Qur’an verses aloud, matching the teacher’s pauses and inflections, then practicing Arabic characters on wooden tablets instead of costly paper. Washing and drying a tablet made it ready for another lesson.",
+    "anchor": "The student or _Taliba_ arrives armed with the",
+    "section": 21,
+    "paragraph": 16
+  },
+  {
+    "book": "78611",
+    "id": "78611-sankore-teachers",
+    "source": "Chapter XIII · The University of Sankoré",
+    "title": "At Sankoré, students sought out masters for particular books",
+    "summary": "Dubois describes advanced study as a network of teachers rather than a single campus with a fixed timetable. Students sought teachers for specific texts. Lessons could take place under mosque arcades or in a teacher’s home, covering law, grammar, rhetoric or astronomy.",
+    "anchor": "Thus prepared, the _Taliba_ sets out for Timbuctoo,",
+    "section": 21,
+    "paragraph": 20
+  },
+  {
+    "book": "78611",
+    "id": "78611-ahmed-baba-jurist",
+    "source": "Chapter XIV · Politics and Literature",
+    "title": "Ahmad Baba’s legal scholarship preserved Timbuktu’s intellectual history",
+    "summary": "Ahmad Baba’s biographical dictionary of Mālikī scholars continued an earlier work by Ibn Farḥūn, carrying forward scholars’ names and biographies. Dubois also records his forced exile to Morocco and subsequent return, showing how the scholarly network extended across the Sahara.",
+    "anchor": "He reach Timbuctoo in safety, and died in",
+    "section": 22,
+    "paragraph": 14
+  },
+  {
+    "book": "78611",
+    "id": "78611-collating-chronicle",
+    "source": "Chapter XIV · Politics and Literature",
+    "title": "Dubois checked a manuscript copied in Djenné against a second copy in Timbuktu",
+    "summary": "For al-Saʿdī’s chronicle, Dubois had a manuscript from Djenné copied, then corrected it against another held in Timbuktu. He says it covered the Songhai kingdom and the region’s rulers as well as scholars and saints. His working text drew on two copies.",
+    "anchor": "Such is the plan of the important work",
+    "section": 22,
+    "paragraph": 28
+  }
+]);
+
+Object.assign(coverage, {
+  "78611": {
+    "chapters_read": 0,
+    "chapters_total": null,
+    "full_text_reviewed": false,
+    "scope": "Eleven selected passages on the inland Niger delta, river trade, Djenné, and scholarship in Timbuktu, verified against Diana White’s 1897 London translation. Reader sections are not printed chapters."
+  }
+});

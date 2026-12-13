@@ -1291,3 +1291,96 @@ Object.assign(plates, {
     "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
   }
 });
+
+Object.assign(plates, {
+  "78611/78611-inner-niger-flood": {
+    "path": "assets/figures/dubois-78611-i_p052.webp",
+    "width": 917,
+    "height": 1400,
+    "caption": "The Region of the Three Deltas · p. 52",
+    "alt": "Map or plan: The Region of the Three Deltas",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p052",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-indigo-cloth": {
+    "path": "assets/figures/dubois-78611-i_p066.webp",
+    "width": 1400,
+    "height": 1001,
+    "caption": "viii Weavers on the Banks of the Niger · p. 66",
+    "alt": "Historical illustration: viii Weavers on the Banks of the Niger",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p066",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-djenne-bricks": {
+    "path": "assets/figures/dubois-78611-i_p149.webp",
+    "width": 1400,
+    "height": 943,
+    "caption": "Brick-making · p. 149",
+    "alt": "Historical illustration: Brick-making",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p149",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-djenne-freight": {
+    "path": "assets/figures/dubois-78611-i_p167.webp",
+    "width": 1400,
+    "height": 514,
+    "caption": "Building a Large Boat · p. 167",
+    "alt": "Historical illustration: Building a Large Boat",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p167",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-kabara-seasonal-ports": {
+    "path": "assets/figures/dubois-78611-i_p196.webp",
+    "width": 1004,
+    "height": 1400,
+    "caption": "Timbuctoo and Kabara, showing Inundations · p. 196",
+    "alt": "Map or plan: Timbuctoo and Kabara, showing Inundations",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p196",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-saharan-salt": {
+    "path": "assets/figures/dubois-78611-i_p253.webp",
+    "width": 1127,
+    "height": 1400,
+    "caption": "A Block of Salt · p. 253",
+    "alt": "Historical illustration: A Block of Salt",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p253",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-borrowed-manuscripts": {
+    "path": "assets/figures/dubois-78611-i_p317.webp",
+    "width": 1181,
+    "height": 1400,
+    "caption": "A Sudanese Scene: A Reading in the Street · p. 317",
+    "alt": "Historical illustration: A Sudanese Scene: A Reading in the Street",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p317",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-washable-writing-tablets": {
+    "path": "assets/figures/dubois-78611-i_p291.webp",
+    "width": 1400,
+    "height": 848,
+    "caption": "A School in the Street · p. 291",
+    "alt": "Historical illustration: A School in the Street",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p291",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-sankore-teachers": {
+    "path": "assets/figures/dubois-78611-i_p279.webp",
+    "width": 1400,
+    "height": 593,
+    "caption": "The Mosque of Sankoré · p. 279",
+    "alt": "Historical illustration: The Mosque of Sankoré",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p279",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  },
+  "78611/78611-ahmed-baba-jurist": {
+    "path": "assets/figures/dubois-78611-i_p305.webp",
+    "width": 1400,
+    "height": 1099,
+    "caption": "Behind the Mosque of Sankoré · p. 305",
+    "alt": "Historical illustration: Behind the Mosque of Sankoré",
+    "source": "https://www.gutenberg.org/cache/epub/78611/pg78611-images.html#i_p305",
+    "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
+  }
+});
