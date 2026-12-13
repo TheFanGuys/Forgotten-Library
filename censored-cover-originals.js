@@ -1,4 +1,4 @@
-// Edition-specific public-domain scans. Keep source and rights with each image.
+// Edition-specific public-domain scans with source and rights.
 window.ForgottenCensoredOriginals={
   "london-iron-heel": {
     "row": 204,
@@ -56,12 +56,13 @@ window.ForgottenCensoredOriginals={
   },
   "twain-tom-sawyer": {
     "row": 482,
-    "edition": "1876 edition scans",
+    "file": "twain-tom-sawyer-ucla.webp",
+    "backFile": "twain-tom-sawyer-ucla-back.webp",
+    "edition": "Hartford: American Publishing Co., 1876. UCLA copy (second issue per its copy note).",
     "kind": "original front binding",
-    "file": "twain-tom-sawyer.webp",
-    "front": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tom_Sawyer_-_bookcover.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Tom_Sawyer_-_bookcover.jpg",
-    "rights": "Public-domain Project Gutenberg scans"
+    "source": "https://commons.wikimedia.org/wiki/File:Adventures_of_Tom_Sawyer-front_cover.png",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Adventures_of_Tom_Sawyer-back_cover.png",
+    "rights": "Public domain. Both sides come from UCLA copy adventuresoftoms00twaiiala."
   },
   "stowe-uncle-toms-cabin": {
     "row": 483,
@@ -107,5 +108,342 @@ window.ForgottenCensoredOriginals={
     "front": "https://upload.wikimedia.org/wikipedia/commons/c/c0/UlyssesCover.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:UlyssesCover.jpg",
     "rights": "Explicit US public domain"
+  },
+  "zamyatin-we": {
+    "row": 176,
+    "edition": "1924 E. P. Dutton first English edition",
+    "kind": "original front binding",
+    "file": "zamyatin-we.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/67/Weyevgenyzamyatin.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Weyevgenyzamyatin.png",
+    "rights": "Explicit US public domain; first-edition bibliographic check via Project Gutenberg 61963."
+  },
+  "nabokov-lolita": {
+    "row": 352,
+    "edition": "1955 Olympia Press, Paris, vol. 1",
+    "kind": "original front wrapper",
+    "file": "nabokov-lolita.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lolita_1955.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Lolita_1955.JPG",
+    "rights": "Commons PD-textlogo typography; edition separately corroborated by Cornell."
+  },
+  "miller-tropic-capricorn": {
+    "row": 357,
+    "edition": "Paris: Obelisk Press, 1939",
+    "kind": "original front wrapper candidate",
+    "file": "miller-tropic-capricorn.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tropic_of_capricorn.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tropic_of_capricorn.JPG",
+    "rights": "Commons PD-simple geometry statement; check country/edition label before use."
+  },
+  "arendt-eichmann-jerusalem": {
+    "row": 393,
+    "edition": "1963 Viking",
+    "kind": "original front dust jacket",
+    "file": "arendt-eichmann-jerusalem.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/b/be/Eichmann_in_Jerusalem_book_cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eichmann_in_Jerusalem_book_cover.jpg",
+    "rights": "Commons PD-textlogo (simple typography); confirm exact edition against bibliographic record."
+  },
+  "ginsberg-howl": {
+    "row": 370,
+    "edition": "1956 City Lights first edition",
+    "kind": "original front wrapper",
+    "file": "ginsberg-howl.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Howl_and_Other_Poems_%28first_edition%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Howl_and_Other_Poems_(first_edition).jpg",
+    "rights": "PD-textlogo"
+  },
+  "levin-rosemarys-baby": {
+    "row": 380,
+    "edition": "1967 Random House first edition",
+    "kind": "original front dust jacket",
+    "file": "levin-rosemarys-baby.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Rosemary%27s_Baby_%281967%29_front_cover%2C_first_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosemary%27s_Baby_(1967)_front_cover,_first_edition.jpg",
+    "rights": "Commons PD-US, separate jacket publication without notice"
+  },
+  "capote-in-cold-blood": {
+    "row": 386,
+    "edition": "1966 Random House first edition",
+    "kind": "original front dust jacket",
+    "file": "capote-in-cold-blood.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/2/2c/In_Cold_Blood_%281966%29_front_cover%2C_first_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:In_Cold_Blood_(1966)_dust_jacket,_first_edition.jpg",
+    "rights": "Commons PD-US, separate jacket publication without notice",
+    "backFile": "capote-in-cold-blood-back.webp",
+    "backSource": "https://upload.wikimedia.org/wikipedia/commons/a/a3/In_Cold_Blood_%281966%29_dust_jacket%2C_first_edition.jpg"
+  },
+  "lawrence-women-in-love": {
+    "row": 355,
+    "edition": "1920 first edition",
+    "kind": "original front",
+    "file": "lawrence-women-in-love.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Women_in_Love_%28first_edition%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Women_in_Love_(first_edition).jpg",
+    "rights": "PD-US and Public Domain Mark"
+  },
+  "wilde-dorian-gray": {
+    "row": 364,
+    "edition": "1891 Ward, Lock first book edition",
+    "kind": "original front binding",
+    "file": "wilde-dorian-gray.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Houghton_HEW_12.10.15_-_The_Picture_of_Dorian_Gray%2C_1891_%28cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Houghton_HEW_12.10.15_-_The_Picture_of_Dorian_Gray,_1891_(cover).jpg",
+    "rights": "Public-domain 1891 binding; Houghton Library HEW 12.10.15"
+  },
+  "chambers-king-in-yellow": {
+    "row": 382,
+    "edition": "1895 first edition",
+    "kind": "original front binding",
+    "file": "chambers-king-in-yellow.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_King_in_Yellow.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_King_in_Yellow.jpg",
+    "rights": "US public domain",
+    "backFile": "chambers-king-in-yellow-back.webp",
+    "backSource": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_King_in_Yellow.jpg"
+  },
+  "sinclair-brass-check": {
+    "row": 463,
+    "edition": "Cornell copy, dated 1919",
+    "kind": "original front binding",
+    "file": "sinclair-brass-check.webp",
+    "front": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Brass_Check_%28Sinclair_1919%29.djvu/page1-500px-The_Brass_Check_%28Sinclair_1919%29.djvu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Brass_Check_(Sinclair_1919).djvu",
+    "rights": "US public domain. Front and back from same Cornell volume.",
+    "backFile": "sinclair-brass-check-back.webp",
+    "backSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Brass_Check_%28Sinclair_1919%29.djvu/page456-500px-The_Brass_Check_%28Sinclair_1919%29.djvu.jpg"
+  },
+  "pentagon-papers": {
+    "row": 71,
+    "edition": "1969 federal report",
+    "kind": "original report cover",
+    "file": "pentagon-papers.webp",
+    "front": "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Index.pdf#page=4",
+    "source": "https://www.nixonlibrary.gov/news/51st-anniversary-release-pentagon-papers",
+    "rights": "U.S. federal government work; National Archives scan"
+  },
+  "remarque-all-quiet-western-front": {
+    "row": 398,
+    "edition": "1929 Putnam first English edition",
+    "kind": "original front design, digitally retouched",
+    "file": "remarque-all-quiet-western-front.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/3/3c/AllQuietEnglishCover.png",
+    "source": "https://commons.wikimedia.org/wiki/File:AllQuietEnglishCover.png",
+    "rights": "Public-domain jacket reproduction."
+  },
+  "pico-slaughterhouse-five": {
+    "row": 488,
+    "edition": "1969 Delacorte first edition",
+    "kind": "original Paul Bacon front dust jacket",
+    "file": "pico-slaughterhouse-five.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Slaughterhouse-Five_%28first_edition%29_-_Kurt_Vonnegut.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Slaughterhouse-Five_(first_edition)_-_Kurt_Vonnegut.jpg",
+    "rights": "Public-domain jacket reproduction."
+  },
+  "kafka-the-castle": {
+    "row": 208,
+    "edition": "1926 Kurt Wolff first German edition",
+    "kind": "original front dust jacket",
+    "file": "kafka-the-castle.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Franz_Kafka_-_Das_Schloss%2C_1926._Schutzumschlag.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Franz_Kafka_-_Das_Schloss,_1926._Schutzumschlag.jpg",
+    "rights": "Public domain; faithful image of a jacket published in 1926."
+  },
+  "whitman-leaves": {
+    "row": 369,
+    "edition": "1881–82 James R. Osgood, NYPL Berg copy formerly owned by William Douglas O’Connor",
+    "kind": "original front binding",
+    "file": "whitman-leaves.webp",
+    "front": "https://images.nypl.org/index.php?id=58896514&t=w",
+    "source": "https://old-digitalcollections.nypl.org/items/1b495770-16c1-013d-aa31-0242ac110003",
+    "rights": "NYPL US public domain",
+    "backFile": "whitman-leaves-back.webp",
+    "backSource": "https://old-digitalcollections.nypl.org/items/35009830-16c1-013d-be64-0242ac110002"
+  },
+  "mothman-prophecies": {
+    "row": 451,
+    "edition": "1975 first jacket",
+    "kind": "first-edition front dust jacket",
+    "file": "mothman-prophecies.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%22The_Mothman_Prophecies%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_Mothman_Prophecies%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "operation-trojan-horse": {
+    "row": 452,
+    "edition": "1970 Putnam first jacket; cover title begins UFOs",
+    "kind": "first-edition front dust jacket",
+    "file": "operation-trojan-horse.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%22Operation_Trojan_Horse%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Operation_Trojan_Horse%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "keel-eighth-tower": {
+    "row": 453,
+    "edition": "1975 first jacket",
+    "kind": "first-edition front dust jacket",
+    "file": "keel-eighth-tower.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%22The_Eighth_Tower%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_Eighth_Tower%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "vonnegut-cats-cradle": {
+    "row": 489,
+    "edition": "1963 Holt, Rinehart & Winston first U.S. jacket",
+    "kind": "original front dust jacket",
+    "file": "vonnegut-cats-cradle.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cat%27s_Cradle_dust_jacket.jpg",
+    "rights": "Commons US public domain; separately published jacket lacked a copyright notice.",
+    "backFile": "vonnegut-cats-cradle-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Cat%27s_Cradle_dust_jacket.jpg"
+  },
+  "school-index-16746756": {
+    "row": 490,
+    "edition": "1961 Simon & Schuster first jacket",
+    "kind": "original front dust jacket",
+    "file": "school-index-16746756.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Catch-22_(1961)_dust_jacket,_first_edition.jpg",
+    "rights": "Commons US public domain; separately published jacket lacked a copyright notice.",
+    "backFile": "school-index-16746756-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Catch-22_(1961)_dust_jacket,_first_edition.jpg"
+  },
+  "steinbeck-grapes-of-wrath": {
+    "row": 484,
+    "edition": "1939 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "steinbeck-grapes-of-wrath.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Grapes_of_Wrath_%281939_1st_ed_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Grapes_of_Wrath_%281939_1st_ed_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "steinbeck-of-mice-and-men": {
+    "row": 485,
+    "edition": "1937 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "steinbeck-of-mice-and-men.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Of_Mice_and_Men_%281937_1st_ed_dust_jacket%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Of_Mice_and_Men_%281937_1st_ed_dust_jacket%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "lee-to-kill-a-mockingbird": {
+    "row": 487,
+    "edition": "1960 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "lee-to-kill-a-mockingbird.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/4/4f/To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "malcolm-x-autobiography": {
+    "row": 498,
+    "edition": "1965 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "malcolm-x-autobiography.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_Autobiography_of_Malcolm_X_%281st_ed_dust_jacket_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Autobiography_of_Malcolm_X_%281st_ed_dust_jacket_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "school-index-726667": {
+    "row": 495,
+    "edition": "1940 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "school-index-726667.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Native_Son_%281940%29_front_cover%2C_first_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Native_Son_(1940)_front_cover,_first_edition.jpg",
+    "rights": "Commons US public domain; no jacket notice"
+  },
+  "pico-black-boy": {
+    "row": 496,
+    "edition": "1945 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "pico-black-boy.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/0/01/Black_Boy_%281945%29_1st_edition_front_cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Boy_(1945)_1st_edition_front_cover.jpg",
+    "rights": "Commons US public domain; no jacket notice"
+  },
+  "salinger-catcher-in-rye": {
+    "row": 486,
+    "file": "salinger-catcher-in-rye.webp",
+    "backFile": "salinger-catcher-in-rye-back.webp",
+    "edition": "1951 Little, Brown first dust jacket; archival spread digitally retouched at source",
+    "kind": "original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Catcher_in_the_Rye_(1951,_first_edition_dust_jacket).jpg",
+    "backSource": "https://commons.wikimedia.org/wiki/File:The_Catcher_in_the_Rye_(1951,_first_edition_dust_jacket).jpg",
+    "rights": "U.S. public-domain jacket; both panels cut from the same spread."
+  },
+  "school-index-308791": {
+    "row": 500,
+    "file": "school-index-308791.webp",
+    "backFile": "school-index-308791-back.webp",
+    "edition": "1969 Random House first dust jacket",
+    "kind": "original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
+    "rights": "U.S. public-domain jacket; both panels cut from the same spread."
+  },
+  "kuhn": {
+    "row": 439,
+    "file": "kuhn.webp",
+    "edition": "1970 second edition, not 1962",
+    "kind": "historical front cover · later edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Structure_of_Scientific_Revolutions_2nd_edition_Thomas_Kuhn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Structure_of_Scientific_Revolutions_2nd_edition_Thomas_Kuhn.jpg",
+    "rights": "Commons PD-simple geometry"
+  },
+  "feyerabend-against-method": {
+    "row": 440,
+    "file": "feyerabend-against-method.webp",
+    "edition": "1976 first German edition, not 1975 English",
+    "kind": "historical front cover · German edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/94/Paul_Feyerabend%2C_Wider_den_Methodenzwang_1976.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Feyerabend,_Wider_den_Methodenzwang_1976.jpg",
+    "rights": "Commons PD-ineligible; simple content"
+  },
+  "flexner-medical-education": {
+    "row": 344,
+    "file": "flexner-medical-education.webp",
+    "edition": "1910 copy, Wellcome M27616",
+    "kind": "archival front board from this copy; original publisher binding not confirmed",
+    "front": "https://iiif.wellcomecollection.org/image/b33394027_0001.jp2/full/800,/0/default.jpg",
+    "source": "https://wellcomecollection.org/works/qcjfq39g",
+    "rights": "Wellcome Collection Public Domain Mark; both sides from the same copy.",
+    "backFile": "flexner-medical-education-back.webp",
+    "backSource": "https://wellcomecollection.org/works/qcjfq39g/items?canvas=376"
+  },
+  "kybalion": {
+    "row": 273,
+    "file": "kybalion.webp",
+    "edition": "1908 Yogi Publication Society, Chicago",
+    "kind": "historical title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kybalion_1908.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kybalion_1908.jpg",
+    "rights": "Commons explicit U.S. public domain."
+  },
+  "galileo": {
+    "row": 421,
+    "file": "galileo.webp",
+    "edition": "1632 etching by Stefano della Bella; fourth state",
+    "kind": "historical frontispiece used as cover art; not a binding",
+    "front": "https://www.metmuseum.org/art/collection/search/377632",
+    "source": "https://www.metmuseum.org/art/collection/search/377632",
+    "rights": "The Metropolitan Museum of Art Open Access CC0."
+  },
+  "copernicus": {
+    "row": 422,
+    "file": "copernicus.webp",
+    "edition": "1543 Nuremberg, Johann Petreius first edition",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://commons.wikimedia.org/wiki/File:De_revolutionibus_orbium_coelestium_(Nuremberg_Johann_Petreius_1543)_title_page.jpg",
+    "rights": "Explicit U.S. public domain."
+  },
+  "caro-power-broker": {
+    "row": 80,
+    "file": "caro-power-broker.webp",
+    "edition": "C. M. Stieglitz, 1939",
+    "kind": "archival photograph used as cover art; not the publisher’s jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Robert_Moses_with_Battery_Bridge_model.jpg",
+    "source": "https://hdl.loc.gov/loc.pnp/cph.3c36079",
+    "rights": "Public-domain gift documentation: https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model.jpg"
   }
 };
