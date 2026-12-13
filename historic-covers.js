@@ -377,3 +377,21 @@ Object.assign(historicCovers, {
     "backSource": "https://archive.org/details/timbuctoomysteri00dubouoft/page/n399/mode/1up"
   }
 });
+
+Object.assign(historicCovers, {
+  "54718": {
+    "path": "assets/covers/pg54718-historical.webp",
+    "width": 544,
+    "height": 855,
+    "date": 1907,
+    "kind": "historical",
+    "credit": "Walter Crane · Library of Congress copy · Internet Archive digitization",
+    "source": "https://archive.org/details/indiaimpressions00cran/page/n0/mode/1up",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York: The Macmillan Company, 1907. The original gilt-decorated green cloth binding depicts the Taj Mahal on the front; the back retains the library barcode.",
+    "backPath": "assets/covers/pg54718-historical-back.webp",
+    "backWidth": 528,
+    "backHeight": 854,
+    "backSource": "https://archive.org/details/indiaimpressions00cran/page/n385/mode/1up"
+  }
+});

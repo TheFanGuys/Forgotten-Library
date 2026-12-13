@@ -1384,3 +1384,87 @@ Object.assign(plates, {
     "credit": "Félix Dubois · Diana White, translator · William Heinemann, London, 1897 · Project Gutenberg #78611"
   }
 });
+
+Object.assign(plates, {
+  "54718/54718-ellora-kailasa": {
+    "path": "assets/figures/crane-54718-i_038.webp",
+    "width": 422,
+    "height": 600,
+    "caption": "THE KYLAS, CAVES OF ELLORA",
+    "alt": "Walter Crane illustration: THE KYLAS, CAVES OF ELLORA",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_038.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-naoroji-bombay-welcome": {
+    "path": "assets/figures/crane-54718-i_046.webp",
+    "width": 600,
+    "height": 413,
+    "caption": "ARRIVAL OF MR. DADABHAI NAOROJI AT BOMBAY, DEC. 14, 1906",
+    "alt": "Walter Crane illustration: ARRIVAL OF MR. DADABHAI NAOROJI AT BOMBAY, DEC. 14, 1906",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_046.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-ahmedabad-three-threads": {
+    "path": "assets/figures/crane-54718-i_057.webp",
+    "width": 312,
+    "height": 396,
+    "caption": "STREET SCENE, AHMEDABAD ENGLISH TRAVELLERS SKETCHING AND MAKING PURCHASES",
+    "alt": "Walter Crane illustration: STREET SCENE, AHMEDABAD ENGLISH TRAVELLERS SKETCHING AND MAKING PURCHASES",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_057.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-ajmer-pilgrim-kitchens": {
+    "path": "assets/figures/crane-54718-i_066.webp",
+    "width": 441,
+    "height": 600,
+    "caption": "SHRINE OF THE KWAJA, AJMIR",
+    "alt": "Walter Crane illustration: SHRINE OF THE KWAJA, AJMIR",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_066.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-taj-gateway-view": {
+    "path": "assets/figures/crane-54718-i_116.webp",
+    "width": 599,
+    "height": 600,
+    "caption": "THE TAJ MAHAL, FROM THE GATEWAY",
+    "alt": "Walter Crane illustration: THE TAJ MAHAL, FROM THE GATEWAY",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_116.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-lahore-travelling-merchants": {
+    "path": "assets/figures/crane-54718-i_182.webp",
+    "width": 384,
+    "height": 454,
+    "caption": "THE MERCHANTS OF KASHMIR",
+    "alt": "Walter Crane illustration: THE MERCHANTS OF KASHMIR",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_182.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-varanasi-river-steps": {
+    "path": "assets/figures/crane-54718-i_207.webp",
+    "width": 414,
+    "height": 522,
+    "caption": "BENARES: VIEWING THE GHATS FROM THE MAHARAJAH’S PEACOCK BOAT",
+    "alt": "Walter Crane illustration: BENARES: VIEWING THE GHATS FROM THE MAHARAJAH’S PEACOCK BOAT",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_207.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-darjeeling-narrow-gauge": {
+    "path": "assets/figures/crane-54718-i_225.webp",
+    "width": 389,
+    "height": 480,
+    "caption": "THE DARJEELING TOY-RAILWAY TRYING TO CATCH ITS OWN TAIL!",
+    "alt": "Walter Crane illustration: THE DARJEELING TOY-RAILWAY TRYING TO CATCH ITS OWN TAIL!",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_225.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  },
+  "54718/54718-ceylon-rubber-forest": {
+    "path": "assets/figures/crane-54718-i_309.webp",
+    "width": 370,
+    "height": 405,
+    "caption": "TEA AND RUBBER IN CEYLON—A RISING INDUSTRY",
+    "alt": "Walter Crane illustration: TEA AND RUBBER IN CEYLON—A RISING INDUSTRY",
+    "source": "https://www.gutenberg.org/cache/epub/54718/pg54718-images.html#img_images_i_309.jpg",
+    "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
+  }
+});

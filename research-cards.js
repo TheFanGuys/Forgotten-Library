@@ -3619,3 +3619,125 @@ Object.assign(coverage, {
     "scope": "Eleven selected passages on the inland Niger delta, river trade, Djenné, and scholarship in Timbuktu, verified against Diana White’s 1897 London translation. Reader sections are not printed chapters."
   }
 });
+
+cards.push(...[
+  {
+    "book": "54718",
+    "id": "54718-ellora-kailasa",
+    "source": "Chapter II · Bombay and the Caves of Ellora",
+    "title": "At Ellora, builders carved a freestanding temple from the cliff",
+    "summary": "Crane descended from above and passed through a gate before seeing Kailasa. The temple stood free in a court with cliff walls on three sides. Its outer arcade, recessed rooms and visible tool marks show what it meant to carve away a rock mass rather than assemble a building from blocks.",
+    "anchor": "After breakfast the next morning (December 12)",
+    "section": 5,
+    "paragraph": 5
+  },
+  {
+    "book": "54718",
+    "id": "54718-naoroji-bombay-welcome",
+    "source": "Chapter II · Bombay and the Caves of Ellora",
+    "title": "Bombay welcomed Dadabhai Naoroji before he led the 1906 Congress",
+    "summary": "Crane watched the welcome from a balcony after Naoroji arrived on the Arcadia. The route had arches, banners and a motorcar decorated with flowers. Crane singles out the Parsi community’s role and notes a statue of Edward VII nearby: the nationalist welcome unfolded in a setting marked by British rule.",
+    "anchor": "On December 14 M. Dadabhai Naoroji arrived",
+    "section": 5,
+    "paragraph": 28
+  },
+  {
+    "book": "54718",
+    "id": "54718-ahmedabad-three-threads",
+    "source": "Chapter III · Ahmedabad",
+    "title": "Three threads summed up Ahmedabad’s textile economy: gold, silk, and cotton",
+    "summary": "Crane saw cotton bales arriving by ox cart, then found factories alongside hand workshops. In the street he watched a silk winder use a spindle and slim wand to lay long strands on a bamboo frame. Mechanized cotton and skilled handwork coexisted.",
+    "anchor": "The bazaars and the street life in Ahmedabad",
+    "section": 5,
+    "paragraph": 45
+  },
+  {
+    "book": "54718",
+    "id": "54718-ajmer-pilgrim-kitchens",
+    "source": "Chapter IV · Ahmedabad to Ajmir",
+    "title": "The shrine at Ajmer fed pilgrims from enormous pots",
+    "summary": "Crane saw two iron cooking pots near the entrance. He describes rice, sugar, oil, raisins and almonds cooked for the annual festival and served to pilgrims without charge. He gives the largest pot’s capacity as a figure he was told, not his own measurement.",
+    "anchor": "The Dargah of Ajmir is revered",
+    "section": 6,
+    "paragraph": 22
+  },
+  {
+    "book": "54718",
+    "id": "54718-amber-mirrorwork",
+    "source": "Chapter VI · Jaipur",
+    "title": "At Amber Palace, small mirrors made a ceiling glitter like silver",
+    "summary": "Tiny mirrors formed arabesque patterns divided by raised gesso. Crane describes light from the floor making the vaulted ceiling flash. Nearby he saw a different use of light: pierced marble screens silhouetted against the sky.",
+    "anchor": "There were some delicate pierced marble screens",
+    "section": 8,
+    "paragraph": 31
+  },
+  {
+    "book": "54718",
+    "id": "54718-taj-gateway-view",
+    "source": "Chapter VII · Agra",
+    "title": "The Taj Mahal’s gateway sets up the view before visitors reach the tomb",
+    "summary": "The shaded red sandstone gateway frames the bright marble tomb. A long reflecting pool, cypresses, walks and a raised terrace draw the eye toward it. For Crane, the route and sightlines mattered as much as the detail a visitor could see up close.",
+    "anchor": "A little beyond we came to the magnificent gate",
+    "section": 8,
+    "paragraph": 44
+  },
+  {
+    "book": "54718",
+    "id": "54718-lahore-travelling-merchants",
+    "source": "Chapter X · Amritzar and Lahore",
+    "title": "Traveling textile merchants brought a regional market into Lahore hotels",
+    "summary": "Crane describes Kashmiri merchants offering embroideries, Persian covers, brocades, turbans and door curtains in hotel rooms. He recognized raised wax decoration on some curtains from a museum he had visited. The names are his descriptions of the goods, not verified places of manufacture.",
+    "anchor": "The Cashmere travelling merchants",
+    "section": 11,
+    "paragraph": 48
+  },
+  {
+    "book": "54718",
+    "id": "54718-lucknow-chowk-and-road",
+    "source": "Chapter XI · Lucknow",
+    "title": "Lucknow’s old market lane met a broad military road cut through the city",
+    "summary": "Crane passed from the narrow chowk through an arched gateway onto a broad road built by the British after the 1857 uprising. Arcaded balconies and carved timber bordered the area. His route put the market’s dense street frontage and the military demand for a wide road side by side.",
+    "anchor": "We threaded our way through the chowk",
+    "section": 12,
+    "paragraph": 35
+  },
+  {
+    "book": "54718",
+    "id": "54718-varanasi-river-steps",
+    "source": "Chapter XII · Benares",
+    "title": "Varanasi’s ghats made the riverbank part of the city",
+    "summary": "From a boat on the Ganges, Crane saw bathers use steps to reach the water. He noticed priests beneath woven umbrellas on bamboo platforms. His account follows the activity along the waterfront from a moving boat, rather than from a single stair looking down to the river.",
+    "anchor": "Old tottering women and men may be seen",
+    "section": 13,
+    "paragraph": 12
+  },
+  {
+    "book": "54718",
+    "id": "54718-darjeeling-narrow-gauge",
+    "source": "Chapter XIII · Calcutta—Darjeeling",
+    "title": "On the Darjeeling railway, a passenger could see the engine round a bend ahead",
+    "summary": "The line climbed through S-curves and loops, following and crossing the road. On tight turns Crane could see the front of his own train from his carriage. His drawing of an engine chasing its tail makes a joke out of the circuitous route up the hills.",
+    "anchor": "Starting about level, the ascent was quite gradual",
+    "section": 14,
+    "paragraph": 4
+  },
+  {
+    "book": "54718",
+    "id": "54718-ceylon-rubber-forest",
+    "source": "Chapter XV · Notes of Ceylon",
+    "title": "Crane noticed forests being cleared as rubber planting expanded",
+    "summary": "In present-day Sri Lanka, Crane saw forest cleared and stones taken away as plantations expanded. A newspaper editor argued that rising revenues should pay for railway extensions for growers. Crane’s account records that commercial argument alongside the landscape changes he thought it overlooked.",
+    "anchor": "The rubber-trade in Ceylon is now being added",
+    "section": 18,
+    "paragraph": 21
+  }
+]);
+
+Object.assign(coverage, {
+  "54718": {
+    "chapters_read": 0,
+    "chapters_total": null,
+    "full_text_reviewed": false,
+    "scope": "Eleven selected passages on crafts, architecture, transport, and public life in Walter Crane’s 1906–07 tour, checked against his 1907 New York edition. Reader sections are not printed chapters."
+  }
+});
