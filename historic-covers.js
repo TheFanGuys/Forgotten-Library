@@ -327,5 +327,20 @@ export const historicCovers = {
     "kind": "historical",
     "rights": "Public domain in the U.S.",
     "edition": "London: Hodder & Stoughton, 1911 first British book edition, titled Peter and Wendy."
+  },
+  "20667": {
+    "path": "assets/covers/pg20667-historical.webp",
+    "width": 529,
+    "height": 820,
+    "date": 1908,
+    "credit": "Frederick S. Dellenbaugh (cover design); Robarts Library, University of Toronto (digitized copy) · adventr.in facsimile",
+    "source": "https://adventr.in/books/ACanyonVoyage.pdf#page=1",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York and London: G. P. Putnam’s Sons, The Knickerbocker Press, 1908. Original pictorial cloth; University of Toronto library barcode visible on front.",
+    "backPath": "assets/covers/pg20667-historical-back.webp",
+    "backWidth": 533,
+    "backHeight": 820,
+    "backSource": "https://adventr.in/books/ACanyonVoyage.pdf#page=420"
   }
 };

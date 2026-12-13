@@ -1066,3 +1066,60 @@ Object.assign(plates, {
     "path": "assets/figures/whall-31415-fig47.webp"
   }
 });
+
+Object.assign(plates, {
+  "20667/dellenbaugh-boats-and-waterproof-sacks": {
+    "width": 800,
+    "height": 562,
+    "caption": "Before the start at Green River City, Wyoming",
+    "alt": "The three expedition boats and their crew lined up on the Green River bank, with a compartment of the Cañonita open.",
+    "credit": "Photograph by E. O. Beaman, 1871. Frederick S. Dellenbaugh, A Canyon Voyage · G. P. Putnam’s Sons, 1908",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/20667/pg20667-images.html#ILLO_04",
+    "path": "assets/figures/dellenbaugh-20667-facing-p9.webp"
+  },
+  "20667/dellenbaugh-disaster-falls-portage": {
+    "width": 625,
+    "height": 800,
+    "caption": "The Heart of Lodore",
+    "alt": "Expedition artist Frederick Dellenbaugh in the rocky Canyon of Lodore.",
+    "credit": "Photograph by E. O. Beaman, 1871. Frederick S. Dellenbaugh, A Canyon Voyage · G. P. Putnam’s Sons, 1908",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/20667/pg20667-images.html#ILLO_12",
+    "path": "assets/figures/dellenbaugh-20667-facing-p40.webp"
+  },
+  "20667/dellenbaugh-war-department-map-blank": {
+    "width": 1561,
+    "height": 2200,
+    "caption": "Map A: U.S. War Department map of the Colorado River basin, 1868",
+    "alt": "A pre-expedition War Department map showing a conspicuous blank area in the Colorado River basin.",
+    "credit": "U.S. War Department, 1868. Frederick S. Dellenbaugh, A Canyon Voyage · G. P. Putnam’s Sons, 1908",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/20667/pg20667-images.html#ILLO_MAP_A",
+    "path": "assets/figures/dellenbaugh-20667-map-a.webp"
+  },
+  "20667/dellenbaugh-bowknot-bend": {
+    "width": 800,
+    "height": 483,
+    "caption": "Labyrinth Canyon: Bowknot Bend",
+    "alt": "A narrow ridge lying between two reaches of the Green River at Bowknot Bend.",
+    "credit": "Photograph by E. O. Beaman, 1871. Frederick S. Dellenbaugh, A Canyon Voyage · G. P. Putnam’s Sons, 1908",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/20667/pg20667-images.html#ILLO_21",
+    "path": "assets/figures/dellenbaugh-20667-facing-p108.webp"
+  },
+  "20667/dellenbaugh-marble-canyon-rapid-count": {
+    "width": 594,
+    "height": 772,
+    "caption": "Thompson in Marble Canyon",
+    "alt": "Almon H. Thompson poses beside the river beneath the steep walls of Marble Canyon.",
+    "credit": "Photograph by J. K. Hillers, 1872. Frederick S. Dellenbaugh, A Canyon Voyage · G. P. Putnam’s Sons, 1908",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/20667/pg20667-images.html#ILLO_41",
+    "path": "assets/figures/dellenbaugh-20667-facing-p219.webp"
+  },
+  "20667/dellenbaugh-kanab-end-of-voyage": {
+    "width": 1783,
+    "height": 2200,
+    "caption": "Map B: From Kanab Canyon to Grand Wash",
+    "alt": "Preliminary survey map showing the mouth of Kanab Canyon and tracing the Grand Canyon west toward Grand Wash.",
+    "credit": "Frederick S. Dellenbaugh, A Canyon Voyage · G. P. Putnam’s Sons, 1908",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/20667/pg20667-images.html#ILLO_MAP_B",
+    "path": "assets/figures/dellenbaugh-20667-map-b.webp"
+  }
+});

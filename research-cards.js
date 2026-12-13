@@ -2023,8 +2023,8 @@ export const cards = [
     "book": "34192",
     "id": "grimsel-tributary-scratches",
     "source": "§ 15 · Grimsel and the Aletsch Glacier",
-    "title": "Scratches on the pass recorded two directions of flow",
-    "summary": "Ramsay noticed that glacial scratches changed direction high on the Grimsel pass. He suggested that higher marks were made by a tributary, while those lower down followed the ice that filled the main valley.",
+    "title": "Glacial scratches changed direction near the top of the Grimsel Pass",
+    "summary": "Tyndall and Ramsay traced the scratches to the top of the pass. Ramsay noticed that their direction changed high up: lower marks aligned with the ice that had filled the main valley, while upper marks pointed differently. He suggested the upper marks might record a smaller glacier flowing down from the summit.",
     "anchor": "their direction changed high up the pass",
     "section": 10,
     "paragraph": 16
@@ -2053,8 +2053,8 @@ export const cards = [
     "book": "34192",
     "id": "viescher-map-correction",
     "source": "§ 16 · Ascent of the Finsteraarhorn",
-    "title": "A map corrected the impression of a vast ice field",
-    "summary": "The broad snowfield feeding the Viescher Glacier made Tyndall think it might discharge as much ice as the Aletsch. The map showed that the Aletsch drew from a much larger mountain catchment than he could see from his vantage point.",
+    "title": "A wide snowfield made the Viescher Glacier look larger than its supply",
+    "summary": "Tyndall saw so much névé, or compacted old snow feeding the Viescher Glacier, that he expected it to send down as much ice as the Aletsch. The map showed that the Aletsch drew on a much larger area of mountains than the scene in front of him suggested. This was a correction to a visual estimate, not a direct measurement of either glacier’s ice flow.",
     "anchor": "extent of _neve_ which is here",
     "section": 10,
     "paragraph": 42
@@ -3099,5 +3099,137 @@ Object.assign(coverage, {
     "chapters_total": 0,
     "full_text_reviewed": false,
     "scope": "Selected passages on glassmaking, workshop practice, window design and reproduction reviewed"
+  }
+});
+
+cards.push(...[
+  {
+    "book": "20667",
+    "id": "dellenbaugh-powell-report-illustrations",
+    "source": "Preface · Comparing the expeditions",
+    "title": "The official report pictured the wrong boats",
+    "summary": "Dellenbaugh points out that a picture in Powell’s official report shows a cabin amidships, a feature of the boats on the second voyage. The first voyage’s boats had cabins only at the bow and stern. He also objects to a drawing that shows rudders: the crews used long steering oars. The pictures, he argues, should not be read as literal records of the first trip.",
+    "anchor": "The boats of the first expedition had cabins only at the bow and stern",
+    "section": 1,
+    "paragraph": 38
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-second-expedition-purpose",
+    "source": "Chapter I · Why return",
+    "title": "Why Powell went down the river a second time",
+    "summary": "The 1869 voyage proved that the canyons could be navigated, but the data it collected were incomplete. Dellenbaugh describes a second expedition, funded by Congress and equipped to spend more time on scientific work. One reason the start slipped beyond 1870 was the need to arrange an overland supply route to the mouth of the river the crew called the Dirty Devil.",
+    "anchor": "A second expedition was projected to supply deficiencies",
+    "section": 5,
+    "paragraph": 15
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-boats-and-waterproof-sacks",
+    "source": "Chapter I · Outfitting the boats",
+    "title": "The crew waterproofed the boat hatches and the cargo",
+    "summary": "Each riverboat had three storage compartments. Painted canvas covered the hatch joints, while roll-top rubber sacks went inside tough cotton bags to protect their contents. Dellenbaugh recalls that bacon damaged the rubber, so it went into an ordinary sack instead. The same paragraph records how much space their photography equipment occupied: they carried glass, chemicals and apparatus.",
+    "anchor": "Each rubber bag was encased in a heavy cotton one",
+    "section": 5,
+    "paragraph": 18
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-supply-rendezvous",
+    "source": "Chapter I · Expedition logistics",
+    "title": "Three supply stops had to be arranged in advance",
+    "summary": "The boats could not carry everything for the journey. Powell and Thompson arranged resupply at the mouth of the Uinta via the Uinta Indian Agency, at the mouth of the Dirty Devil, and at the Crossing of the Fathers near the Utah–Arizona line. The expedition also had congressional authority to draw supplies from military posts.",
+    "anchor": "the three established points: the mouth of the Uinta",
+    "section": 5,
+    "paragraph": 19
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-rapids-eddy",
+    "source": "Chapter IV · Canyon of Lodore",
+    "title": "An eddy swept a boat back into a rapid",
+    "summary": "Dellenbaugh observed that a rapid’s waves may hold their shape in one place while water rushes through them. At the side of that wave train, water can flow back upstream. In Lodore, one of those eddies carried his boat back into the rapid and into the path of the following boat.",
+    "anchor": "a current runs up-river with great force",
+    "section": 6,
+    "paragraph": 48
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-disaster-falls-portage",
+    "source": "Chapter IV · Disaster Falls",
+    "title": "At Disaster Falls, the boats and cargo went separately",
+    "summary": "The crew hauled supplies across a path they had made among the boulders. Then, one by one, they moved the empty boats past the first drop, lifting them, sliding them on driftwood skids and floating them in quieter water along the edge. Where conditions allowed below the drop, they put the loads back in and lowered the boats on lines.",
+    "anchor": "sliding on skids of driftwood",
+    "section": 7,
+    "paragraph": 7
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-war-department-map-blank",
+    "source": "Chapter VIII · Map A, before the surveys",
+    "title": "What the blank on the 1868 map actually meant",
+    "summary": "Dellenbaugh uses a War Department map to show what its makers knew before Powell’s surveys. The caption describes the terrain above the Green and Grand confluence as approximate and the stretch from the San Rafael to the Virgin as blank. The blank records missing information in that government map, not an absence of people or local knowledge. The book’s maps B, C and D show some of the later survey work.",
+    "anchor": "Preliminary Maps B, C, and D, at pages 244, 246, and 207",
+    "section": 9,
+    "paragraph": 38
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-bowknot-bend",
+    "source": "Chapter VIII · Labyrinth Canyon",
+    "title": "From one ridge, the photographer could see both sides of the bend",
+    "summary": "At Bowknot Bend, expedition photographer E. O. Beaman climbed the low ridge between two stretches of the Green River. From there he could see a point it took the boats more than five miles to reach around the loop. When the rowers stopped for dinner, some crossed back to fetch Beaman and help carry down his heavy equipment boxes.",
+    "anchor": "see a point which we rowed more than five miles to reach",
+    "section": 10,
+    "paragraph": 13
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-kaibab-winter-camp",
+    "source": "Chapter XII · Camp near Kanab",
+    "title": "What Dellenbaugh noticed at a Kaibab Paiute winter camp",
+    "summary": "Near Kanab, Dellenbaugh describes cedar-bough shelters, stone mills and baskets for gathering grass seeds and piñon nuts. He also records how rabbit skins were twisted into a long strip and sewn side by side for a warm robe. At a January gathering, he recalls a man reciting the words before the circle sang together and the visitors being invited to join. This is one visitor’s account of a specific camp.",
+    "anchor": "their conical and other baskets",
+    "section": 13,
+    "paragraph": 26
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-marble-canyon-rapid-count",
+    "source": "Chapter XIV · Marble Canyon survey notes",
+    "title": "Two expedition members counted Marble Canyon’s rapids differently",
+    "summary": "Dellenbaugh reports 65½ river miles and about 480 feet of descent through Marble Canyon. He counted 63 rapids; Professor Thompson counted 69. The memoir also distinguishes between four portages, when the boats were hauled past obstacles, and six passages lowered by line. The two rapid counts are recorded as differing field observations.",
+    "anchor": "I counted sixty-three rapids in Marble Canyon",
+    "section": 15,
+    "paragraph": 7
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-kanab-end-of-voyage",
+    "source": "Chapter XV · Leaving the boats",
+    "title": "High water ended the river voyage at Kanab Canyon",
+    "summary": "Powell and Thompson called off the remaining descent. The memoir singles out high water and a particularly difficult rapid in the next granite gorge. Thompson thought he could map the remaining river using the first expedition’s notes and preferred to survey neighboring country overland, although those earlier notes had gaps. Ending the voyage by boat did not mean ending the survey.",
+    "anchor": "he could map the course from the notes of the first party",
+    "section": 15,
+    "paragraph": 46
+  },
+  {
+    "book": "20667",
+    "id": "dellenbaugh-kanab-observatory",
+    "source": "Chapter XV · Field surveying",
+    "title": "A tent and a telegraph helped anchor the Kanab survey",
+    "summary": "Thompson put a transit instrument on a stone foundation beneath a small observatory tent for observations of the stars. He used the telegraph to coordinate observations with Salt Lake City. Dellenbaugh and Clement Powell kept hourly barometer readings around the clock for eight days. The work at Kanab was planned survey work, not merely winter camp.",
+    "anchor": "hourly set of barometrical readings",
+    "section": 16,
+    "paragraph": 9
+  }
+]);
+
+Object.assign(coverage, {
+  "20667": {
+    "chapters_read": 0,
+    "chapters_total": 15,
+    "full_text_reviewed": false,
+    "scope": "Selected passages from the preface and Chapters I, IV, VIII, XII, XIV, and XV checked against the full 1908 edition transcription; this is not a whole-book review."
   }
 });
