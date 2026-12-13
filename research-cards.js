@@ -2433,3 +2433,116 @@ Object.assign(coverage, {
     "scope": "Complete narrative read"
   }
 });
+
+cards.push(...[
+  {
+    "book": "63803",
+    "id": "steam-plume-gap",
+    "source": "§ 1 · Clouds, Rains, and Rivers",
+    "title": "The clear gap before a steam plume is water too",
+    "summary": "Look at the space between a locomotive’s funnel and its white plume. Tyndall points out that water is already there, in the form of invisible vapor. The plume starts where the vapor mixes with cooler air and condenses into droplets. The droplets can disappear again as they evaporate into the surrounding air; the water does not simply stop at the end of the visible plume.",
+    "anchor": "the vapour mingles with the cold air above the hot funnel",
+    "section": 3,
+    "paragraph": 23
+  },
+  {
+    "book": "63803",
+    "id": "sea-to-fresh-water",
+    "source": "§ 6 · Oceanic Distillation",
+    "title": "Why sea water can supply fresh rain",
+    "summary": "A still separates evaporation from condensation: heat turns liquid into vapor in one place, and cooling turns the vapor back into liquid elsewhere. Tyndall uses that comparison for the ocean and atmosphere. Water leaves the sea as vapor while dissolved salt stays behind, so rain drawn from the ocean is not itself seawater.",
+    "anchor": "the earth and its atmosphere constitute",
+    "section": 4,
+    "paragraph": 38
+  },
+  {
+    "book": "63803",
+    "id": "cloud-in-a-tube",
+    "source": "§ 7 · Tropical Rains",
+    "title": "A clear glass tube filled with a cloud",
+    "summary": "Tyndall connected a glass tube of humid air to an evacuated chamber. When the air was given more room to expand, the tube filled with a bright cloud. The light beam made the suspended droplets easy to see; it did not create them. This demonstration let readers distinguish the cooling that makes droplets form from the illumination that makes them visible.",
+    "anchor": "a dense and brilliant cloud immediately fills the tube",
+    "section": 5,
+    "paragraph": 5
+  },
+  {
+    "book": "63803",
+    "id": "mountain-clouds",
+    "source": "§ 8 · Mountain Condensers",
+    "title": "Why sunny lowlands can feed snow on the Alps",
+    "summary": "Tyndall describes warm air moving from the clear plains of Lombardy toward the Alps. Forced up the slopes, the same air expands in lower pressure and cools. Its vapor can then condense and produce rain or snow near the higher ground, even while the plains below remain in sunshine. A clear sky does not mean the incoming air has no moisture.",
+    "anchor": "meets the mountains, is tilted up, expanded, and chilled",
+    "section": 5,
+    "paragraph": 11
+  },
+  {
+    "book": "63803",
+    "id": "cloud-with-stationary-shape",
+    "source": "§ 8 · Mountain Condensers",
+    "title": "A mountain cloud can look still in a strong wind",
+    "summary": "A cloud streamer can appear fixed to the summit even in strong wind. Tyndall explains that its droplets do not stay in place: new cloud forms at one end while older droplets disappear at the other. If the two processes keep pace, the outline stays put even as air moves through it.",
+    "anchor": "its permanence is only apparent",
+    "section": 5,
+    "paragraph": 12
+  },
+  {
+    "book": "63803",
+    "id": "snow-six-rays",
+    "source": "§ 9 · Architecture of Snow",
+    "title": "Snow stars share six rays, not one design",
+    "summary": "Tyndall points to an invariant in the stellar crystals he describes: each has six rays, but the details can differ widely. He cites William Scoresby’s Arctic drawings and James Glaisher’s drawings at Greenwich, as well as his own Alpine observations. The pattern was recognizable across collections; he was describing the star-shaped crystals, not saying every falling snow particle is a perfect star.",
+    "anchor": "each star possessing six rays",
+    "section": 5,
+    "paragraph": 18
+  },
+  {
+    "book": "63803",
+    "id": "lake-ice-flowers",
+    "source": "§ 11 · Architecture of Lake Ice",
+    "title": "A beam of light revealed flowers inside solid ice",
+    "summary": "A concentrated sunbeam passing through a slab of lake ice melted spots inside it into six-petaled liquid shapes. They lay parallel to the original freezing surface. Tyndall describes a bright central cavity: liquid water takes up less volume than the ice that became it, so the tiny melt figure cannot fill the entire space. These flowers were internal melting patterns, not trapped snowflakes.",
+    "anchor": "beautiful liquid flower with six petals",
+    "section": 5,
+    "paragraph": 29
+  },
+  {
+    "book": "63803",
+    "id": "glacier-table",
+    "source": "§ 43 · Glacier Tables",
+    "title": "A boulder can stand on ice without ever rising",
+    "summary": "A flat rock slab on the Mer de Glace can end up perched on a post of ice. Tyndall explains this as uneven melting: the stone shields the ice below it while the exposed glacier surface sinks around it. The post is what remains of the glacier, not something that grew out of it.",
+    "anchor": "not by the growth of a stalk of ice out of the glacier",
+    "section": 11,
+    "paragraph": 13
+  },
+  {
+    "book": "63803",
+    "id": "abandoned-glacier-mill",
+    "source": "§ 44 · Glacier Mills",
+    "title": "Why an ice shaft can move away from its waterfall",
+    "summary": "Where a stream crosses a crack, falling meltwater can enlarge it into a deep shaft, or moulin. Tyndall found abandoned shafts farther down the Mer de Glace. In his explanation, the crack moved with the ice, while the recurring strain made a new crack upstream. The stream took that new route, leaving the older shaft to drift on without it.",
+    "anchor": "moves downward as an empty shaft",
+    "section": 11,
+    "paragraph": 26
+  },
+  {
+    "book": "63803",
+    "id": "water-density-turnaround",
+    "source": "§ 45 · Volume of Water",
+    "title": "The moment cooling water starts to expand",
+    "summary": "While Tyndall cooled a flask, the narrow water column initially fell, slowed, then rose before the water froze. The change of direction marks roughly 39°F (4°C), when fresh water is densest. Below that point further cooling expands it; freezing at about 32°F expands it more. This separates a change within liquid water from the sudden change when ice forms.",
+    "anchor": "the liquid ceased to contract and began to expand",
+    "section": 11,
+    "paragraph": 38
+  }
+]);
+
+Object.assign(coverage, {
+  "63803": {
+    "chapters_read": 9,
+    "chapters_total": 67,
+    "chapters_covered": 9,
+    "full_text_reviewed": false,
+    "scope": "9 numbered sections read"
+  }
+});

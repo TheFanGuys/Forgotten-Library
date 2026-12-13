@@ -847,3 +847,36 @@ Object.assign(plates, {
     "source": "#read/32823/1/comet-over-grand-mulet"
   }
 });
+
+Object.assign(plates, {
+  "63803/lake-ice-flowers": {
+    "path": "assets/plates/tyndall-lake-ice-flowers.svg",
+    "width": 900,
+    "height": 500,
+    "caption": "Tyndall describes tiny six-petaled pockets of liquid water inside a slab of lake ice. They form parallel to its original freezing surface.",
+    "alt": "A cutaway of lake ice shows three flat six-petaled figures beneath the top surface. An inset shows one figure from above.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/63803/5/lake-ice-flowers"
+  },
+  "63803/glacier-table": {
+    "path": "assets/plates/tyndall-glacier-table.svg",
+    "width": 900,
+    "height": 500,
+    "caption": "A stone protects the ice beneath it. As the exposed surface melts away, the stone remains on a pillar of ice.",
+    "alt": "Two cutaways show a flat rock first resting on level glacier ice and then perched on a pedestal of ice above the lowered surface.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/63803/11/glacier-table"
+  },
+  "63803/mountain-clouds": {
+    "path": "assets/plates/tyndall-mountain-clouds.svg",
+    "width": 900,
+    "height": 500,
+    "caption": "In Tyndall’s explanation, warm, clear air is forced up a mountain slope. It expands and cools, forming clouds and precipitation on the heights.",
+    "alt": "A mountain cross-section shows air rising from a clear lowland to a cloud on the windward slope, with rain falling beneath it.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/63803/5/mountain-clouds"
+  }
+});

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Flowers inside lake ice">
+<defs>
+ <linearGradient id="paper" x2="0%" y2="100%"><stop stop-color="#fcf4df"/><stop offset="1" stop-color="#eaddbf"/></linearGradient>
+ <linearGradient id="ice" x2="0%" y2="100%"><stop stop-color="#d4eced"/><stop offset="1" stop-color="#67a9bc"/></linearGradient>
+ <pattern id="h" width="7" height="7" patternTransform="rotate(32)" patternUnits="userSpaceOnUse"><path d="M0 0v7" stroke="#413a30" stroke-opacity=".35"/></pattern>
+ <pattern id="s" width="5" height="8" patternTransform="rotate(-44)" patternUnits="userSpaceOnUse"><path d="M0 0v8" stroke="#fff" stroke-opacity=".52"/></pattern>
+ <marker id="a" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" viewBox="0 0 8 6"><path d="m0 0 8 3-8 3 2-3Z" fill="#885739"/></marker>
+ <marker id="b" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" viewBox="0 0 8 6"><path d="m0 0 8 3-8 3 2-3Z" fill="#3a6f80"/></marker>
+ <g id="flower" fill="#e7fbfc" stroke="#3a768b" stroke-width="1.7"><path id="petal" d="M0 0C-10-12-8-25 0-33 8-25 10-12 0 0Z"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="4.8" fill="#faf7dc"/></g>
+</defs>
+ <rect width="900" height="500" fill="url(#paper)"/><rect x="13" y="13" width="874" height="474" fill="none" stroke="#9a7954" stroke-width="1.5"/><rect x="20" y="20" width="860" height="460" fill="none" stroke="#b79a75" stroke-width=".7"/>
+ <path d="M52 98H848M52 437H848" fill="none" stroke="#8f754f"/>
+ <g fill="#44352a" font-family="Georgia,serif"><text x="52" y="52" font-size="15" letter-spacing="2">THE FORMS OF WATER · JOHN TYNDALL</text><text x="52" y="82" font-weight="700" font-size="29">Flowers inside lake ice</text><text x="52" y="461" font-size="14" letter-spacing="1.2">FORGOTTEN LIBRARY · INTERPRETIVE PLATE I</text></g>
+ 
+<path d="M207 205 587 205 699 146 319 146Z" fill="#dce9d8" stroke="#45646a" stroke-dasharray="5 4"/>
+<path d="M207 260 587 260 699 201 319 201Z" fill="#c5e0d8" stroke="#45646a" stroke-opacity=".38"/>
+<path d="M207 205 587 205 587 342 207 342Z" fill="url(#ice)" stroke="#405f67" stroke-width="2"/>
+<path d="M587 205 699 146 699 280 587 342Z" fill="#85bbc4" stroke="#405f67" stroke-width="2"/>
+<path d="M207 205 587 205 699 146 319 146Z" fill="#e3f7ef" fill-opacity=".55" stroke="#587a7b" stroke-width="2"/>
+<path d="M207 259H587L699 200" fill="none" stroke="#466a74" stroke-dasharray="6 6"/>
+<use href="#flower" transform="matrix(1 0 -.55 .45 298 257)"/><use href="#flower" transform="matrix(1.25 0 -.687 .56 405 264)"/><use href="#flower" transform="matrix(.84 0 -.462 .378 514 258)"/>
+<path d="M207 205 587 205 587 342 207 342Z" fill="url(#s)" opacity=".29"/>
+<circle cx="767" cy="320" r="59" fill="#e6f5ec" stroke="#6b513c" stroke-width="2"/>
+<use href="#flower" transform="translate(767 320) scale(1.35)"/>
+<path d="M630 131 650 153" fill="none" stroke="#6d5746" stroke-width="2"/><path d="M589 297 713 313" fill="none" stroke="#6d5746" stroke-width="2"/><path d="M191 267 255 257" fill="none" stroke="#3a6f80" stroke-width="2" marker-end="url(#b)"/><text x="422" y="133" fill="#3f3127" text-anchor="start" font-size="21" font-family="Georgia,serif">Original freezing surface</text><text x="64" y="249" fill="#3f3127" text-anchor="start" font-size="21" font-family="Georgia,serif">Six-petaled</text><text x="64" y="273" fill="#3f3127" text-anchor="start" font-size="21" font-family="Georgia,serif">liquid figures</text><text x="767" y="400" fill="#3f3127" text-anchor="middle" font-size="19" font-family="Georgia,serif">View from above</text></svg>
