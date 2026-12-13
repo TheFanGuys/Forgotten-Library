@@ -234,5 +234,49 @@ export const historicCovers = {
     "kind": "historical",
     "rights": "Public domain in the U.S.",
     "edition": "Chicago and New York: Herbert S. Stone & Company, 1899. Original front board for the title novel; the reader also includes selected stories."
+  },
+  "289": {
+    "path": "assets/covers/pg289-historical.webp",
+    "width": 525,
+    "height": 820,
+    "date": 1908,
+    "credit": "Project Gutenberg; Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Wind_in_the_Willows_cover.jpg",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: Methuen, 1908; first edition, publisher’s cloth front board."
+  },
+  "514": {
+    "path": "assets/covers/pg514-historical.webp",
+    "width": 502,
+    "height": 820,
+    "date": 1868,
+    "credit": "University of North Carolina at Chapel Hill Libraries; Internet Archive",
+    "source": "https://archive.org/details/littlewomenormeg01alco/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Boston: Roberts Brothers, 1868; volume I, first printing (this reader combines both parts)."
+  },
+  "834": {
+    "path": "assets/covers/pg834-historical.webp",
+    "width": 528,
+    "height": 820,
+    "date": 1894,
+    "credit": "The Bancroft Library, University of California, Berkeley; Internet Archive",
+    "source": "https://archive.org/details/memoirsofsherloc00doylrich/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: George Newnes, 1894 imprint; front board of the first British collection."
+  },
+  "33": {
+    "path": "assets/covers/pg33-historical.webp",
+    "width": 492,
+    "height": 820,
+    "date": 1850,
+    "credit": "The Bancroft Library, University of California, Berkeley; Internet Archive",
+    "source": "https://archive.org/details/letterromscarlet00hawtrich/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Boston: Ticknor, Reed, and Fields, 1850; cloth front board of the Bancroft copy."
   }
 };

@@ -1,6 +1,6 @@
-import {editionFigures} from './edition-figures.js?v=2';
-import {editionGallery} from './edition-gallery.js?v=2';
-import {bookCover, readerJacket} from './book-covers.js?v=edition-art-2';
+import {editionFigures} from './edition-figures.js?v=roscoe-1';
+import {editionGallery} from './edition-gallery.js?v=roscoe-1';
+import {bookCover, readerJacket} from './book-covers.js?v=retro-3';
 import {plates} from './research-plates.js?v=croton-library-1';
 
 import {cards,coverage} from './research-cards.js?v=retro-king-1';

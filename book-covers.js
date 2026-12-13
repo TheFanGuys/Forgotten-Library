@@ -1,4 +1,4 @@
-import {historicCovers} from './historic-covers.js?v=edition-art-2';
+import {historicCovers} from './historic-covers.js?v=retro-3';
 
 // All books have a local, typeset jacket. Scans, when verified, replace only the
 // matching title's design; the jacket remains available if a scan cannot load.
