@@ -4225,3 +4225,93 @@ Object.assign(coverage,{
     "full_text_reviewed": false
   }
 });
+
+cards.push(...[
+  {
+    "book": "71436",
+    "id": "71436-river-before-shore",
+    "source": "Chapter I · Pará",
+    "title": "An Amazon entrance so wide it still looked like the Atlantic",
+    "summary": "Arriving from Liverpool in May 1848, Wallace could not see the northern shore and judged the southern shore to be ten or twelve miles away. For fifty miles, he says, the discoloration and relative calm were the only visible clues that the ship was on a river. The forest around Pará, today’s Belém, marks the moment the immense waterway becomes a place he can actually describe from shore.",
+    "anchor": "the northern shore being invisible",
+    "section": 2,
+    "paragraph": 23
+  },
+  {
+    "book": "71436",
+    "id": "71436-pororoca-from-canoe",
+    "source": "Chapter V · The Guamá and Capim Rivers",
+    "title": "The rising tide arrived as a single wave",
+    "summary": "Wallace waited for a spring tide to see the Piroróco, or tidal bore, in the Guamá. One wave broke over the shallows and lifted his canoe in deeper water; a fast upstream current followed it. The next tide began abruptly but produced no wave. His diagram gives his own explanation for that difference, treating a shoal and the strength of the incoming tide as part of the same problem.",
+    "anchor": "the flood began running up, instantaneously",
+    "section": 6,
+    "paragraph": 15
+  },
+  {
+    "book": "71436",
+    "id": "71436-serra-below-canopy",
+    "source": "Chapter VIII · The Upper Rio Negro",
+    "title": "A smooth-looking hill hid fissures under the forest",
+    "summary": "From a distance the Serra near the Cobati looked like a modest, smoothly sloping wooded hill. On foot Wallace and his companions found ridges, fissures and huge blocks under the canopy. When the route disappeared, the party had to retrace its steps. His cross-section records why the hill’s outline seen from the river told him so little about the terrain inside.",
+    "anchor": "The extraordinary jaggedness of the rocks is not at all exaggerated",
+    "section": 9,
+    "paragraph": 28
+  },
+  {
+    "book": "71436",
+    "id": "71436-casiquiare-connection",
+    "source": "Chapter IX · Javita",
+    "title": "One channel links the Orinoco and Amazon drainage systems",
+    "summary": "Near São Carlos, Wallace passed the mouth of the Cassiquiare, the Casiquiare channel that links the Orinoco with the Rio Negro. He notes mixed-looking water at the junction and contrasts it with what he saw farther up the Negro. On the book’s map the channel is more than another tributary: it crosses the division a reader might expect between two great river basins.",
+    "anchor": "that singular stream which connects the Rio Negro with the Orinooko",
+    "section": 10,
+    "paragraph": 3
+  },
+  {
+    "book": "71436",
+    "id": "71436-fire-and-field-notes",
+    "source": "Chapter XIII · São Jeronymo to the Downs",
+    "title": "A fire at sea explains gaps in Wallace’s Amazon record",
+    "summary": "When smoke filled the ship’s cabin, Wallace retrieved a watch and a small tin box holding two old notebooks with drawings. A larger portfolio stayed in his berth. The surviving party had to take to the boats and was picked up by the Jordeson. The loss was also an editorial fact: in his preface Wallace tells readers why parts of his four-year account were reconstructed with so little surviving material.",
+    "anchor": "a couple of old note-books, with some drawings of plants and animals",
+    "section": 15,
+    "paragraph": 12
+  },
+  {
+    "book": "71436",
+    "id": "71436-why-rio-negro-dark",
+    "source": "Chapter XIV · The Physical Geography and Geology of the Amazon Valley",
+    "title": "The Rio Negro could look like ink or turn white sand gold",
+    "summary": "Wallace distinguishes the inky look of deep water from the gold tint he saw over pale sand. He attributes the brown color to dissolved material from leaves and roots in forest streams. In contrast, he describes rivers fed from Andean slopes as carrying sediment through alluvial country. For him the water’s appearance was a clue to the whole upstream landscape.",
+    "anchor": "give it the appearance of gold, from the rich colour of the water",
+    "section": 16,
+    "paragraph": 1
+  },
+  {
+    "book": "71436",
+    "id": "71436-granite-folds",
+    "source": "Chapter XIV · The Physical Geography and Geology of the Amazon Valley",
+    "title": "Quartz veins curved through granite beside the Rio Negro falls",
+    "summary": "Just below the falls, Wallace notes coarse sandstone that appeared to protrude through granite and describes sharply folded quartz veins in a nearby slab. Plate I places the different rock relationships side by side. The text is useful for seeing where he made an observed distinction, and where a word like ‘apparently’ signals his interpretation of what lay underneath.",
+    "anchor": "curiously twisted or folded quartz veins",
+    "section": 16,
+    "paragraph": 39
+  },
+  {
+    "book": "71436",
+    "id": "71436-uaupes-rock-sketches",
+    "source": "Chapter XVII · On the Aborigines of the Amazon",
+    "title": "Wallace’s surviving sketches record rock engravings at different water levels",
+    "summary": "Some figures of boats, animals, people, and geometric shapes were above the high-water line of the Uaupés, others below it; lichens covered some without fully hiding them. Wallace says drawings he made at other rivers were lost, but these survived and appear in Plates VII and VIII. The plates record what he saw, not who made the engravings or what the designs meant.",
+    "anchor": "In the river Uaupés also these figures are very numerous",
+    "section": 25,
+    "paragraph": 46
+  }
+]);
+
+Object.assign(coverage,{
+  "71436": {
+    "scope": "8 selected source-linked passages on Alfred Russel Wallace’s field observations and research journey.",
+    "full_text_reviewed": false
+  }
+});

@@ -14077,3 +14077,158 @@ Object.assign(editionFigures,{
     ]
   }
 });
+
+Object.assign(editionFigures,{
+  "71436": {
+    "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html",
+    "scope": "All 12 distinct interior illustrations in the Project Gutenberg transcription of the 1853 London Reeve and Co. edition: the Nazaré lithograph frontispiece, the Amazon foldout map, two in-text figures, and plates I–VIII. The digital cover and repeated decorative eBook divider are not counted.",
+    "expected": 12,
+    "complete": true,
+    "figures": [
+      {
+        "id": "i_frontispiece",
+        "path": "assets/figures/wallace-71436-i_frontispiece.webp",
+        "width": 1200,
+        "height": 766,
+        "caption": "Frontispiece: Chapel at Nazaré near Pará. Lithograph by Hullmandel & Walton.",
+        "alt": "Frontispiece: Chapel at Nazaré near Pará. Lithograph by Hullmandel & Walton.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_frontispiece.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_frontispiece.jpg",
+        "sourceSha256": "45c79afe13ebbf04f6538789e01865f236f362c65115239d0060c7fba76ef6f0",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_map1",
+        "path": "assets/figures/wallace-71436-i_map1.webp",
+        "width": 1200,
+        "height": 743,
+        "caption": "Map of the River Amazon and the northern part of South America.",
+        "alt": "Map of the River Amazon and the northern part of South America.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_map1.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_map1.jpg",
+        "sourceSha256": "539b78319673904f2a9ddb18623106303356934cd200ff8f661c10d36084b0c1",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_131",
+        "path": "assets/figures/wallace-71436-i_131.webp",
+        "width": 1070,
+        "height": 372,
+        "caption": "Wave-formation diagram accompanying Wallace’s description of the pororoca tidal bore.",
+        "alt": "Wave-formation diagram accompanying Wallace’s description of the pororoca tidal bore.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_131.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_131.jpg",
+        "sourceSha256": "069c39b9ad741d8251f1bab654b96519914bd04b3e217dcbe94a57bf2e599518",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_223",
+        "path": "assets/figures/wallace-71436-i_223.webp",
+        "width": 1200,
+        "height": 608,
+        "caption": "Wallace’s sketch of the mountain in section, showing jagged precipices and caverns.",
+        "alt": "Wallace’s sketch of the mountain in section, showing jagged precipices and caverns.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_223.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_223.jpg",
+        "sourceSha256": "d8f9d50e7d0379b477540a9ce949aa237671ee8e287351cc8915f6c8eec686a2",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_423",
+        "path": "assets/figures/wallace-71436-i_423.webp",
+        "width": 745,
+        "height": 1200,
+        "caption": "Plate I. Fragments embedded in granite, twisted veins, and stratified rocks protruding through granite.",
+        "alt": "Plate I. Fragments embedded in granite, twisted veins, and stratified rocks protruding through granite.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_423.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_423.jpg",
+        "sourceSha256": "a7bdf11e5a77310df25b452468efeb65944a6c56c3e35a9c23c2148027a534d9",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_424",
+        "path": "assets/figures/wallace-71436-i_424.webp",
+        "width": 796,
+        "height": 1200,
+        "caption": "Plate II. Forms of granite rocks.",
+        "alt": "Plate II. Forms of granite rocks.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_424.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_424.jpg",
+        "sourceSha256": "1a35bc1654e4249f4102dedd001e691b167a09a3d5972a3db1863182f7e6c619",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_429",
+        "path": "assets/figures/wallace-71436-i_429.webp",
+        "width": 822,
+        "height": 1200,
+        "caption": "Plate III. Comparative climates of Pará and London.",
+        "alt": "Plate III. Comparative climates of Pará and London.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_429.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_429.jpg",
+        "sourceSha256": "f1a37f7493eb3dce67a46c79d144cd92d3b7ae648fceb9ca18ad98ded961c41e",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_431",
+        "path": "assets/figures/wallace-71436-i_431.webp",
+        "width": 827,
+        "height": 1200,
+        "caption": "Plate IV. Mean atmospheric pressure at Pará for three years.",
+        "alt": "Plate IV. Mean atmospheric pressure at Pará for three years.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_431.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_431.jpg",
+        "sourceSha256": "a7677cd31a56a2f856cd9804f5cd69381040b73540d91e52e28ad8ed5fb502ab",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_503",
+        "path": "assets/figures/wallace-71436-i_503.webp",
+        "width": 800,
+        "height": 1200,
+        "caption": "Plate V. Manioc grater, oven, fireplace, and basket.",
+        "alt": "Plate V. Manioc grater, oven, fireplace, and basket.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_503.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_503.jpg",
+        "sourceSha256": "9474b7bdbb954dc54be04aac801137dda419cdf4859003264b551c93fd7c148c",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_505",
+        "path": "assets/figures/wallace-71436-i_505.webp",
+        "width": 626,
+        "height": 1200,
+        "caption": "Plate VI. Comb, cigar holder, rattle, and stool.",
+        "alt": "Plate VI. Comb, cigar holder, rattle, and stool.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_505.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_505.jpg",
+        "sourceSha256": "9ae827e172dafd4a03a0b14412d00b422365807ca5e2f68afc8b893a564bdada",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_524",
+        "path": "assets/figures/wallace-71436-i_524.webp",
+        "width": 1200,
+        "height": 615,
+        "caption": "Plate VII. Figures on the granite rocks of the River Uaupés.",
+        "alt": "Plate VII. Figures on the granite rocks of the River Uaupés.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_524.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_524.jpg",
+        "sourceSha256": "5a255599853fcdfbda1578f3a3fc725fb390143fd0373cdb3a679d3f618ea065",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      },
+      {
+        "id": "i_525",
+        "path": "assets/figures/wallace-71436-i_525.webp",
+        "width": 762,
+        "height": 1200,
+        "caption": "Plate VIII. Figures on the granite rocks of the River Uaupés.",
+        "alt": "Plate VIII. Figures on the granite rocks of the River Uaupés.",
+        "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_525.jpg",
+        "sourceImage": "https://www.gutenberg.org/cache/epub/71436/images/i_525.jpg",
+        "sourceSha256": "7319349901188bdbe3876770f73036252221e8c9af3c38217b1c4250e438bb84",
+        "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+      }
+    ]
+  }
+});

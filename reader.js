@@ -1,9 +1,9 @@
-import {editionFigures} from './edition-figures.js?v=petrie-1904-1';
-import {editionGallery} from './edition-gallery.js?v=petrie-1904-1';
-import {bookCover, readerJacket} from './book-covers.js?v=house-glaciers-1';
-import {plates} from './research-plates.js?v=petrie-1904-1';
+import {editionFigures} from './edition-figures.js?v=retro23-1';
+import {editionGallery} from './edition-gallery.js?v=retro23-1';
+import {bookCover, readerJacket} from './book-covers.js?v=retro23-1';
+import {plates} from './research-plates.js?v=retro23-1';
 
-import {cards,coverage} from './research-cards.js?v=petrie-1904-1';
+import {cards,coverage} from './research-cards.js?v=retro23-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const cache=new Map();

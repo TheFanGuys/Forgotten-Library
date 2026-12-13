@@ -1786,3 +1786,60 @@ Object.assign(plates,{
     "credit": "W. M. Flinders Petrie · Macmillan, London and New York, 1904 · Project Gutenberg #63311"
   }
 });
+
+Object.assign(plates,{
+  "71436/71436-river-before-shore": {
+    "path": "assets/figures/wallace-71436-i_map1.webp",
+    "width": 1200,
+    "height": 743,
+    "caption": "Map of the River Amazon and the northern part of South America.",
+    "alt": "Map of the River Amazon and the northern part of South America.",
+    "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_map1.jpg",
+    "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+  },
+  "71436/71436-pororoca-from-canoe": {
+    "path": "assets/figures/wallace-71436-i_131.webp",
+    "width": 1070,
+    "height": 372,
+    "caption": "Wave-formation diagram accompanying Wallace’s description of the pororoca tidal bore.",
+    "alt": "Wave-formation diagram accompanying Wallace’s description of the pororoca tidal bore.",
+    "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_131.jpg",
+    "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+  },
+  "71436/71436-serra-below-canopy": {
+    "path": "assets/figures/wallace-71436-i_223.webp",
+    "width": 1200,
+    "height": 608,
+    "caption": "Wallace’s sketch of the mountain in section, showing jagged precipices and caverns.",
+    "alt": "Wallace’s sketch of the mountain in section, showing jagged precipices and caverns.",
+    "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_223.jpg",
+    "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+  },
+  "71436/71436-casiquiare-connection": {
+    "path": "assets/figures/wallace-71436-i_map1.webp",
+    "width": 1200,
+    "height": 743,
+    "caption": "Map of the River Amazon and the northern part of South America.",
+    "alt": "Map of the River Amazon and the northern part of South America.",
+    "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_map1.jpg",
+    "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+  },
+  "71436/71436-granite-folds": {
+    "path": "assets/figures/wallace-71436-i_423.webp",
+    "width": 745,
+    "height": 1200,
+    "caption": "Plate I. Fragments embedded in granite, twisted veins, and stratified rocks protruding through granite.",
+    "alt": "Plate I. Fragments embedded in granite, twisted veins, and stratified rocks protruding through granite.",
+    "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_423.jpg",
+    "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+  },
+  "71436/71436-uaupes-rock-sketches": {
+    "path": "assets/figures/wallace-71436-i_524.webp",
+    "width": 1200,
+    "height": 615,
+    "caption": "Plate VII. Figures on the granite rocks of the River Uaupés.",
+    "alt": "Plate VII. Figures on the granite rocks of the River Uaupés.",
+    "source": "https://www.gutenberg.org/cache/epub/71436/pg71436-images.html#img_images_i_524.jpg",
+    "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
+  }
+});
