@@ -46,3 +46,8 @@
 #featured .featured-book .book-jacket strong{color:inherit}
 #featured .featured-book>small{margin:0}
 @media(max-width:380px){.reader-header h2{font-size:clamp(20px,7vw,32px)}}
+
+.reader-back-cover{font:600 12px/1.35 system-ui,sans-serif;margin-top:8px;color:#554833}
+.reader-back-cover summary{cursor:pointer;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
+.reader-back-cover img{display:block;width:100%;height:auto;border-radius:2px}
+.reader-back-cover a{display:inline-block;margin:6px 0;color:inherit}

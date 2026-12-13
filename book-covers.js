@@ -1,4 +1,4 @@
-import {historicCovers} from './historic-covers.js?v=originals-2';
+import {historicCovers} from './historic-covers.js?v=edition-art-1';
 
 // All books have a local, typeset jacket. Scans, when verified, replace only the
 // matching title's design; the jacket remains available if a scan cannot load.
@@ -106,5 +106,19 @@ export function readerJacket(book){
     if(img.complete)onLoad();else img.addEventListener('load',onLoad,{once:true});
   }
   figure.append(label);
+  if(scan?.backPath && /^assets\/covers\/[\w.-]+\.(?:webp|png|jpg)$/i.test(scan.backPath)){
+    const disclosure=document.createElement('details'); disclosure.className='reader-back-cover';
+    const summary=document.createElement('summary'); summary.textContent='Back cover';
+    disclosure.append(summary);
+    const back=document.createElement('img'); back.alt='Original back cover of '+book.title;
+    back.width=scan.backWidth;back.height=scan.backHeight;back.loading='lazy';back.decoding='async';
+    back.addEventListener('error',()=>disclosure.remove(),{once:true});
+    disclosure.addEventListener('toggle',()=>{if(disclosure.open&&!back.hasAttribute('src'))back.src='./'+scan.backPath;});
+    disclosure.append(back);
+    try{const src=new URL(scan.backSource);if(src.protocol==='https:'){
+      const a=document.createElement('a');a.href=src.href;a.textContent='Back cover source';disclosure.append(a);
+    }}catch{}
+    figure.append(disclosure);
+  }
   return figure;
 }

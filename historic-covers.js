@@ -19,7 +19,11 @@ export const historicCovers = {
     "source": "https://archive.org/details/islandtreasure00stevrich/page/n0/mode/1up",
     "kind": "historical",
     "rights": "Public domain in the U.S.",
-    "edition": "London: Cassell & Company, 1883; blue cloth front board."
+    "edition": "London: Cassell & Company, 1883; blue cloth front board.",
+    "backPath": "assets/covers/pg120-historical-back.webp",
+    "backWidth": 530,
+    "backHeight": 820,
+    "backSource": "https://archive.org/details/islandtreasure00stevrich/page/leaf318/mode/1up"
   },
   "55": {
     "path": "assets/covers/pg55-historical.webp",
@@ -151,6 +155,58 @@ export const historicCovers = {
     "source": "https://archive.org/details/onoriginofspecie1859darw/page/n0/mode/1up",
     "kind": "historical",
     "rights": "Public domain in the U.S.",
-    "edition": "London: John Murray, 1859. Harvard’s first-edition scan, stamped green cloth front board. The title is on the spine rather than the board."
+    "edition": "London: John Murray, 1859. Harvard’s first-edition scan, stamped green cloth front board. The title is on the spine rather than the board.",
+    "backPath": "assets/covers/pg1228-historical-back.webp",
+    "backWidth": 497,
+    "backHeight": 820,
+    "backSource": "https://archive.org/details/onoriginofspecie1859darw/page/leaf568/mode/1up"
+  },
+  "103": {
+    "path": "assets/covers/pg103-historical.webp",
+    "width": 560,
+    "height": 816,
+    "date": 1873,
+    "credit": "New York Public Library via Internet Archive",
+    "source": "https://archive.org/details/aroundworldineig00vern/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Boston: James R. Osgood and Company, 1873. Publisher’s green and gold front board of George Makepeace Towle’s 1873 English translation."
+  },
+  "139": {
+    "path": "assets/covers/pg139-historical.webp",
+    "width": 534,
+    "height": 820,
+    "date": 1912,
+    "credit": "University of California Libraries via Internet Archive",
+    "source": "https://commons.wikimedia.org/wiki/File:Cover_(The_Lost_World,_1912).jpg",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London and New York: Hodder and Stoughton, 1912. Publisher’s blue cloth front board; both sides are from the same digitized copy.",
+    "backPath": "assets/covers/pg139-historical-back.webp",
+    "backWidth": 535,
+    "backHeight": 820,
+    "backSource": "https://archive.org/details/lostworldbeingac00doylrich/page/leaf348/mode/1up"
+  },
+  "203": {
+    "path": "assets/covers/pg203-historical.webp",
+    "width": 511,
+    "height": 820,
+    "date": 1852,
+    "credit": "Wikisource digitization of the 1852 edition, volume 1",
+    "source": "https://commons.wikimedia.org/wiki/File:Uncle_Tom%27s_Cabin,_-_Cover.jpg",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Boston: John P. Jewett & Company, 1852. Original gilt-stamped cloth front board of volume 1; the reader contains both volumes."
+  },
+  "284": {
+    "path": "assets/covers/pg284-historical.webp",
+    "width": 475,
+    "height": 820,
+    "date": 1905,
+    "credit": "Robarts Library, University of Toronto via Internet Archive",
+    "source": "https://archive.org/details/houseofmirth00wharuoft/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York: Charles Scribner’s Sons, 1905. Publisher’s red cloth front board; the library’s later inventory sticker remains visible."
   }
 };

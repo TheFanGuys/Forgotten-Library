@@ -1,7 +1,8 @@
-import {bookCover, readerJacket} from './book-covers.js?v=originals-2';
-import {plates} from './research-plates.js?v=milestone-print-botany-1';
+import {editionGallery} from './edition-gallery.js?v=1';
+import {bookCover, readerJacket} from './book-covers.js?v=edition-art-1';
+import {plates} from './research-plates.js?v=beagle-library-1';
 
-import {cards,coverage} from './research-cards.js?v=milestone-print-botany-1';
+import {cards,coverage} from './research-cards.js?v=beagle-library-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const cache=new Map();
@@ -132,7 +133,15 @@ const chapterTitles={
  '20772':['The Soil','The Soil and the Plant','The Plant','How to Raise a Fruit Tree','Horticulture','The Diseases of Plants','Orchard, Garden, and Field Insects','Farm Crops','Feed Stuffs','Domestic Animals','Farm Dairying','Miscellaneous']
 };
 const chapterOrder=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
-const groupRank=chapter=>chapter==='Preface'?-1:chapter==='Glossary'?12:(/^§ /.test(chapter)?Number(chapter.slice(2).split(' ')[0]):chapterOrder.indexOf(chapter.replace('Chapter ','')));
+const groupRank=chapter=>{
+ if(chapter==='Preface')return -2;
+ if(chapter==='Introduction')return -1;
+ if(chapter==='Glossary')return Infinity;
+ const numbered=chapter.match(/^§\s+(\d+)$/);if(numbered)return Number(numbered[1]);
+ const roman=chapter.match(/^Chapter ([IVXLCDM]+)$/);if(!roman)return 0;
+ const digits={I:1,V:5,X:10,L:50,C:100,D:500,M:1000};
+ return [...roman[1]].reduce((sum,c,i,a)=>sum+(digits[c]<(digits[a[i+1]]||0)?-digits[c]:digits[c]),0);
+};
 const noteGroups=notes=>[...new Set(notes.map(c=>c.source.split(' · ')[0]))].sort((a,b)=>groupRank(a)-groupRank(b));
 const chapterTitle=(id,chapter)=>chapterTitles[id]?.[chapterOrder.indexOf(chapter.replace('Chapter ',''))];
 for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_read-a[1].chapters_read)){
@@ -229,6 +238,7 @@ async function route(){
  $('home').hidden=!!active;$('reader').hidden=!active;
  if(!active){render();if(action==='illustrations'){setPlateFilter(true);$('research').scrollIntoView();}else if(action)document.getElementById(action)?.scrollIntoView();return;}
  const chosen=active;
+ if($('readerGallery').dataset.book!==chosen.id){const g=editionGallery(chosen);$('readerGallery').replaceChildren(...(g?[g]:[]));$('readerGallery').dataset.book=chosen.id;}
  if($('readerCover').dataset.book!==chosen.id){$('readerCover').replaceChildren(readerJacket(chosen));$('readerCover').dataset.book=chosen.id;}
  $('readerResearch').hidden=true;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
  let bookData;

@@ -2725,3 +2725,135 @@ Object.assign(coverage, {
     "scope": "6 sections sampled"
   }
 });
+
+cards.push(...[
+  {
+    "book": "944",
+    "id": "tuff-crater-breaches",
+    "source": "Chapter XVII · Galápagos Archipelago",
+    "title": "Why so many Galápagos craters had a low southern rim",
+    "summary": "Of 28 tuff craters examined, Darwin reported every one had a lower or broken southern side. He proposed that Pacific swell and trade-wind waves had worn down the soft volcanic material from the same direction when the craters stood in the sea. The repeated shape was the observation; wave erosion was his explanation.",
+    "anchor": "every one of the twenty-eight tuff-craters",
+    "section": 17,
+    "paragraph": 42
+  },
+  {
+    "book": "944",
+    "id": "finch-beak-gradation",
+    "source": "Chapter XVII · Galápagos Archipelago",
+    "title": "Finch beaks varied by more than a few sizes",
+    "summary": "Darwin describes a graded series from a beak as large as a hawfinch’s to one about the size of a chaffinch’s, with six closely spaced sizes between the largest and smallest drawings in the Geospiza group. He then considers whether one ancestral form could have been modified for different uses. The text credits John Gould with dividing the finches into subgroups.",
+    "anchor": "the perfect gradation in the size of the beaks",
+    "section": 18,
+    "paragraph": 6
+  },
+  {
+    "book": "944",
+    "id": "tortoise-spring-trails",
+    "source": "Chapter XVII · Galápagos Archipelago",
+    "title": "Tortoise trails pointed toward springs in the highlands",
+    "summary": "On islands with springs, Darwin saw broad trails linking dry lower country to central high ground. He describes tortoises taking the same routes toward and away from water, and says people searching for water had followed those trails uphill. Tortoises also survived on islands without permanent springs.",
+    "anchor": "broad and well-beaten paths branch off",
+    "section": 18,
+    "paragraph": 14
+  },
+  {
+    "book": "944",
+    "id": "iguana-tail-swimming",
+    "source": "Chapter XVII · Galápagos Archipelago",
+    "title": "A flattened tail propelled the marine iguana",
+    "summary": "Darwin watched marine iguanas swim by undulating the body and flattened tail while holding the legs close. On land, the same animals used strong claws to move over broken lava and basked just above the surf. He distinguishes what helped in water from what helped on the rocky shore.",
+    "anchor": "the legs being motionless and closely collapsed",
+    "section": 18,
+    "paragraph": 21
+  },
+  {
+    "book": "944",
+    "id": "iguana-feeding",
+    "source": "Chapter XVII · Galápagos Archipelago",
+    "title": "Seaweed overturned the idea that marine iguanas were fishing",
+    "summary": "A previous voyager had described these iguanas as going out to fish. Darwin found their stomachs filled with seaweed and proposed that they were swimming out to reach algae growing below the surface. Another observer found a piece of crab in one specimen, but Darwin thought it might have been swallowed incidentally.",
+    "anchor": "largely distended with minced sea-weed",
+    "section": 18,
+    "paragraph": 22
+  },
+  {
+    "book": "944",
+    "id": "mockingbirds-marked-by-island",
+    "source": "Chapter XVII · Galápagos Archipelago",
+    "title": "Mockingbirds kept their island identities; many finches did not",
+    "summary": "Darwin could compare mockingbirds from specific islands and found three groups in the specimens. Most finch specimens, by contrast, had been mixed together, making it harder to confirm which kinds came from particular islands. The difference shows why recording where a specimen came from can be as valuable as collecting it.",
+    "anchor": "most of the specimens of the finch tribe were mingled together",
+    "section": 18,
+    "paragraph": 36
+  },
+  {
+    "book": "944",
+    "id": "seeds-cross-ocean",
+    "source": "Chapter XX · Keeling Island: Coral Formations",
+    "title": "Seeds could wash up from much farther away than a map suggested",
+    "summary": "Darwin relays reports of seeds and driftwood washing onto Keeling’s windward shore. If the proposed wind-and-current route was right, seeds had traveled first toward Australia and then back to Keeling, a journey he estimated at 1,800–2,400 miles. Reports that some hardy seeds remained able to sprout made that idea plausible, but the route was not directly tracked.",
+    "anchor": "the seeds, before germinating, must have travelled",
+    "section": 21,
+    "paragraph": 11
+  },
+  {
+    "book": "944",
+    "id": "fresh-water-tides",
+    "source": "Chapter XX · Keeling Island: Coral Formations",
+    "title": "Why some freshwater wells rose and fell with the tides",
+    "summary": "Darwin rejected the notion that sand simply removed salt from seawater. He proposed that rainwater collected above seawater in porous coral rock and moved with the tide below. Wells through loose coral blocks yielded brackish water, a contrast he attributed to easier mixing in the open spaces.",
+    "anchor": "the rain which falls on the surface must sink",
+    "section": 21,
+    "paragraph": 18
+  },
+  {
+    "book": "944",
+    "id": "keeling-coconut-crab",
+    "source": "Chapter XX · Keeling Island: Coral Formations",
+    "title": "A land crab could work its way through a coconut husk",
+    "summary": "Darwin relays Mr. Liesk’s account of a crab tearing fibers from the end of a fallen coconut where the three eyes lie. Once the husk was peeled back, the crab struck at one eye with a heavy claw to make an opening. The method was reported to Darwin by an eyewitness; he does not say he saw a crab do it himself.",
+    "anchor": "The crab begins by tearing the husk, fibre by fibre",
+    "section": 21,
+    "paragraph": 26
+  },
+  {
+    "book": "944",
+    "id": "parrotfish-coral-sediment",
+    "source": "Chapter XX · Keeling Island: Coral Formations",
+    "title": "Darwin found coral sediment inside reef fish",
+    "summary": "A local observer described parrotfish grazing coral branches, and Darwin found yellowish, lime-rich sediment in several intestines. He saw the fish as one source of the lagoon’s fine mud, alongside other organisms that graze or bore into coral. Microscopy also found a separate contribution from tiny organisms with silica shells.",
+    "anchor": "distended with yellowish calcareous sandy mud",
+    "section": 21,
+    "paragraph": 29
+  },
+  {
+    "book": "944",
+    "id": "tallow-depth-soundings",
+    "source": "Chapter XX · Keeling Island: Coral Formations",
+    "title": "Tallow on a sounding lead recorded what touched the bottom",
+    "summary": "The Beagle’s crew used a weighted line whose lead end carried tallow. Near the surface off Keeling, it came up bearing impressions of living coral; deeper down, the marks grew fewer and sand stuck to it instead. Darwin used that change to infer a depth limit for the reef-builders, rather than assuming coral grew all the way up from the deep seafloor.",
+    "anchor": "prepared tallow at the bottom of the lead",
+    "section": 21,
+    "paragraph": 35
+  },
+  {
+    "book": "944",
+    "id": "reef-stages",
+    "source": "Chapter XX · Keeling Island: Coral Formations",
+    "title": "Darwin imagined an atoll forming around a sinking island",
+    "summary": "He started with a fringing reef hugging a high island. In his model, as the land subsided, coral at the outer edge grew upward while water widened between reef and shore, forming a barrier reef. If the island finally disappeared below water, the reef could remain around a lagoon as an atoll. The model explains how a thick reef can form even though living reef-builders need relatively shallow water.",
+    "anchor": "Let us then take an island surrounded by fringing-reefs",
+    "section": 22,
+    "paragraph": 0
+  }
+]);
+
+Object.assign(coverage, {
+  "944": {
+    "chapters_read": 0,
+    "chapters_total": 21,
+    "full_text_reviewed": false,
+    "scope": "Galápagos and Keeling chapters sampled"
+  }
+});

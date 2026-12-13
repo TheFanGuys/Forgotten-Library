@@ -955,3 +955,36 @@ Object.assign(plates, {
     "source": "https://www.gutenberg.org/files/31006/31006-h/31006-h.htm#Page_40"
   }
 });
+
+Object.assign(plates, {
+  "944/reef-stages": {
+    "path": "assets/plates/darwin-reef-stages.svg",
+    "width": 900,
+    "height": 540,
+    "caption": "Darwin’s model: as the island subsides, coral grows upward. A fringing reef becomes a barrier reef and can remain as an atoll after the land disappears.",
+    "alt": "Three island cross-sections show a reef touching the shore, a reef separated by water, and then a reef enclosing a lagoon without an exposed island.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/944/22/reef-stages"
+  },
+  "944/iguana-feeding": {
+    "path": "assets/plates/darwin-iguana-feeding.svg",
+    "width": 900,
+    "height": 540,
+    "caption": "A marine iguana feeds on submerged algae. Darwin distinguished its diet from that of the land iguana.",
+    "alt": "Underwater illustration with a blunt-snouted iguana reaching algae against the volcanic shore.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/944/18/iguana-feeding"
+  },
+  "944/keeling-coconut-crab": {
+    "path": "assets/plates/darwin-keeling-coconut-crab.svg",
+    "width": 900,
+    "height": 540,
+    "caption": "Mr. Liesk told Darwin that coconut crabs removed fibre from the eye end, struck an eye with a heavy claw and drew out the flesh with a smaller pincer.",
+    "alt": "Three inset illustrations show the fibre, three eyes and the pincer used in each step; this depicts a reported observation.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/944/21/keeling-coconut-crab"
+  }
+});
