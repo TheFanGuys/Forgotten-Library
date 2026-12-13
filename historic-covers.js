@@ -413,3 +413,21 @@ Object.assign(historicCovers, {
     "backSource": "https://archive.org/details/artisticembroide00chur/page/n145/mode/1up"
   }
 });
+
+Object.assign(historicCovers, {
+  "77736": {
+    "path": "assets/covers/pg77736-historical.webp",
+    "width": 758,
+    "height": 1000,
+    "date": 1902,
+    "kind": "historical",
+    "credit": "Getty Research Institute copy · Internet Archive digitization",
+    "source": "https://archive.org/details/colorproblemspra00vand_0/page/n0/mode/1up",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York: Longmans, Green, and Co., 1902 (copyright 1901). Original gilt-color-wheel cloth front and matching unlettered cloth back of the same Getty Research Institute copy.",
+    "backPath": "assets/covers/pg77736-historical-back.webp",
+    "backWidth": 729,
+    "backHeight": 1000,
+    "backSource": "https://archive.org/details/colorproblemspra00vand_0/page/n399/mode/1up"
+  }
+});

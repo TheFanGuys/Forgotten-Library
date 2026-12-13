@@ -3873,3 +3873,135 @@ Object.assign(coverage, {
     "scope": "Twelve selected passages on Church’s design philosophy, color, crewelwork, transfers, appliqué, gold couching, and linen lace, checked against the 1880 Adams & Bishop transcription. Reader sections are not printed chapters."
   }
 });
+
+cards.push(...[
+  {
+    "book": "77736",
+    "id": "77736-wool-color-sorting",
+    "source": "Chapter I · Color-Blindness",
+    "title": "What a railroad-era wool test revealed about color vision",
+    "summary": "In Dr. William Thomson’s examination, a man sorted 150 colored wools into groups as he saw them, setting aside a few uncertain samples. Plate I shows the unexpected groupings: greens appear among several other colors. The exercise recorded which colors the observer confused rather than simply asking him to supply color names.",
+    "anchor": "Plate I shows part of the result of an examination",
+    "section": 4,
+    "paragraph": 0
+  },
+  {
+    "book": "77736",
+    "id": "77736-prism-spectrum",
+    "source": "Chapter II · Color Theories",
+    "title": "The prism spreads white light into a spectrum",
+    "summary": "Vanderpoel recounts Newton’s dark-room experiment: a narrow beam of sunlight passes through a prism and spreads onto paper as a continuous band of color. She compares this ordering to a rainbow, then describes how the separated colors can be brought together to give white light again. The chapter moves from a familiar rainbow to the spectrum used for measuring and comparing color.",
+    "anchor": "The “spectrum” is the name given to the streak of colors",
+    "section": 4,
+    "paragraph": 27
+  },
+  {
+    "book": "77736",
+    "id": "77736-hue-purity-brightness",
+    "source": "Chapter III · Color Qualities",
+    "title": "A color’s name tells you little about how bright it looks",
+    "summary": "Vanderpoel treats hue, purity, and luminosity as separate properties. Adding white to vermilion makes it pinker as well as lighter. To compare brightness without relying on the hue, she describes spinning adjustable black-and-white sectors to make a gray that matches the apparent brightness of a colored disk. Plate IV places the six selected spectral hues in brightness order and shows grayed samples.",
+    "anchor": "The third quality or constant of colors is their _luminosity_",
+    "section": 5,
+    "paragraph": 0
+  },
+  {
+    "book": "77736",
+    "id": "77736-colored-light",
+    "source": "Chapter III · Color Qualities",
+    "title": "Why dress fabrics were shown in a gaslit room",
+    "summary": "Yellowish gas and lamp light changed how fabrics looked. Vanderpoel notes that observers could underestimate the change because the whole room was lit by the same yellowish light. Some dry-goods merchants therefore showed evening-dress material in gaslit rooms. This is the practical point of her colored-light examples: compare a material under the light where it will actually be seen.",
+    "anchor": "In this table the effect of yellow light gives us the effect of gas or lamp light",
+    "section": 6,
+    "paragraph": 7
+  },
+  {
+    "book": "77736",
+    "id": "77736-flat-gray-bands",
+    "source": "Chapter IV · Contrasts and Complements",
+    "title": "Perfectly flat gray bands can appear hollow",
+    "summary": "Place gray bands in a regular light-to-dark sequence and the neighboring bands change how each edge looks. The same strip can seem darker next to its lighter neighbor and lighter next to its darker one. Vanderpoel suggests covering the surrounding bands with a card; when the strip is isolated, the apparent shading disappears. Plate XV gives both a comparison setup and a stepped gray scale.",
+    "anchor": "double contrasts is that the whole series or scale of tones gives",
+    "section": 6,
+    "paragraph": 12
+  },
+  {
+    "book": "77736",
+    "id": "77736-red-afterimage",
+    "source": "Chapter IV · Contrasts and Complements",
+    "title": "A red disk leaves a greenish afterimage",
+    "summary": "Vanderpoel asks readers to look steadily at the red disk in Plate XXI, then cover it with white paper while looking at the same spot. A faint blue-green disk may appear where the red one was. It is an afterimage, not a color printed on the paper. The chapter separately describes a spinning-disk experiment that compares red and blue-green in measured proportions.",
+    "anchor": "Use Plate XXI",
+    "section": 6,
+    "paragraph": 17
+  },
+  {
+    "book": "77736",
+    "id": "77736-complementary-teacup",
+    "source": "Chapter IV · Contrasts and Complements",
+    "title": "An English teacup balances blue pattern with a pale yellow ground",
+    "summary": "Plate XXXII records four colors from an English teacup and saucer. Most of the surface is pale yellow, two subdued blues form the leaves and flowers, and the darkest hue, a brown Vanderpoel treats as dark yellow, is reserved for the thin stems. The design shows how complementary colors can work without equal areas or maximum saturation.",
+    "anchor": "Plate XXXII gives a blue and yellow harmony taken from an English",
+    "section": 7,
+    "paragraph": 2
+  },
+  {
+    "book": "77736",
+    "id": "77736-sunset-gradation",
+    "source": "Chapter V · Color-Harmonies",
+    "title": "A sunset illustrates how to join colors without hard edges",
+    "summary": "Vanderpoel follows a sunset from blue through green and yellow to red. She points out that a viewer cannot mark an exact boundary between the hues. This is her example of gradation: visual continuity can come from the sequence of colors between two extremes, even if the ends are far apart. She gives the morning-glory as a similar example on a much smaller scale.",
+    "anchor": "_First._ BY GRADATION, that is, the gradual blending",
+    "section": 8,
+    "paragraph": 25
+  },
+  {
+    "book": "77736",
+    "id": "77736-balance-quality-quantity",
+    "source": "Chapter V · Color-Harmonies",
+    "title": "A small vivid accent can balance a much larger quiet field",
+    "summary": "Vanderpoel distinguishes changing the area of a color from changing its strength. In Plate XLI the two ideas work together: a small dark shade can balance a larger light tint, or a small patch of pure color can balance a larger area of a more neutral one. She presents this as a way to build a composition, not a fixed numerical formula.",
+    "anchor": "_Fourth._ BY CHANGE OF QUALITY AND QUANTITY",
+    "section": 8,
+    "paragraph": 32
+  },
+  {
+    "book": "77736",
+    "id": "77736-counterchange",
+    "source": "Chapter V · Color-Harmonies",
+    "title": "Counterchange swaps the motif color with its background",
+    "summary": "In counterchange, the same motif can appear light on dark in one part of a design, then dark on light elsewhere. Two colors produce variety because their roles reverse. Vanderpoel advises balancing the amount of ground against the amount occupied by the motif, and gives a worked example in Plate XLVI.",
+    "anchor": "_Ninth._ BY COUNTERCHANGE",
+    "section": 8,
+    "paragraph": 37
+  },
+  {
+    "book": "77736",
+    "id": "77736-rug-palette-hundredths",
+    "source": "Chapter VI · Historic Color",
+    "title": "An antique rug becomes a palette measured in hundredths",
+    "summary": "Vanderpoel records both the character of each color in a design and approximately how much space it occupies, in hundredths. In Plate LXXXIV she draws the rug; in Plate LXXXV she reduces its colors to an analytical study. Comparing the two shows what she kept, the colors and their relative amounts, and what she set aside, the pattern that originally carried them.",
+    "anchor": "Plate LXXXIV is a drawing of the antique rug",
+    "section": 9,
+    "paragraph": 11
+  },
+  {
+    "book": "77736",
+    "id": "77736-propeller-color-hunt",
+    "source": "Chapter VII · Nature Color",
+    "title": "A discolored propeller flange supplied an unexpected palette",
+    "summary": "Vanderpoel makes a case for looking past flowers and fine objects when hunting for color combinations. She sends readers to museum cases of birds, butterflies, shells, and minerals, but also to florists and city streets. Plate C records the colors of discolored metal from a propeller flange, an ordinary industrial surface she found worth studying.",
+    "anchor": "the discoloration of the metal gave a fine color motive",
+    "section": 9,
+    "paragraph": 17
+  }
+]);
+
+Object.assign(coverage, {
+  "77736": {
+    "chapters_total": 7,
+    "chapters_read": 0,
+    "full_text_reviewed": false,
+    "scope": "12 selected studies from Chapters I–VII on Vanderpoel’s color theory and practical examples, checked against the historical edition. Reader pages do not correspond to printed pages."
+  }
+});

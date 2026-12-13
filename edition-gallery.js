@@ -1,4 +1,4 @@
-import {editionFigures} from './edition-figures.js?v=church-1';
+import {editionFigures} from './edition-figures.js?v=vanderpoel-1';
 const make=(tag,content)=>Object.assign(document.createElement(tag),{textContent:content||''});
 const PAGE_SIZE=24;
 const validPath=row=>/^assets\/figures\/[\w.-]+\.(?:webp|jpg|png|svg)$/i.test(row.path);

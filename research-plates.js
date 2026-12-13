@@ -1543,3 +1543,114 @@ Object.assign(plates, {
     "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
   }
 });
+
+Object.assign(plates, {
+  "77736/77736-wool-color-sorting": {
+    "path": "assets/figures/venderpoel-77736-i_155.webp",
+    "width": 578,
+    "height": 1002,
+    "caption": "Plate I. Wools as sorted by A color-blind man",
+    "alt": "Plate I. Wools as sorted by A color-blind man",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_155.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-prism-spectrum": {
+    "path": "assets/figures/venderpoel-77736-i_157.webp",
+    "width": 555,
+    "height": 1043,
+    "caption": "Plate II. Solar spectra",
+    "alt": "Plate II. Solar spectra",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_157.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-hue-purity-brightness": {
+    "path": "assets/figures/venderpoel-77736-i_161.webp",
+    "width": 575,
+    "height": 1006,
+    "caption": "Plate IV. The spectral colors",
+    "alt": "Plate IV. The spectral colors",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_161.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-colored-light": {
+    "path": "assets/figures/venderpoel-77736-i_165.webp",
+    "width": 755,
+    "height": 766,
+    "caption": "Plate VI. Advancing and retiring colors See page 99 . The color screens at end of volume are for use with this plate.",
+    "alt": "Plate VI. Advancing and retiring colors See page 99 . The color screens at end of volume are for use with this plate.",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_165.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-flat-gray-bands": {
+    "path": "assets/figures/venderpoel-77736-i_183.webp",
+    "width": 602,
+    "height": 960,
+    "caption": "Plate XV. Shades by contrast",
+    "alt": "Plate XV. Shades by contrast",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_183.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-red-afterimage": {
+    "path": "assets/figures/venderpoel-77736-i_197.webp",
+    "width": 766,
+    "height": 755,
+    "caption": "Plate XXI. Spectral red disk for experiment in complements Gaze steadily at the red disk for three minutes, cover it quickly with the preceding blank page without removing the eyes and you will see its complementary image.",
+    "alt": "Plate XXI. Spectral red disk for experiment in complements Gaze steadily at the red disk for three minutes, cover it quickly with the preceding blank page without removing the eyes and you will see its complementary image.",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_197.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-complementary-teacup": {
+    "path": "assets/figures/venderpoel-77736-i_219.webp",
+    "width": 764,
+    "height": 758,
+    "caption": "Plate XXXII",
+    "alt": "Plate XXXII",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_219.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-sunset-gradation": {
+    "path": "assets/figures/venderpoel-77736-i_231.webp",
+    "width": 752,
+    "height": 769,
+    "caption": "Plate XXXVIII. Harmony by gradation",
+    "alt": "Plate XXXVIII. Harmony by gradation",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_231.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-balance-quality-quantity": {
+    "path": "assets/figures/venderpoel-77736-i_237.webp",
+    "width": 758,
+    "height": 764,
+    "caption": "Plate XLI. Harmony by change of both quantity and quality Three yellows, two blues.",
+    "alt": "Plate XLI. Harmony by change of both quantity and quality Three yellows, two blues.",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_237.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-counterchange": {
+    "path": "assets/figures/venderpoel-77736-i_247.webp",
+    "width": 642,
+    "height": 901,
+    "caption": "Plate XLVI. Harmony by counterchange",
+    "alt": "Plate XLVI. Harmony by counterchange",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_247.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-rug-palette-hundredths": {
+    "path": "assets/figures/venderpoel-77736-i_325.webp",
+    "width": 753,
+    "height": 768,
+    "caption": "Plate LXXXV",
+    "alt": "Plate LXXXV",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_325.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  },
+  "77736/77736-propeller-color-hunt": {
+    "path": "assets/figures/venderpoel-77736-i_355.webp",
+    "width": 842,
+    "height": 688,
+    "caption": "Plate C. Color note from an old and partly discolored propeller flange",
+    "alt": "Plate C. Color note from an old and partly discolored propeller flange",
+    "source": "https://www.gutenberg.org/cache/epub/77736/pg77736-images.html#img_images_i_355.jpg",
+    "credit": "Emily Noyes Vanderpoel · Longmans, Green, and Co., New York, 1902 printing · Project Gutenberg #77736"
+  }
+});
