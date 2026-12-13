@@ -39,3 +39,15 @@
 .plates-only article:not([data-illustrated]),.plates-only details:not(:has([data-illustrated])){display:none}
 
 #shelfPager{justify-content:center;align-items:center;gap:14px}#shelfPager[hidden]{display:none}#shelfPageLabel{color:#54422d;font:600 14px system-ui,sans-serif}
+
+/* Search the editorial collection without downloading whole books. */
+.research-find{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 10px;max-width:670px;margin-top:12px}
+.research-find label{grid-column:1/-1;font-weight:bold}
+.research-find input{min-width:0;width:100%;font:inherit;min-height:44px;padding:8px 11px;background:#fff8e9;border:1px solid #987d5b;border-radius:6px;color:#22180f}
+.research-find .plates-filter{min-height:44px;margin:0}
+.research-find .plates-filter[aria-pressed=true]{background:#3a2c1c;color:#fff8e9}
+.research-books [hidden]{display:none!important}
+.gallery-index{border-top:1px solid var(--line);padding-top:13px;margin:14px 0}
+.gallery-index h3{margin:0 0 5px;font-size:22px}
+@media (max-width:420px){.research-find{grid-template-columns:minmax(0,1fr)}.research-find .plates-filter{justify-self:start}}
+.research-find #clearResearch{grid-column:1/-1;justify-self:start;background:none;color:#44321e;text-decoration:underline;border:0;padding:4px 0;min-height:36px}

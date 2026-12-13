@@ -1,3 +1,4 @@
+import {editionFigures} from './edition-figures.js?v=1';
 import {editionGallery} from './edition-gallery.js?v=1';
 import {bookCover, readerJacket} from './book-covers.js?v=edition-art-1';
 import {plates} from './research-plates.js?v=beagle-library-1';
@@ -144,40 +145,79 @@ const groupRank=chapter=>{
 };
 const noteGroups=notes=>[...new Set(notes.map(c=>c.source.split(' · ')[0]))].sort((a,b)=>groupRank(a)-groupRank(b));
 const chapterTitle=(id,chapter)=>chapterTitles[id]?.[chapterOrder.indexOf(chapter.replace('Chapter ',''))];
+const researchEntries=[];
+const cleanResearch=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_read-a[1].chapters_read)){
  const book=rows.find(r=>r.id===id);if(!book)continue;
  const notes=cards.filter(c=>c.book===id); const illustrations=notes.filter(c=>plates[c.book+'/'+c.id]||(id==='20772'&&plates[c.id])).length;
  const group=by('details','');group.className='research-book';group.dataset.book=id;
  const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+(progress.scope||progress.chapters_read+' of '+progress.chapters_total+(id==='34192'?' sections read':' chapters read'))+(illustrations?' · '+illustrations+' illustrations':'')));
  const list=by('div','');list.className='research-chapters';
+ const entry={group,chapters:[]};researchEntries.push(entry);
  for(const chapter of noteGroups(notes)){
   const subset=notes.filter(c=>c.source.split(' · ')[0]===chapter);
   const chapterPanel=by('details','');chapterPanel.className='research-chapter';chapterPanel.open=chapter==='Chapter I';
   chapterPanel.append(by('summary',chapter+(chapterTitle(id,chapter)?': '+chapterTitle(id,chapter):'')+' · '+subset.length+' cards'));
   const chapterGrid=by('div','');chapterGrid.className='research-notes';
+  const chapterEntry={chapterPanel,items:[]};entry.chapters.push(chapterEntry);
   for(const card of subset){
   const item=by('article','');item.append(by('small',card.source),by('h3',card.title),by('p',card.summary));
   const plate=plateFigure(card);if(plate){item.dataset.illustrated='true';item.append(plate);}
   item.append(researchLink(card,'Read the original passage →'));chapterGrid.append(item);
+  chapterEntry.items.push({element:item,illustrated:!!plate,text:cleanResearch([book.title,book.author,card.title,card.summary,card.source].join(' '))});
   }
   chapterPanel.append(chapterGrid);list.append(chapterPanel);
  }
  group.append(heading,list);$('researchBooks').append(group);
 }
 let unfilteredDisclosure;
-function setPlateFilter(on){
- $('platesOnly').setAttribute('aria-pressed',String(on));$('platesOnly').textContent=on?'Show all cards':'Show illustrated cards';
- const panel=$('researchBooks'), disclosures=[...panel.querySelectorAll('details')];
- if(on&&!unfilteredDisclosure)unfilteredDisclosure=disclosures.map(e=>[e,e.open]);
- panel.classList.toggle('plates-only',on);
- if(on){
-  for(const e of disclosures)e.open=!!e.querySelector('[data-illustrated]');
- }else if(unfilteredDisclosure){
-  for(const [e,open] of unfilteredDisclosure)e.open=open;
+function applyResearchFilters(){
+ const terms=cleanResearch($('researchQuery').value.trim()).split(/\s+/).filter(Boolean);
+ const only=$('platesOnly').getAttribute('aria-pressed')==='true';
+ const filtered=only||terms.length>0;
+ $('clearResearch').hidden=!filtered;
+ if(filtered&&!unfilteredDisclosure)unfilteredDisclosure=researchEntries.flatMap(({group,chapters})=>[group,...chapters.map(c=>c.chapterPanel)]).map(el=>[el,el.open]);
+ let count=0, books=0;
+ for(const {group,chapters} of researchEntries){
+  let found=0;
+  for(const {chapterPanel,items} of chapters){
+   let chapterCount=0;
+   for(const item of items){
+    const match=(!only||item.illustrated)&&terms.every(term=>item.text.includes(term));
+    item.element.hidden=!match;
+    if(match)chapterCount++;
+   }
+   chapterPanel.hidden=!chapterCount;
+   if(filtered)chapterPanel.open=chapterCount>0;
+   found+=chapterCount;
+  }
+  group.hidden=!found;
+  if(filtered)group.open=found>0;
+  if(found)books++;
+  count+=found;
+ }
+ if(!filtered&&unfilteredDisclosure){
+  for(const [el,open] of unfilteredDisclosure)el.open=open;
   unfilteredDisclosure=null;
  }
+ $('researchCount').textContent=count?count+' '+(count===1?'card':'cards')+' across '+books+' '+(books===1?'book':'books'):'No matching cards. Try a different term or turn off illustrated-only.';
+}
+function setPlateFilter(on){
+ $('platesOnly').setAttribute('aria-pressed',String(on));applyResearchFilters();
 }
 $('platesOnly').onclick=()=>setPlateFilter($('platesOnly').getAttribute('aria-pressed')!=='true');
+$('clearResearch').onclick=()=>{$('researchQuery').value='';setPlateFilter(false);$('researchQuery').focus();};
+$('researchQuery').addEventListener('input',applyResearchFilters);
+applyResearchFilters();
+for(const [id,record] of Object.entries(editionFigures)){
+ const book=rows.find(r=>r.id===id);
+ if(!book||!record.figures?.length)continue;
+ const link=by('a','');
+ link.href='#read/'+id+'/1//illustrations';
+ link.append(by('strong',book.title),by('small',record.figures.length+' original '+(record.figures.length===1?'image':'images')+' · '+(record.complete?'Complete digital edition set':'Selected images')));
+ $('galleryIndexLinks').append(link);
+}
+$('editionGalleryIndex').hidden=!$('galleryIndexLinks').children.length;
 let visibleResults=[], shelfPage=0;
 const shelfSize=30;
 function drawShelf(){
@@ -233,7 +273,7 @@ $('lookup').onsubmit=e=>{e.preventDefault();render();shelf();};
 $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(render,200);};
 async function route(){
  const epoch=++readEpoch;
- const [action,id,num,note]=location.hash.slice(1).split('/');
+ const [action,id,num,note,panel]=location.hash.slice(1).split('/');
  active=action==='read'?rows.find(r=>r.id===id):null;
  $('home').hidden=!!active;$('reader').hidden=!active;
  if(!active){render();if(action==='illustrations'){setPlateFilter(true);$('research').scrollIntoView();}else if(action)document.getElementById(action)?.scrollIntoView();return;}
@@ -282,7 +322,7 @@ async function route(){
  const blob=new Blob([bookData.raw],{type:'text/plain;charset=utf-8'});
  if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);
  $('download').href=URL.createObjectURL(blob);$('download').download='pg'+r.id+'.txt';$('source').href=r.edition_source||r.source;
- $('prev').disabled=part===1;$('next').disabled=part===r.sections;if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else window.scrollTo(0,0);
+ $('prev').disabled=part===1;$('next').disabled=part===r.sections;if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else if(panel==='illustrations'&&$('readerGallery').firstElementChild){const gallery=$('readerGallery').firstElementChild;gallery.open=true;gallery.scrollIntoView({block:'start'});}else window.scrollTo(0,0);
 }
 const go=i=>{if(!active)return;location.hash='read/'+active.id+'/'+i;};
 $('prev').onclick=()=>go(part-1);$('next').onclick=()=>go(part+1);$('part').onchange=e=>go(e.target.value);addEventListener('hashchange',route);route();
