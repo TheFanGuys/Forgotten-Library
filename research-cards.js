@@ -4115,3 +4115,113 @@ Object.assign(coverage,{
     "full_text_reviewed": false
   }
 });
+
+cards.push(...[
+  {
+    "book": "63311",
+    "id": "63311-pottery-as-alphabet",
+    "source": "Chapter II · Discrimination",
+    "title": "Why a broken pot could tell Petrie more than an heirloom",
+    "summary": "Petrie valued pottery because it was plentiful and distinctive forms changed quickly. Unlike an ornament that could pass down for generations, an ordinary jug broke and fell out of use. He did not assume all shapes changed at the same rate: a simple form that met an everyday need might persist, while a specialized shape could identify a much narrower period.",
+    "anchor": "it constitutes the essential alphabet of archaeology",
+    "section": 4,
+    "paragraph": 37
+  },
+  {
+    "book": "63311",
+    "id": "63311-context-before-display",
+    "source": "Chapter V · Recording in the Field",
+    "title": "A museum can keep the objects and lose the evidence",
+    "summary": "Petrie objects to dividing a tomb group among displays as if each piece meant the same thing on its own. Its findspot and the objects found alongside it may establish a date that no single item can supply. He argues that records need to be published as well as kept, so that researchers can still reconstruct a group after its contents have been separated.",
+    "anchor": "Recording is the absolute dividing line",
+    "section": 6,
+    "paragraph": 34
+  },
+  {
+    "book": "63311",
+    "id": "63311-baseline-survey",
+    "source": "Chapter V · Recording in the Field",
+    "title": "A pair of fixed lines kept a site plan from drifting",
+    "summary": "Petrie compares measuring wall positions from a common origin with adding up a chain of short distances. When all locations are measured against a fixed line, one small measuring error need not be carried into every point beyond it. Figure 29 shows a survey tied to two bounding lines; the surrounding discussion also explains how lettered and numbered notebook pages fit into one site plan.",
+    "anchor": "take many piecemeal short distances and add them together",
+    "section": 7,
+    "paragraph": 1
+  },
+  {
+    "book": "63311",
+    "id": "63311-paper-copy-israel-stele",
+    "source": "Chapter VI · Copying",
+    "title": "A paper impression carried part of the Israel Stele into print",
+    "summary": "Petrie reproduced part of the inscription by taking a paper impression and tracing its details in ink. He worked on the inner face, where the impression read most clearly, so the published figures are reversed. The same chapter distinguishes a useful copy from a destructive one: Petrie condemns taking wet impressions from colored or fragile surfaces.",
+    "anchor": "the inking is done on that, and the figures are thus reversed",
+    "section": 7,
+    "paragraph": 19
+  },
+  {
+    "book": "63311",
+    "id": "63311-redirected-sunlight",
+    "source": "Chapter VII · Photographing",
+    "title": "Mirrors brought sunlight into a tomb the camera couldn’t see",
+    "summary": "Petrie describes bouncing daylight three times around two corners to photograph the dark chamber of Sem-nefer at Giza. The exposure still took five minutes, but the reflected light was even. This was more than a matter of brightness: elsewhere in the section he explains that changing the angle of light can make fine lines appear or disappear.",
+    "anchor": "With three successive reflections, round two right angles",
+    "section": 8,
+    "paragraph": 22
+  },
+  {
+    "book": "63311",
+    "id": "63311-amarna-pavement",
+    "source": "Chapter VIII · Preservation of Objects",
+    "title": "At Amarna the painted surface was part of the find",
+    "summary": "Petrie treats the color on the Amarna pavement as evidence worth preserving, not as an incidental coating. He records using a starch solution to hold the painted surface and warns that a film left on the face could peel away. Figure 48 shows the plants and animals he discusses. The passage documents an early conservation choice, not a modern treatment standard.",
+    "anchor": "as I did on the Tell el Amarna pavement",
+    "section": 8,
+    "paragraph": 45
+  },
+  {
+    "book": "63311",
+    "id": "63311-pottery-corpus-codes",
+    "source": "Chapter XI · Systematic Archaeology",
+    "title": "A pottery code was designed to survive new discoveries",
+    "summary": "Petrie’s index separates broad pottery classes, shapes, and variants. R 63 c identifies a particular variant of rough pottery; gaps in the numbering let a new shape be entered without renumbering the others. A tomb record could then use those short identifiers to say which shapes were found together, while drawings in the larger reference work gave the identifiers meaning.",
+    "anchor": "means rough pottery, type 63, variety",
+    "section": 11,
+    "paragraph": 2
+  },
+  {
+    "book": "63311",
+    "id": "63311-sequence-dates",
+    "source": "Chapter XI · Systematic Archaeology",
+    "title": "A sequence date puts a grave in order, not in a calendar year",
+    "summary": "Petrie orders grave groups by the pottery forms they share, like arranging old rooms by overlapping furniture styles. He then gives each form a range of positions along that sequence. In one worked example four ranges overlap only at positions 32–34. His numbered units group graves, not years; a connection with independently dated evidence is a separate step.",
+    "anchor": "I adopted 50 numbers, each representing 20 graves",
+    "section": 11,
+    "paragraph": 15
+  },
+  {
+    "book": "63311",
+    "id": "63311-cross-dating-vases",
+    "source": "Chapter XII · Archaeological Evidence",
+    "title": "Egypt and the Aegean offered checks on each other’s chronology",
+    "summary": "An imported pot might be old by the time it was buried, so Petrie looked for evidence in both directions: Aegean pots in Egyptian contexts and named Egyptian objects in Aegean contexts. He also compared how false-necked vases changed across Egyptian finds associated with different reigns. Together the two comparisons make a stronger case than dating a whole site from one imported object.",
+    "anchor": "Now this argument is greatly reinforced if we can shew",
+    "section": 12,
+    "paragraph": 37
+  },
+  {
+    "book": "63311",
+    "id": "63311-excavation-and-future",
+    "source": "Chapter XIII · Ethics of Archaeology",
+    "title": "Excavating now can take evidence away from future readers",
+    "summary": "Petrie recognizes an uncomfortable tradeoff: excavation may save material threatened by flooding or disturbance, but it also removes evidence that later investigators cannot recover in place. He argues for detailed records and distributing published copies in more than one country. Books can spread knowledge, he warns, but they cannot fully replace the site itself.",
+    "anchor": "we are trusting all future knowledge of the facts to inflammable paper",
+    "section": 14,
+    "paragraph": 27
+  }
+]);
+
+Object.assign(coverage,{
+  "63311": {
+    "scope": "Ten source-linked studies from the 1904 edition on excavation, dating, and archaeological interpretation.",
+    "full_text_reviewed": false
+  }
+});

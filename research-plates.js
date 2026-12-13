@@ -1729,3 +1729,60 @@ Object.assign(plates,{
     "credit": "Eugène-Emmanuel Viollet-le-Duc · Benjamin Bucknall translation · Sampson Low, Marston, Low, and Searle, London, 1874 · Project Gutenberg #71669"
   }
 });
+
+Object.assign(plates,{
+  "63311/63311-pottery-as-alphabet": {
+    "path": "assets/figures/petrie-63311-i_016.webp",
+    "width": 1450,
+    "height": 1358,
+    "caption": "Fig. 12. One typical form of pottery of each period.",
+    "alt": "Fig. 12. One typical form of pottery of each period.",
+    "source": "https://www.gutenberg.org/cache/epub/63311/pg63311-images.html#img_images_i_016.png",
+    "credit": "W. M. Flinders Petrie · Macmillan, London and New York, 1904 · Project Gutenberg #63311"
+  },
+  "63311/63311-baseline-survey": {
+    "path": "assets/figures/petrie-63311-i_054.webp",
+    "width": 1450,
+    "height": 910,
+    "caption": "Fig. 29. Example of a plan measured entirely from two bounding lines.",
+    "alt": "Fig. 29. Example of a plan measured entirely from two bounding lines.",
+    "source": "https://www.gutenberg.org/cache/epub/63311/pg63311-images.html#img_images_i_054.png",
+    "credit": "W. M. Flinders Petrie · Macmillan, London and New York, 1904 · Project Gutenberg #63311"
+  },
+  "63311/63311-paper-copy-israel-stele": {
+    "path": "assets/figures/petrie-63311-i_062.webp",
+    "width": 1450,
+    "height": 1437,
+    "caption": "Fig. 31. Copy made by inking a paper squeeze, 1:8. A part of the Israel stele, with the name Israel in the last line but one.",
+    "alt": "Fig. 31. Copy made by inking a paper squeeze, 1:8. A part of the Israel stele, with the name Israel in the last line but one.",
+    "source": "https://www.gutenberg.org/cache/epub/63311/pg63311-images.html#img_images_i_062.png",
+    "credit": "W. M. Flinders Petrie · Macmillan, London and New York, 1904 · Project Gutenberg #63311"
+  },
+  "63311/63311-redirected-sunlight": {
+    "path": "assets/figures/petrie-63311-i_07b.webp",
+    "width": 1450,
+    "height": 940,
+    "caption": "Lighting by reflection. Fig. 45. Tomb of Sem-nefer. Gizeh.",
+    "alt": "Lighting by reflection. Fig. 45. Tomb of Sem-nefer. Gizeh.",
+    "source": "https://www.gutenberg.org/cache/epub/63311/pg63311-images.html#img_images_i_07b.jpg",
+    "credit": "W. M. Flinders Petrie · Macmillan, London and New York, 1904 · Project Gutenberg #63311"
+  },
+  "63311/63311-amarna-pavement": {
+    "path": "assets/figures/petrie-63311-i_088.webp",
+    "width": 1450,
+    "height": 1292,
+    "caption": "Frescoes, Tell el Amarna. Fig. 48. Plants and animals.",
+    "alt": "Frescoes, Tell el Amarna. Fig. 48. Plants and animals.",
+    "source": "https://www.gutenberg.org/cache/epub/63311/pg63311-images.html#img_images_i_088.jpg",
+    "credit": "W. M. Flinders Petrie · Macmillan, London and New York, 1904 · Project Gutenberg #63311"
+  },
+  "63311/63311-cross-dating-vases": {
+    "path": "assets/figures/petrie-63311-i_154.webp",
+    "width": 1450,
+    "height": 1319,
+    "caption": "Fig. 59. False-necked vases from Egypt. XVIIIth Dyn. Amenhotep III. Tutankhamen. XIXth Dyn. Ramessu II. Sety II. XXth Dyn. Ramessu III. Ramessu VI.",
+    "alt": "Fig. 59. False-necked vases from Egypt. XVIIIth Dyn. Amenhotep III. Tutankhamen. XIXth Dyn. Ramessu II. Sety II. XXth Dyn. Ramessu III. Ramessu VI.",
+    "source": "https://www.gutenberg.org/cache/epub/63311/pg63311-images.html#img_images_i_154.png",
+    "credit": "W. M. Flinders Petrie · Macmillan, London and New York, 1904 · Project Gutenberg #63311"
+  }
+});
