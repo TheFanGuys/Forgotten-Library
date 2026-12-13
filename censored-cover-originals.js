@@ -509,15 +509,6 @@ window.ForgottenCensoredOriginals={
     "source": "https://commons.wikimedia.org/wiki/File:Houghton_MS_Richardson_31_-_Le_d%C3%A9cameron.jpg",
     "rights": "Public-domain historical image; linked source records provenance."
   },
-  "school-index-5906120": {
-    "row": 368,
-    "file": "school-index-5906120.webp",
-    "edition": "Early 15th-century Ellesmere manuscript",
-    "kind": "author portrait from manuscript used as cover art; not a binding",
-    "front": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Chaucer_ellesmere_%28cropped%29.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Chaucer_ellesmere_%28cropped%29.jpg",
-    "rights": "Public-domain historical image; linked source records provenance."
-  },
   "bacon-new-atlantis": {
     "row": 425,
     "file": "bacon-new-atlantis.webp",
@@ -949,5 +940,244 @@ window.ForgottenCensoredOriginals={
     "kind": "Original publisher’s front board",
     "rights": "U.S. public-domain reproduction of the 1925 original publisher’s binding.",
     "source": "https://www.gutenberg.org/cache/epub/69327/pg69327-images.html"
+  },
+  "lippmann-phantom-public": {
+    "row": 105,
+    "file": "lippmann-phantom-public-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#lippmann-phantom-public",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "The public watches from the balcony while decisions are made below."
+  },
+  "mackay-popular-delusions": {
+    "row": 108,
+    "file": "mackay-popular-delusions-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#mackay-popular-delusions",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A crowd reflected in a tulip bulb's auction case."
+  },
+  "lindqvist-exterminate-all-brutes": {
+    "row": 405,
+    "file": "lindqvist-exterminate-all-brutes-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#lindqvist-exterminate-all-brutes",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A desert journey peers underneath the surface of colonial history."
+  },
+  "sitchin-twelfth-planet": {
+    "row": 434,
+    "file": "sitchin-twelfth-planet-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#sitchin-twelfth-planet",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An archaeological fragment sits apart from a speculative orbit sketch."
+  },
+  "witch-cult": {
+    "row": 251,
+    "file": "witch-cult-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#witch-cult",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Fragmented records cast an ambiguous shadow."
+  },
+  "new-lands": {
+    "row": 430,
+    "file": "new-lands-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#new-lands",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A mark lies outside the frame of an astronomical chart."
+  },
+  "luther-babylonian-captivity": {
+    "row": 218,
+    "file": "luther-babylonian-captivity-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#luther-babylonian-captivity",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A chalice rim catches candlelight behind a locked iron grille."
+  },
+  "calvin-institutes": {
+    "row": 220,
+    "file": "calvin-institutes-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#calvin-institutes",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A shaft of light illuminates an open book in a bare meetinghouse."
+  },
+  "servetus": {
+    "row": 221,
+    "file": "servetus-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#servetus",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A surviving folded leaf lies in the ashes of burnt pages."
+  },
+  "spinoza-ethics": {
+    "row": 224,
+    "file": "spinoza-ethics-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#spinoza-ethics",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Compass-drawn rings turn into water ripples beyond the measured arc."
+  },
+  "strauss-life-jesus": {
+    "row": 225,
+    "file": "strauss-life-jesus-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#strauss-life-jesus",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A magnifying lens illuminates one passage while the landscape beyond fades."
+  },
+  "roth-plot-against-america": {
+    "row": 213,
+    "file": "roth-plot-against-america-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#roth-plot-against-america",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An Art Deco radio draws the family’s dinner chairs toward an ominous shadow."
+  },
+  "conquest": {
+    "row": 132,
+    "file": "kropotkin-conquest-yiddish.webp",
+    "edition": "1906 London Arbayter Fraynd first Yiddish edition",
+    "kind": "Original Yiddish front wrapper",
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_Kropotkin_-_Broyt_un_Frayheit,_1906._First_Yiddish_edition.jpg",
+    "rights": "Public-domain wrapper from the 1906 Yiddish edition; no first French edition claim."
+  },
+  "school-index-5906120": {
+    "row": 368,
+    "file": "chaucer-canterbury-appleton1855.webp",
+    "edition": "1855 D. Appleton & Co. New York edition",
+    "kind": "Historical publisher’s front board",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Canterbury_tales_(IA_canterburytales00chauiala).pdf",
+    "rights": "Public-domain mechanical scan of publisher binding from the 1855 copy; comparable stamping in the 1857 Appleton issue."
+  },
+  "burroughs-naked-lunch": {
+    "row": 358,
+    "file": "burroughs-naked-lunch-olympia.webp",
+    "edition": "1959 Olympia Press Paris edition, Traveller’s Companion No. 76; impression not established",
+    "kind": "Original printed front wrapper (not dust jacket)",
+    "source": "https://commons.wikimedia.org/wiki/File:Burroughs_The_Naked_Lunch_cover_1959.png",
+    "rights": "Commons identifies the wrapper’s basic typography and geometric frame as ineligible for copyright."
+  },
+  "stockwell-praetorian-guard": {
+    "row": 19,
+    "file": "stockwell-praetorian-guard-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#stockwell-praetorian-guard",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A globe cut by light through a colonnade."
+  },
+  "baer-company-we-keep": {
+    "row": 20,
+    "file": "baer-company-we-keep-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#baer-company-we-keep",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Two unmarked passports cross on a hotel key rack."
+  },
+  "hersh-price-of-power": {
+    "row": 74,
+    "file": "hersh-price-of-power-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#hersh-price-of-power",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Dark carbon papers ghost through a diplomat’s statement."
+  },
+  "last-investigation": {
+    "row": 89,
+    "file": "last-investigation-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#last-investigation",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An investigative index and notebook evoke unfinished congressional work."
+  },
+  "marx-capital-vol-1": {
+    "row": 128,
+    "file": "marx-capital-vol-1-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#marx-capital-vol-1",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A textile shuttle threads through the ruled marks of a time ledger."
+  },
+  "admati-bankers-new-clothes": {
+    "row": 477,
+    "file": "admati-bankers-new-clothes-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#admati-bankers-new-clothes",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A tower of paper obligations rests on a narrow base of capital."
+  },
+  "kinzer-dulles-brothers": {
+    "row": 418,
+    "file": "kinzer-dulles-brothers-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#kinzer-dulles-brothers",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Two diplomatic nameplates face one globe."
+  },
+  "sutton-wall-street-hitler": {
+    "row": 470,
+    "file": "sutton-wall-street-hitler-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#sutton-wall-street-hitler",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Interwar investment and industry ledgers divided by a dark fold."
+  },
+  "malthus-principle-population": {
+    "row": 296,
+    "file": "malthus-principle-population-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#malthus-principle-population",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An agricultural plot plan depicts the land available to support a population."
+  },
+  "quigley-tragedy-hope": {
+    "row": 286,
+    "file": "quigley-tragedy-hope-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#quigley-tragedy-hope",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Assembled railway maps suggest different historical forces converging."
+  },
+  "fort": {
+    "row": 429,
+    "file": "fort-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#fort",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An anomalous dot appears outside the chart frame."
+  },
+  "walpole-castle-otranto": {
+    "row": 385,
+    "file": "walpole-otranto-final.webp",
+    "edition": "1791 London edition, British Library c154i20; not the first edition",
+    "kind": "Historical front binding · Etruscan border, attributed to Edwards of Halifax",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Castle_of_Otranto_-_Upper_cover_(c154i20).jpg",
+    "rights": "British Library image released CC0; historic binding in the public domain."
   }
 };
