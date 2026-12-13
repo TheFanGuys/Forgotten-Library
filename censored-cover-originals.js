@@ -381,5 +381,69 @@ window.ForgottenCensoredOriginals={
     "source": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
     "backSource": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
     "rights": "U.S. public-domain jacket; both panels cut from the same spread."
+  },
+  "kuhn": {
+    "row": 439,
+    "file": "kuhn.webp",
+    "edition": "1970 second edition, not 1962",
+    "kind": "historical front cover · later edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Structure_of_Scientific_Revolutions_2nd_edition_Thomas_Kuhn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Structure_of_Scientific_Revolutions_2nd_edition_Thomas_Kuhn.jpg",
+    "rights": "Commons PD-simple geometry"
+  },
+  "feyerabend-against-method": {
+    "row": 440,
+    "file": "feyerabend-against-method.webp",
+    "edition": "1976 first German edition, not 1975 English",
+    "kind": "historical front cover · German edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/94/Paul_Feyerabend%2C_Wider_den_Methodenzwang_1976.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Feyerabend,_Wider_den_Methodenzwang_1976.jpg",
+    "rights": "Commons PD-ineligible; simple content"
+  },
+  "flexner-medical-education": {
+    "row": 344,
+    "file": "flexner-medical-education.webp",
+    "edition": "1910 copy, Wellcome M27616",
+    "kind": "archival front board from this copy; original publisher binding not confirmed",
+    "front": "https://iiif.wellcomecollection.org/image/b33394027_0001.jp2/full/800,/0/default.jpg",
+    "source": "https://wellcomecollection.org/works/qcjfq39g",
+    "rights": "Wellcome Collection Public Domain Mark; both sides from the same copy.",
+    "backFile": "flexner-medical-education-back.webp",
+    "backSource": "https://wellcomecollection.org/works/qcjfq39g/items?canvas=376"
+  },
+  "kybalion": {
+    "row": 273,
+    "file": "kybalion.webp",
+    "edition": "1908 Yogi Publication Society, Chicago",
+    "kind": "historical title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kybalion_1908.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kybalion_1908.jpg",
+    "rights": "Commons explicit U.S. public domain."
+  },
+  "galileo": {
+    "row": 421,
+    "file": "galileo.webp",
+    "edition": "1632 etching by Stefano della Bella; fourth state",
+    "kind": "historical frontispiece used as cover art; not a binding",
+    "front": "https://www.metmuseum.org/art/collection/search/377632",
+    "source": "https://www.metmuseum.org/art/collection/search/377632",
+    "rights": "The Metropolitan Museum of Art Open Access CC0."
+  },
+  "copernicus": {
+    "row": 422,
+    "file": "copernicus.webp",
+    "edition": "1543 Nuremberg, Johann Petreius first edition",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://commons.wikimedia.org/wiki/File:De_revolutionibus_orbium_coelestium_(Nuremberg_Johann_Petreius_1543)_title_page.jpg",
+    "rights": "Explicit U.S. public domain."
+  },
+  "caro-power-broker": {
+    "row": 80,
+    "file": "caro-power-broker.webp",
+    "edition": "C. M. Stieglitz, 1939",
+    "kind": "archival photograph used as cover art; not the publisher’s jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Robert_Moses_with_Battery_Bridge_model.jpg",
+    "source": "https://hdl.loc.gov/loc.pnp/cph.3c36079",
+    "rights": "Public-domain gift documentation: https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model.jpg"
   }
 };
