@@ -1900,3 +1900,96 @@ Object.assign(plates,{
     "credit": "Constance Frederica Gordon Cumming · Chatto & Windus, London, 1901 printing · Project Gutenberg #78228"
   }
 });
+
+Object.assign(plates,{
+  "66668/66668-peacock-folded-wings": {
+    "path": "assets/figures/kelman-66668-i_004.webp",
+    "width": 400,
+    "height": 734,
+    "caption": "Plate III. 1. Peacock Butterfly; 2. Peacock Caterpillar; 3. Red Admiral Butterfly.",
+    "alt": "Plate III. 1. Peacock Butterfly; 2. Peacock Caterpillar; 3. Red Admiral Butterfly.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_004.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-painted-lady-channel": {
+    "path": "assets/figures/kelman-66668-i_006.webp",
+    "width": 400,
+    "height": 618,
+    "caption": "Plate IV. 1. Painted Lady; 2. Marbled White.",
+    "alt": "Plate IV. 1. Painted Lady; 2. Marbled White.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_006.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-marbled-white-local": {
+    "path": "assets/figures/kelman-66668-i_006.webp",
+    "width": 400,
+    "height": 618,
+    "caption": "Plate IV. 1. Painted Lady; 2. Marbled White.",
+    "alt": "Plate IV. 1. Painted Lady; 2. Marbled White.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_006.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-brimstone-adult-winter": {
+    "path": "assets/figures/kelman-66668-i_022.webp",
+    "width": 400,
+    "height": 506,
+    "caption": "Plate XII. 1. Azure Blue; 2. Brimstone.",
+    "alt": "Plate XII. 1. Azure Blue; 2. Brimstone.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_022.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-orange-tip-pair": {
+    "path": "assets/figures/kelman-66668-i_028.webp",
+    "width": 400,
+    "height": 628,
+    "caption": "Plate XV. 1. Orange Tip, male; 2. Orange Tip, female.",
+    "alt": "Plate XV. 1. Orange Tip, male; 2. Orange Tip, female.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_028.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-elephant-hawk-caterpillar": {
+    "path": "assets/figures/kelman-66668-i_041.webp",
+    "width": 400,
+    "height": 580,
+    "caption": "Plate XXIII. 1. Elephant Hawk; 2. Elephant Hawk Caterpillar; 3. Small Elephant Hawk Moth.",
+    "alt": "Plate XXIII. 1. Elephant Hawk; 2. Elephant Hawk Caterpillar; 3. Small Elephant Hawk Moth.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_041.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-hummingbird-hawk": {
+    "path": "assets/figures/kelman-66668-i_042.webp",
+    "width": 400,
+    "height": 504,
+    "caption": "Plate XXIV. 1. Humming-Bird Hawk; 2. Bee Hawk; 3. Currant Clearwing; 4. Hornet Clearwing.",
+    "alt": "Plate XXIV. 1. Humming-Bird Hawk; 2. Bee Hawk; 3. Currant Clearwing; 4. Hornet Clearwing.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_042.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-currant-clearwing": {
+    "path": "assets/figures/kelman-66668-i_042.webp",
+    "width": 400,
+    "height": 504,
+    "caption": "Plate XXIV. 1. Humming-Bird Hawk; 2. Bee Hawk; 3. Currant Clearwing; 4. Hornet Clearwing.",
+    "alt": "Plate XXIV. 1. Humming-Bird Hawk; 2. Bee Hawk; 3. Currant Clearwing; 4. Hornet Clearwing.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_042.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-garden-tiger-woolly-bear": {
+    "path": "assets/figures/kelman-66668-i_054.webp",
+    "width": 400,
+    "height": 614,
+    "caption": "Plate XXIX. 1. Garden Tiger; 2. Garden Tiger Caterpillar; 3. Cream Spotted Tiger; 4. Cream Spotted Tiger Caterpillar.",
+    "alt": "Plate XXIX. 1. Garden Tiger; 2. Garden Tiger Caterpillar; 3. Cream Spotted Tiger; 4. Cream Spotted Tiger Caterpillar.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_054.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  },
+  "66668/66668-vapourer-two-forms": {
+    "path": "assets/figures/kelman-66668-i_058.webp",
+    "width": 400,
+    "height": 518,
+    "caption": "Plate XXXI. 1. Lackey; 2. Lackey Caterpillar; 3. Vapourer, male; 4. Vapourer Caterpillar; 5. Vapourer, female.",
+    "alt": "Plate XXXI. 1. Lackey; 2. Lackey Caterpillar; 3. Vapourer, male; 4. Vapourer Caterpillar; 5. Vapourer, female.",
+    "source": "https://www.gutenberg.org/cache/epub/66668/pg66668-images.html#img_images_i_058.jpg",
+    "credit": "Illustrations by Janet Harvey Kelman · Text by Theodore Wood · T. C. & E. C. Jack / The Platt & Peck Co. · Project Gutenberg #66668"
+  }
+});

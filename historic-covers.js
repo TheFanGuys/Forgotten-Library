@@ -806,3 +806,21 @@ Object.assign(historicCovers,{
     "backSource": "https://archive.org/details/twohappyyearsinc00gord/page/n729/mode/1up"
   }
 });
+
+Object.assign(historicCovers,{
+  "66668": {
+    "path": "assets/covers/pg66668-historical.webp",
+    "width": 676,
+    "height": 950,
+    "date": 1909,
+    "credit": "Cornell University Library copy · Biodiversity Heritage Library / Internet Archive",
+    "source": "https://archive.org/details/CUbiodiversity2187167/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: T. C. & E. C. Jack; New York: The Platt & Peck Co. Undated title leaf. Gutenberg dates publication to 1909; Cornell catalogs its exact-imprint copy as 1910. Original lettered butterfly front and same copy’s matching unlettered cloth back.",
+    "backPath": "assets/covers/pg66668-historical-back.webp",
+    "backWidth": 661,
+    "backHeight": 950,
+    "backSource": "https://archive.org/details/CUbiodiversity2187167/page/n215/mode/1up"
+  }
+});
