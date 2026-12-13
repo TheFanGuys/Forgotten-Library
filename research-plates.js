@@ -880,3 +880,78 @@ Object.assign(plates, {
     "source": "#read/63803/5/mountain-clouds"
   }
 });
+
+Object.assign(plates, {
+  "65196/cyclamen-coiled-seed-stalk": {
+    "path": "assets/plates/roscoe-09-cyclamen.webp",
+    "width": 800,
+    "height": 961,
+    "fig": 9,
+    "caption": "Cyclamen coum. The tight coil near the middle is the seed stalk; the flower stalks above it are still upright.",
+    "alt": "Historical botanical engraving of pink cyclamen flowers, round leaves and a corm with roots. A seed stalk coils into a tight spiral beside the leaf stalks.",
+    "credit": "Margaret Roscoe; engraved by Robert Havell Jr. (1831 edition)",
+    "source": "https://www.gutenberg.org/cache/epub/65196/pg65196-images.html#img_images_fig35.jpg",
+    "rights": "Public domain in the United States; 1831 hand-colored engraving."
+  },
+  "65196/soldanella-snow-shelter": {
+    "path": "assets/plates/roscoe-14-soldanella.webp",
+    "width": 699,
+    "height": 1000,
+    "fig": 14,
+    "caption": "Soldanella Clusii, as named in Roscoe’s book. Its fringed bells hang above rounded leaves.",
+    "alt": "Historical engraving of an alpine soldanella with lavender, finely fringed, downward-facing bells and broad round leaves clustered at the base.",
+    "credit": "Margaret Roscoe; engraved by Robert Havell Jr. (1831 edition)",
+    "source": "https://www.gutenberg.org/cache/epub/65196/pg65196-images.html#img_images_fig40.jpg",
+    "rights": "Public domain in the United States; 1831 hand-colored engraving."
+  },
+  "65196/california-poppy-voyages": {
+    "path": "assets/plates/roscoe-33-california-poppy.webp",
+    "width": 756,
+    "height": 1060,
+    "fig": 33,
+    "caption": "California poppy (Eschscholtzia californica). The engraving shows open and partly open blooms, with details of the seed pod below.",
+    "alt": "Historical engraving of orange-yellow poppies above deeply divided blue-green leaves, with a seed pod drawn at the lower right.",
+    "credit": "Margaret Roscoe; engraved by Robert Havell Jr. (1831 edition)",
+    "source": "https://www.gutenberg.org/cache/epub/65196/pg65196-images.html#img_images_fig20.jpg",
+    "rights": "Public domain in the United States; 1831 hand-colored engraving."
+  },
+  "31006/sheet-formats": {
+    "path": "assets/plates/saunders-sheet-formats.svg",
+    "width": 900,
+    "height": 500,
+    "caption": "Folio, quarto, and octavo yield 4, 8, and 16 printed pages per sheet.",
+    "alt": "Three unfolded sheets have dashed divisions showing two, four, and eight page areas per side. Below each are the total numbers of leaves and pages.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/31006/1/sheet-formats"
+  },
+  "31006/stereotype-plate": {
+    "path": "assets/plates/saunders-stereotype-plate.svg",
+    "width": 900,
+    "height": 500,
+    "caption": "The face of a corrected setting was impressed in plaster, then reproduced in one metal plate.",
+    "alt": "Three diagrams show separate blocks of movable type, their recessed plaster mould, and a single raised metal plate.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/31006/2/stereotype-plate"
+  },
+  "31006/cloth-binding": {
+    "path": "assets/plates/saunders-cloth-binding.svg",
+    "width": 900,
+    "height": 500,
+    "caption": "Gilding could use individual letter tools or a solid brass block holding the entire title.",
+    "alt": "A leather spine receives five separate letter stamps, while a cloth spine takes the same title in one impression from a rectangular brass block.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/31006/3/cloth-binding"
+  },
+  "31006/proof-marks-before-after": {
+    "path": "assets/plates/saunders-proofs-1839.webp",
+    "width": 1130,
+    "height": 805,
+    "caption": "The 1839 manual puts its handwritten proof marks beside the same passage after correction. Facsimiles from printed pages 40 and 41.",
+    "alt": "Two scanned printing proofs side by side. The first has handwritten crossings-out, underlines, and numbered corrections down its right margin. The second shows the passage reset without those marks.",
+    "credit": "Saunders and Otley, 1839; Internet Archive scan via Project Gutenberg",
+    "source": "https://www.gutenberg.org/files/31006/31006-h/31006-h.htm#Page_40"
+  }
+});

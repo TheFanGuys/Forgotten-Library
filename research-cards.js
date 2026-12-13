@@ -2546,3 +2546,182 @@ Object.assign(coverage, {
     "scope": "9 numbered sections read"
   }
 });
+
+cards.push(...[
+  {
+    "book": "65196",
+    "id": "cyclamen-coiled-seed-stalk",
+    "source": "Spring · Plate 9",
+    "title": "A cyclamen stalk coils and lowers its seed capsule",
+    "summary": "After the flower fades, the stalk bearing the swelling capsule winds into a coil. Roscoe describes the stalk lowering the capsule to the ground before it opens, placing its seeds near the parent instead of releasing them high on an upright stem.",
+    "anchor": "foot stalk enclosing it in the centre, twists in the form of a screw",
+    "section": 7,
+    "paragraph": 39
+  },
+  {
+    "book": "65196",
+    "id": "soldanella-snow-shelter",
+    "source": "Spring · Plate 14",
+    "title": "Mountain snow sheltered the alpine snowbell from severe frost",
+    "summary": "Roscoe treated snow cover as protection rather than a threat to Soldanella, a mountain plant with hanging, fringed purple bells. She describes garden shelter as a substitute for the snow that covers the plant in its native mountains, and distinguishes that need from whether the plant is hardy at all.",
+    "anchor": "as a substitute for the snow of their native mountains",
+    "section": 8,
+    "paragraph": 40
+  },
+  {
+    "book": "65196",
+    "id": "clarkia-three-lobed-petals",
+    "source": "Summer · Plate 23",
+    "title": "The Clarkia flower has four petals, each with three lobes",
+    "summary": "Roscoe describes four purple-pink petals, each divided into three blunt lobes and horned at the base. The flowers sit singly where leaves meet the stem. The split petal tips are easier to see than the grooved seed capsule she describes in the same entry.",
+    "anchor": "petals four, trilobed, obtuse, horned at the base",
+    "section": 4,
+    "paragraph": 18
+  },
+  {
+    "book": "65196",
+    "id": "california-poppy-voyages",
+    "source": "Autumn · Plate 33",
+    "title": "How the California poppy reached British gardens",
+    "summary": "Roscoe traces the plant from Archibald Menzies’s 1792 observation on the Vancouver expedition to David Douglas’s 1826 shipment to the Horticultural Society. Its botanical name honors a different traveler, Johann Friedrich von Eschscholtz, who sailed with Otto von Kotzebue. The men who collected, sent, and lent their name to the plant were not the same person.",
+    "anchor": "during the expedition of Vancouver, in the year 1792",
+    "section": 4,
+    "paragraph": 39
+  },
+  {
+    "book": "65196",
+    "id": "coreopsis-by-the-leaf",
+    "source": "Autumn · Plate 35",
+    "title": "Roscoe tells two look-alike coreopsis plants apart by leaf shape",
+    "summary": "The yellow flower heads of Coreopsis grandiflora and C. lanceolata looked much alike to Roscoe. She points instead to their leaves: in her description of C. grandiflora, the leaves higher on the stem become narrower, while the lower leaves carry groups of three pointed leaflets.",
+    "anchor": "it is only to be distinguished by the leaf",
+    "section": 5,
+    "paragraph": 5
+  },
+  {
+    "book": "65196",
+    "id": "lobelia-fine-hairs",
+    "source": "Autumn · Plate 39",
+    "title": "Fine hairs distinguish Roscoe’s scarlet lobelias",
+    "summary": "Roscoe describes Lobelia fulgens as downy and the similar L. splendens as smooth, with redder foliage. Both are visually striking, but her distinction rests on a trait you can look for on the stem at close range, not on the intensity of the scarlet flower.",
+    "anchor": "devoid of that pubescence which distinguishes L. fulgens",
+    "section": 5,
+    "paragraph": 45
+  },
+  {
+    "book": "65196",
+    "id": "lupin-color-change",
+    "source": "Autumn · Plate 44",
+    "title": "The flowers of Lupinus mutabilis deepen in color as they age",
+    "summary": "In Roscoe’s description, the flowers start white and turn strikingly purple as they begin to fade. A spike with flowers of different ages can therefore show different colors. The same plate describes the leaflets spreading from a single point like fingers on a hand.",
+    "anchor": "white, changing to a beautiful purple as decay approaches",
+    "section": 11,
+    "paragraph": 23
+  },
+  {
+    "book": "65196",
+    "id": "commelina-lookalikes",
+    "source": "Autumn · Plate 47",
+    "title": "A paler blue flower is one clue to Roscoe’s Commelina",
+    "summary": "Roscoe compares Commelina cœlestis with the species it was often mistaken for, C. tuberosa. The plant she illustrates has a larger, paler flower and longer, narrower leaves. She credits the botanist Robert Sweet with comparing both plants directly rather than relying on their similar names.",
+    "anchor": "a larger and lighter coloured flower, longer and narrower leaves",
+    "section": 12,
+    "paragraph": 4
+  },
+  {
+    "book": "31006",
+    "id": "sheet-formats",
+    "source": "The Process of Printing",
+    "title": "One sheet could hold four, eight, or sixteen pages",
+    "summary": "In the manual’s examples, a sheet printed on both sides gives four pages in folio, eight in quarto, and sixteen in octavo. Those numbers count pages, not leaves. Folding a folio sheet once gives two leaves; each leaf has a front and back. The next paragraph calls arranging the type pages on the sheet imposition: the pages must read in order after folding, not necessarily in the order they lie on the press.",
+    "anchor": "if in Folio, four pages; if in Quarto, eight pages",
+    "section": 1,
+    "paragraph": 25
+  },
+  {
+    "book": "31006",
+    "id": "proof-press-or-revise",
+    "source": "The Process of Printing",
+    "title": "Writing “Press” on a proof released the print run",
+    "summary": "The printing office first checked a proof with two readers: one read the manuscript and one marked differences on the printed sheet. The author then got a corrected proof. Marking it “Revise” requested another corrected copy; marking it “Press” authorized the office, after its last check, to print the edition. The distinction mattered because an error missed before the run would be repeated on every copy.",
+    "anchor": "the order for Printing off the entire number of copies",
+    "section": 1,
+    "paragraph": 27
+  },
+  {
+    "book": "31006",
+    "id": "stereotype-plate",
+    "source": "Stereotype Printing",
+    "title": "A solid printing plate freed the movable type for other books",
+    "summary": "A stereotype plate reproduced the entire face of a corrected page of movable type as a single raised printing surface. The printer could dismantle the original setting and use those individual letters for something else while keeping the plate for later printings. The manual recommends this for Bibles and schoolbooks: keeping the type for every page of a popular, unchanging work tied up costly metal.",
+    "anchor": "a perfect counterpart of the Type is produced of each Page",
+    "section": 2,
+    "paragraph": 3
+  },
+  {
+    "book": "31006",
+    "id": "blank-left-page",
+    "source": "Preparation of the Manuscript",
+    "title": "Why printers wanted manuscripts written on one side",
+    "summary": "The manual suggests numbering the right-hand pages of a ruled notebook and writing the text there, leaving the facing pages free for notes or directions to the printer. Writing on just one side also let the printer split the copy between workers if speed mattered. Numbering kept the pieces in order if a pile was moved or a leaf misplaced.",
+    "anchor": "inserted on the opposite Blank Pages",
+    "section": 2,
+    "paragraph": 15
+  },
+  {
+    "book": "31006",
+    "id": "proof-marks-before-after",
+    "source": "Correcting the Press",
+    "title": "How the proofreader made a correction traceable",
+    "summary": "A mark in the text showed where to look; the matching mark in the margin told the compositor what to change. For a wrong letter, the manual shows a stroke through the faulty letter and the replacement beside a corresponding stroke in the margin. The 1839 book presents both the marked proof and the revised setting so readers can compare what the instructions changed.",
+    "anchor": "the Proof corrected; Secondly, the Proof Revised.",
+    "section": 3,
+    "paragraph": 7
+  },
+  {
+    "book": "31006",
+    "id": "proof-by-post",
+    "source": "Correcting the Press",
+    "title": "An envelope could double the postage on a proof",
+    "summary": "The manual tells authors outside London that an uncut proof sheet could go back and forth at single postage if addressed on the sheet itself. Putting the same proof into an envelope meant double postage. It also recommends keeping a second copy of each proof for reference while sending the marked one back to the printer.",
+    "anchor": "An Envelope would occasion Double Postage",
+    "section": 3,
+    "paragraph": 35
+  },
+  {
+    "book": "31006",
+    "id": "cloth-binding",
+    "source": "Choice of Binding",
+    "title": "A brass block stamped the whole spine title at once",
+    "summary": "The manual contrasts two methods of gilding: a leather binder could stamp each letter separately, while a cloth binder could impress a whole title using lettering cut on one brass block. That cut labor and made ornaments economical. The publishers point to their own manual as an example, but say the cloth cover was still less durable than a leather binding.",
+    "anchor": "the whole of the Lettering is cut on a solid piece of brass",
+    "section": 3,
+    "paragraph": 42
+  },
+  {
+    "book": "31006",
+    "id": "publishing-risk",
+    "source": "Publishing and Advertising",
+    "title": "Three book deals put the financial risk in different hands",
+    "summary": "The 1839 manual distinguishes three deals. The author could pay for publication and keep ownership, the publisher could assume some or all of the risk and share profit, or the publisher could buy the copyright and keep the proceeds. The authors of the manual were publishers themselves; they associate author-funded deals with debuts and outright purchase with authors whose demand was already established.",
+    "anchor": "the Publisher takes all or part of the risk, and divides the profit",
+    "section": 4,
+    "paragraph": 2
+  }
+]);
+
+Object.assign(coverage, {
+  "65196": {
+    "chapters_read": 0,
+    "chapters_total": 4,
+    "full_text_reviewed": false,
+    "scope": "8 plant accounts reviewed"
+  },
+  "31006": {
+    "chapters_read": 0,
+    "chapters_total": 14,
+    "chapters_covered": 6,
+    "full_text_reviewed": false,
+    "scope": "6 sections sampled"
+  }
+});
