@@ -665,7 +665,9 @@ window.ForgottenCensoredOriginals={
     "edition": "1914 Grant Richards first edition, London",
     "kind": "Historical publisher binding · front board",
     "source": "https://commons.wikimedia.org/wiki/File:Dubliners_(IA_dubliners00joycrich).pdf",
-    "rights": "U.S. public-domain scan from California Digital Library; gilt title on burgundy publisher cloth."
+    "rights": "U.S. public-domain scan from California Digital Library; gilt title on burgundy publisher cloth.",
+    "backFile": "joyce-dubliners-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Dubliners_(IA_dubliners00joycrich).pdf"
   },
   "cia-cult-of-intelligence": {
     "row": 1,
@@ -720,5 +722,100 @@ window.ForgottenCensoredOriginals={
     "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#cormier-chocolate-war",
     "rights": "Newly generated art; no original book jacket reproduced.",
     "interpretation": "A lone fundraiser carton breaks the repetition of the school locker room."
+  },
+  "descent": {
+    "row": 314,
+    "file": "descent-1871-front.webp",
+    "backFile": "descent-1871-back.webp",
+    "source": "https://www.biodiversitylibrary.org/item/192632",
+    "backSource": "https://www.biodiversitylibrary.org/item/192632",
+    "edition": "1871 John Murray London first edition, volume I",
+    "kind": "Original publisher binding · matching front and back",
+    "rights": "Smithsonian Libraries scan of the same copy, marked not in copyright by Biodiversity Heritage Library."
+  },
+  "cabell-jurgen": {
+    "file": "cabell-jurgen.webp",
+    "edition": "1919 Robert M. McBride first U.S. edition",
+    "kind": "Original front dust jacket by Russel Crofoot",
+    "source": "https://commons.wikimedia.org/wiki/File:Jurgen_Jacket_1919.jpg",
+    "rights": "Explicit U.S. public domain; 1919 cover sourced to Silver Stallion’s Cabell bibliography."
+  },
+  "sinclair-oil": {
+    "file": "sinclair-oil.webp",
+    "edition": "1927 Albert & Charles Boni first edition",
+    "kind": "Original front cover design",
+    "source": "https://commons.wikimedia.org/wiki/File:Oil!_(Upton_Sinclair_novel_-_cover_art).png",
+    "rights": "Explicit U.S. public domain; based on dated publisher design. No claim this depicts the Fig Leaf issue; image shows artwork without title."
+  },
+  "dreiser-american-tragedy": {
+    "file": "dreiser-american-tragedy.webp",
+    "edition": "1925 Boni & Liveright first U.S. edition, volume II",
+    "kind": "Original front and matching rear dust-jacket panels",
+    "source": "https://commons.wikimedia.org/wiki/File:An_American_Tragedy_volume_2_dust_jacket.jpg",
+    "rights": "Explicit U.S. public domain; front and rear cropped from same Royal Books jacket spread. Source spine explicitly names volume II. Archive spread preserved separately.",
+    "backFile": "dreiser-american-tragedy-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:An_American_Tragedy_volume_2_dust_jacket.jpg"
+  },
+  "grant-passing-great-race": {
+    "row": 157,
+    "file": "grant-passing-great-race.webp",
+    "edition": "1916 Charles Scribner’s Sons first U.S. edition",
+    "kind": "Original title-stamped front publisher’s board",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Passing_of_the_Great_Race_book_cover.jpg",
+    "rights": "Explicit U.S. public domain. Commons identifies first edition. Keep existing eugenics context; historical source not endorsement. Dealer-origin image cropped square to binding."
+  },
+  "klein-shock-doctrine": {
+    "row": 46,
+    "file": "klein-shock-doctrine-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#klein-shock-doctrine",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Reconstruction deeds and survey plans laid over a storm-damaged city."
+  },
+  "welsome-plutonium-files": {
+    "row": 47,
+    "file": "welsome-plutonium-files-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#welsome-plutonium-files",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A consent signature conspicuously absent from a stack of records."
+  },
+  "dark-money": {
+    "row": 78,
+    "file": "dark-money-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#dark-money",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A campaign placard hides a barely visible donor ledger."
+  },
+  "dick-scanner-darkly": {
+    "row": 210,
+    "file": "dick-scanner-darkly-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#dick-scanner-darkly",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Overlapping surveillance feeds fracture the same figure."
+  },
+  "james-children-of-men": {
+    "row": 211,
+    "file": "james-children-of-men-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#james-children-of-men",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An empty playground beyond a dark maternity ward."
+  },
+  "kazantzakis-last-temptation": {
+    "row": 233,
+    "file": "kazantzakis-last-temptation-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#kazantzakis-last-temptation",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "The shadow of a cross stretches across an ordinary domestic doorway."
   }
 };
