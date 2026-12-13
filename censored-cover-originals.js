@@ -221,5 +221,144 @@ window.ForgottenCensoredOriginals={
     "front": "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Index.pdf#page=4",
     "source": "https://www.nixonlibrary.gov/news/51st-anniversary-release-pentagon-papers",
     "rights": "U.S. federal government work; National Archives scan"
+  },
+  "remarque-all-quiet-western-front": {
+    "row": 398,
+    "edition": "1929 Putnam first English edition",
+    "kind": "original front design, digitally retouched",
+    "file": "remarque-all-quiet-western-front.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/3/3c/AllQuietEnglishCover.png",
+    "source": "https://commons.wikimedia.org/wiki/File:AllQuietEnglishCover.png",
+    "rights": "Public-domain jacket reproduction."
+  },
+  "pico-slaughterhouse-five": {
+    "row": 488,
+    "edition": "1969 Delacorte first edition",
+    "kind": "original Paul Bacon front dust jacket",
+    "file": "pico-slaughterhouse-five.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Slaughterhouse-Five_%28first_edition%29_-_Kurt_Vonnegut.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Slaughterhouse-Five_(first_edition)_-_Kurt_Vonnegut.jpg",
+    "rights": "Public-domain jacket reproduction."
+  },
+  "kafka-the-castle": {
+    "row": 208,
+    "edition": "1926 Kurt Wolff first German edition",
+    "kind": "original front dust jacket",
+    "file": "kafka-the-castle.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Franz_Kafka_-_Das_Schloss%2C_1926._Schutzumschlag.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Franz_Kafka_-_Das_Schloss,_1926._Schutzumschlag.jpg",
+    "rights": "Public domain; faithful image of a jacket published in 1926."
+  },
+  "whitman-leaves": {
+    "row": 369,
+    "edition": "1881–82 James R. Osgood, NYPL Berg copy formerly owned by William Douglas O’Connor",
+    "kind": "original front binding",
+    "file": "whitman-leaves.webp",
+    "front": "https://images.nypl.org/index.php?id=58896514&t=w",
+    "source": "https://old-digitalcollections.nypl.org/items/1b495770-16c1-013d-aa31-0242ac110003",
+    "rights": "NYPL US public domain",
+    "backFile": "whitman-leaves-back.webp",
+    "backSource": "https://old-digitalcollections.nypl.org/items/35009830-16c1-013d-be64-0242ac110002"
+  },
+  "mothman-prophecies": {
+    "row": 451,
+    "edition": "1975 first jacket",
+    "kind": "first-edition front dust jacket",
+    "file": "mothman-prophecies.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%22The_Mothman_Prophecies%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_Mothman_Prophecies%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "operation-trojan-horse": {
+    "row": 452,
+    "edition": "1970 Putnam first jacket; cover title begins UFOs",
+    "kind": "first-edition front dust jacket",
+    "file": "operation-trojan-horse.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%22Operation_Trojan_Horse%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Operation_Trojan_Horse%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "keel-eighth-tower": {
+    "row": 453,
+    "edition": "1975 first jacket",
+    "kind": "first-edition front dust jacket",
+    "file": "keel-eighth-tower.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%22The_Eighth_Tower%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_Eighth_Tower%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "vonnegut-cats-cradle": {
+    "row": 489,
+    "edition": "1963 Holt, Rinehart & Winston first U.S. jacket",
+    "kind": "original front dust jacket",
+    "file": "vonnegut-cats-cradle.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cat%27s_Cradle_dust_jacket.jpg",
+    "rights": "Commons US public domain; separately published jacket lacked a copyright notice.",
+    "backFile": "vonnegut-cats-cradle-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Cat%27s_Cradle_dust_jacket.jpg"
+  },
+  "school-index-16746756": {
+    "row": 490,
+    "edition": "1961 Simon & Schuster first jacket",
+    "kind": "original front dust jacket",
+    "file": "school-index-16746756.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Catch-22_(1961)_dust_jacket,_first_edition.jpg",
+    "rights": "Commons US public domain; separately published jacket lacked a copyright notice.",
+    "backFile": "school-index-16746756-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Catch-22_(1961)_dust_jacket,_first_edition.jpg"
+  },
+  "steinbeck-grapes-of-wrath": {
+    "row": 484,
+    "edition": "1939 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "steinbeck-grapes-of-wrath.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Grapes_of_Wrath_%281939_1st_ed_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Grapes_of_Wrath_%281939_1st_ed_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "steinbeck-of-mice-and-men": {
+    "row": 485,
+    "edition": "1937 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "steinbeck-of-mice-and-men.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Of_Mice_and_Men_%281937_1st_ed_dust_jacket%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Of_Mice_and_Men_%281937_1st_ed_dust_jacket%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "lee-to-kill-a-mockingbird": {
+    "row": 487,
+    "edition": "1960 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "lee-to-kill-a-mockingbird.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/4/4f/To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "malcolm-x-autobiography": {
+    "row": 498,
+    "edition": "1965 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "malcolm-x-autobiography.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_Autobiography_of_Malcolm_X_%281st_ed_dust_jacket_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Autobiography_of_Malcolm_X_%281st_ed_dust_jacket_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "school-index-726667": {
+    "row": 495,
+    "edition": "1940 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "school-index-726667.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Native_Son_%281940%29_front_cover%2C_first_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Native_Son_(1940)_front_cover,_first_edition.jpg",
+    "rights": "Commons US public domain; no jacket notice"
+  },
+  "pico-black-boy": {
+    "row": 496,
+    "edition": "1945 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "pico-black-boy.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/0/01/Black_Boy_%281945%29_1st_edition_front_cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Boy_(1945)_1st_edition_front_cover.jpg",
+    "rights": "Commons US public domain; no jacket notice"
   }
 };
