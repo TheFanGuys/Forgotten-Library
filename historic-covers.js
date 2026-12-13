@@ -824,3 +824,81 @@ Object.assign(historicCovers,{
     "backSource": "https://archive.org/details/CUbiodiversity2187167/page/n215/mode/1up"
   }
 });
+
+Object.assign(historicCovers,{
+  "1342": {
+    "date": 1894,
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London, George Allen, 1894. Hugh Thomson illustrations and George Saintsbury preface.",
+    "credit": "Original archived binding · Internet Archive digitization",
+    "path": "assets/covers/pg1342-historical.webp",
+    "width": 704,
+    "height": 1100,
+    "source": "https://archive.org/download/prideprejudice00aust/page/leaf1_s2.jpg",
+    "backPath": "assets/covers/pg1342-historical-back.webp",
+    "backWidth": 724,
+    "backHeight": 1100,
+    "backSource": "https://archive.org/download/prideprejudice00aust/page/leaf514_s2.jpg"
+  },
+  "69563": {
+    "date": 1901,
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Boston and New York, Houghton, Mifflin and Company, 1901. Library of Congress deposit stamp April 29, 1901.",
+    "credit": "Original archived binding · Internet Archive digitization",
+    "path": "assets/covers/pg69563-historical.webp",
+    "width": 762,
+    "height": 1100,
+    "source": "https://archive.org/download/everydaybirds00torr/page/leaf1_s2.jpg",
+    "backPath": "assets/covers/pg69563-historical-back.webp",
+    "backWidth": 731,
+    "backHeight": 1100,
+    "backSource": "https://archive.org/download/everydaybirds00torr/page/leaf154_s2.jpg"
+  },
+  "76247": {
+    "date": 1917,
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York, Frederick A. Stokes Company. Copyright leaf names Hutchison and 1917.",
+    "credit": "Original archived binding · Internet Archive digitization",
+    "path": "assets/covers/pg76247-historical.webp",
+    "width": 714,
+    "height": 1100,
+    "source": "https://archive.org/download/howjoywasfoundfa00hutc/page/leaf1_s2.jpg",
+    "backPath": "assets/covers/pg76247-historical-back.webp",
+    "backWidth": 709,
+    "backHeight": 1100,
+    "backSource": "https://archive.org/download/howjoywasfoundfa00hutc/page/leaf136_s2.jpg"
+  },
+  "76618": {
+    "date": 1907,
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York and London, G. P. Putnam’s Sons, 1907.",
+    "credit": "Original archived binding · Internet Archive digitization",
+    "path": "assets/covers/pg76618-historical.webp",
+    "width": 730,
+    "height": 1100,
+    "source": "https://archive.org/download/alpinefloraofcan00brow/page/leaf1_s2.jpg",
+    "backPath": "assets/covers/pg76618-historical-back.webp",
+    "backWidth": 717,
+    "backHeight": 1100,
+    "backSource": "https://archive.org/download/alpinefloraofcan00brow/page/leaf622_s2.jpg"
+  },
+  "75263": {
+    "date": 1910,
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York, The Platt & Peck Co., 1910. Gutenberg copyright leaf supplies year.",
+    "credit": "Original archived binding · Internet Archive digitization",
+    "path": "assets/covers/pg75263-historical.webp",
+    "width": 682,
+    "height": 1100,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/From_the_Heart_of_a_Friend_-_book_cover.png",
+    "backPath": "assets/covers/pg75263-historical-back.webp",
+    "backWidth": 679,
+    "backHeight": 1100,
+    "backSource": "https://upload.wikimedia.org/wikipedia/commons/9/9b/From_the_Heart_of_a_Friend_-_back_book_cover.png"
+  }
+});
