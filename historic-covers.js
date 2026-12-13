@@ -755,3 +755,54 @@ Object.assign(historicCovers,{
     "backSource": "https://archive.org/details/gaelicstateinpas00figg/page/n91/mode/1up"
   }
 });
+
+Object.assign(historicCovers,{
+  "30215": {
+    "path": "assets/covers/pg30215-historical.webp",
+    "width": 619,
+    "height": 950,
+    "date": 1903,
+    "kind": "historical",
+    "credit": "Getty Research Institute · Internet Archive digitization",
+    "source": "https://archive.org/details/intarsiamarquetr00jack_0/page/n0/mode/1up",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: Sands & Company, 1903. Original dark cloth front with gilt title, series bands and device, plus plain reverse board from the same Getty copy.",
+    "backPath": "assets/covers/pg30215-historical-back.webp",
+    "backWidth": 598,
+    "backHeight": 950,
+    "backSource": "https://archive.org/details/intarsiamarquetr00jack_0/page/n273/mode/1up"
+  },
+  "51626": {
+    "path": "assets/covers/pg51626-historical.webp",
+    "width": 641,
+    "height": 950,
+    "date": 1916,
+    "kind": "historical",
+    "credit": "Getty Research Institute · Internet Archive digitization",
+    "source": "https://archive.org/details/jacobeanfurnitur00cand/page/n0/mode/1up",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York: Frederick A. Stokes Company, 1916. Original dark cloth cover with gilt lettering and mounted antique chair illustration, plus matching back from the same Getty copy.",
+    "backPath": "assets/covers/pg51626-historical-back.webp",
+    "backWidth": 632,
+    "backHeight": 950,
+    "backSource": "https://archive.org/details/jacobeanfurnitur00cand/page/n105/mode/1up"
+  }
+});
+
+Object.assign(historicCovers,{
+  "78228": {
+    "path": "assets/covers/pg78228-historical.webp",
+    "width": 647,
+    "height": 1000,
+    "date": 1901,
+    "credit": "University of California Libraries copy · Internet Archive digitization",
+    "source": "https://archive.org/details/twohappyyearsinc00gord/page/n0/mode/1up",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: Chatto & Windus, 1901 new edition. Palm-illustrated front and matching palm-illustrated, unlettered back from the same archived copy. The library’s stickers on the front were retained.",
+    "backPath": "assets/covers/pg78228-historical-back.webp",
+    "backWidth": 650,
+    "backHeight": 1000,
+    "backSource": "https://archive.org/details/twohappyyearsinc00gord/page/n729/mode/1up"
+  }
+});
