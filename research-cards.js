@@ -4315,3 +4315,93 @@ Object.assign(coverage,{
     "full_text_reviewed": false
   }
 });
+
+cards.push(...[
+  {
+    "book": "78228",
+    "id": "78228-houseboat-dawn",
+    "source": "Chapter V · The Cruise of the Castle Jermyn",
+    "title": "A houseboat gave Gordon Cumming a place to watch the river wake up",
+    "summary": "After leaving Chilaw, the party rowed back in moonlight and anchored in the Luna-Oya so they could see the banks at dawn. The crew turned their brown sail into a tent ashore. In the morning she records the calls of barbets, kingfishers, parrots, and monkeys among reeds and climbing plants. The drawing shows the boat that made this unhurried stop possible.",
+    "anchor": "and there anchored, that we might get full enjoyment",
+    "section": 16,
+    "paragraph": 5
+  },
+  {
+    "book": "78228",
+    "id": "78228-highlands-above-palms",
+    "source": "Chapter VII · Nuwara Eliya",
+    "title": "In the high country, tree ferns took the place of palms",
+    "summary": "On the climb from Rambodda, Gordon Cumming first looked back over low country, then ahead into the grassy basin of Nuwara Eliya. She distinguishes it from the still higher Horton Plains, also known locally as Maha Eliya. There she describes peat, rhododendrons, dwarf bamboo, and tall tree ferns: a different landscape from the palm-fringed shores of her coastal journey.",
+    "anchor": "In place of palms we have tall tree-ferns",
+    "section": 20,
+    "paragraph": 18
+  },
+  {
+    "book": "78228",
+    "id": "78228-bamboo-grove",
+    "source": "Chapter IX · Kandy",
+    "title": "The giants at Peradeniya were grasses brought from overseas",
+    "summary": "Gordon Cumming saw large clumps of bamboo from Java and Malacca reflected in the stream at Peradeniya. She distinguishes them from a smaller yellow-stemmed bamboo native to the island and notes that numerous stems in a clump rise from an underground root system. The drawing and text record both the scale of the grove and the movement of living plants through a botanical garden.",
+    "anchor": "Splendid clumps of bamboo, imported from Java and Malacca",
+    "section": 26,
+    "paragraph": 48
+  },
+  {
+    "book": "78228",
+    "id": "78228-anuradhapura-water",
+    "source": "Chapter XIII · Anuradhapura and Mihintale",
+    "title": "A restored canal fed a network of reservoirs, not just one lake",
+    "summary": "In her account of Anuradhapura, the Yoda Ela carried water from Kala-wewa to Tissa-wewa, from which it was distributed to smaller tanks. She describes distinct tanks for drinking and cooking, bathing, and washing and watering animals. Her account shows why the return of water mattered to the town and its rice fields during long dry stretches.",
+    "anchor": "The Giant’s Canal, the Yoda Ela, brings the blessed water",
+    "section": 41,
+    "paragraph": 32
+  },
+  {
+    "book": "78228",
+    "id": "78228-round-shrine-moonstones",
+    "source": "Chapter XVIII · Pollanarua",
+    "title": "At the round shrine, the entrance stones carried their own scenes",
+    "summary": "At the Wata Dágé in Pollanarua, now Polonnaruwa, Gordon Cumming describes a circular brick building on a raised mound with stairways on four sides. At their feet she notes semicircular threshold stones carved with geese, elephants, and horses around a lotus. Her drawing looks beyond the circular shrine toward the seven-storied building, helping place it in the larger ruins.",
+    "anchor": "The moonstones at the base of these steps",
+    "section": 52,
+    "paragraph": 2
+  },
+  {
+    "book": "78228",
+    "id": "78228-gal-vihara-carved-rock",
+    "source": "Chapter XVIII · Pollanarua",
+    "title": "The dark rock forms both the sanctuary and the statues at Gal Vihara",
+    "summary": "Gordon Cumming singles out Gal Vihara from the ruins she visits at Polonnaruwa. She records three large outdoor figures in different poses, and describes another seated Buddha inside the rock-hewn shrine. Her drawing sets the seated, standing, and recumbent figures side by side, showing how each was made part of the same formation instead of standing on its own.",
+    "anchor": "a quite unique rock-temple, hollowed in a mass of dark-brown gneiss rock",
+    "section": 52,
+    "paragraph": 31
+  },
+  {
+    "book": "78228",
+    "id": "78228-banyan-and-palmyra",
+    "source": "Chapter XIX · Trincomalee—Saami Rock",
+    "title": "A banyan could start in the crown of a palmyra and outlast it",
+    "summary": "Gordon Cumming describes banyan seeds lodging in the rough fibre and old leaf stalks of palmyra palms. The banyans sent pale roots around the dark trunks, eventually enclosing some so completely that the palms died. She sketched a whole grove like this near Trincomalee and records that local people regarded the entwined trees with reverence.",
+    "anchor": "Sooner or later the ungrateful parasite strangles",
+    "section": 55,
+    "paragraph": 42
+  },
+  {
+    "book": "78228",
+    "id": "78228-peak-shadow",
+    "source": "Chapter XXV · Ascent of Adam’s Peak",
+    "title": "The summit threw a straight-edged shadow from a ragged mountain",
+    "summary": "Gordon Cumming watched a blue triangular shadow stretch east at sunset from Adam’s Peak, and saw it again in the opposite direction at dawn. As the sun climbed, the morning shadow shortened and faded across the mist. She was struck by how straight the edges looked despite the mountain’s rough shape. The frontispiece puts the shadow and the summit shrine in one view.",
+    "anchor": "the far-famed shadow of the Peak fell eastward",
+    "section": 71,
+    "paragraph": 25
+  }
+]);
+
+Object.assign(coverage,{
+  "78228": {
+    "scope": "8 selected source-linked passages on Gordon Cumming’s travels and observations.",
+    "full_text_reviewed": false
+  }
+});

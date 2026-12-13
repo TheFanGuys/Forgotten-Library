@@ -1843,3 +1843,60 @@ Object.assign(plates,{
     "credit": "Alfred Russel Wallace · Reeve and Co., London, 1853 · Project Gutenberg #71436"
   }
 });
+
+Object.assign(plates,{
+  "78228/78228-houseboat-dawn": {
+    "path": "assets/figures/ceylon-78228-p1021_ill.webp",
+    "width": 1500,
+    "height": 1054,
+    "caption": "OUR HOUSE-BOAT ON THE LUNA-OYA.",
+    "alt": "OUR HOUSE-BOAT ON THE LUNA-OYA.",
+    "source": "https://www.gutenberg.org/cache/epub/78228/pg78228-images.html#img_images_p1021_ill.jpg",
+    "credit": "Constance Frederica Gordon Cumming · Chatto & Windus, London, 1901 printing · Project Gutenberg #78228"
+  },
+  "78228/78228-highlands-above-palms": {
+    "path": "assets/figures/ceylon-78228-p1341_ill.webp",
+    "width": 1500,
+    "height": 1009,
+    "caption": "THE PLAINS OF NUWARA ELIYA.",
+    "alt": "THE PLAINS OF NUWARA ELIYA.",
+    "source": "https://www.gutenberg.org/cache/epub/78228/pg78228-images.html#img_images_p1341_ill.jpg",
+    "credit": "Constance Frederica Gordon Cumming · Chatto & Windus, London, 1901 printing · Project Gutenberg #78228"
+  },
+  "78228/78228-bamboo-grove": {
+    "path": "assets/figures/ceylon-78228-p1901_ill.webp",
+    "width": 1200,
+    "height": 837,
+    "caption": "GIGANTIC BAMBOOS, PERADENIYA.",
+    "alt": "GIGANTIC BAMBOOS, PERADENIYA.",
+    "source": "https://www.gutenberg.org/cache/epub/78228/pg78228-images.html#img_images_p1901_ill.jpg",
+    "credit": "Constance Frederica Gordon Cumming · Chatto & Windus, London, 1901 printing · Project Gutenberg #78228"
+  },
+  "78228/78228-round-shrine-moonstones": {
+    "path": "assets/figures/ceylon-78228-p3901_ill.webp",
+    "width": 1200,
+    "height": 792,
+    "caption": "THE WATA-DÁGÉ, OR ROUND TREASURE-HOUSE, POLLANARUA. (Looking to the Sat Mal Prasadé, or Seven-Storied Building.)",
+    "alt": "THE WATA-DÁGÉ, OR ROUND TREASURE-HOUSE, POLLANARUA. (Looking to the Sat Mal Prasadé, or Seven-Storied Building.)",
+    "source": "https://www.gutenberg.org/cache/epub/78228/pg78228-images.html#img_images_p3901_ill.jpg",
+    "credit": "Constance Frederica Gordon Cumming · Chatto & Windus, London, 1901 printing · Project Gutenberg #78228"
+  },
+  "78228/78228-gal-vihara-carved-rock": {
+    "path": "assets/figures/ceylon-78228-p3941_ill.webp",
+    "width": 1100,
+    "height": 771,
+    "caption": "THE GAL-VIHARA: ROCK TEMPLE AT POLLANARUA. (Sitting Buddha is 15 ft. above pedestal; erect, 23 ft.; recumbent, 46 ft.)",
+    "alt": "THE GAL-VIHARA: ROCK TEMPLE AT POLLANARUA. (Sitting Buddha is 15 ft. above pedestal; erect, 23 ft.; recumbent, 46 ft.)",
+    "source": "https://www.gutenberg.org/cache/epub/78228/pg78228-images.html#img_images_p3941_ill.jpg",
+    "credit": "Constance Frederica Gordon Cumming · Chatto & Windus, London, 1901 printing · Project Gutenberg #78228"
+  },
+  "78228/78228-peak-shadow": {
+    "path": "assets/figures/ceylon-78228-b0022_frontispiece.webp",
+    "width": 1500,
+    "height": 1003,
+    "caption": "SHRINE ON THE SUMMIT OF ADAM’S PEAK, AND THE SHADOW OF THE PEAK.",
+    "alt": "SHRINE ON THE SUMMIT OF ADAM’S PEAK, AND THE SHADOW OF THE PEAK.",
+    "source": "https://www.gutenberg.org/cache/epub/78228/pg78228-images.html#img_images_b0022_frontispiece.jpg",
+    "credit": "Constance Frederica Gordon Cumming · Chatto & Windus, London, 1901 printing · Project Gutenberg #78228"
+  }
+});
