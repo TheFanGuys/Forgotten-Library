@@ -1004,7 +1004,7 @@ export const cards = [
     "id": "japan-winter",
     "source": "Chapter I",
     "title": "February crops outside Yokohama",
-    "summary": "King finds wheat, barley, and onions already green on the plain in winter. The contrast with nearby uncultivated hills catches his attention before he has even left Yokohama by tram.",
+    "summary": "Before the electric tram had even left Yokohama, King saw wheat, barley and winter vegetables already green beside the tracks. He had left the United States in a storm that had disrupted telephone and telegraph lines. That contrast is what startled him; it is not a claim that all of Japan had the same growing conditions.",
     "anchor": "green with wheat",
     "section": 2,
     "paragraph": 25
@@ -1034,7 +1034,7 @@ export const cards = [
     "id": "kobe-winter",
     "source": "Chapter I",
     "title": "A straw screen sheltered winter violets",
-    "summary": "Between Kobe and Osaka, King sees violets in east–west beds screened with inclined straw. The screens reflect sunlight, hold warmth and break the wind close to the plants.",
+    "summary": "King saw English violets coming into bloom in beds about three feet wide. A four-foot rice-straw screen stood on the north side of each east–west bed and leaned south over the plants. In King’s account, it reflected sunlight, checked the wind, and reduced the loss of heat from the soil.",
     "anchor": "a garden of nearly an acre",
     "section": 2,
     "paragraph": 45
@@ -1154,7 +1154,7 @@ export const cards = [
     "id": "graves-high-ground",
     "source": "Chapter II",
     "title": "Graves on high ground left lower land for crops",
-    "summary": "Near the Canton Christian College on Honam, King observed graves on drier heights and crops in better-watered ravines. He contrasts the excavated shelves of hillside burials with the mounds he saw on plains.",
+    "summary": "Near Canton Christian College on Honam Island, King estimated that more than half the land in the vicinity was given over to graves. Burials occupied the higher, drier ground; crops occupied the ravines and lower land where water was easier to apply. The hillside burials used excavated shelves, rather than the mounds he had seen on plains.",
     "anchor": "marked by excavated shelves",
     "section": 3,
     "paragraph": 7
@@ -1164,7 +1164,7 @@ export const cards = [
     "id": "grave-land-grazing",
     "source": "Chapter II",
     "title": "Land out of the plow could still support livestock",
-    "summary": "The chapter documents livestock grazing among burial plots. King records grass being cut for fodder, fuel, and other uses. A buffalo on a mound makes his point plainly: land that wasn't plowed was not necessarily idle.",
+    "summary": "King saw grazing animals on land used for burials, sometimes with a water buffalo silhouetted atop a mound. Even where animals did not graze it, people cut the vegetation for feed, fuel, or to return to fields as green manure or compost. This is a separate observation from where the graves were placed: the land could still yield useful material without being plowed.",
     "anchor": "pastures for geese, sheep, goats and cattle",
     "section": 3,
     "paragraph": 7

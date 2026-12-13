@@ -1,14 +1,36 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Read and search historical books published before 1920.">
-<title>The Forgotten Library</title><link rel="stylesheet" href="./library-home.css?v=shelf-controls-1"><link rel="stylesheet" href="./book-covers.css?v=edition-art-1"><link rel="stylesheet" href="./gallery.css?v=1"></head>
+<title>The Forgotten Library</title><link rel="stylesheet" href="./library-home.css?v=shelf-controls-1"><link rel="stylesheet" href="./book-covers.css?v=edition-art-1"><link rel="stylesheet" href="./gallery.css?v=1"><link rel="stylesheet" href="./editorial.css?v=1"></head>
 <body><a class="skip" href="#shelf">Skip to books</a>
 <header class="masthead"><a class="brand" href="#"><svg class="mark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 5C9 2 6 3 2 3v15c4 0 7 0 10 3 3-3 6-3 10-3V3c-4 0-7-1-10 2v16M4 6c2-.2 4 .2 6 1m4 0c2-.8 4-1.2 6-1"/></svg> The Forgotten Library</a><nav aria-label="Library"><a href="#shelf">Library</a><a href="#subject-index">Subjects</a><a href="#authors-heading">Authors</a><a href="#research">Research</a><a href="#timeline">Timeline</a></nav></header>
 <main><section id="home"><noscript><p>Enable JavaScript to search and read the archive.</p></noscript>
-<div class="hero"><div class="hero-inner"><h1>The Forgotten Library</h1><span class="kicker">Knowledge Before 1920</span>
-<p class="hero-description">Explore historical books and read the original texts in one place.</p><form class="lookup" id="lookup" role="search"><input id="query" type="search" aria-label="Search titles, authors and book text" placeholder="Search books, authors, or a phrase"><button class="primary">Search inside books</button></form>
-<div class="hero-links"><a href="#shelf">Browse Library</a><a href="#subject-index">Explore Subjects</a><a href="#authors-heading">Find Authors</a><a href="#discoveries-heading">Discover Ideas</a><a href="#timeline">Browse Timeline</a></div></div></div>
+<div class="editorial-intro">
+<section class="editorial-spread" aria-labelledby="editorial-title">
+<div class="editorial-lead">
+<p class="editorial-eyebrow"><span></span> Books &amp; illustrations before 1920</p>
+<h1 id="editorial-title">The Forgotten<br>Library</h1>
+<p class="editorial-deck">Read the books. Unfold the plates. Follow the evidence to the original passage.</p>
+<div class="editorial-actions"><a href="#shelf" class="editorial-main-link">Browse the shelves <span aria-hidden="true">→</span></a><a href="#research" class="editorial-second-link">Search research cards</a></div>
+<form class="editorial-lookup" id="lookup" role="search"><label for="query">Search the original texts</label><div><input id="query" type="search" placeholder="Enter a phrase from a book"><button type="submit">Search</button></div></form>
+</div>
+<figure class="editorial-feature">
+<div class="editorial-feature-top"><span>From the archive</span><span>New York · 1843</span></div>
+<a class="editorial-feature-image" href="#read/66640/1//illustrations" aria-label="Open original Croton Aqueduct illustrations"><img src="./editorial/croton-dam.webp" width="1160" height="760" fetchpriority="high" alt="Black-and-white engraving looking upstream at Croton Dam, with a horse-drawn carriage crossing the narrow bridge and wooded hills behind it."></a>
+<figcaption><span class="editorial-plate">Plate XI</span><div><strong>Below the Croton Dam</strong><small>F. B. Tower, <i>Illustrations of the Croton Aqueduct</i></small><a href="#read/66640/6/first-water-in-manhattan">Read how the water reached Manhattan <span aria-hidden="true">→</span></a></div></figcaption>
+</figure>
+</section>
+<nav class="editorial-tabs" aria-label="Ways into the library"><a href="#shelf"><b>01</b> Shelves</a><a href="#subject-index"><b>02</b> Subjects</a><a href="#research"><b>03</b> Research</a><a href="#editionGalleryIndex"><b>04</b> Plates</a></nav>
+</div>
 <div class="library-content">
+<section class="editorial-trails" aria-labelledby="trails-title">
+<div class="editorial-trail-head"><p class="editorial-eyebrow"><span></span> Three ways in</p><h2 id="trails-title">Open a drawer.</h2></div>
+<div class="editorial-trail-grid">
+<a href="#read/65196/7/cyclamen-coiled-seed-stalk"><img src="./assets/plates/roscoe-09-cyclamen.webp" alt="" loading="lazy"><div><small>Botanical plates · 1831</small><strong>How a cyclamen plants its seeds</strong><span>Open Roscoe’s hand-colored plate →</span></div></a>
+<a href="#read/944/1//illustrations"><img src="./assets/figures/darwin-944-0411.webp" alt="" loading="lazy"><div><small>Voyages &amp; field notes</small><strong>Four beaks from the Galápagos</strong><span>Open the Beagle image collection →</span></div></a>
+<a href="#read/31006/1"><img src="./assets/plates/saunders-proofs-1839.webp" alt="" loading="lazy"><div><small>Print &amp; craft · 1839</small><strong>Inside a printer’s workshop</strong><span>Read the original printing manual →</span></div></a>
+</div></section>
+
 <section class="section subjects" id="subject-index" aria-labelledby="subject-heading"><div class="section-label"><h2 id="subject-heading">Explore by Subject</h2></div><div id="subjects" class="subject"></div></section>
 <div class="collections">
 <section class="collection" aria-labelledby="featured-heading"><h2 id="featured-heading">Featured Books</h2><div id="featured" class="entries"></div></section>
@@ -29,4 +51,4 @@
 </form><p id="summary" class="status" role="status"></p><div class="cards" id="cards"></div><nav id="shelfPager" class="readnav" aria-label="Shelf pages" hidden><button id="shelfPrev" type="button">Previous</button><span id="shelfPageLabel"></span><button id="shelfNext" type="button">Next</button></nav></section>
 </div></section>
 <section id="reader" class="reader" hidden><p><a href="#shelf">← Back to shelves</a></p><div class="reader-header"><div id="readerCover"></div><div><span id="eyebrow" class="kicker"></span><h2 id="title"></h2><p id="edition" class="status"></p></div></div><div class="readnav"><button id="prev">Previous</button><select id="part" aria-label="Reading section"></select><button id="next">Next</button><a id="download" class="download" download>Download full text</a><a id="source" class="download">Source record</a></div><div id="readerGallery"></div><details id="readerResearch" class="reader-research" hidden><summary></summary><div class="entries"></div></details><article id="body" class="text"></article></section>
-</main><footer>The Forgotten Library · Texts from <a href="https://www.gutenberg.org/">Project Gutenberg</a>.</footer><script src="./catalog-organizer.js?v=shelf-controls-1"></script><script type="module" src="./reader.js?v=croton-library-2"></script></body></html>
+</main><footer>The Forgotten Library · Texts from <a href="https://www.gutenberg.org/">Project Gutenberg</a>.</footer><script src="./catalog-organizer.js?v=shelf-controls-1"></script><script type="module" src="./reader.js?v=editorial-retro-1"></script></body></html>

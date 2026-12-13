@@ -3,7 +3,7 @@ import {editionGallery} from './edition-gallery.js?v=2';
 import {bookCover, readerJacket} from './book-covers.js?v=edition-art-2';
 import {plates} from './research-plates.js?v=croton-library-1';
 
-import {cards,coverage} from './research-cards.js?v=croton-library-1';
+import {cards,coverage} from './research-cards.js?v=retro-king-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const cache=new Map();
@@ -132,6 +132,7 @@ const researchLink = (card, label) => {
  return a;
 };
 const chapterTitles={
+ '5350':["First Glimpses of Japan","Grave Lands of China","To Hongkong and Canton","Up the Si-Kiang, West River","Extent of Canalization and Surface Fitting of Fields","Some Customs of the Common People","The Fuel Problem, Building and Textile Materials"],
  '4525':['What Goes to Make Up Permanent Fertility','The Nitrogen Problem and Its Economical Solution','Phosphorus: The Master Key to Permanent Agriculture','Permanent Soil Fertility: Profits and Future Values'],
  '20772':['The Soil','The Soil and the Plant','The Plant','How to Raise a Fruit Tree','Horticulture','The Diseases of Plants','Orchard, Garden, and Field Insects','Farm Crops','Feed Stuffs','Domestic Animals','Farm Dairying','Miscellaneous']
 };
