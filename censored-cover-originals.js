@@ -1072,5 +1072,112 @@ window.ForgottenCensoredOriginals={
     "kind": "Original printed front wrapper (not dust jacket)",
     "source": "https://commons.wikimedia.org/wiki/File:Burroughs_The_Naked_Lunch_cover_1959.png",
     "rights": "Commons identifies the wrapper’s basic typography and geometric frame as ineligible for copyright."
+  },
+  "stockwell-praetorian-guard": {
+    "row": 19,
+    "file": "stockwell-praetorian-guard-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#stockwell-praetorian-guard",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A globe cut by light through a colonnade."
+  },
+  "baer-company-we-keep": {
+    "row": 20,
+    "file": "baer-company-we-keep-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#baer-company-we-keep",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Two unmarked passports cross on a hotel key rack."
+  },
+  "hersh-price-of-power": {
+    "row": 74,
+    "file": "hersh-price-of-power-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#hersh-price-of-power",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Dark carbon papers ghost through a diplomat’s statement."
+  },
+  "last-investigation": {
+    "row": 89,
+    "file": "last-investigation-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#last-investigation",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An investigative index and notebook evoke unfinished congressional work."
+  },
+  "marx-capital-vol-1": {
+    "row": 128,
+    "file": "marx-capital-vol-1-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#marx-capital-vol-1",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A textile shuttle threads through the ruled marks of a time ledger."
+  },
+  "admati-bankers-new-clothes": {
+    "row": 477,
+    "file": "admati-bankers-new-clothes-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#admati-bankers-new-clothes",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A tower of paper obligations rests on a narrow base of capital."
+  },
+  "kinzer-dulles-brothers": {
+    "row": 418,
+    "file": "kinzer-dulles-brothers-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#kinzer-dulles-brothers",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Two diplomatic nameplates face one globe."
+  },
+  "sutton-wall-street-hitler": {
+    "row": 470,
+    "file": "sutton-wall-street-hitler-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#sutton-wall-street-hitler",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Interwar investment and industry ledgers divided by a dark fold."
+  },
+  "malthus-principle-population": {
+    "row": 296,
+    "file": "malthus-principle-population-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#malthus-principle-population",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An agricultural plot plan depicts the land available to support a population."
+  },
+  "quigley-tragedy-hope": {
+    "row": 286,
+    "file": "quigley-tragedy-hope-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#quigley-tragedy-hope",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Assembled railway maps suggest different historical forces converging."
+  },
+  "fort": {
+    "row": 429,
+    "file": "fort-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#fort",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An anomalous dot appears outside the chart frame."
+  },
+  "walpole-castle-otranto": {
+    "row": 385,
+    "file": "walpole-otranto-final.webp",
+    "edition": "1791 London edition, British Library c154i20; not the first edition",
+    "kind": "Historical front binding · Etruscan border, attributed to Edwards of Halifax",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Castle_of_Otranto_-_Upper_cover_(c154i20).jpg",
+    "rights": "British Library image released CC0; historic binding in the public domain."
   }
 };
