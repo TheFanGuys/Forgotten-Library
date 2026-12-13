@@ -316,11 +316,29 @@ $('researchSearchBooks').onclick=()=>{
  subject=era=author='';$('query').value=term;searchInside=true;render();shelf();
 };
 
+const pageNavs=[['prev','part','next'],['prevBottom','partBottom','nextBottom']].map(ids=>ids.map($));
+let continueReadingAt;
+function syncPageNav(total){
+ for(const [prev,picker,next] of pageNavs){
+  if(picker.options.length!==total){
+   const options=document.createDocumentFragment();
+   for(let i=1;i<=total;i++)options.append(new Option('Page '+i+' of '+total,i));
+   picker.replaceChildren(options);
+  }
+  picker.value=part;
+  picker.disabled=total===1;
+  prev.disabled=part===1;
+  next.disabled=part===total;
+ }
+}
 async function route(){
+ const continueReading=continueReadingAt===location.hash;
+ continueReadingAt=undefined;
  const epoch=++readEpoch;
  const [action,id,num,note,panel]=location.hash.slice(1).split('/');
  active=action==='read'?rows.find(r=>r.id===id):null;
- $('home').hidden=!!active;$('reader').hidden=!active;
+ $('home').hidden=!!active;$('reader').hidden=!active;$('readingPages').hidden=true;
+ for(const controls of pageNavs)for(const control of controls)control.disabled=true;
  if(!active){render();if(action==='illustrations'){setPlateFilter(true);$('research').scrollIntoView();}else if(action)document.getElementById(action)?.scrollIntoView();return;}
  const chosen=active;
  if($('readerGallery').dataset.book!==chosen.id){const g=editionGallery(chosen);$('readerGallery').replaceChildren(...(g?[g]:[]));$('readerGallery').dataset.book=chosen.id;}
@@ -331,8 +349,7 @@ async function route(){
  if(epoch!==readEpoch)return;
  part=Math.max(1,Math.min(active.sections,Math.floor(Number(num))||1));const r=active;
  $('title').textContent=r.title;$('eyebrow').textContent=r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year);
- $('edition').textContent=r.author+(r.edition_year?' · Edition: '+r.edition_year:'')+(r.note?' · '+r.note:'')+(r.edition_check?' '+r.edition_check:'')+' Reading sections are not printed pages.';
- $('part').replaceChildren(...Array.from({length:r.sections},(_,i)=>new Option('Section '+(i+1),i+1)));$('part').value=part;
+ $('edition').textContent=r.author+(r.edition_year?' · Edition: '+r.edition_year:'')+(r.note?' · '+r.note:'')+(r.edition_check?' '+r.edition_check:'')+' Reader page numbers differ from printed page numbers.';
  const section=bookData.chunks[part-1]||'Text not available.';
  const notes=cards.filter(c=>c.book===r.id), guide=$('readerResearch');
  guide.hidden=!notes.length;guide.open=false;
@@ -367,7 +384,20 @@ async function route(){
  const blob=new Blob([bookData.raw],{type:'text/plain;charset=utf-8'});
  if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);
  $('download').href=URL.createObjectURL(blob);$('download').download='pg'+r.id+'.txt';$('source').href=r.edition_source||r.source;
- $('prev').disabled=part===1;$('next').disabled=part===r.sections;if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else if(panel==='illustrations'&&$('readerGallery').firstElementChild){const gallery=$('readerGallery').firstElementChild;gallery.open=true;gallery.scrollIntoView({block:'start'});}else window.scrollTo(0,0);
+ syncPageNav(r.sections);$('readingPages').hidden=false;
+ if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else if(panel==='illustrations'&&$('readerGallery').firstElementChild){const gallery=$('readerGallery').firstElementChild;gallery.open=true;gallery.scrollIntoView({block:'start'});}else if(continueReading){$('body').focus({preventScroll:true});$('body').scrollIntoView({block:'start'});}else window.scrollTo(0,0);
 }
-const go=i=>{if(!active)return;location.hash='read/'+active.id+'/'+i;};
-$('prev').onclick=()=>go(part-1);$('next').onclick=()=>go(part+1);$('part').onchange=e=>go(e.target.value);addEventListener('hashchange',route);route();
+function go(i,fromBottom){
+ if(!active||i<1||i>active.sections)return;
+ const hash='#read/'+active.id+'/'+i;
+ if(hash===location.hash)return;
+ if(fromBottom)continueReadingAt=hash;
+ location.hash=hash;
+}
+for(const [prev,picker,next] of pageNavs){
+ const fromBottom=picker.id==='partBottom';
+ prev.onclick=()=>go(part-1,fromBottom);
+ next.onclick=()=>go(part+1,fromBottom);
+ picker.onchange=()=>go(Number(picker.value),fromBottom);
+}
+addEventListener('hashchange',route);route();
