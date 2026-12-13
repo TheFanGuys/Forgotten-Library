@@ -34,7 +34,11 @@ export const historicCovers = {
     "source": "https://commons.wikimedia.org/wiki/File:The_Wonderful_Wizard_of_Oz_-_W.W._Denslow_cover.jpg",
     "kind": "historical",
     "rights": "Public domain in the U.S.",
-    "edition": "Chicago/New York: George M. Hill Co., 1900; cover copyright 1899."
+    "edition": "Chicago/New York: George M. Hill Co., 1900; cover copyright 1899.",
+    "backPath": "assets/covers/pg55-historical-back.webp",
+    "backWidth": 550,
+    "backHeight": 713,
+    "backSource": "https://commons.wikimedia.org/wiki/File:The_Wonderful_Wizard_of_Oz_-_W.W._Denslow_cover_(back).jpg"
   },
   "35": {
     "path": "assets/covers/pg35-historical.webp",
@@ -255,7 +259,11 @@ export const historicCovers = {
     "source": "https://archive.org/details/littlewomenormeg01alco/page/n0/mode/1up",
     "kind": "historical",
     "rights": "Public domain in the U.S.",
-    "edition": "Boston: Roberts Brothers, 1868; volume I, first printing (this reader combines both parts)."
+    "edition": "Boston: Roberts Brothers, 1868; volume I, first printing (this reader combines both parts).",
+    "backPath": "assets/covers/pg514-historical-back.webp",
+    "backWidth": 486,
+    "backHeight": 820,
+    "backSource": "https://archive.org/details/littlewomenormeg01alco/page/n369/mode/1up"
   },
   "834": {
     "path": "assets/covers/pg834-historical.webp",
@@ -266,7 +274,11 @@ export const historicCovers = {
     "source": "https://archive.org/details/memoirsofsherloc00doylrich/page/n0/mode/1up",
     "kind": "historical",
     "rights": "Public domain in the U.S.",
-    "edition": "London: George Newnes, 1894 imprint; front board of the first British collection."
+    "edition": "London: George Newnes, 1894 imprint; front board of the first British collection.",
+    "backPath": "assets/covers/pg834-historical-back.webp",
+    "backWidth": 543,
+    "backHeight": 820,
+    "backSource": "https://archive.org/details/memoirsofsherloc00doylrich/page/n295/mode/1up"
   },
   "33": {
     "path": "assets/covers/pg33-historical.webp",
@@ -277,6 +289,43 @@ export const historicCovers = {
     "source": "https://archive.org/details/letterromscarlet00hawtrich/page/n0/mode/1up",
     "kind": "historical",
     "rights": "Public domain in the U.S.",
-    "edition": "Boston: Ticknor, Reed, and Fields, 1850; cloth front board of the Bancroft copy."
+    "edition": "Boston: Ticknor, Reed, and Fields, 1850; cloth front board of the Bancroft copy.",
+    "backPath": "assets/covers/pg33-historical-back.webp",
+    "backWidth": 475,
+    "backHeight": 820,
+    "backSource": "https://archive.org/details/letterromscarlet00hawtrich/page/n325/mode/1up"
+  },
+  "45": {
+    "path": "assets/covers/pg45-historical.webp",
+    "width": 550,
+    "height": 801,
+    "date": 1908,
+    "credit": "George Fort Gibbs; Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Anne_of_Green_Gables_-_cover.png",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Boston: L. C. Page & Company, 1908 first edition."
+  },
+  "11": {
+    "path": "assets/covers/pg11-historical.webp",
+    "width": 530,
+    "height": 820,
+    "date": 1866,
+    "credit": "J. Willard Marriott Library, University of Utah; Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Alice%27s_Adventures_in_Wonderland_cover_(1865).jpg",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: Macmillan, first edition, second printing. Released December 1865 with an 1866 imprint."
+  },
+  "16": {
+    "path": "assets/covers/pg16-historical.webp",
+    "width": 549,
+    "height": 759,
+    "date": 1911,
+    "credit": "Francis Donkin Bedford; photograph released into the public domain by IndianCaverns (Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_Pan_Cover_1911_b.JPG",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: Hodder & Stoughton, 1911 first British book edition, titled Peter and Wendy."
   }
 };

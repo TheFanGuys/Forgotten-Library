@@ -1573,8 +1573,8 @@ export const cards = [
     "book": "5350",
     "id": "steam-shaped-fork",
     "source": "Chapter IV",
-    "title": "A wooden pitchfork was grown, then shaped with steam",
-    "summary": "King describes shaping a selected growth of wood so its three branches could spread into the prongs of a fork. His interpreter holds an example used for turning wheat.",
+    "title": "Three branches became the prongs of a wheat fork",
+    "summary": "Figure 46 shows a wheat-turning fork shaped from a small tree that already had three main branches. King connects the fork to a steaming method he saw a shipbuilder use on a plank: heat softened the wet wood so it would bend. The photo shows King’s interpreter holding the finished fork; the woman at right used it to turn wheat.",
     "anchor": "a wooden fork shaped in the manner described",
     "section": 4,
     "paragraph": 13
@@ -1693,8 +1693,8 @@ export const cards = [
     "book": "5350",
     "id": "early-morning-warp",
     "source": "Chapter VI",
-    "title": "Weavers laid out their warp threads in the still morning air",
-    "summary": "King saw long warp threads arranged by roadsides and in open spaces. Workers rolled the prepared threads onto a stretcher and carried them home to weave.",
+    "title": "Weavers prepared the cotton warp outdoors and wove it at home",
+    "summary": "King repeatedly saw people outside the city lay out the long lengthwise threads of cotton cloth, called the warp, in open places or beside roads. He saw the work only in the still early morning. The workers then rolled the prepared threads onto a stretcher and took them home to weave. Figure 65 shows this step before the threads reached the loom.",
     "anchor": "when the air was still",
     "section": 5,
     "paragraph": 10
@@ -2977,5 +2977,127 @@ Object.assign(coverage, {
     "chapters_total": 0,
     "full_text_reviewed": false,
     "scope": "Design and selected engineering passages reviewed"
+  }
+});
+
+cards.push(...[
+  {
+    "book": "31415",
+    "id": "color-through-the-glass",
+    "source": "Materials · Chapter I",
+    "title": "The color came from the glass, not the painted faces",
+    "summary": "Whall distinguishes the colors built into the sheets from the brown pigment painted onto their surfaces. Pieces cut from colored glass supply the robes, figures and architecture. Fired brown shading supplies eyes, features and folds; grooved lead strips join the pieces into the picture.",
+    "anchor": "merely with brown shading",
+    "section": 3,
+    "paragraph": 9
+  },
+  {
+    "book": "31415",
+    "id": "flattening-stone-texture",
+    "source": "Materials · Chapter I",
+    "title": "The flattening stone left a dimpled surface",
+    "summary": "Whall describes a blown cylinder cut lengthwise and opened into a sheet on a flattening stone. He attributes the characteristic dimples in this kind of glass to contact with the stone. The texture was a trace of making the sheet, not a pattern painted onto the finished window.",
+    "anchor": "opened out upon a flattening-stone",
+    "section": 3,
+    "paragraph": 17
+  },
+  {
+    "book": "31415",
+    "id": "flashed-ruby-glass",
+    "source": "Materials · Chapter I",
+    "title": "Ruby glass could be a thin red layer fused to a clear base",
+    "summary": "In Whall’s account, a partly formed bubble of white glass picks up red or blue glass before blowing. The outer color spreads into a thin layer fused to the base, making a single sheet with two layers. Whall says most ruby glass was made this way. Here white means the uncolored base, not an opaque white coating.",
+    "anchor": "thin film closely united to",
+    "section": 3,
+    "paragraph": 18
+  },
+  {
+    "book": "31415",
+    "id": "tool-handle-design",
+    "source": "Workshop tools · Chapter II · Figs. 3–4",
+    "title": "A flat spot on the cutter handle gave the forefinger control",
+    "summary": "Whall compares modern diamond-cutter handles with the older wooden pattern. The forefinger both guides and presses the cutter, but some handles leave only a narrow edge beneath it. Others provide a flat surface but too little body to grip. Figures 3–4 show the handle he preferred.",
+    "anchor": "the pressure of the _forefinger_ both guiding the cut",
+    "section": 3,
+    "paragraph": 25
+  },
+  {
+    "book": "31415",
+    "id": "heraldic-outlines",
+    "source": "Painting · Chapter III · Figs. 22–22A",
+    "title": "Heraldic plates taught painters to draw in bold outlines",
+    "summary": "Whall recommends the illustrations of the Knights of the Garter’s stall plates at Windsor as models for beginners. Their bold outlines give students practice in turning a complex design into clear lines. The broad areas within those lines let the same exercise teach flat washes.",
+    "anchor": "stall-plates of the Knights of the Garter at Windsor",
+    "section": 5,
+    "paragraph": 12
+  },
+  {
+    "book": "31415",
+    "id": "outline-from-two-tools",
+    "source": "Painting · Chapter III · Figs. 25–26",
+    "title": "The apprentice shaped an outline by adding and lifting paint",
+    "summary": "Whall’s outline exercise uses a brush to strengthen thin marks and a needle or stick to pare back heavy ones. He prints an original and an apprentice’s copy side by side so readers can judge how closely that combination could reproduce the model.",
+    "anchor": "adding colour with the brush where the lines are too fine",
+    "section": 5,
+    "paragraph": 33
+  },
+  {
+    "book": "31415",
+    "id": "stipple-and-film",
+    "source": "Painting · Chapter VI · Fig. 41",
+    "title": "The same pigment could pass more light as stipple",
+    "summary": "Whall compares two ways to shade a sheet. In a smooth film, the pigment covers the surface continuously; in stipple it is distributed in small separate marks. For the same amount of pigment, he says the smooth film blocks more light.",
+    "anchor": "obscures much more light used in film than used in stipple",
+    "section": 7,
+    "paragraph": 8
+  },
+  {
+    "book": "31415",
+    "id": "fitting-stone-groove",
+    "source": "Fitting the window · Chapter X · Fig. 47",
+    "title": "The visible window opening was not the full glass size",
+    "summary": "Whall distinguishes the visible opening from the full size of the glass set into it. The groove is cut into the flat stone return, running perpendicular to the wall face, and the edge of the glass sits inside that groove. Figure 47 shows how the visible opening and concealed edge relate.",
+    "anchor": "it is in this flat piece that the groove is cut to receive the glass",
+    "section": 8,
+    "paragraph": 38
+  },
+  {
+    "book": "31415",
+    "id": "false-lead-lines",
+    "source": "Window design · Chapter XIV · Plate XIII",
+    "title": "Painted mock lead lines made the workshop test more realistic",
+    "summary": "Between glass pieces temporarily mounted for painting, narrow gaps showed up as bright lines. In the finished window those same seams would be dark lead against daylight. Whall suggested painting temporary dark lines on the back of the workshop plate so painters could judge the glass against the kind of seams it would actually have.",
+    "anchor": "paint false lead lines on the back of the plate",
+    "section": 10,
+    "paragraph": 24
+  },
+  {
+    "book": "31415",
+    "id": "bars-before-drawing",
+    "source": "Window design · Chapter XIV",
+    "title": "Whall preferred laying out the support bars before drawing",
+    "summary": "Whall would usually position the supporting bars before composing the picture. Their spacing is constrained by the window structure and cannot be adjusted freely to suit the drawing. He treats the bars as part of the design problem, not as an intrusion, but leaves room for exceptions.",
+    "anchor": "put the bars in first, and adapt the composition to them",
+    "section": 10,
+    "paragraph": 27
+  },
+  {
+    "book": "31415",
+    "id": "collotypes-omit-light-and-scale",
+    "source": "Notes on the plates",
+    "title": "The printed plates could not show the glass’s color or scale",
+    "summary": "Whall warns that the collotype plates in the volume lose two essential qualities of the window: its scale and its color. He treats them as diagrams for studying specific choices, not as substitutes for seeing stained glass in place.",
+    "anchor": "we cannot have either the scale of it or the colour",
+    "section": 19,
+    "paragraph": 41
+  }
+]);
+
+Object.assign(coverage, {
+  "31415": {
+    "chapters_read": 0,
+    "chapters_total": 0,
+    "full_text_reviewed": false,
+    "scope": "Selected passages on glassmaking, workshop practice, window design and reproduction reviewed"
   }
 });

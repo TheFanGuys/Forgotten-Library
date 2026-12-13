@@ -1,7 +1,7 @@
-import {editionFigures} from './edition-figures.js?v=roscoe-1';
-import {editionGallery} from './edition-gallery.js?v=roscoe-1';
-import {bookCover, readerJacket} from './book-covers.js?v=retro-3';
-import {plates} from './research-plates.js?v=croton-library-1';
+import {editionFigures} from './edition-figures.js?v=whall-1';
+import {editionGallery} from './edition-gallery.js?v=whall-1';
+import {bookCover, readerJacket} from './book-covers.js?v=whall-1';
+import {plates} from './research-plates.js?v=whall-catalog-1';
 
 import {cards,coverage} from './research-cards.js?v=retro-king-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});

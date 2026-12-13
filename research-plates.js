@@ -1027,3 +1027,42 @@ Object.assign(plates, {
     "path": "assets/figures/croton-66640-i-110a.webp"
   }
 });
+
+Object.assign(plates, {
+  "31415/tool-handle-design": {
+    "width": 120,
+    "height": 551,
+    "caption": "Figs. 3–4: Glass-cutter handle designs",
+    "alt": "Two diagrammed tool handles, showing a slimmer body and a contrasting shape.",
+    "credit": "C. W. Whall, Stained Glass Work · D. Appleton, 1914",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/31415/pg31415-images.html#img_images_fig0304.jpg",
+    "path": "assets/figures/whall-31415-fig0304.webp"
+  },
+  "31415/heraldic-outlines": {
+    "width": 400,
+    "height": 458,
+    "caption": "Fig. 22: Garter heraldry as an outline study",
+    "alt": "A black-and-white heraldic plate with a shield, patterned forms, and decorative lettering.",
+    "credit": "C. W. Whall, Stained Glass Work · D. Appleton, 1914",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/31415/pg31415-images.html#img_images_fig22.jpg",
+    "path": "assets/figures/whall-31415-fig22.webp"
+  },
+  "31415/stipple-and-film": {
+    "width": 98,
+    "height": 399,
+    "caption": "Fig. 41: Stippling brush",
+    "alt": "A narrow drawing of a brush with a straight handle and flared bristles.",
+    "credit": "C. W. Whall, Stained Glass Work · D. Appleton, 1914",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/31415/pg31415-images.html#img_images_fig41.jpg",
+    "path": "assets/figures/whall-31415-fig41.webp"
+  },
+  "31415/fitting-stone-groove": {
+    "width": 400,
+    "height": 245,
+    "caption": "Fig. 47: The window set in a stone groove",
+    "alt": "A technical cross-section showing the junction of stonework and the glazing assembly.",
+    "credit": "C. W. Whall, Stained Glass Work · D. Appleton, 1914",
+    "source": "https://mirror.cs.odu.edu/gutenberg-epub/31415/pg31415-images.html#img_images_fig47.jpg",
+    "path": "assets/figures/whall-31415-fig47.webp"
+  }
+});
