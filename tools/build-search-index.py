@@ -13,7 +13,7 @@ uses it to pick candidate books, then downloads just the books on the visible
 results page to find the exact passage. Tokenizing here must match
 `words()` in search.js: accents removed, lower case, runs of a-z and 0-9.
 """
-import gzip, json, os, re, sys, unicodedata
+import gzip, hashlib, json, os, re, sys, unicodedata
 from collections import Counter, defaultdict
 from multiprocessing import Pool
 
@@ -28,25 +28,33 @@ def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)).lower()
 
 
+def book_files(row):
+    return row.get('parts') or ['pg%s.txt.gz' % row['id']]
+
+
+def fingerprint(data):
+    """Short hash of a book's stored bytes; check-search-index.py compares it to spot stale entries."""
+    return hashlib.sha256(data).hexdigest()[:16]
+
+
 def read_book(row):
-    files = row.get('parts') or ['pg%s.txt.gz' % row['id']]
-    data = b''.join(open(os.path.join(ROOT, 'books', f), 'rb').read() for f in files)
+    data = b''.join(open(os.path.join(ROOT, 'books', f), 'rb').read() for f in book_files(row))
     text = gzip.decompress(data).decode('utf-8')
     a, b = START.search(text), END.search(text)
     if not a or not b:
-        return None
-    return text[a.end():b.start()]
+        return fingerprint(data), None
+    return fingerprint(data), text[a.end():b.start()]
 
 
 def count(row):
     try:
-        text = read_book(row)
+        fp, text = read_book(row)
     except Exception as e:  # missing or damaged file
-        return row['id'], None, str(e)
+        return row['id'], None, None, str(e)
     if text is None:
-        return row['id'], None, 'missing book markers'
+        return row['id'], None, None, 'missing book markers'
     c = Counter(w for w in TOKEN.findall(norm(text)) if 2 <= len(w) <= 30 and not (w.isdigit() and len(w) > 4))
-    return row['id'], c, None
+    return row['id'], fp, c, None
 
 
 LIMIT = 120_000  # target compressed bytes per shard, so one lookup stays small on a phone
@@ -70,14 +78,15 @@ def split(words, depth=2):
 
 def main():
     rows = json.load(open(os.path.join(ROOT, 'catalog.json')))
-    ids, postings, problems = [], defaultdict(list), []
+    ids, fingerprints, postings, problems = [], {}, defaultdict(list), []
     with Pool(max(1, os.cpu_count() or 1)) as pool:
-        for n, (book, counts, err) in enumerate(pool.imap(count, rows, chunksize=8), 1):
+        for n, (book, fp, counts, err) in enumerate(pool.imap(count, rows, chunksize=8), 1):
             if counts is None:
                 problems.append((book, err))
                 continue
             idx = len(ids)
             ids.append(book)
+            fingerprints[book] = fp
             for w, tf in counts.items():
                 postings[w].append((idx, min(tf, 65535)))
             if n % 200 == 0:
@@ -106,10 +115,13 @@ def main():
         total += os.path.getsize(path)
     manifest = {'version': 1, 'books': ids, 'shards': sorted(shards), 'words': len(postings)}
     json.dump(manifest, open(os.path.join(OUT, 'manifest.json'), 'w'), separators=(',', ':'))
+    # Kept apart from manifest.json so phones never download it; only the release check reads it.
+    json.dump(fingerprints, open(os.path.join(OUT, 'fingerprints.json'), 'w'), separators=(',', ':'), sort_keys=True)
     print('indexed %d books, %d words, %d shards, %.1f MB' % (len(ids), len(postings), len(shards), total / 1e6))
     for p in problems:
         print('skipped', *p)
+    return 1 if problems else 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
