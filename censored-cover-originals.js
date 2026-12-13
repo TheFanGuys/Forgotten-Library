@@ -91,15 +91,6 @@ window.ForgottenCensoredOriginals={
     "source": "https://commons.wikimedia.org/wiki/File:Lenin_book_1902.jpg",
     "rights": "Explicit US public domain"
   },
-  "blavatsky-secret-doctrine": {
-    "row": 254,
-    "edition": "1888 edition",
-    "kind": "original front binding",
-    "file": "blavatsky-secret-doctrine.webp",
-    "front": "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_Secret_Doctrine.gif",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Secret_Doctrine.gif",
-    "rights": "Public Domain Mark"
-  },
   "ulysses": {
     "row": 360,
     "edition": "1922 Paris Shakespeare and Company first edition",
@@ -598,5 +589,41 @@ window.ForgottenCensoredOriginals={
     "front": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Man_in_the_High_Castle_%281962%29.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:The_Man_in_the_High_Castle_%281962%29.jpg",
     "rights": "Commons PD-US nonrenewal for jacket"
+  },
+  "school-index-14459738": {
+    "row": 492,
+    "file": "school-index-14459738-original.webp",
+    "edition": "1987 Knopf first front",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beloved_%281987_1st_ed_dust_jacket_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beloved_%281987_1st_ed_dust_jacket_cover%29.jpg",
+    "rights": "Commons treats the typography-only front as copyright-ineligible; this does not cover the novel or the rear photograph."
+  },
+  "huxley-brave-new-world-revisited": {
+    "row": 199,
+    "file": "huxley-brave-new-world-revisited-original.webp",
+    "edition": "1958 first American edition",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bnwr-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bnwr-1.jpg",
+    "rights": "Commons marks public domain/common-property no original authorship; visual comparison required."
+  },
+  "frazer-golden-bough": {
+    "row": 253,
+    "file": "frazer-golden-bough-original.webp",
+    "edition": "London: Macmillan, 1890, Wellcome copy",
+    "kind": "Original front binding",
+    "front": "https://iiif.wellcomecollection.org/image/b21904455_0001.jp2/full/800,/0/default.jpg",
+    "source": "https://wellcomecollection.org/works/qvpb86j6",
+    "rights": "Wellcome Public Domain Mark; first edition with matching publisher mistletoe device."
+  },
+  "sorel-reflections-on-violence": {
+    "row": 139,
+    "file": "sorel-reflections-on-violence-original.webp",
+    "edition": "1910 French issue, not the 1908 first publication",
+    "kind": "Original publisher’s wrapper · later edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/3/38/Georges_Sorel%2C_R%C3%A9flexions_sur_la_violence%2C_couv.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_Sorel,_R%C3%A9flexions_sur_la_violence,_couv.jpg",
+    "rights": "Public Domain Mark and explicit US public domain."
   }
 };
