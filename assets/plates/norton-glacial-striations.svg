@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 484" width="860" height="484" role="img" aria-labelledby="t d">
+<title id="t">A glacier writes on rock</title>
+<desc id="d">A cutaway of glacial ice exposes stones near its base. Dragged stones carve parallel grooves in bedrock, visible where the ice has passed. Grooves track the line of ice flow.</desc>
+<defs>
+<linearGradient id="ice" x2="0" y2="100%"><stop stop-color="#c6e1dc"/><stop offset=".60" stop-color="#93bdbb"/><stop offset="1" stop-color="#5f8d8a"/></linearGradient><linearGradient id="base" x2="100%" y2="100%"><stop stop-color="#bcb29b"/><stop offset=".7" stop-color="#ded1ad"/><stop offset="1" stop-color="#9d947f"/></linearGradient>
+<pattern id="stone" width="34" height="32" patternUnits="userSpaceOnUse"><path d="m0 25 11-4 13 7m1-22 8-3m-26 6 5 2" fill="none" stroke="#6f5e49" opacity=".45" stroke-width="2"/></pattern>
+<clipPath id="top"><path d="m65 340 121-87h609l-110 87Z"/></clipPath>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 7 4-7 4" fill="none" stroke="#1a5659" stroke-width="1.6"/></marker>
+</defs>
+<rect width="860" height="484" fill="#f7edd6"/><rect x="10" y="10" width="840" height="464" fill="none" stroke="#916b44" stroke-width="2"/><path d="M24 79h812 M24 405h812" stroke="#a48059"/>
+<text x="430" y="52" fill="#382d23" font-family="Georgia,serif" text-anchor="middle" font-size="37" letter-spacing="1.2">A glacier writes on rock</text>
+<path d="m65 340 121-87h609l-110 87v40H65Z" fill="url(#base)" stroke="#6b6050" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M65 340h620l110-87v40l-110 87H65Z" fill="#a99c81" stroke="#6b6050" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M65 340h620l110-87v40l-110 87H65Z" fill="url(#stone)"/>
+<g clip-path="url(#top)" fill="none" stroke-linecap="round">
+<path d="M463 276h290 M420 288h315 M419 299h297 M385 315h321 M352 329h346" stroke="#f8e9c8" stroke-width="5"/>
+<path d="M461 272h293 M422 285h315 M422 296h296 M385 311h325 M351 325h349" stroke="#514e48" stroke-width="3"/>
+<path d="M500 279h244 M508 304h205 M437 319h272 M522 332h180" stroke="#6e6557" stroke-width="1.4"/>
+</g>
+<path d="M65 332V225l121-83q87-22 146-17 108 3 173-16l-9 25 16 5-15 31 7 22-19 23 9 22-17 24-100 71Z" fill="url(#ice)" stroke="#366966" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M65 225q57-9 120-11 104-9 210-27l110-78M65 332q114 1 213 0h99l100-71M395 187l2 35-13 23 10 23-17 64" fill="none" stroke="#336a69" stroke-width="2.4" opacity=".72"/>
+<path d="M81 250c85-16 162-12 287-39 M82 273c78-14 171-13 287-39 M97 307c50-8 120-13 264-38" fill="none" stroke="#e3f2e9" stroke-width="4" opacity=".59"/>
+<g fill="#685743" stroke="#f3e2b9" stroke-width="1">
+<path d="M98 330l-6-7 9-5 13 1 8 11Z"/><path d="M143 331l3-12 12-5 10 7 3 10Z"/><path d="M184 331l5-7 10-3 10 10Z"/><path d="M218 331l-2-7 13-9 14 4 9 12Z"/><path d="M264 331l3-5 6-4 11 2 6 7Z"/><path d="M307 331l-4-8 14-10 11 3 8 15Z"/><path d="M348 331l3-11 12-3 4 5 4 9Z"/>
+</g>
+<g fill="#20494a" font-family="system-ui,sans-serif" font-size="25" font-weight="700">
+<text x="141" y="191">Glacial ice</text><text x="535" y="151">Line of ice flow</text><text x="510" y="227">Glacial striations</text>
+</g>
+<path d="M527 173h173" stroke="#1a5659" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M617 237l-15 35" stroke="#3f4d43" stroke-width="2.6" fill="none"/><circle cx="602" cy="272" r="4" fill="#3f4d43"/>
+<path d="M272 395v-49l-31-20" stroke="#433d30" stroke-width="2.6" fill="none"/><circle cx="241" cy="326" r="4" fill="#433d30"/>
+<text x="274" y="444" fill="#392b20" text-anchor="middle" font-family="system-ui,sans-serif" font-size="23" font-weight="700">Stones carried in ice</text>
+<text x="646" y="444" fill="#392b20" text-anchor="middle" font-family="system-ui,sans-serif" font-size="23" font-weight="700">Polished bedrock</text>
+</svg>

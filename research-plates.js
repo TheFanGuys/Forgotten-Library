@@ -782,3 +782,36 @@ export const plates = {
     "credit": "W. M. Flinders Petrie, Ten Years’ Digging in Egypt, 2nd ed. (1893); Project Gutenberg via GITenberg."
   }
 };
+
+Object.assign(plates, {
+  "4204/mesa-retreat": {
+    "path": "assets/plates/norton-mesa-retreat.svg",
+    "width": 860,
+    "height": 484,
+    "caption": "A resistant rock layer forms the flat tops of a plateau and its isolated remnants. The dashed line connects the former surface.",
+    "alt": "Cross-section of a plateau, mesa, and butte. Retreating cliff edges leave smaller outliers capped by the same resistant bed.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/4204/10/mesa-retreat"
+  },
+  "4204/glacial-scratches": {
+    "path": "assets/plates/norton-glacial-striations.svg",
+    "width": 860,
+    "height": 484,
+    "caption": "Stones embedded in the moving glacier score the rock; fine rock flour can help polish the surface.",
+    "alt": "A glacier cutaway shows stones against the floor and parallel scratches on the exposed bedrock. The arrow indicates the pictured flow direction, not a direction inferred from grooves alone.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/4204/27/glacial-scratches"
+  },
+  "4204/oxbow-cutoff": {
+    "path": "assets/plates/norton-oxbow-cutoff.svg",
+    "width": 860,
+    "height": 484,
+    "caption": "A new river channel cuts through a narrow neck. Sediment seals off the old bend, leaving a crescent-shaped oxbow lake.",
+    "alt": "Three plan views show a narrowing meander neck, a short channel through it, and the old crescent isolated by silt at each end.",
+    "credit": "Original illustration",
+    "original": true,
+    "source": "#read/4204/7/oxbow-cutoff"
+  }
+});

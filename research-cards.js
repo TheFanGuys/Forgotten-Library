@@ -2201,3 +2201,123 @@ export const cards = [
   }
 ];
 export const coverage = {"4525": {"chapters_read": 4, "chapters_total": 4, "full_text_reviewed": true}, "5350": {"chapters_read": 7, "chapters_total": 17, "full_text_reviewed": false}, "20772": {"chapters_read": 12, "chapters_total": 12, "full_text_reviewed": true}, "34192": {"chapters_read": 16, "chapters_total": 60, "full_text_reviewed": false}, "52570": {"chapters_read": 4, "chapters_total": 14, "full_text_reviewed": false}};
+
+cards.push(...[
+  {
+    "book": "4204",
+    "id": "limestone-drainage",
+    "source": "Chapter II · The Work of Ground Water",
+    "title": "Why a limestone upland can have so few streams",
+    "summary": "Groundwater widens natural cracks and bedding planes in limestone by dissolving rock. On the Kentucky upland Norton describes, rainfall can quickly disappear through funnel-shaped sinkholes instead of feeding surface streams. A sinkhole may grow as water widens a fracture, or when a cavern roof collapses. This helps explain why a spring can discharge a stream even where the ground above looks dry.",
+    "anchor": "surface water finds its way underground by means of sink holes",
+    "section": 4,
+    "paragraph": 43
+  },
+  {
+    "book": "4204",
+    "id": "abandoned-floodplains",
+    "source": "Chapter IV · River Deposits",
+    "title": "How a river leaves its old floodplain high and dry",
+    "summary": "A river can first fill its valley with sediment, then begin cutting down into those deposits. If it later builds another floodplain at the lower level, pieces of the old one sit above the modern flood zone as terraces. Norton points to uplift or a reduction in the river’s sediment load as possibilities, not as explanations that can be diagnosed from a terrace alone.",
+    "anchor": "each level representing an abandoned flood plain",
+    "section": 7,
+    "paragraph": 30
+  },
+  {
+    "book": "4204",
+    "id": "oxbow-cutoff",
+    "source": "Chapter IV · River Deposits",
+    "title": "How a river bend becomes an oxbow lake",
+    "summary": "In a growing meander, the current erodes the outer bank and leaves sediment along the inner bank. The neck between the ends of the loop narrows until the river cuts across it. Silt can then seal the old openings, leaving a crescent-shaped lake that may eventually fill in. The bank deposits tell you which side was building up while the other side wore away.",
+    "anchor": "becomes a crescentic lagoon, or oxbow lake",
+    "section": 7,
+    "paragraph": 31
+  },
+  {
+    "book": "4204",
+    "id": "mesa-retreat",
+    "source": "Chapter VI · The Work of the Wind",
+    "title": "Why mesas and buttes keep their flat tops",
+    "summary": "In the high plateaus of northern Arizona and southern Utah, beds of different hardness weather at different rates. Resistant layers can cap flat-topped landforms while softer beds wear away beneath them. As a long escarpment retreats, its isolated remnants can survive as mesas and buttes. Steps in the landscape can therefore trace resistant beds; wind and temporary streams help clear away the loose material.",
+    "anchor": "The retreating escarpments, the cliffs of the mesas and buttes",
+    "section": 10,
+    "paragraph": 28
+  },
+  {
+    "book": "4204",
+    "id": "glacial-scratches",
+    "source": "Chapter XXII · The Quaternary",
+    "title": "How glacial ice scratches and polishes bedrock",
+    "summary": "Norton describes long parallel grooves and hair-fine scratches on smooth bedrock beneath glacial deposits. Stones held in the base of moving ice ground across the rock, like grit on a sanding block. Hard, fine-grained surfaces could take a polish; closely jointed rock could instead break into fragments. The grooves record the line of ice movement, even after the ice is gone.",
+    "anchor": "varying in size from deep grooves to fine striae",
+    "section": 27,
+    "paragraph": 16
+  },
+  {
+    "book": "4204",
+    "id": "unsorted-glacial-till",
+    "source": "Chapter XXII · The Quaternary",
+    "title": "What mixed pebble sizes can tell you about glacial till",
+    "summary": "Norton describes till as an unsorted mixture of clay, sand, pebbles and even boulders. Some fragments come from nearby bedrock; others were carried from far away. The mixture matters because flowing water often separates grains by size. In Norton’s argument, the widespread blanket of unsorted debris and the scratched bedrock beneath it are separate clues that point to continental ice.",
+    "anchor": "Till is an unsorted mixture of materials of all sizes",
+    "section": 27,
+    "paragraph": 18
+  },
+  {
+    "book": "20218",
+    "id": "painted-incas-and-map",
+    "source": "Introduction · The commission",
+    "title": "Four cloths carried an illustrated history to Philip II",
+    "summary": "Viceroy Francisco de Toledo commissioned a written history and four cloths. The English edition’s introduction says three showed Inca rulers and their wives in medallions, with lines of descent and events pictured on the borders. The fourth carried a map of Peru; Sarmiento drew compass lines to locate towns. The project combined a political history with visual records of ancestry and geography.",
+    "anchor": "Four cloths were sent to the King from Cuzco",
+    "section": 3,
+    "paragraph": 25
+  },
+  {
+    "book": "20218",
+    "id": "incas-heard-the-history",
+    "source": "Introduction · The testimony",
+    "title": "Inca witnesses heard the history in their own language",
+    "summary": "Markham’s introduction says descendants near Cuzco gave sworn evidence. After Sarmiento compiled the account, it was read aloud to Inca witnesses one chapter at a time. They discussed it and some corrections were adopted. This is useful evidence of their participation, but not a reason to treat every line as their testimony: Spanish officials attested the work, and Markham attributes some later passages to the viceroy.",
+    "anchor": "read to the Inca witnesses, chapter by chapter, in their own language",
+    "section": 3,
+    "paragraph": 26
+  },
+  {
+    "book": "20218",
+    "id": "manuscript-to-print",
+    "source": "Introduction · The manuscript",
+    "title": "A 1572 history did not reach print until 1906",
+    "summary": "According to the introduction, the copy intended for Philip II eventually passed through Abraham Gronovius’s library, which was sold in 1785, and reached the University of Göttingen. Richard Pietschmann edited the Spanish manuscript for publication in Berlin in 1906. The 1907 Hakluyt Society edition is an English translation, not the date when the underlying account was written.",
+    "anchor": "in August, 1906, the learned librarian, Dr Richard Pietschmann published",
+    "section": 3,
+    "paragraph": 34
+  },
+  {
+    "book": "20218",
+    "id": "toledo-colonial-purpose",
+    "source": "Introduction · The political purpose",
+    "title": "Why Toledo wanted the Incas described as usurpers",
+    "summary": "Markham explains that the inquiry served Toledo’s answer to Bartolomé de las Casas, who denounced Spanish conquest. Toledo argued that Inca rule had been gained by conquest and that Spain’s king was therefore the rightful sovereign, an argument the 1907 editor disputed. Markham says he marked apparent additions by Toledo in italic brackets. That gives readers a concrete clue for separating the compilation from the colonial argument it was made to serve.",
+    "anchor": "Don Francisco de Toledo used this narrative for the purpose",
+    "section": 3,
+    "paragraph": 40
+  }
+]);
+
+Object.assign(coverage, {
+  "4204": {
+    "chapters_read": 0,
+    "chapters_total": 22,
+    "chapters_covered": 4,
+    "full_text_reviewed": false,
+    "scope": "4 chapters sampled"
+  },
+  "20218": {
+    "chapters_read": 0,
+    "chapters_total": 71,
+    "chapters_covered": 0,
+    "full_text_reviewed": false,
+    "scope": "editor’s introduction sampled"
+  }
+});

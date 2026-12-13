@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 484" width="860" height="484" role="img" aria-labelledby="t d">
+<title id="t">How a river leaves a lake behind</title>
+<desc id="d">Three overhead views show a meander with a narrow neck, a newly cut channel, and the abandoned crescent isolated by sediment plugs.</desc>
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#8a684c" opacity=".36"/></pattern>
+<path id="loop" d="M22 304h49c10 0 14-13 10-28-15-60-7-125 44-125s59 65 44 125c-4 15 0 28 10 28h49" fill="none" stroke-linecap="round"/>
+<path id="isolated" d="M79 267c-12-57-2-116 46-116s58 59 46 116" fill="none" stroke-linecap="round"/>
+</defs>
+<rect width="860" height="484" fill="#f7edd6"/><rect x="10" y="10" width="840" height="464" fill="none" stroke="#916b44" stroke-width="2"/><path d="M24 79h812 M24 410h812" stroke="#a48059"/>
+<text x="430" y="52" fill="#382d23" font-family="Georgia,serif" text-anchor="middle" font-size="36" letter-spacing="1">How a river leaves a lake behind</text>
+<g fill="#eee3bf" stroke="#b39169">
+<rect x="23" y="95" width="256" height="295" rx="9"/><rect x="302" y="95" width="256" height="295" rx="9"/><rect x="581" y="95" width="256" height="295" rx="9"/>
+</g>
+<g fill="url(#dots)"><rect x="24" y="96" width="254" height="293" rx="8"/><rect x="303" y="96" width="254" height="293" rx="8"/><rect x="582" y="96" width="254" height="293" rx="8"/></g>
+<g transform="translate(26 10)"><use href="#loop" stroke="#22585c" stroke-width="31"/><use href="#loop" stroke="#73aaa7" stroke-width="23"/><path d="M100 280h49" stroke="#644839" stroke-width="2" stroke-dasharray="5 4"/><text x="125" y="229" font-family="system-ui,sans-serif" text-anchor="middle" fill="#50392b" font-weight="700" font-size="17">Neck</text></g>
+<g transform="translate(305 10)"><use href="#loop" stroke="#22585c" stroke-width="31"/><use href="#loop" stroke="#73aaa7" stroke-width="23"/><path d="M22 304h206" stroke="#22585c" stroke-width="27" stroke-linecap="round"/><path d="M22 304h206" stroke="#98c7bc" stroke-width="18" stroke-linecap="round"/><path d="M105 303h45m-12-9 12 9-12 9" stroke="#22585c" fill="none" stroke-width="3"/></g>
+<g transform="translate(584 10)"><use href="#isolated" stroke="#22585c" stroke-width="29"/><use href="#isolated" stroke="#73aaa7" stroke-width="21"/><path d="M22 304h206" stroke="#22585c" stroke-width="31" stroke-linecap="round"/><path d="M22 304h206" stroke="#98c7bc" stroke-width="23" stroke-linecap="round"/><path d="M66 273h34m52 0h34" stroke="#a77143" stroke-width="8" stroke-dasharray="4 2"/><text x="125" y="194" font-family="system-ui,sans-serif" text-anchor="middle" fill="#235756" font-weight="700" font-size="16">Oxbow lake</text></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#382d23" font-size="20" font-weight="750"><text x="151" y="365">1 · Neck narrows</text><text x="430" y="365">2 · River cuts through</text><text x="709" y="365">3 · Silt seals the ends</text></g>
+<text x="430" y="445" text-anchor="middle" font-family="Georgia,serif" fill="#4f3d2b" font-style="italic" font-size="21">The old bend becomes a lake while the river takes a shorter course.</text>
+</svg>

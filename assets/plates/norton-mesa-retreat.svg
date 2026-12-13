@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 484" width="860" height="484" role="img" aria-labelledby="t d">
+<title id="t">Plateau, mesa, and butte</title>
+<desc id="d">Cross section of three remnants of a former continuous rock layer. Resistant caprock forms flat tops while softer layers erode beneath. Cliff retreat arrows point into the remaining land.</desc>
+<defs>
+<pattern id="bed" width="46" height="35" patternUnits="userSpaceOnUse"><path d="M0 1H46 M20 1v7 M0 21H46 M34 21v7" stroke="#703923" stroke-width="1.5" opacity=".40"/></pattern>
+<pattern id="cap" width="10" height="10" patternUnits="userSpaceOnUse"><path d="m-2 10 12-12m-2 12 12-12" stroke="#f9e3b2" opacity=".30"/></pattern>
+<linearGradient id="sand" x2="0" y2="100%"><stop stop-color="#dea476"/><stop offset="1" stop-color="#bf7049"/></linearGradient>
+<clipPath id="land"><path d="M40 176h224l17 24 4 37 21 33 22 5 20 43 29 5 22-15 16-35 15-38 6-35 17-24h100l13 24 4 39 18 32 21 10 11 37h33l23-17 17-35 10-42 8-30 14-18h50l12 17 8 43 17 35 13 8 8 32 5 12v68H40Z"/></clipPath>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 7 4-7 4" fill="none" stroke="#5f382b" stroke-width="1.6"/></marker>
+</defs>
+<rect width="860" height="484" fill="#f7edd6"/><rect x="10" y="10" width="840" height="464" fill="none" stroke="#916b44" stroke-width="2"/><path d="M24 79h812 M24 405h812" stroke="#a48059"/>
+<g fill="#382d23" font-family="Georgia,serif" text-anchor="middle">
+<text x="430" y="52" font-size="37" letter-spacing="1.2">Plateau, mesa, and butte</text>
+<g font-family="system-ui,sans-serif" font-size="27" font-weight="700"><text x="146" y="135">Plateau</text><text x="504" y="135">Mesa</text><text x="750" y="135">Butte</text></g>
+</g>
+<g clip-path="url(#land)">
+<rect x="28" y="175" width="810" height="216" fill="url(#sand)"/>
+<path d="M29 226H840v16H29z M29 281H840v15H29z M29 353H840v13H29z" fill="#edae79" opacity=".75"/>
+<path d="M29 261H840v10H29z M29 323H840v15H29z" fill="#784c39" opacity=".67"/>
+<rect x="28" y="200" width="809" height="202" fill="url(#bed)"/>
+<rect x="31" y="175" width="808" height="26" fill="#633b2d"/><rect x="31" y="175" width="808" height="26" fill="url(#cap)"/>
+</g>
+<path d="M40 176h224l17 24 4 37 21 33 22 5 20 43 29 5 22-15 16-35 15-38 6-35 17-24h100l13 24 4 39 18 32 21 10 11 37h33l23-17 17-35 10-42 8-30 14-18h50l12 17 8 43 17 35 13 8 8 32 5 12v68H40Z" fill="none" stroke="#653b2d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M264 176h189 M553 176h172 M775 176h42" stroke="#68493a" opacity=".65" stroke-width="3" stroke-dasharray="8 8"/>
+<g stroke="#5f382b" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M337 229h-38"/><path d="M390 229h30"/><path d="M615 229h-33"/><path d="M669 229h28"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" font-weight="650" fill="#392b20">
+<rect x="39" y="426" width="23" height="18" fill="#633b2d"/><text x="73" y="442">Resistant caprock</text>
+<rect x="316" y="426" width="23" height="18" fill="#cc855b"/><text x="350" y="442">Softer beds</text>
+<path d="M553 434h38" stroke="#68493a" stroke-width="3" stroke-dasharray="6 5"/><text x="601" y="442">Former land surface</text>
+</g></svg>

@@ -1,6 +1,6 @@
-import {plates} from './research-plates.js?v=strahleck-daphnae-1';
+import {plates} from './research-plates.js?v=parallel-plates-1';
 
-import {cards,coverage} from './research-cards.js?v=strahleck-daphnae-1';
+import {cards,coverage} from './research-cards.js?v=parallel-plates-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const cache=new Map();
@@ -114,7 +114,7 @@ const plateFigure=(card)=>{
  else loadImage();
  link.append(image);
  const caption=by('figcaption',(p.fig==null?'':(String(p.fig).includes('–')?'Figs. ':'Fig. ')+p.fig+' · ')+p.caption);
- const source=by('a',(p.credit||'1914 edition')+' · Source scan');source.className='plate-source';source.href=p.source;caption.append(source);
+ const source=by('a',(p.credit||'1914 edition')+(p.original?' · Source text':' · Source scan'));source.className='plate-source';source.href=p.source;caption.append(source);
  figure.append(link,caption);return figure;
 };
 const plateObserver='IntersectionObserver' in window?new IntersectionObserver((entries,observer)=>{
@@ -138,7 +138,7 @@ for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_r
  const book=rows.find(r=>r.id===id);if(!book)continue;
  const notes=cards.filter(c=>c.book===id); const illustrations=notes.filter(c=>plates[c.book+'/'+c.id]||(id==='20772'&&plates[c.id])).length;
  const group=by('details','');group.className='research-book';group.dataset.book=id;
- const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+progress.chapters_read+' of '+progress.chapters_total+(id==='34192'?' sections read':' chapters read')+(illustrations?' · '+illustrations+' illustrations':'')));
+ const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+(progress.scope||progress.chapters_read+' of '+progress.chapters_total+(id==='34192'?' sections read':' chapters read'))+(illustrations?' · '+illustrations+' illustrations':'')));
  const list=by('div','');list.className='research-chapters';
  for(const chapter of noteGroups(notes)){
   const subset=notes.filter(c=>c.source.split(' · ')[0]===chapter);
