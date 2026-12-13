@@ -1,4 +1,4 @@
-// Edition-specific public-domain scans with source and rights.
+// Sourced archival scans and explicitly labeled new artwork.
 window.ForgottenCensoredOriginals={
   "london-iron-heel": {
     "row": 204,
@@ -535,5 +535,50 @@ window.ForgottenCensoredOriginals={
     "front": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bacon_1628_New_Atlantis_title_page.png",
     "source": "https://commons.wikimedia.org/wiki/File:Bacon_1628_New_Atlantis_title_page.png",
     "rights": "Public-domain historical image; linked source records provenance."
+  },
+  "school-index-7389262": {
+    "row": 198,
+    "file": "school-index-7389262-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-7389262",
+    "rights": "Newly generated illustration with separately typeset title and author; no original jacket reproduced.",
+    "interpretation": "Identical seedlings in controlled glass capsules, with one bending toward a different light."
+  },
+  "bulgakov-master-margarita": {
+    "row": 177,
+    "file": "bulgakov-master-margarita-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bulgakov-master-margarita",
+    "rights": "Newly generated illustration with separately typeset title and author; no original jacket reproduced.",
+    "interpretation": "A scorched manuscript, a moonlit Moscow window, and the silhouette of a black cat."
+  },
+  "school-index-2823020": {
+    "row": 197,
+    "file": "school-index-2823020-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-2823020",
+    "rights": "Newly generated illustration with separately typeset title and author; no original jacket reproduced.",
+    "interpretation": "Erased chalk marks on a barn wall above animal footprints evoke the changing rules."
+  },
+  "bradbury-fahrenheit-451": {
+    "row": 200,
+    "file": "bradbury-fahrenheit-451-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bradbury-fahrenheit-451",
+    "rights": "Newly generated illustration with separately typeset title and author; no original jacket reproduced.",
+    "interpretation": "The absence of a book leaves a bright outline in a scorched bookcase."
+  },
+  "golding-lord-of-flies": {
+    "row": 206,
+    "file": "golding-lord-of-flies-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#golding-lord-of-flies",
+    "rights": "Newly generated illustration with separately typeset title and author; no original jacket reproduced.",
+    "interpretation": "A shell on a beach with a circle of footprints breaking away from it."
   }
 };
