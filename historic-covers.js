@@ -196,7 +196,11 @@ export const historicCovers = {
     "source": "https://commons.wikimedia.org/wiki/File:Uncle_Tom%27s_Cabin,_-_Cover.jpg",
     "kind": "historical",
     "rights": "Public domain in the U.S.",
-    "edition": "Boston: John P. Jewett & Company, 1852. Original gilt-stamped cloth front board of volume 1; the reader contains both volumes."
+    "edition": "Boston: John P. Jewett & Company, 1852. Original gilt-stamped cloth front board of volume 1; the reader contains both volumes.",
+    "backPath": "assets/covers/pg203-historical-back.webp",
+    "backWidth": 484,
+    "backHeight": 820,
+    "backSource": "https://archive.org/details/uncletomscabinor01instow/page/leaf324/mode/1up"
   },
   "284": {
     "path": "assets/covers/pg284-historical.webp",
@@ -208,5 +212,27 @@ export const historicCovers = {
     "kind": "historical",
     "rights": "Public domain in the U.S.",
     "edition": "New York: Charles Scribner’s Sons, 1905. Publisher’s red cloth front board; the library’s later inventory sticker remains visible."
+  },
+  "76": {
+    "path": "assets/covers/pg76-historical.webp",
+    "width": 550,
+    "height": 744,
+    "date": 1884,
+    "credit": "Rare Book and Special Collections Division, Library of Congress, 011.00.00",
+    "source": "https://www.loc.gov/exhibits/america-reads/1750-to-1899.html#obj011",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "London: Chatto & Windus, 1884. Rare Book Division’s copy of the first English edition; not the visually different 1885 U.S. edition."
+  },
+  "160": {
+    "path": "assets/covers/pg160-historical.webp",
+    "width": 550,
+    "height": 797,
+    "date": 1899,
+    "credit": "Rare Book and Special Collections Division, Library of Congress, 012.00.00",
+    "source": "https://www.loc.gov/exhibits/america-reads/1750-to-1899.html#obj012",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Chicago and New York: Herbert S. Stone & Company, 1899. Original front board for the title novel; the reader also includes selected stories."
   }
 };

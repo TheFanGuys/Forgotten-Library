@@ -15,6 +15,8 @@ economics|Economics
 business|Business
 engineering|Engineering
 physics-chemistry|Physics & Chemistry
+science|General Science
+natural-history|Natural History
 astronomy-mathematics|Astronomy & Mathematics
 agriculture|Agriculture
 gardening|Gardening
@@ -49,7 +51,7 @@ farm-home|Agriculture & Homesteading|agriculture,homesteading,cooking
 nature-botany|Nature & Botany|gardening,natural-history
 engineering-inventions|Engineering & Inventions|engineering
 craft-construction|Crafts & Construction|construction
-mathematics-science|Mathematics & Science|physics-chemistry,astronomy-mathematics,natural-history
+mathematics-science|Mathematics & Science|physics-chemistry,astronomy-mathematics,natural-history,science
 exploration-geography|Exploration & Geography|exploration
 literature-arts|Literature & Arts|literature,reference
 `).map(([id,label,tags])=>({id,label,tags:tags.split(',')}));
@@ -62,8 +64,10 @@ great-works-history|Great Works of History|world-history,ancient-civilizations|E
   const tidy = s => String(s || '').normalize('NFD').replace(/\p{Mark}/gu,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
   const subjectMap = Object.fromEntries(subjects.map(s=>[tidy(s.label),s.id]));
   Object.assign(subjectMap,{
-    'reference':'reference','herbal medicine':'botanical-medicine','botany':'natural-history','natural history':'natural-history','physics':'physics-chemistry','chemistry':'physics-chemistry','construction and crafts':'construction'
+    'reference':'reference','science':'science','herbal medicine':'botanical-medicine','botany':'natural-history','natural history':'natural-history','physics':'physics-chemistry','chemistry':'physics-chemistry','construction and crafts':'construction'
   });
+  // Preserve the legacy cross-listings. The Science shelf does not assume that
+  // a general history of science, meteorology or forensic work is chemistry.
   const science = {'1228':'natural-history','73563':'natural-history','34192':'physics-chemistry'};
   const authorOverrides = {
     '1404':['Alexander Hamilton','John Jay','James Madison'],
@@ -78,7 +82,9 @@ great-works-history|Great Works of History|world-history,ancient-civilizations|E
         if(typeof raw!=='string')continue;
         const match=subjectMap[tidy(raw)] || (subjects.some(s=>s.id===raw)?raw:'');
         if(match)subjectTags.add(match);
-        else if(tidy(raw)==='science'&&science[id])subjectTags.add(science[id]);
+        if(match==='science'){
+          if(science[id])subjectTags.add(science[id]);
+        }
       }
       const names=(Array.isArray(r.authors) && r.authors.length ? r.authors : authorOverrides[id] || [r.author]).filter(n=>typeof n==='string'&&n.trim()).map(n=>n.trim());
       const rawYear=r.original_year ?? r.year;

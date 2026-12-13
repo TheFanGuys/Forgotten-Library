@@ -1,4 +1,4 @@
-import {editionFigures} from './edition-figures.js?v=1';
+import {editionFigures} from './edition-figures.js?v=2';
 const make=(tag,content)=>Object.assign(document.createElement(tag),{textContent:content||''});
 export function editionGallery(book){
  const record=editionFigures[book.id];if(!record?.figures?.length)return null;

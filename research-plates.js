@@ -988,3 +988,42 @@ Object.assign(plates, {
     "source": "#read/944/21/keeling-coconut-crab"
   }
 });
+
+Object.assign(plates, {
+  "66640/croton-intake-tunnel": {
+    "width": 1200,
+    "height": 674,
+    "caption": "Plate VIII: Intake tunnel and gate chamber",
+    "alt": "Longitudinal section of the intake tunnel and gate chamber at the head of the aqueduct.",
+    "credit": "F. B. Tower · Wiley and Putnam, 1843 · Project Gutenberg #66640",
+    "source": "https://www.gutenberg.org/files/66640/66640-h/66640-h.htm#Plate_VIII",
+    "path": "assets/figures/croton-66640-i-092a.webp"
+  },
+  "66640/mill-river-culvert": {
+    "width": 1200,
+    "height": 843,
+    "caption": "Plate XV: Croton Aqueduct at Mill River",
+    "alt": "Landscape engraving of the masonry aqueduct at the Mill River crossing.",
+    "credit": "F. B. Tower · Wiley and Putnam, 1843 · Project Gutenberg #66640",
+    "source": "https://www.gutenberg.org/files/66640/66640-h/66640-h.htm#Plate_XV",
+    "path": "assets/figures/croton-66640-i-104a.webp"
+  },
+  "66640/receiving-reservoir": {
+    "width": 1200,
+    "height": 695,
+    "caption": "Plate XXIII: Receiving Reservoir",
+    "alt": "Measured plan of the Receiving Reservoir, showing its outline and internal divisions.",
+    "credit": "F. B. Tower · Wiley and Putnam, 1843 · Project Gutenberg #66640",
+    "source": "https://www.gutenberg.org/files/66640/66640-h/66640-h.htm#Plate_XXIII",
+    "path": "assets/figures/croton-66640-i-116a.webp"
+  },
+  "66640/harlem-crossing": {
+    "width": 1200,
+    "height": 555,
+    "caption": "Plate XIX: Croton Aqueduct at Harlem River",
+    "alt": "Tower’s 1843 engraved view of the masonry aqueduct crossing the Harlem River.",
+    "credit": "F. B. Tower · Wiley and Putnam, 1843 · Project Gutenberg #66640",
+    "source": "https://www.gutenberg.org/files/66640/66640-h/66640-h.htm#Plate_XIX",
+    "path": "assets/figures/croton-66640-i-110a.webp"
+  }
+});

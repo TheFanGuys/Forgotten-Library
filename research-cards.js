@@ -2857,3 +2857,125 @@ Object.assign(coverage, {
     "scope": "Galápagos and Keeling chapters sampled"
   }
 });
+
+cards.push(...[
+  {
+    "book": "66640",
+    "id": "first-water-in-manhattan",
+    "source": "History · Opening the aqueduct",
+    "title": "New York received Croton water in three stages",
+    "summary": "Construction began in May 1837. Tower records water entering the aqueduct on June 22, 1842, reaching the Receiving Reservoir on June 27, and entering the Distributing Reservoir on July 4. These dates describe successive points in the system, not three different opening ceremonies.",
+    "anchor": "the Aqueduct received the water from the Fountain Reservoir",
+    "section": 6,
+    "paragraph": 35
+  },
+  {
+    "book": "66640",
+    "id": "gravity-selected-croton",
+    "source": "Design choices · Finding a water source",
+    "title": "Why the Croton River won out over other sources",
+    "summary": "Engineers compared streams in Westchester and Putnam for elevation, flow and water quality. They judged the Croton high enough to supply the city without steam pumping and reliable enough across seasons. Tower says other streams could offer comparably pure water but lacked sufficient flow at times or sat too low.",
+    "anchor": "at an elevation precluding the use of steam",
+    "section": 6,
+    "paragraph": 40
+  },
+  {
+    "book": "66640",
+    "id": "closed-masonry-conduit",
+    "source": "Design choices · Comparing channel types",
+    "title": "A masonry roof protected the water on its way to the city",
+    "summary": "Tower describes open canals as vulnerable to runoff, frost and evaporation. Unlined banks could also lose water through seepage. A closed masonry conduit cost more, but the commissioners selected it for steadier delivery and better protection from contamination and weather.",
+    "anchor": "The close channel or culvert, composed essentially of masonry",
+    "section": 6,
+    "paragraph": 46
+  },
+  {
+    "book": "66640",
+    "id": "reservoir-drought-buffer",
+    "source": "Design choices · Storing water for drought",
+    "title": "The reservoir was a reserve, not just a diversion",
+    "summary": "Tower estimated that the Fountain Reservoir alone could supply one-third of a million residents for 90 days if river inflow did no more than replace evaporation. The calculation assumes about 20 gallons per person per day. He counted another 25 days in the city reservoirs at the same consumption rate.",
+    "anchor": "to supply them for the space of ninety days",
+    "section": 7,
+    "paragraph": 9
+  },
+  {
+    "book": "66640",
+    "id": "croton-intake-tunnel",
+    "source": "Along the aqueduct · Plate VIII",
+    "title": "The aqueduct intake went through rock beside the dam",
+    "summary": "Plate VIII shows a tunnel connecting the reservoir to a separate gate chamber. It ran more than 200 feet through solid rock, with the center of the intake about 12 feet beneath the full surface. Tower explains that taking water below the surface kept floating matter and surface ice out of the entrance.",
+    "anchor": "Plate VIII. is a longitudinal section",
+    "section": 8,
+    "paragraph": 15
+  },
+  {
+    "book": "66640",
+    "id": "long-gentle-descent",
+    "source": "Along the aqueduct · Measuring the descent",
+    "title": "The aqueduct dropped only 43.63 feet in 38 miles",
+    "summary": "Tower measured 38.09 miles between the Croton gate chamber and the Receiving Reservoir gate chamber. The total descent was 43.63 feet, including level differences at the Harlem River and Manhattan Valley crossings. This is the aqueduct’s measured route between gate chambers, not the difference between reservoir water surfaces.",
+    "anchor": "or 38.09 miles, and the whole descent 43.63 feet",
+    "section": 8,
+    "paragraph": 19
+  },
+  {
+    "book": "66640",
+    "id": "wood-billet-speed-test",
+    "source": "Along the aqueduct · Measuring the current",
+    "title": "Floating wood timed the water’s journey",
+    "summary": "Engineers floated pieces of wood from the Croton Dam to Harlem River. At two feet of water depth, the pieces indicated about 1½ miles per hour. Tower cautioned that floats measured the faster surface current and should not be used as a direct measurement of the whole flow at that depth.",
+    "anchor": "determined by floating _billets_ of wood",
+    "section": 8,
+    "paragraph": 30
+  },
+  {
+    "book": "66640",
+    "id": "mill-river-culvert",
+    "source": "Along the aqueduct · Plate XV",
+    "title": "A culvert let the Mill River pass beneath the aqueduct",
+    "summary": "The culvert shown in Plate XV spans 25 feet and runs 172 feet. Tower locates it by following the stream downstream toward the Old Dutch Church near Tarrytown, familiar to readers of Washington Irving. Its opening carried the local stream rather than the drinking water bound for the city.",
+    "anchor": "Plate XV. is a view of the _Mill River Culvert_",
+    "section": 9,
+    "paragraph": 27
+  },
+  {
+    "book": "66640",
+    "id": "harlem-crossing",
+    "source": "River and valley crossings · Plate XIX",
+    "title": "Why the Harlem River bridge sat below the aqueduct grade",
+    "summary": "New York law required clearance for navigation. After a low-bridge plan was abandoned, the designers chose a masonry bridge with the arch crowns 100 feet above high water, only as high as the law required. Water would cross in iron pipes that descended from the masonry conduit and rose to rejoin it on the other bank. Plate XIX shows the bridge while it was still a planned completion.",
+    "anchor": "Plate XIX. is a view of this bridge",
+    "section": 10,
+    "paragraph": 12
+  },
+  {
+    "book": "66640",
+    "id": "harlem-river-jet",
+    "source": "River and valley crossings · Plate XX",
+    "title": "A temporary crossing sent a jet 115 feet into the air",
+    "summary": "Before the permanent bridge was complete, an iron pipe carried Croton water over a temporary embankment. At the pipe’s lowest point, a branch could discharge upward as a fountain. Tower reports a 115-foot jet with water only two feet deep in the aqueduct, illustrating the pressure gained by descending into the valley.",
+    "anchor": "the column of water rises to a height of 115 feet",
+    "section": 10,
+    "paragraph": 19
+  },
+  {
+    "book": "66640",
+    "id": "receiving-reservoir",
+    "source": "City reservoirs · Plate XXIII",
+    "title": "One gate chamber fed both halves of the Receiving Reservoir",
+    "summary": "Plate XXIII is the plan of the city’s Receiving Reservoir. At point A, gates could direct incoming water into the northern division or through a channel inside the embankment to point B in the southern division. A separate pipe at C allowed water to pass between divisions to equalize their levels.",
+    "anchor": "continuation of the Aqueduct within the Reservoir bank to the angle B.",
+    "section": 11,
+    "paragraph": 1
+  }
+]);
+
+Object.assign(coverage, {
+  "66640": {
+    "chapters_read": 0,
+    "chapters_total": 0,
+    "full_text_reviewed": false,
+    "scope": "Design and selected engineering passages reviewed"
+  }
+});
