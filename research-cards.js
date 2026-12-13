@@ -3741,3 +3741,135 @@ Object.assign(coverage, {
     "scope": "Eleven selected passages on crafts, architecture, transport, and public life in Walter Crane’s 1906–07 tour, checked against his 1907 New York edition. Reader sections are not printed chapters."
   }
 });
+
+cards.push(...[
+  {
+    "book": "76893",
+    "id": "76893-embroidery-as-art",
+    "source": "Introduction",
+    "title": "Church wanted an embroiderer to choose the cloth, draw the design, and stitch it",
+    "summary": "Church contrasts artistic embroidery with bright patterns assembled by different hands: one person might design the pattern, another put it on canvas, and a third fill it in. For work with the individual character of a painting, she wanted the choice of material, the design, and the stitching kept in the same hands as far as possible.",
+    "anchor": "A piece of embroidery should have in a degree the same expression",
+    "section": 1,
+    "paragraph": 14
+  },
+  {
+    "book": "76893",
+    "id": "76893-crewel-blend",
+    "source": "Chapter I · Worsted Embroidery",
+    "title": "Crewel shading works best when the stitches interlock like roof tiles",
+    "summary": "Church varies the lengths of stitches where two colors meet. A level row creates a visible border; unequal stitches interlock so one shade can give way to the next. For leaves and petals, she also tells the embroiderer to follow the grain of the natural form rather than stitching straight across it.",
+    "anchor": "In ordinary crewel-work, the stitch should be",
+    "section": 1,
+    "paragraph": 44
+  },
+  {
+    "book": "76893",
+    "id": "76893-color-for-light",
+    "source": "Chapter II · Simple Ideas of Color",
+    "title": "A dark corner called for stronger color than a sunlit spot",
+    "summary": "Church chose silk and worsted shades for where the finished embroidery would be seen, not just how they looked in the workbasket. She recommends stronger contrasts for a dark corner and more delicate tints on white cloth. She also varies the balance of light, medium, and dark strands across flowers of the same species in one cluster.",
+    "anchor": "Position, too, must be considered;",
+    "section": 3,
+    "paragraph": 9
+  },
+  {
+    "book": "76893",
+    "id": "76893-point-russe-purse",
+    "source": "Chapter III · Silk Embroidery",
+    "title": "Simple backstitches made a scarlet-and-gold purse medallion",
+    "summary": "Church describes point-russe as a succession of regular backstitches that follow the design line. Her purse medallion uses scarlet and gold on light-brown leather or kid. The same stitch can outline individual motifs or make a repeating border, as her diagrams show.",
+    "anchor": "The illustration in Figure 27 shows the effect,",
+    "section": 4,
+    "paragraph": 13
+  },
+  {
+    "book": "76893",
+    "id": "76893-pouncing-dark-fabric",
+    "source": "Chapter IV · Designing and Transferring Designs",
+    "title": "A pricked paper pattern transferred a design to dark cloth",
+    "summary": "Church prefers pouncing on dark material. She pricks the outlines into thick paper, dusts starch through the holes, and lifts the paper straight up to avoid smearing the dots. The dots guide the painted outline. On a light ground, she instead suggests tracing with blue or black transfer paper.",
+    "anchor": "Pouncing is a more complicated process than tracing;",
+    "section": 5,
+    "paragraph": 44
+  },
+  {
+    "book": "76893",
+    "id": "76893-embroidered-tabletop",
+    "source": "Chapter V · Articles in Silk Embroidery",
+    "title": "An embroidered tabletop combined four stitches and a lace fringe",
+    "summary": "Church gives a small tabletop a pale-blue ground with pink, claret, and yellow flowers among olive-green sprays. The design combines stalk stitch, chain stitch, point-russe, and knots. She sets the finished piece on an ebony or ebonized pedestal and trims its edge with macramé lace.",
+    "anchor": "Figure 41 may be used for a variety of purposes.",
+    "section": 6,
+    "paragraph": 13
+  },
+  {
+    "book": "76893",
+    "id": "76893-prayer-book-cover",
+    "source": "Chapter VIII · Embroidered Books and Other Articles",
+    "title": "A prayer-book cover used gold thread for wheat and passionflowers",
+    "summary": "Church’s pattern places white faille around the cross on black velvet. Gold satin stitch forms the wheat, passionflowers, leaves, and ornaments on the cross. Gold cord, sewn down with gold-colored silk, forms the stems and vines. Figure 43 shows the design, not a photograph of a finished binding.",
+    "anchor": "The rich design in Figure 43 is on a foundation of black velvet,",
+    "section": 8,
+    "paragraph": 21
+  },
+  {
+    "book": "76893",
+    "id": "76893-applique-border",
+    "source": "Chapter IX · Applied Work with Embroidery",
+    "title": "A cloth appliqué border gets its detail from stitched veins and stems",
+    "summary": "Church’s border uses cut crimson cloth for the flowers and leaves and black embroidery silk for the stems and veins. She suggests laying the design on gray fabric for a basket or table-cover, but leaves the palette open. The cloth supplies the bold shapes; the silk adds detail without filling the entire motif with stitches.",
+    "anchor": "Ivy leaves are especially satisfactory in this kind of work;",
+    "section": 9,
+    "paragraph": 13
+  },
+  {
+    "book": "76893",
+    "id": "76893-chenille-pile",
+    "source": "Chapter X · Embroidery in Chenille",
+    "title": "Crowded stitches flatten chenille’s velvety surface",
+    "summary": "Church warns that packed stitches mat chenille’s pile. She calls for regular stitches with room to lie rounded on the fabric and recommends a large round-eyed needle to avoid fraying the thread. Her illustrated silk hand-screen shows the kind of decorative object suited to this material, which she says could not take rough handling.",
+    "anchor": "In shaded embroidery, the stitches should not be matted too closely together,",
+    "section": 10,
+    "paragraph": 36
+  },
+  {
+    "book": "76893",
+    "id": "76893-holbein-portiere",
+    "source": "Chapter XII · Holbein Work",
+    "title": "A burlap door curtain combined drawn threads and red silk embroidery",
+    "summary": "For this portière, Church pulls threads from the burlap to make open bands, then crosses the standing bundles and runs gold soutache through them. Between the open bands she places red satin stitch with olive-green Holbein work; brown, fawn, and dark red stitches edge the openwork.",
+    "anchor": "For the design in Figure 94, draw out eight threads,",
+    "section": 13,
+    "paragraph": 3
+  },
+  {
+    "book": "76893",
+    "id": "76893-gold-couching",
+    "source": "Chapter XIII · Church Embroidery, Part I",
+    "title": "Couching holds gold thread on the surface instead of pulling it through the cloth",
+    "summary": "Church explains that gold thread was laid on the surface and secured a few strands at a time by smaller stitches. The securing stitches could simply hold down the gold or repeat across it to make a colored pattern. Her diagrams distinguish plain couching from wavy, diagonal, and geometric variations.",
+    "anchor": "In using gold thread, for instance, it was seldom pulled _through_",
+    "section": 13,
+    "paragraph": 29
+  },
+  {
+    "book": "76893",
+    "id": "76893-linen-lace-net",
+    "source": "Chapter XV · Linen Lace-Work",
+    "title": "Church’s linen lace begins with an even net and a darned design",
+    "summary": "Church introduces point-conté as a design darned into a knotted linen net with the same thread. She increases from two stitches to the widest row, then decreases to two. The square must be even enough to stretch tightly in a small frame before the decorative stitches are worked.",
+    "anchor": "This is effected by netting a foundation, and darning a pattern over it",
+    "section": 15,
+    "paragraph": 23
+  }
+]);
+
+Object.assign(coverage, {
+  "76893": {
+    "chapters_total": 15,
+    "chapters_read": 0,
+    "full_text_reviewed": false,
+    "scope": "Twelve selected passages on Church’s design philosophy, color, crewelwork, transfers, appliqué, gold couching, and linen lace, checked against the 1880 Adams & Bishop transcription. Reader sections are not printed chapters."
+  }
+});

@@ -1468,3 +1468,78 @@ Object.assign(plates, {
     "credit": "Walter Crane · The Macmillan Company, New York, 1907 · Project Gutenberg #54718"
   }
 });
+
+Object.assign(plates, {
+  "76893/76893-crewel-blend": {
+    "path": "assets/figures/church-76893-image008a.webp",
+    "width": 166,
+    "height": 150,
+    "caption": "Fig. 3. Crewel-work shading diagram",
+    "alt": "Fig. 3. Crewel-work shading diagram",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image008a",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  },
+  "76893/76893-point-russe-purse": {
+    "path": "assets/figures/church-76893-image027a.webp",
+    "width": 337,
+    "height": 250,
+    "caption": "Fig. 28. Medallion in Point Russe.",
+    "alt": "Fig. 28. Medallion in Point Russe.",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image027a",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  },
+  "76893/76893-embroidered-tabletop": {
+    "path": "assets/figures/church-76893-image043.webp",
+    "width": 454,
+    "height": 450,
+    "caption": "Fig. 41. Embroidered table-top",
+    "alt": "Fig. 41. Embroidered table-top",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image043",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  },
+  "76893/76893-prayer-book-cover": {
+    "path": "assets/figures/church-76893-image056.webp",
+    "width": 312,
+    "height": 450,
+    "caption": "Fig. 43. Cover for Prayer-Book.",
+    "alt": "Fig. 43. Cover for Prayer-Book.",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image056",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  },
+  "76893/76893-applique-border": {
+    "path": "assets/figures/church-76893-image065.webp",
+    "width": 522,
+    "height": 250,
+    "caption": "Fig. 51. Border in Appliqué.",
+    "alt": "Fig. 51. Border in Appliqué.",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image065",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  },
+  "76893/76893-chenille-pile": {
+    "path": "assets/figures/church-76893-image079.webp",
+    "width": 181,
+    "height": 250,
+    "caption": "Fig. 62. Hand-Screen in Chenille.",
+    "alt": "Fig. 62. Hand-Screen in Chenille.",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image079",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  },
+  "76893/76893-holbein-portiere": {
+    "path": "assets/figures/church-76893-image098.webp",
+    "width": 348,
+    "height": 250,
+    "caption": "Fig. 94. Embroidered Burlaps Portière.",
+    "alt": "Fig. 94. Embroidered Burlaps Portière.",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image098",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  },
+  "76893/76893-gold-couching": {
+    "path": "assets/figures/church-76893-image103.webp",
+    "width": 515,
+    "height": 180,
+    "caption": "Fig. 96. Plain Couching.",
+    "alt": "Fig. 96. Plain Couching.",
+    "source": "https://www.gutenberg.org/cache/epub/76893/pg76893-images.html#image103",
+    "credit": "Ella Rodman Church · Adams & Bishop, New York, 1880 · Project Gutenberg #76893"
+  }
+});

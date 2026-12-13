@@ -395,3 +395,21 @@ Object.assign(historicCovers, {
     "backSource": "https://archive.org/details/indiaimpressions00cran/page/n385/mode/1up"
   }
 });
+
+Object.assign(historicCovers, {
+  "76893": {
+    "path": "assets/covers/pg76893-historical.webp",
+    "width": 667,
+    "height": 1000,
+    "date": 1880,
+    "kind": "historical",
+    "credit": "Library of Congress copy · Internet Archive digitization",
+    "source": "https://archive.org/details/artisticembroide00chur/page/n0/mode/1up",
+    "rights": "Public domain in the U.S.",
+    "edition": "New York: Adams & Bishop, 1880. Original gold-lettered green cloth front and matching blind-stamped green cloth back of the same Library of Congress copy; the library stickers remain visible.",
+    "backPath": "assets/covers/pg76893-historical-back.webp",
+    "backWidth": 674,
+    "backHeight": 1000,
+    "backSource": "https://archive.org/details/artisticembroide00chur/page/n145/mode/1up"
+  }
+});
