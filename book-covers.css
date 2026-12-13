@@ -1,0 +1,48 @@
+/* Local archival jackets. CSS-only texture; no fonts or cover tiles fetched from a third party. */
+.book-jacket{display:block;position:relative;isolation:isolate;flex:none;width:100%;aspect-ratio:5/7;
+  container-type:inline-size;overflow:hidden;border-radius:2px 5px 5px 2px;color:#fff6db;
+  background-color:var(--jacket-cloth,#243f43);
+  background-image:linear-gradient(90deg,#0007 0%,#0001 6%,#fff2 8%,transparent 14%,transparent 94%,#0003),
+    repeating-linear-gradient(0deg,transparent 0 1px,#ffffff0f 1px 2px,transparent 2px 4px);
+  box-shadow:0 2px 5px #2f1b1c42,inset 0 0 0 1px #fff2,inset 2px 0 2px #0006}
+.book-jacket-face{position:absolute;inset:6% 7% 6% 12%;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;
+  align-items:center;justify-items:center;gap:2.5cqw;padding:5cqw 3cqw 4cqw;text-align:center;
+  border:1px solid #f7dca794;overflow:hidden}
+.book-jacket[data-edge=double] .book-jacket-face{border-style:double;border-width:3px}
+.book-jacket[data-edge=dots] .book-jacket-face{border-style:dotted}
+.book-jacket-series,.book-jacket-title,.book-jacket-author,.book-jacket-date{display:block;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.book-jacket .book-jacket-series{color:#f4dba8;font:700 5.15cqw/1.15 system-ui,sans-serif;letter-spacing:.085em;text-transform:uppercase}
+.book-jacket .book-jacket-title{font:700 12.3cqw/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.015em;align-self:center;text-wrap:balance;max-height:100%;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.book-jacket-face[data-type=medium] .book-jacket-title{font-size:9.4cqw}
+.book-jacket-face[data-type=long] .book-jacket-title{font-size:7.5cqw}
+.book-jacket[data-style=centered] .book-jacket-title{font-style:italic}
+.book-jacket[data-style=wide] .book-jacket-title{letter-spacing:.025em}
+.book-jacket .book-jacket-author{font:600 6.8cqw/1.05 Georgia,'Times New Roman',serif;color:#fff0cb;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.book-jacket .book-jacket-date{font:700 5.8cqw/1.05 system-ui,sans-serif;letter-spacing:.12em;color:#f4dba8}
+.book-jacket-device{display:block;width:25cqw;height:25cqw;fill:none;stroke:#efd49b;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.book-jacket-scan{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#2e261d;opacity:0}
+.book-jacket[data-historic=true] .book-jacket-scan{opacity:1}
+.book-jacket[data-historic=true] .book-jacket-face{visibility:hidden}
+.card.card-book{display:grid;grid-template-columns:clamp(58px,8.4vw,86px) minmax(0,1fr);align-items:start;
+  gap:12px;border-left-width:1px;padding:12px}
+.card-book>span.book-jacket{display:block}
+.card-book .book-jacket-face{display:grid}
+.card-book span.book-jacket-author{display:-webkit-box}
+.card-book span.book-jacket-title{display:-webkit-box}
+.card-book .card-book-info{min-width:0;overflow-wrap:anywhere}
+.card-book .card-book-info>strong{font-size:19px;margin:4px 0 5px}
+.card-book .card-book-info>small{font-size:12px}
+.card-book .card-book-info>span,.card-book .match{font-size:14px}
+.reader-header{display:grid;grid-template-columns:clamp(80px,15vw,130px) minmax(0,1fr);align-items:start;gap:clamp(12px,3vw,25px);margin-top:14px}
+.reader-header .kicker{margin-top:0}
+.reader-header h2,.reader-header .status{overflow-wrap:anywhere}
+.reader-jacket{margin:0;min-width:0}
+.reader-jacket figcaption{margin:6px 0 0;color:#554833;font:11px/1.25 system-ui,sans-serif;overflow-wrap:anywhere}
+.reader-jacket figcaption a{display:inline-flex;align-items:center;min-height:44px}
+#featured a.featured-book{display:flex;flex-direction:column;align-items:center;padding:8px 4px;gap:4px;text-align:center;background:transparent;border:0;border-radius:0;box-shadow:none}
+#featured .featured-book .book-jacket{width:min(100%,107px)}
+#featured .featured-book .book-jacket strong{color:inherit}
+#featured .featured-book>small{margin:0}
+@media(max-width:380px){.reader-header h2{font-size:clamp(20px,7vw,32px)}}

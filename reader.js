@@ -1,3 +1,4 @@
+import {bookCover, readerJacket} from './book-covers.js?v=1';
 import {plates} from './research-plates.js?v=parallel-plates-1';
 
 import {cards,coverage} from './research-cards.js?v=parallel-plates-1';
@@ -89,7 +90,7 @@ const bookLink=(id,label,detail)=>{
  const a=by('a','');a.href='#read/'+id+'/1';a.dataset.book=id;a.append(by('strong',label||row.title),by('small',detail||row.year+' · '+row.author));return a;
 };
 for(const args of [['49513',"Culpeper’s Complete Herbal",'1653'],['3300','The Wealth of Nations','1776'],['2701','Moby-Dick','1851']]){
- const a=bookLink(...args);if(a)$('featured').append(a);
+ const a=bookLink(...args);if(a){a.classList.add('featured-book');a.prepend(bookCover(rows.find(r=>r.id===args[0])));$('featured').append(a);}
 }
 const authorLink=(item,detail)=>{
  const a=by('a','');a.href='#shelf';a.dataset.author=item.id;a.append(by('strong',item.label),by('small',detail||item.count+' '+(item.count===1?'book':'books')));
@@ -174,8 +175,11 @@ function drawShelf(){
  const pageCount=Math.max(1,Math.ceil(visibleResults.length/shelfSize));
  shelfPage=Math.min(shelfPage,pageCount-1);
  $('cards').replaceChildren(...visibleResults.slice(shelfPage*shelfSize,(shelfPage+1)*shelfSize).map(([r,p,excerpt])=>{
-  const b=by('button','');b.className='card';b.append(by('small',r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year)),by('strong',r.title),by('span',r.author));
-  if(excerpt){const x=by('p',excerpt);x.className='match';b.append(x);}
+  const b=by('button','');b.className='card card-book';b.dataset.book=r.id;
+  const info=by('span','');info.className='card-book-info';
+  info.append(by('small',r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year)),by('strong',r.title),by('span',r.author));
+  if(excerpt){const x=by('span',excerpt);x.className='match';info.append(x);}
+  b.append(bookCover(r),info);
   b.onclick=()=>{location.hash='read/'+r.id+'/'+(p||1);};return b;
  }));
  $('shelfPager').hidden=pageCount<2;
@@ -224,7 +228,9 @@ async function route(){
  active=action==='read'?rows.find(r=>r.id===id):null;
  $('home').hidden=!!active;$('reader').hidden=!active;
  if(!active){render();if(action==='illustrations'){setPlateFilter(true);$('research').scrollIntoView();}else if(action)document.getElementById(action)?.scrollIntoView();return;}
- const chosen=active;$('readerResearch').hidden=true;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
+ const chosen=active;
+ if($('readerCover').dataset.book!==chosen.id){$('readerCover').replaceChildren(readerJacket(chosen));$('readerCover').dataset.book=chosen.id;}
+ $('readerResearch').hidden=true;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
  let bookData;
  try{bookData=await load(chosen);trimBooks();}catch(e){if(epoch===readEpoch)$('body').textContent=e.message+'. Reopen to retry.';return;}
  if(epoch!==readEpoch)return;
