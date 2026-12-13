@@ -1,6 +1,6 @@
 import {editionFigures} from './edition-figures.js?v=vanderpoel-1';
 import {editionGallery} from './edition-gallery.js?v=vanderpoel-1';
-import {bookCover, readerJacket} from './book-covers.js?v=vanderpoel-1';
+import {bookCover, readerJacket} from './book-covers.js?v=cover-backfill-1';
 import {plates} from './research-plates.js?v=vanderpoel-1';
 
 import {cards,coverage} from './research-cards.js?v=vanderpoel-1';
