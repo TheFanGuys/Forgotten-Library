@@ -3365,3 +3365,135 @@ Object.assign(coverage, {
     "scope": "Selected passages from the company history, class-code key, prefatory specifications, and Divisions I and VII of the M. Baird & Co. catalogue transcription checked. The 22 numbered reader sections are transcription chunks, not chapters. This is not a whole-book review."
   }
 });
+
+cards.push(...[
+  {
+    "book": "43602",
+    "id": "43602-beni-hasan-tomb",
+    "source": "Egypt · Beni Hasan, pp. 6–7 (Figure 5)",
+    "title": "A tomb carved into a cliff still looks like a building",
+    "summary": "At Beni Hasan, tomb rooms were hewn from living rock, yet the openings and supports resemble built doorways and porches. Painted interiors show scenes of daily life. Clement discusses a suggestion that one image represents Joseph’s brothers but notes there is no proof.",
+    "anchor": "The tombs at Beni-Hassan are among the most ancient ruins of Egypt",
+    "section": 1,
+    "paragraph": 47
+  },
+  {
+    "book": "43602",
+    "id": "43602-karnak-high-windows",
+    "source": "Egypt · Karnak, pp. 10–11 (Figure 6)",
+    "title": "How Karnak lit a roofed hall of 134 columns",
+    "summary": "Karnak’s Great Hypostyle Hall had a higher central aisle between lower side aisles. The difference in roof height allowed openings above the lower roofs, admitting daylight to the middle. The engraving distinguishes the dense forest of columns from the taller central rows.",
+    "anchor": "The hall was lighted by making the columns down the",
+    "section": 2,
+    "paragraph": 11
+  },
+  {
+    "book": "43602",
+    "id": "43602-borsippa-staged-tower",
+    "source": "Babylon · Borsippa, pp. 31–32 (Figure 22)",
+    "title": "Read the Borsippa tower as a reconstruction",
+    "summary": "The drawing shows a tower built in stages, with each level set back from the one below. Clement describes a shrine or altar at the summit and an outside ascent. She also repeats the period’s suggestion that the towers were observatories. The engraving shows how a nineteenth-century author pictured the building, not proof of its use.",
+    "anchor": "The number of the stages varied, eight being the largest.",
+    "section": 3,
+    "paragraph": 26
+  },
+  {
+    "book": "43602",
+    "id": "43602-persepolis-stairs",
+    "source": "Persia · Persepolis, pp. 36–38 (Figure 25)",
+    "title": "The carved stairway at Persepolis staged a royal procession",
+    "summary": "Clement contrasts the plain main stair with a decorated ascent to an upper terrace. Processions of tribute bearers, court officials and guards continue along the walls alongside animals and trees. Visitors climbed past the stone procession before reaching the palace buildings.",
+    "anchor": "In some parts the sculptures",
+    "section": 3,
+    "paragraph": 44
+  },
+  {
+    "book": "43602",
+    "id": "43602-parthenon-doric",
+    "source": "Greece · Doric order, pp. 51–53 (Figures 39–40)",
+    "title": "Read a Doric temple from column to cornice",
+    "summary": "In this Greek Doric example the fluted shaft stands on the platform without a separate base. The broadened head supports the architrave, the lowest beam of the entablature. Above it, grooved triglyphs alternate with metopes, and a projecting cornice caps the whole band.",
+    "anchor": "As you see, the pillars had no base,",
+    "section": 4,
+    "paragraph": 47
+  },
+  {
+    "book": "43602",
+    "id": "43602-ionic-scrolls",
+    "source": "Greece · Ionic order, pp. 55–57 (Figures 45–46)",
+    "title": "An Ionic capital looks different from the side",
+    "summary": "Spiral scrolls, or volutes, are easy to recognize from the front. The paired engravings show how much the profile changes from the side. Look at the column’s foot as well: this example has a molded base, unlike Clement’s Greek Doric example.",
+    "anchor": "The Ionic capital is very easily recognized by its spiral projections,",
+    "section": 5,
+    "paragraph": 8
+  },
+  {
+    "book": "43602",
+    "id": "43602-erechtheion-levels",
+    "source": "Greece · Erechtheion, pp. 65–66 (Figure 52)",
+    "title": "The Erechtheion did not fit a single level rectangle",
+    "summary": "Clement gives two reasons for the irregular layout: uneven ground and the need for separate places for sacred objects. Porches and entrances serve different parts of the building. Compare these projections with the more regular outline of the Parthenon.",
+    "anchor": "This beautiful temple was built in the Ionic style,",
+    "section": 5,
+    "paragraph": 40
+  },
+  {
+    "book": "43602",
+    "id": "43602-pantheon-plan",
+    "source": "Rome · Pantheon, pp. 77–78 (Figures 62–63)",
+    "title": "The Pantheon is rectangular at the door and round inside",
+    "summary": "The plan shows a rectangular porch joined to a circular rotunda. The porch frames the approach like a temple front; indoors, one round room opens under the dome. Clement liked each part separately but thought the join awkward. Compare the plan with the interior engraving.",
+    "anchor": "This ground-plan (Fig. 62) shows that the Pantheon is circular with",
+    "section": 6,
+    "paragraph": 30
+  },
+  {
+    "book": "43602",
+    "id": "43602-gargoyle-drain",
+    "source": "Gothic architecture · Details, pp. 97–99 (Figure 78)",
+    "title": "A gargoyle was a drain, not just a stone monster",
+    "summary": "A carved spout projected beyond the wall so roof runoff fell farther from the masonry. Clement uses gargoyles, conspicuous hinges and clustered piers to make a broader point: Gothic designers often turned working parts into visible decoration.",
+    "anchor": "The spouts by which the water was carried",
+    "section": 7,
+    "paragraph": 44
+  },
+  {
+    "book": "43602",
+    "id": "43602-notre-dame-tracery",
+    "source": "Gothic architecture · Notre-Dame windows, pp. 102–103 (Figure 83)",
+    "title": "Notre-Dame shows three ways to divide a window",
+    "summary": "One elevation compares an opening without dividers, one split by a vertical mullion and topped by a circle, and one divided into a more elaborate pattern. The divider is a mullion; the patterned stonework is tracery. This side-by-side view shows exactly how the stone shapes divide the glass.",
+    "anchor": "On the left are the undivided windows without mullions",
+    "section": 8,
+    "paragraph": 5
+  },
+  {
+    "book": "43602",
+    "id": "43602-alhambra-court",
+    "source": "Islamic architecture · Alhambra, pp. 130–132 (Figure 101)",
+    "title": "Why the Alhambra’s Court of the Lions changes as you walk",
+    "summary": "The portico groups slender marble columns. As visitors move, columns line up and disappear behind one another, then separate again. An account quoted by Clement pairs that changing view with pierced stucco and the open courtyard. Twelve stone lions support the fountain basin.",
+    "anchor": "This court is not large; the ceiling is high,",
+    "section": 9,
+    "paragraph": 32
+  },
+  {
+    "book": "43602",
+    "id": "43602-florence-dome",
+    "source": "Renaissance · Florence Cathedral, pp. 135–136 (Figure 102)",
+    "title": "Florence’s cathedral stood before Brunelleschi planned its dome",
+    "summary": "Clement describes Brunelleschi studying the Pantheon in Rome, making models, and winning the commission after competing designs were considered. The dome solved a problem inherited from earlier builders; it was not the start of a new cathedral. Giotto’s separate bell tower stands beside it in the engraving.",
+    "anchor": "Brunelleschi was possessed with but one desire,",
+    "section": 9,
+    "paragraph": 48
+  }
+]);
+
+Object.assign(coverage, {
+  "43602": {
+    "chapters_read": 0,
+    "chapters_total": null,
+    "full_text_reviewed": false,
+    "scope": "Twelve selected passages on Egyptian, Mesopotamian, Persian, Greek, Roman, Gothic, Islamic, and Renaissance architecture checked against the 1891 Stokes edition. The reader section numbers refer to text chunks, not printed chapters."
+  }
+});

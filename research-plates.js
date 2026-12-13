@@ -1180,3 +1180,114 @@ Object.assign(plates, {
     "path": "assets/figures/baldwin-39329-img028.webp"
   }
 });
+
+Object.assign(plates, {
+  "43602/43602-beni-hasan-tomb": {
+    "path": "assets/figures/clement-43602-illus005.webp",
+    "width": 220,
+    "height": 152,
+    "caption": "Fig. 5.—Rock-cut Tomb, Beni-Hassan.",
+    "alt": "Historical engraving: Rock-cut Tomb, Beni-Hassan.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus005",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-karnak-high-windows": {
+    "path": "assets/figures/clement-43602-illus006.webp",
+    "width": 411,
+    "height": 209,
+    "caption": "Fig. 6.—The Hall of Columns at Karnak.",
+    "alt": "Historical engraving: The Hall of Columns at Karnak.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus006",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-borsippa-staged-tower": {
+    "path": "assets/figures/clement-43602-illus022.webp",
+    "width": 452,
+    "height": 277,
+    "caption": "Fig. 22.—Elevation of the Temple of the Seven Spheres at Borsippa.",
+    "alt": "Historical engraving: Elevation of the Temple of the Seven Spheres at Borsippa.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus022",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-persepolis-stairs": {
+    "path": "assets/figures/clement-43602-illus025.webp",
+    "width": 230,
+    "height": 271,
+    "caption": "Fig. 25.—Parapet Wall of Staircase, Persepolis (Restored).",
+    "alt": "Historical engraving: Parapet Wall of Staircase, Persepolis (Restored).",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus025",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-parthenon-doric": {
+    "path": "assets/figures/clement-43602-illus040.webp",
+    "width": 416,
+    "height": 437,
+    "caption": "Fig. 40.—From the Parthenon, Athens.",
+    "alt": "Historical engraving: From the Parthenon, Athens.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus040",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-ionic-scrolls": {
+    "path": "assets/figures/clement-43602-illus045.webp",
+    "width": 133,
+    "height": 87,
+    "caption": "Fig. 45.—Ionic Capital (front view).",
+    "alt": "Historical engraving: Ionic Capital (front view).",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus045",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-erechtheion-levels": {
+    "path": "assets/figures/clement-43602-illus052.webp",
+    "width": 441,
+    "height": 291,
+    "caption": "Fig. 52.—The Erechtheium. Athens. ( Restored. )",
+    "alt": "Historical engraving: The Erechtheium. Athens. ( Restored. )",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus052",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-pantheon-plan": {
+    "path": "assets/figures/clement-43602-illus062.webp",
+    "width": 406,
+    "height": 528,
+    "caption": "Fig. 62.—Ground-plan of Pantheon. Rome.",
+    "alt": "Historical engraving: Ground-plan of Pantheon. Rome.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus062",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-gargoyle-drain": {
+    "path": "assets/figures/clement-43602-illus078.webp",
+    "width": 144,
+    "height": 126,
+    "caption": "Fig. 78.—Gargoyle.",
+    "alt": "Historical engraving: Gargoyle.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus078",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-notre-dame-tracery": {
+    "path": "assets/figures/clement-43602-illus083.webp",
+    "width": 128,
+    "height": 248,
+    "caption": "Fig. 83—External Elevation, Cathedral of Paris.",
+    "alt": "Historical engraving: Fig. 83—External Elevation, Cathedral of Paris.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus083",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-alhambra-court": {
+    "path": "assets/figures/clement-43602-illus101.webp",
+    "width": 479,
+    "height": 384,
+    "caption": "Fig. 101. — Court of the Lions. Alhambra.",
+    "alt": "Historical engraving: Court of the Lions. Alhambra.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus101",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  },
+  "43602/43602-florence-dome": {
+    "path": "assets/figures/clement-43602-illus102.webp",
+    "width": 547,
+    "height": 361,
+    "caption": "Fig. 102.—The Cathedral of Florence and Giotto's Campanile.",
+    "alt": "Historical engraving: The Cathedral of Florence and Giotto's Campanile.",
+    "source": "https://www.gutenberg.org/files/43602/43602-h/43602-h.htm#illus102",
+    "credit": "Clara Erskine Clement · Frederick A. Stokes Company, 1891 · Project Gutenberg #43602"
+  }
+});
