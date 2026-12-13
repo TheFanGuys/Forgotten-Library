@@ -879,5 +879,75 @@ window.ForgottenCensoredOriginals={
     "kind": "Original front dust jacket",
     "source": "https://commons.wikimedia.org/wiki/File:The-Road-to-Serfdom-First-Edition1.jpg",
     "rights": "Wikimedia Commons marks the typography and simple rules as ineligible for copyright."
+  },
+  "bernays-engineering-consent": {
+    "row": 103,
+    "file": "bernays-engineering-consent-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bernays-engineering-consent",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An architectural blueprint joins towers and newsrooms."
+  },
+  "hoffer-true-believer": {
+    "row": 109,
+    "file": "hoffer-true-believer-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#hoffer-true-believer",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Rows of near-identical coats and one dropped glove."
+  },
+  "bakunin": {
+    "row": 134,
+    "file": "bakunin-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bakunin",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An open book between the shadows of church and state."
+  },
+  "bevins-jakarta-method": {
+    "row": 414,
+    "file": "bevins-jakarta-method-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bevins-jakarta-method",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Radio arcs connect global routes from a dark Jakarta desk."
+  },
+  "schlesinger-kinzer-bitter-fruit": {
+    "row": 415,
+    "file": "schlesinger-kinzer-bitter-fruit-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#schlesinger-kinzer-bitter-fruit",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A banana lies across the red line of a Guatemalan land survey."
+  },
+  "kinzer-all-shahs-men": {
+    "row": 417,
+    "file": "kinzer-all-shahs-men-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#kinzer-all-shahs-men",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Rising newspapers form the horizon of an Iranian oil field."
+  },
+  "koestler-darkness-noon": {
+    "row": 183,
+    "file": "koestler-darkness-noon.webp",
+    "edition": "1941 Macmillan first U.S. edition (not 1940 U.K.)",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:DarknessAtNoon.jpg",
+    "rights": "Wikimedia Commons PD-text; typography and one simple rule."
+  },
+  "kafka-the-trial": {
+    "row": 207,
+    "file": "kafka-the-trial.webp",
+    "edition": "1925 first German edition, Verlag Die Schmiede, Berlin; Der Prozess",
+    "kind": "Original publisher’s front board",
+    "rights": "U.S. public-domain reproduction of the 1925 original publisher’s binding.",
+    "source": "https://www.gutenberg.org/cache/epub/69327/pg69327-images.html"
   }
 };
