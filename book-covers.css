@@ -51,3 +51,6 @@
 .reader-back-cover summary{cursor:pointer;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
 .reader-back-cover img{display:block;width:100%;height:auto;border-radius:2px}
 .reader-back-cover a{display:inline-block;margin:6px 0;color:inherit}
+
+.book-jacket[data-illustrated=true] .book-jacket-scan{opacity:1}
+.book-jacket[data-illustrated=true] .book-jacket-face{visibility:hidden}

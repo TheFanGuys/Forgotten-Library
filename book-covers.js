@@ -1,4 +1,5 @@
 import {historicCovers} from './historic-covers.js?v=desk-1';
+import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
 
 // All books have a local, typeset jacket. Scans, when verified, replace only the
 // matching title's design; the jacket remains available if a scan cannot load.
@@ -71,15 +72,17 @@ export function bookCover(book){
   trace.setAttribute('d',motifs[(designHash>>>4)%motifs.length]);art.append(trace);front.append(art);
   appendText(front,'book-jacket-author',trim(book.author,35)||'Author not recorded');
   appendText(front,'book-jacket-date',Number.isFinite(book.year)?(book.year<0?Math.abs(book.year)+' BCE':String(book.year)):'');
-  const scan=scanRecord(book.id);
-  if(scan){
+  const scan=scanRecord(book.id), illustrated=illustratedCovers[book.id];
+  function showCover(item, type){
     const img=document.createElement('img');
-    img.className='book-jacket-scan';img.alt='';img.width=scan.width;img.height=scan.height;
-    img.loading='lazy';img.decoding='async';img.src='./'+scan.path;
-    img.addEventListener('load',()=>{if(img.naturalWidth)cover.dataset.historic='true';},{once:true});
-    img.addEventListener('error',()=>{img.remove();delete cover.dataset.historic;},{once:true});
-    cover.append(img);
+    img.className='book-jacket-scan';img.alt=item.alt||'';img.width=item.width;img.height=item.height;
+    img.loading='lazy';img.decoding='async';
+    img.addEventListener('load',()=>{if(img.naturalWidth)cover.dataset[type]='true';},{once:true});
+    img.addEventListener('error',()=>{img.remove();delete cover.dataset[type];},{once:true});
+    cover.append(img);img.src='./'+item.path;
   }
+  if(scan)showCover(scan,'historic');
+  else if(illustrated)showCover(illustrated,'illustrated');
   return cover;
 }
 export function readerJacket(book){
@@ -89,6 +92,17 @@ export function readerJacket(book){
   const label=document.createElement('figcaption');
   label.textContent='Library-designed cover';
   const scan=scanRecord(book.id), img=jacket.querySelector('img');
+  const illustrated=illustratedCovers[book.id];
+  function illustratedLabel(){
+    label.textContent='Illustrated cover';
+    const source=document.createElement('a');
+    source.href=illustrated.source;source.textContent='Text that inspired the cover';
+    label.append(document.createElement('br'),source);
+  }
+  if(!scan&&illustrated&&img){
+    if(img.complete&&img.naturalWidth)illustratedLabel();
+    else img.addEventListener('load',illustratedLabel,{once:true});
+  }
   if(scan&&img){
     const onLoad=()=>{
       if(!img.naturalWidth)return;
