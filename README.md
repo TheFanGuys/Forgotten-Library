@@ -5,3 +5,19 @@ Public reading pilot for historical books first published before 1920. This repo
 The private project dashboard, handoff, and internal job records are not published here.
 
 The homepage offers 25 subject shelves, featured reading, authors, historical discoveries, and a six-era timeline. Shelf counts reflect the texts on the site today. The hero and era panels are original illustrations, not photographs or facsimiles.
+
+## Search inside books
+
+"Inside books" search uses a word index in `search/` so a phone never downloads the whole library. The index lists which books contain each word; only the books on the visible results page are opened to find the passage.
+
+**It rebuilds itself.** When a push to `main` changes `catalog.json` or `books/`, the "Search index" GitHub Action checks the index, rebuilds it if any book is missing or changed, and commits the new index to `main` (about 3–5 minutes). Pull requests get the same check without the rebuild.
+
+**Release check.** Before publishing, or any time:
+
+    python3 tools/check-search-index.py
+
+It fails and lists the books if a book file is missing from `books/`, a book is not indexed, a book changed since indexing, the index lists a book no longer in the catalog, or an index file is missing. Rebuild by hand with:
+
+    python3 tools/build-search-index.py
+
+Until the index catches up, new books still open normally; the search summary says how many are not indexed yet.
