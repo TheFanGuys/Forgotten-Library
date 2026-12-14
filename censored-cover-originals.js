@@ -1287,5 +1287,264 @@ window.ForgottenCensoredOriginals={
     "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#burnham-machiavellians",
     "rights": "Newly generated art; no original book jacket reproduced.",
     "interpretation": "A civic stage opens to reveal pulleys behind the formal benches."
+  },
+  "permanent-record": {
+    "row": 26,
+    "file": "permanent-record-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#permanent-record",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Archived records reflected in a childhood computer screen."
+  },
+  "no-place-hide": {
+    "row": 27,
+    "file": "no-place-hide-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#no-place-hide",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A reporter’s notebook under a narrowing grid of communications records."
+  },
+  "harding-snowden-files": {
+    "row": 28,
+    "file": "harding-snowden-files-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#harding-snowden-files",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A marked proof under an amber newsroom lamp."
+  },
+  "weiner-legacy-of-ashes": {
+    "row": 29,
+    "file": "weiner-legacy-of-ashes-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#weiner-legacy-of-ashes",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A wall of intelligence records interrupted by missing boxes."
+  },
+  "milosz-captive-mind": {
+    "row": 185,
+    "file": "milosz-captive-mind-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#milosz-captive-mind",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An old typewriter key suspended inside a clear capsule."
+  },
+  "kang-aquariums": {
+    "row": 195,
+    "file": "kang-aquariums-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#kang-aquariums",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A childhood aquarium reflecting a distant winter fence."
+  },
+  "hall-secret-teachings": {
+    "row": 271,
+    "file": "hall-secret-teachings-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#hall-secret-teachings",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A cabinet of symbols from several traditions."
+  },
+  "pike-morals-and-dogma": {
+    "row": 272,
+    "file": "pike-morals-and-dogma-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#pike-morals-and-dogma",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Tiered carvings on a block of limestone."
+  },
+  "hermetic-museum": {
+    "row": 274,
+    "file": "hermetic-museum-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#hermetic-museum",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A retort alters the color of a mineral’s reflection."
+  },
+  "jung-red-book": {
+    "row": 275,
+    "file": "jung-red-book-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#jung-red-book",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A visionary doorway visible only in a river’s reflection."
+  },
+  "quigley-anglo-american": {
+    "row": 287,
+    "file": "quigley-anglo-american-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#quigley-anglo-american",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Two overlapping shadows on an institutional meeting table."
+  },
+  "skousen-naked-capitalist": {
+    "row": 288,
+    "file": "skousen-naked-capitalist-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#skousen-naked-capitalist",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Stacked institutional histories with commentary and marginal notes."
+  },
+  "bruno-infinite": {
+    "row": 423,
+    "file": "bruno-infinite-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bruno-infinite",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A multitude of worlds extends beyond a finite astronomical model."
+  },
+  "bruno-expulsion": {
+    "row": 424,
+    "file": "bruno-expulsion-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bruno-expulsion",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An allegorical reordering of the constellations."
+  },
+  "velikovsky-worlds-in-collision": {
+    "row": 426,
+    "file": "velikovsky-worlds-in-collision-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#velikovsky-worlds-in-collision",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Planetary bodies and an imagined collision, presenting the book’s premise rather than fact."
+  },
+  "bamford-body-secrets": {
+    "row": 11,
+    "file": "bamford-body-secrets-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bamford-body-secrets",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Intelligence signal logs and communications equipment."
+  },
+  "bamford-shadow-factory": {
+    "row": 12,
+    "file": "bamford-shadow-factory-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#bamford-shadow-factory",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Signals converge quietly into a dark listening room."
+  },
+  "conboy-morrison-cia-tibet": {
+    "row": 13,
+    "file": "conboy-morrison-cia-tibet-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#conboy-morrison-cia-tibet",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A faded map parts over a snowy Tibetan horizon."
+  },
+  "valentine-phoenix-program": {
+    "row": 14,
+    "file": "valentine-phoenix-program-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#valentine-phoenix-program",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Administrative records partially obscure a Vietnamese village."
+  },
+  "valentine-cia-as-organized-crime": {
+    "row": 15,
+    "file": "valentine-cia-as-organized-crime-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#valentine-cia-as-organized-crime",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An institutional file drawer casts the shadow of a cash ledger."
+  },
+  "valentine-strength-of-the-wolf": {
+    "row": 16,
+    "file": "valentine-strength-of-the-wolf-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#valentine-strength-of-the-wolf",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A progression of aging narcotics-policy records."
+  },
+  "packard-hidden-persuaders": {
+    "row": 117,
+    "file": "packard-hidden-persuaders-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#packard-hidden-persuaders",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A supermarket box casts a hand-shaped shadow."
+  },
+  "packard-people-shapers": {
+    "row": 119,
+    "file": "packard-people-shapers-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#packard-people-shapers",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A paper person is pressed between patterned rollers."
+  },
+  "ortega-revolt-masses": {
+    "row": 121,
+    "file": "ortega-revolt-masses-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#ortega-revolt-masses",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A large crowd surrounds an empty lectern."
+  },
+  "burnham-managerial-revolution": {
+    "row": 122,
+    "file": "burnham-managerial-revolution-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#burnham-managerial-revolution",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A factory conveyor ends at a boardroom table."
+  },
+  "mills-power-elite": {
+    "row": 124,
+    "file": "mills-power-elite-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#mills-power-elite",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Three institutional towers connected high above a city."
+  },
+  "zuboff-surveillance-capitalism": {
+    "row": 125,
+    "file": "zuboff-surveillance-capitalism-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#zuboff-surveillance-capitalism",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A commuter’s shadow breaks into information on a trading screen."
+  },
+  "galton-hereditary-genius": {
+    "row": 297,
+    "file": "galton-hereditary-genius-wellcome.webp",
+    "edition": "1869 London: Macmillan",
+    "kind": "Publisher-style maroon cloth front with gilt pedigree device",
+    "source": "https://wellcomecollection.org/works/sagkkbwg",
+    "rights": "Wellcome Collection Public Domain Mark"
+  },
+  "galton-inquiries-human-faculty": {
+    "row": 298,
+    "file": "galton-inquiries-human-faculty-wellcome.webp",
+    "edition": "1883 London: Macmillan",
+    "kind": "Wellcome copy historic brown cloth front binding; publisher-issued status unconfirmed",
+    "source": "https://wellcomecollection.org/works/ad6qdyvy",
+    "rights": "Wellcome Collection Public Domain Mark"
   }
 };
