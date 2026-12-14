@@ -1546,5 +1546,104 @@ window.ForgottenCensoredOriginals={
     "kind": "Wellcome copy historic brown cloth front binding; publisher-issued status unconfirmed",
     "source": "https://wellcomecollection.org/works/ad6qdyvy",
     "rights": "Wellcome Collection Public Domain Mark"
+  },
+  "king-running-man": {
+    "row": 212,
+    "file": "king-running-man-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#king-running-man",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A television’s scan lines unravel into a maze."
+  },
+  "renan-life-jesus": {
+    "row": 226,
+    "file": "renan-life-jesus-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#renan-life-jesus",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Field notes in the foreground of the Galilean hills."
+  },
+  "nietzsche-zarathustra": {
+    "row": 229,
+    "file": "nietzsche-zarathustra-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#nietzsche-zarathustra",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A mountain walker above a tightrope and public square."
+  },
+  "gospel-of-thomas": {
+    "row": 236,
+    "file": "gospel-of-thomas-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#gospel-of-thomas",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A papyrus fragment in a shaft of desert light."
+  },
+  "gospel-of-philip": {
+    "row": 238,
+    "file": "gospel-of-philip-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#gospel-of-philip",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Two lamps and a dark mirror seen through a veil."
+  },
+  "lifton-the-nazi-doctors": {
+    "row": 316,
+    "file": "lifton-the-nazi-doctors-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#lifton-the-nazi-doctors",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Clinical documentation set against dehumanizing institutional procedure."
+  },
+  "conrad-medicalization": {
+    "row": 319,
+    "file": "conrad-medicalization-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#conrad-medicalization",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Medical forms extend into ordinary domestic spaces."
+  },
+  "szasz-myth-mental-illness": {
+    "row": 320,
+    "file": "szasz-myth-mental-illness-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#szasz-myth-mental-illness",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An institutional label separates from a human figure."
+  },
+  "szasz-manufacture-madness": {
+    "row": 321,
+    "file": "szasz-manufacture-madness-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#szasz-manufacture-madness",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Records show institutional labels accumulating around a person."
+  },
+  "laing-politics-experience": {
+    "row": 322,
+    "file": "laing-politics-experience-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#laing-politics-experience",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Perspective fractures in everyday surroundings."
+  },
+  "goffman-asylums": {
+    "row": 325,
+    "file": "goffman-asylums-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#goffman-asylums",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "The architecture and records of a closed institution."
   }
 };
