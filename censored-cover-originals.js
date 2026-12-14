@@ -3705,3 +3705,63 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "A brittle chalk boundary crumbling on plum"
   }
 });
+
+// Public-domain originals, remaining batch (Dec 2026).
+Object.assign(window.ForgottenCensoredOriginals,{
+  "blavatsky-secret-doctrine": {
+    "file": "blavatsky-secret-doctrine-original.webp",
+    "edition": "Theosophical Publishing Company, London, 1888 (first edition) title page (Wellcome Collection copy)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b24886142",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "crowley-confessions": {
+    "file": "crowley-confessions-original.webp",
+    "edition": "Mandrake Press, London, 1929 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/in.ernet.dli.2015.172571",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "gospel-of-thomas": {
+    "file": "gospel-of-thomas-original.webp",
+    "edition": "Logia Iesou: Sayings of Our Lord, Egypt Exploration Fund, London, 1897 (first publication of the Oxyrhynchus Thomas sayings) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/logiaiesousaying00gren",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "luther-ninety-five-theses": {
+    "file": "luther-ninety-five-theses-original.webp",
+    "edition": "First Principles of the Reformation, John Murray, London, 1883 (Wace and Buchheim translation of the 95 Theses) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/firstprinciples00buchgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rousseau-inequality": {
+    "file": "rousseau-inequality-original.webp",
+    "edition": "R. and J. Dodsley, London, 1761 (first English translation) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/discourseuponor00rous",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sade-juliette": {
+    "file": "sade-juliette-original.webp",
+    "edition": "La Nouvelle Justine, suivie de l'Histoire de Juliette, Holland [Paris], 1797 (first edition, vol. 5) half-title",
+    "kind": "historical half-title page used as cover art; not a binding",
+    "source": "https://archive.org/details/LaNouvelleJustineOuLesMalheursDeLaVertuSuivieDeLhistoireDeJulietteSaSoeur5",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "spinoza-ethics": {
+    "file": "spinoza-ethics-original.webp",
+    "edition": "The Chief Works of Benedict de Spinoza, vol. II (Ethics), trans. R. H. M. Elwes, George Bell, London, 1887 title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/chiefworks02spinuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "wilde-salome": {
+    "file": "wilde-salome-original.webp",
+    "edition": "John Lane, The Bodley Head, London, 1907 English edition (Lord Alfred Douglas translation); black cloth with gilt Beardsley design",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/salomatragedyin00beargoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  }
+});
