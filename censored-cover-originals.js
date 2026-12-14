@@ -4722,3 +4722,112 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "An abstract magenta ink wash on gray-olive paper treats the work as a piece of religious poetry without illustrating rites or symbols."
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "lady-chatterley": {
+    "file": "lady-chatterley-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A secluded woodland at the edge of a colliery landscape evokes the book’s rural setting and industrial backdrop."
+  },
+  "school-index-5906120": {
+    "file": "school-index-5906120-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A pilgrimage road scattered with speech bubbles evokes the travelers exchanging stories on the way to Canterbury."
+  },
+  "the-anatomy-of-motive": {
+    "file": "the-anatomy-of-motive-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Golden gouache with a single off-center burgundy impression, symbolically evoking the study of motive."
+  },
+  "the-cases-that-haunt-us": {
+    "file": "the-cases-that-haunt-us-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An open parenthesis and bracket dissolve into cobalt, suggesting unanswered questions rather than illustrating crimes."
+  },
+  "black-pullet": {
+    "file": "black-pullet-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined charcoal shadow-puppet hen on painted lime plaster references the title's folkloric imagery without portraying a practice or ritual."
+  },
+  "trotsky-permanent-revolution": {
+    "file": "trotsky-permanent-revolution-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unclosed ring of overlapping ink colors evokes the title's emphasis on political continuity, without endorsing the argument."
+  },
+  "gospel-of-judas": {
+    "file": "gospel-of-judas-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "Two separate areas of light evoke the conversation between Jesus and Judas as depicted by this noncanonical text."
+  },
+  "gospel-of-mary": {
+    "file": "gospel-of-mary-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "An evanescent cloud above an ink horizon evokes Mary’s account of a vision in the surviving fragments."
+  },
+  "gospel-of-philip": {
+    "file": "gospel-of-philip-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "Ivory ceramic ribbons on an emerald ground suggest interconnected teachings. The artwork depicts no historical object or source manuscript."
+  },
+  "apocryphon-of-john": {
+    "file": "apocryphon-of-john-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "A folded-paper ridge in pomegranate and vermilion suggests rising layers in an ancient cosmological text without depicting a theological claim or historical artifact."
+  },
+  "pico-a-hero": {
+    "file": "pico-a-hero-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A paper lunch bag set against a city street mural brings the title’s central image to the foreground."
+  },
+  "the-road-out-of-hell": {
+    "file": "the-road-out-of-hell-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A small green shoot emerges from a weathered fence post, suggesting a survivor rebuilding a life."
+  },
+  "the-man-from-the-train": {
+    "file": "the-man-from-the-train-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Etched rings and abstract editorial marks evoke archival pattern research without depicting crimes."
+  },
+  "mindhunter": {
+    "file": "mindhunter-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A narrow lapis fissure in matte sand, an abstract metaphor for close observation in historical behavioral research."
+  },
+  "whoever-fights-monsters": {
+    "file": "whoever-fights-monsters-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Raspberry and white graphic fields meet on an S curve, symbolizing psychological distance through design rather than depicting crimes."
+  }
+});
