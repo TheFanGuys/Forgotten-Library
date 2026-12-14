@@ -4627,3 +4627,98 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "Light at a seam in plaster, gently held open by a small wedge, symbolizes reclaiming self-direction. The original 1988 title has two Ts; later editions use Combating."
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "guinn-road-to-jonestown": {
+    "file": "guinn-road-to-jonestown-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A textured aerial view of a forest canopy evokes the book’s account of Peoples Temple in Guyana."
+  },
+  "reiterman-raven": {
+    "file": "reiterman-raven-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A finely engraved raven atop a pedestal on a field of plum evokes the title of the historical account."
+  },
+  "rubenhold-the-five": {
+    "file": "rubenhold-the-five-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A mother-of-pearl button on an imagined worn cuff recalls everyday lives and labor. Cover lettering uses the main title only."
+  },
+  "the-devil-in-the-white-city": {
+    "file": "the-devil-in-the-white-city-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Chicago World’s Fair architecture and its contrasting reflection stand for the book’s parallel stories of the same city."
+  },
+  "the-executioners-song": {
+    "file": "the-executioners-song-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded letter on dusty paper suggests a case told through records and voices."
+  },
+  "people-who-eat-darkness": {
+    "file": "people-who-eat-darkness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A tipped ultramarine cup spills a silhouette resembling a coast, a visual metaphor for a life interrupted."
+  },
+  "doctor-zhivago": {
+    "file": "doctor-zhivago-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A landscape seen through a frosted railway carriage window evokes the novel’s journeys across Russia."
+  },
+  "bakunin-statism-anarchy": {
+    "file": "bakunin-statism-anarchy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A rigid structure dissolves into independent dots to represent the book’s contrasting views of political organization."
+  },
+  "bruno-infinite": {
+    "file": "bruno-infinite-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Open space filled with uncentered worlds evokes Bruno’s argument for an infinite universe."
+  },
+  "hall-secret-teachings": {
+    "file": "hall-secret-teachings-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fictional inlaid book ornaments in mother-of-pearl and violet maple suggest the breadth of historical esoteric traditions without depicting any tradition’s actual symbols."
+  },
+  "wambaugh-the-blooding": {
+    "file": "wambaugh-the-blooding-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An ivory clay piece lifted from a cobalt recess, symbolizing re-evaluation of evidence and clearing a wrongly accused suspect."
+  },
+  "ill-be-gone-in-the-dark": {
+    "file": "ill-be-gone-in-the-dark-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A vintage black typewriter ribbon cuts across pale lavender notebook lines, a nod to McNamara’s archival reporting."
+  },
+  "crowley-book-law": {
+    "file": "crowley-book-law-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abstract magenta ink wash on gray-olive paper treats the work as a piece of religious poetry without illustrating rites or symbols."
+  }
+});
