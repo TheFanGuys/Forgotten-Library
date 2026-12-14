@@ -2725,3 +2725,191 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "Flowerpot and window in black scratchboard"
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "acres-of-skin": {
+    "row": 48,
+    "file": "acres-of-skin-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Prison laundry tag pinned to an empty lab coat"
+  },
+  "perkins-confessions-original": {
+    "row": 61,
+    "file": "perkins-confessions-original-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Engraved dam and engineering linework"
+  },
+  "new-confessions-economic-hit-man": {
+    "row": 62,
+    "file": "new-confessions-economic-hit-man-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Skyline woven from colored strips"
+  },
+  "conquest-great-terror": {
+    "row": 186,
+    "file": "conquest-great-terror-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Rows of silhouettes with colored absences"
+  },
+  "yang-tombstone": {
+    "row": 192,
+    "file": "yang-tombstone-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Slate rubbing with traces of rural life"
+  },
+  "dikotter-mao-great-famine": {
+    "row": 193,
+    "file": "dikotter-mao-great-famine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A chipped empty rice bowl"
+  },
+  "zhang-tiananmen-papers": {
+    "row": 194,
+    "file": "zhang-tiananmen-papers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cut-paper civic square with a ledger at its center"
+  },
+  "orwell-nineteen-eighty-four": {
+    "row": 196,
+    "file": "orwell-nineteen-eighty-four-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone room under an oversize loudspeaker"
+  },
+  "freud-moses-monotheism": {
+    "row": 232,
+    "file": "freud-moses-monotheism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Carved limestone figure and raking light"
+  },
+  "lavey-satanic-bible": {
+    "row": 260,
+    "file": "lavey-satanic-bible-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gold embroidery on dark woven cloth around an empty altar"
+  },
+  "the-satanic-rituals": {
+    "row": 261,
+    "file": "the-satanic-rituals-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dimensional plum folded-paper forms"
+  },
+  "ehrlich-population-explosion": {
+    "row": 304,
+    "file": "ehrlich-population-explosion-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Screenprinted increasing grid of tomatoes"
+  },
+  "szasz-myth-mental-illness": {
+    "row": 320,
+    "file": "szasz-myth-mental-illness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cobalt paper cutout question mark"
+  },
+  "szasz-manufacture-madness": {
+    "row": 321,
+    "file": "szasz-manufacture-madness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Old label press and blank page"
+  },
+  "olsen-confessions-drug-pusher": {
+    "row": 334,
+    "file": "olsen-confessions-drug-pusher-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Zine-style sales badge dissolving in overprint"
+  },
+  "miller-tropic-cancer": {
+    "row": 356,
+    "file": "miller-tropic-cancer-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Paris café rendered in loose brush strokes"
+  },
+  "burroughs-junky": {
+    "row": 359,
+    "file": "burroughs-junky-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Transit ticket over a blurred monochrome street"
+  },
+  "ketchum-girl-next-door": {
+    "row": 378,
+    "file": "ketchum-girl-next-door-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abandoned skipping rope on a driveway"
+  },
+  "fingerprints-of-the-gods": {
+    "row": 436,
+    "file": "fingerprints-of-the-gods-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Invented ceramic relief with intertwined patterns"
+  },
+  "ruppelt": {
+    "row": 443,
+    "file": "ruppelt-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sparse mint linework and abstract points"
+  },
+  "passport-magonia": {
+    "row": 445,
+    "file": "passport-magonia-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cloud-borne ship in an illuminated manuscript idiom"
+  },
+  "sutton-wall-street-fdr": {
+    "row": 471,
+    "file": "sutton-wall-street-fdr-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "FDR in a blue linocut Wall Street scene"
+  },
+  "train-money-masters": {
+    "row": 473,
+    "file": "train-money-masters-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abacus made of varied gemstones"
+  }
+});
