@@ -1717,3 +1717,111 @@ Object.assign(window.ForgottenCensoredOriginals,{
     "rights": "Public domain in the U.S.; Internet Archive scan"
   }
 });
+
+// Individually illustrated fronts, batch 4.
+Object.assign(window.ForgottenCensoredOriginals,{
+  "valentine-strength-of-the-pack": {
+    "row": 17,
+    "file": "valentine-strength-of-the-pack-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Converging ochre panes suggest the networks Valentine describes."
+  },
+  "seymour-last-circle": {
+    "row": 60,
+    "file": "seymour-last-circle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A broken paper ring evokes the book’s uncertain connections."
+  },
+  "nagorski-nazi-hunters": {
+    "row": 65,
+    "file": "nagorski-nazi-hunters-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Angled courthouse light falls on an empty witness stand, evoking postwar efforts to bring fugitives to trial."
+  },
+  "lichtblau-nazis-next-door": {
+    "row": 66,
+    "file": "lichtblau-nazis-next-door-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A suburban porch becomes a stack of index cards, evoking the investigation of postwar resettlement."
+  },
+  "hersh-price-of-power": {
+    "row": 74,
+    "file": "hersh-price-of-power-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded press release over a carbon copy contrasts public statements with the private record."
+  },
+  "mayer-dark-side": {
+    "row": 77,
+    "file": "mayer-dark-side-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A bare desk casts a shadow broken into black redaction bars, evoking the secrecy Mayer investigates."
+  },
+  "chomsky-necessary-illusions": {
+    "row": 113,
+    "file": "chomsky-necessary-illusions-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light cut through layers of paper evokes Chomsky’s critique of media."
+  },
+  "golding-lord-of-flies": {
+    "row": 206,
+    "file": "golding-lord-of-flies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A weathered shoreline evoke the novel’s fragile social order."
+  },
+  "lifton-the-nazi-doctors": {
+    "row": 316,
+    "file": "lifton-the-nazi-doctors-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Scratched metal and limestone suggest the bureaucratic machinery Lifton examines."
+  },
+  "medical-nemesis": {
+    "row": 318,
+    "file": "medical-nemesis-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded ruler rendered as a linocut evokes Illich’s critique of institutional medicine."
+  },
+  "anatomy-epidemic": {
+    "row": 329,
+    "file": "anatomy-epidemic-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn indigo paper and visible stitches evoke the questions Whitaker raises."
+  },
+  "jaynes-origin-consciousness": {
+    "row": 438,
+    "file": "jaynes-origin-consciousness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Engraved waves turn into a handwritten mark, evoking Jaynes’s hypothesis about voices and thought."
+  },
+  "hynek-ufo-experience": {
+    "row": 444,
+    "file": "hynek-ufo-experience-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sight lines from a ruled notebook emphasize Hynek’s study of reports rather than an explanation."
+  }
+});
