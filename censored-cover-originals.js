@@ -5069,3 +5069,151 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "Light refracts through pool lane markings on dark water, evoking the swimmer at the center of the novel."
   }
 });
+
+// Eighteen reviewed original shelf illustrations.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "school-index-21326766": {
+    "file": "school-index-21326766-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21326766",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-drawn programmatic artwork; no external art assets. A field-guide anatomical cutaway with hand plotted heart chambers and vascular lines."
+  },
+  "school-index-19222290": {
+    "file": "school-index-19222290-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-19222290",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-drawn programmatic artwork; no external art assets. Johannesburg-inspired skyline with paired child and adult silhouettes; not a documentary scene."
+  },
+  "school-index-17922192": {
+    "file": "school-index-17922192-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-17922192",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-drawn programmatic artwork; no external art assets. Original interlocking abstract forms, planar perspective and optical hatching, without reproducing a published painting."
+  },
+  "school-index-20851537": {
+    "file": "school-index-20851537-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-20851537",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Two bright points separated by a dark field, tied by a delicate orbit."
+  },
+  "school-index-21901117": {
+    "file": "school-index-21901117-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21901117",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Cut-paper red hood against a moonlit violet clearing, a non-graphic fairy-tale reference."
+  },
+  "school-index-12258385": {
+    "file": "school-index-12258385-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-12258385",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Block-printed green institutional corridor, cast in stark receding perspective."
+  },
+  "school-index-21017276": {
+    "file": "school-index-21017276-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21017276",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "A lone chalk-bright path through a misty Alabama clearing suggests the questions and persistent uncertainty at the heart of the novel."
+  },
+  "school-index-21456110": {
+    "file": "school-index-21456110-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21456110",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "The bright lantern and paper-cut moths use a summer-camp object to suggest feeling exposed, finding sanctuary, and moving toward light."
+  },
+  "school-index-18763148": {
+    "file": "school-index-18763148-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-18763148",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "A backyard tree, basketball and coffee cup offer a personal rather than symbolic portrait of the two teenagers’ shared summer."
+  },
+  "school-index-16844439": {
+    "file": "school-index-16844439-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/16844439",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-ruled Roman vault and colonnade section on clay paper"
+  },
+  "school-index-23437575": {
+    "file": "school-index-23437575-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/23437575",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Individually drawn modernist paper assemblage in cobalt, ochre, coral, and blush"
+  },
+  "school-index-16652901": {
+    "file": "school-index-16652901-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/16652901",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original cosmic topology drawing: a fan of elliptical trajectories around a central void"
+  },
+  "school-index-23561146": {
+    "file": "school-index-23561146-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-23561146",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Snow crystal filigree and warm winter city windows"
+  },
+  "school-index-21122914": {
+    "file": "school-index-21122914-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21122914",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Competing crowns tilt across a split heraldic field"
+  },
+  "school-index-18881242": {
+    "file": "school-index-18881242-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-18881242",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Independent tour-zine illustration of a road map and broken music staff"
+  },
+  "school-index-19783907": {
+    "file": "school-index-19783907-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/19783907",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Botanical sun print; flowers bend and rise."
+  },
+  "school-index-20351141": {
+    "file": "school-index-20351141-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/20351141",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "A neon diamond portal suspended above a virtual city."
+  },
+  "school-index-4487531": {
+    "file": "school-index-4487531-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/4487531",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "An angular bird, a well, and a wind-up key."
+  }
+});

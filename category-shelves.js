@@ -1,5 +1,5 @@
 (()=>{
-const DAY=86400000,LIMIT=20,key='fl-category-visit-v1';
+const DAY=86400000,LIMIT=50,key='fl-category-visit-v1';
 const day=Math.floor(Date.now()/DAY);
 let visit=0;
 try{visit=(Number(sessionStorage.getItem(key))||0)+1;sessionStorage.setItem(key,String(visit));}catch{}
