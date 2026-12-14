@@ -34,6 +34,7 @@ function makeRow(subject,books,i){
  }
  if(hasMore){const all=action('View all','View all titles in '+subject,()=>view(all),'category-view-more');nav.append(all);}
  if(isCategory&&books.length>1){const refresh=action('↻','Refresh picks in '+subject,()=>render(true),'arrow category-refresh');refresh.title='Refresh picks';nav.append(refresh);}
+ if(i==='treaties'||i==='legal-reference'){const all=el('a','Browse the collection','category-view-more');all.href='./treaties.html'+(i==='legal-reference'?'#legal-reference':'');nav.append(all);}
  top.append(name,nav);row.append(top,rail);
  rail.addEventListener('scroll',check,{passive:true});render();
  const opt=el('option',subject);opt.value=row.id;jump.append(opt);return row;

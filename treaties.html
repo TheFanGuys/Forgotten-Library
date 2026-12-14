@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="description" content="Read historical treaties and classic legal works in The Forgotten Library.">
+<title>Treaties & Legal Reference · The Forgotten Library</title>
+<link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v2.png">
+<link rel="stylesheet" href="./treaties.css?v=1">
+<script type="module" src="./treaties.js?v=1"></script></head>
+<body><header class="mast"><a href="./">← The Forgotten Library</a><a href="./#shelf?subject=government-law">Government &amp; Law</a></header>
+<main>
+ <section class="hero"><div><p class="eyebrow">Government &amp; Law</p><h1>Treaties &amp;<br> Legal Reference</h1><p>Read the agreements that drew borders, ended wars, and set rules between nations. Then look up the language in the legal classics.</p><div class="nav"><a href="#founding">Explore treaties</a><a href="#legal-reference">Legal reference</a></div></div>
+ <figure><img src="./assets/documents/treaty-of-paris-1783-signed.webp" width="500" height="746" alt="Signature page signed by David Hartley, John Adams, Benjamin Franklin, and John Jay"><figcaption>1783 Treaty of Paris · U.S. National Archives</figcaption></figure></section>
+ <section class="tools" aria-label="Find a treaty or legal work">
+  <label>Find a treaty or legal work <input id="query" type="search" placeholder="Try Paris, Fort Laramie, Bouvier…"></label>
+  <label>Jump to a section <select id="section"><option value="">Choose an era or collection</option></select></label>
+ </section>
+ <p id="status" role="status" aria-live="polite">Opening the shelves…</p>
+ <div id="shelves"></div>
+ <noscript><p>Enable JavaScript to browse the shelves. You can still <a href="https://www.archives.gov/milestone-documents/treaty-of-paris">read the 1783 treaty at the National Archives</a>.</p></noscript>
+</main><footer><a href="./">Back to the library</a><span>Signed and effective dates are shown separately when they differ.</span></footer>
+<dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button id="close" autofocus>Close</button></form><div id="record"></div></dialog>
+</body></html>
