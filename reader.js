@@ -1,6 +1,6 @@
 import {editionFigures} from './edition-figures.js?v=moths-1';
 import {editionGallery} from './edition-gallery.js?v=moths-1';
-import {bookCover, readerJacket} from './book-covers.js?v=pd-covers-6';
+import {bookCover, readerJacket} from './book-covers.js?v=pd-covers-7';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';
