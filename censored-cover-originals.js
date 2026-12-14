@@ -922,3 +922,798 @@ window.ForgottenCensoredOriginals={
     "interpretation": "A missing clock numeral evokes the dial workers’ trade and the absence of accountability."
   }
 };
+
+// Public-domain originals batch from Internet Archive scans (Dec 2026).
+Object.assign(window.ForgottenCensoredOriginals,{
+  "agrippa-occult-philosophy": {
+    "file": "agrippa-occult-philosophy-original.webp",
+    "edition": "Johannes Soter, Cologne, 1533 (first complete edition); McGill University Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bacon-new-atlantis": {
+    "file": "bacon-new-atlantis-original.webp",
+    "edition": "William Lee, London, 1627 (first edition; New Atlantis was first published at the back of this volume) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/McGillLibrary-osl_sylua-syluarum_WZ250B1283s1627-43895",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bakunin": {
+    "file": "bakunin-original.webp",
+    "edition": "Benj. R. Tucker, New York, 1895 printing of the first English translation (French original 1882) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/godstate00baku_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "barrett-the-magus": {
+    "file": "barrett-the-magus-original.webp",
+    "edition": "Lackington, Allen, London, 1801 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b22006795",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "barruel-jacobinism": {
+    "file": "barruel-jacobinism-original.webp",
+    "edition": "T. Burton, London, 1797 (first English translation, vol. 1) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_memoirs-illustrating-th_barruel-abb-augustin_1797_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "baudelaire-fleurs": {
+    "file": "baudelaire-fleurs-original.webp",
+    "edition": "Poulet-Malassis et De Broise, Paris, 1857 (first edition, the one prosecuted)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/lesfleursdum00baud",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bernays-crystallizing-public-opinion": {
+    "file": "bernays-crystallizing-public-opinion-original.webp",
+    "edition": "Liveright Publishing, New York, 1934 reprint of the 1923 Boni and Liveright first edition (no 1923 copy found); dark cloth with boxed title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/bernays-edward-l.-crystallizing-public-opinion-1923-1934_202107",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bernays-propaganda": {
+    "file": "bernays-propaganda-original.webp",
+    "edition": "Horace Liveright, 1928 first edition title page (faint Boston Public Library stamp)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/propaganda00bern_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "blavatsky-isis-unveiled": {
+    "file": "blavatsky-isis-unveiled-original.webp",
+    "edition": "J. W. Bouton, New York, 1877 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924092304579",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "boccaccio-decameron": {
+    "file": "boccaccio-decameron-original.webp",
+    "edition": "Giunti, Florence, 1573 (the edition expurgated under the Council of Trent)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ildecamerondimes00bocc",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "book-abramelin": {
+    "file": "book-abramelin-original.webp",
+    "edition": "John M. Watkins, London, 1898 (first English edition, Mathers translation)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/dli.ministry.10516",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "book-of-enoch": {
+    "file": "book-of-enoch-original.webp",
+    "edition": "J. H. Parker, Oxford, 1832 (Richard Laurence translation, second edition; first English translation 1821) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/india.history.resource.37847",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bruno-expulsion": {
+    "file": "bruno-expulsion-original.webp",
+    "edition": "London [printed by John Charlewood with a false Paris imprint], 1584 (first edition) title page; microfilm image from Early English Books, signed Hans Sloane",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1475-1640_spaccio-de-la-bestia-tri_1584",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "burke": {
+    "file": "burke-original.webp",
+    "edition": "J. Dodsley, London, 1790 second edition (same year as the first) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_reflections-on-the-revol_burke-edmund_1790_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "calef": {
+    "file": "calef-original.webp",
+    "edition": "Nath. Hillar and Joseph Collyer, London, 1700 (first edition; burned in Harvard Yard by order of Increase Mather)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/morewondersofinv1700cale",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "calvin-institutes": {
+    "file": "calvin-institutes-original.webp",
+    "edition": "Thomas Platter and Balthasar Lasius, Basel, 1536 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/christianaerelig00calv",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "carus-devil": {
+    "file": "carus-devil-original.webp",
+    "edition": "Open Court, Chicago, 1900 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyofdevilid1900caru",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "chamberlain-foundations": {
+    "file": "chamberlain-foundations-original.webp",
+    "edition": "F. Bruckmann, Munich, 1899 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/diegrundlagendes01chamuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "cleland-fanny-hill": {
+    "file": "cleland-fanny-hill-original.webp",
+    "edition": "G. Fenton, London, 1749 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/clelandfannyhill01",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "conquest": {
+    "file": "conquest-original.webp",
+    "edition": "Chapman and Hall, London, 1906 (first English edition; French original 1892) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924030360717",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "crowley-book-lies": {
+    "file": "crowley-book-lies-original.webp",
+    "edition": "Wieland and Co., London, 1913 per archive.org record (first edition; date not independently confirmed from the scan)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/bookoflies0000unse_o9x3",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "crowley-magick-theory": {
+    "file": "crowley-magick-theory-original.webp",
+    "edition": "Privately published (Lecram Press), Paris, 1929 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b29825064",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "darwin": {
+    "file": "darwin-original.webp",
+    "edition": "John Murray, 1859 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/onoriginofspec00darw",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "dearborn-international-jew": {
+    "file": "dearborn-international-jew-original.webp",
+    "edition": "Dearborn Publishing Company, Dearborn, Mich., vol. 3 Jewish Influences in American Life (first edition; third of four volumes, 1920-22) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/TheInternationalJewJewishInfluences",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "defoe-devil": {
+    "file": "defoe-devil-original.webp",
+    "edition": "T. Warner, London, 1726 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/politicalhistory1726defo",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "dostoevsky-grand-inquisitor": {
+    "file": "dostoevsky-grand-inquisitor-original.webp",
+    "edition": "William Heinemann, London (first English translation by Constance Garnett; contains The Grand Inquisitor) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/in.ernet.dli.2015.154654",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "drake": {
+    "file": "drake-original.webp",
+    "edition": "W. Elliot Woodward, Roxbury, Mass., 1866 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/witchcraftdelusi01drak",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "dugdale-the-jukes": {
+    "file": "dugdale-the-jukes-original.webp",
+    "edition": "G. P. Putnams Sons, 1891 printing in the Questions of the Day series (first edition 1877, same series); red cloth with title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/thejukes0000rldu",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "erasmus-praise-folly": {
+    "file": "erasmus-praise-folly-original.webp",
+    "edition": "Hieronymus Froben, Basel, 1540 edition title page (first edition 1511 not available)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/moriaeencomiumid00eras",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "feuerbach-essence-christianity": {
+    "file": "feuerbach-essence-christianity-original.webp",
+    "edition": "Otto Wigand, Leipzig, 1843 (second edition; first edition 1841) title page; Bavarian State Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/10773492bsb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "flaubert-madame-bovary": {
+    "file": "flaubert-madame-bovary-original.webp",
+    "edition": "Michel Levy freres, Paris, 1857 (first book edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/madamebovarymurs21flau",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "fort": {
+    "file": "fort-original.webp",
+    "edition": "Boni and Liveright, 1919 first edition; clean title page from the same Cornell copy",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924012243048",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "foxe": {
+    "file": "foxe-original.webp",
+    "edition": "John Day, London, 1563 (first English edition) title page; Early English Books microfilm scan",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1475-1640_actes-and-monuments-_foxe-john_1563",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "frost-secret-societies-europe": {
+    "file": "frost-secret-societies-europe-original.webp",
+    "edition": "Tinsley Brothers, London, 1876 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/secretsocietieso01fros",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "galton-inquiries-human-faculty": {
+    "file": "galton-inquiries-human-faculty-original.webp",
+    "edition": "Macmillan, London, 1883 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/inquiriesintohu00galt",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "gibbon-decline-fall-roman-empire": {
+    "file": "gibbon-decline-fall-roman-empire-original.webp",
+    "edition": "W. Strahan and T. Cadell, London, 1781 (first edition, vol. 2) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/declineandfallof02gibb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "gobineau-inequality-races": {
+    "file": "gobineau-inequality-races-original.webp",
+    "edition": "William Heinemann, London, 1915 (first English translation; French original 1853-55) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/inequalityofhuma00gobi",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "goddard-kallikak-family": {
+    "file": "goddard-kallikak-family-original.webp",
+    "edition": "Macmillan, 1912 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/kallikakfamilya00goddgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "goldman-essays": {
+    "file": "goldman-essays-original.webp",
+    "edition": "Mother Earth Publishing Association, New York, 1910 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/anarchismandoth00havegoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "goldman-russia": {
+    "file": "goldman-russia-original.webp",
+    "edition": "Doubleday, Page, Garden City, 1923 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/mydisillusionmen00golduoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "heckethorn-secret-societies": {
+    "file": "heckethorn-secret-societies-original.webp",
+    "edition": "Richard Bentley, London, 1875 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924092567050",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "helper-impending-crisis": {
+    "file": "helper-impending-crisis-original.webp",
+    "edition": "Burdick Brothers, New York, 1857 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/impendingcris00help",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "hermetic-museum": {
+    "file": "hermetic-museum-original.webp",
+    "edition": "Hermann a Sande, Frankfurt, 1678 (enlarged edition; first edition 1625) engraved title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/musaeumhermeticu00meri",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "hobbes-leviathan": {
+    "file": "hobbes-leviathan-original.webp",
+    "edition": "Andrew Crooke, London, 1651 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/leviathanormatte00hobb_3",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "holbach": {
+    "file": "holbach-original.webp",
+    "edition": "Londres [actually Amsterdam, Marc-Michel Rey], 1770 (first edition, published under a false name) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b30528586_0001",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "index": {
+    "file": "index-original.webp",
+    "edition": "Tridentine Index of Prohibited Books, 1564 (the 1559 Pauline Index is not scanned); faint scan",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bub_gb_idsWUxWHcQAC",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "james-daemonologie": {
+    "file": "james-daemonologie-original.webp",
+    "edition": "Robert Waldegrave, Edinburgh, 1597 (first edition); Early English Books microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1475-1640_daemonologie-in-forme-o_james-i_1597",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "key-of-solomon": {
+    "file": "key-of-solomon-original.webp",
+    "edition": "George Redway, London, 1889 (first English edition, Mathers translation)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/the-key-of-solomon-the-king-clavicula-salomonis-1889-s.-l.-mac-gregor-mathers",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "le-bon-crowd": {
+    "file": "le-bon-crowd-original.webp",
+    "edition": "Macmillan, New York, 1896 (first American edition of the English translation; original French 1895); grey-blue cloth with boxed title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/le-bon-gustave.-the-crowd.-a-study-of-the-popular-mind-1896_202106",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "le-bon-psychology-revolution": {
+    "file": "le-bon-psychology-revolution-original.webp",
+    "edition": "T. Fisher Unwin, London, 1913 (first English edition, translated by Bernard Miall; original French 1912); purple cloth with title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/cu31924024309753",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lea-inquisition": {
+    "file": "lea-inquisition-original.webp",
+    "edition": "Harper and Brothers, New York, first edition 1887-88, vol. 2",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyinquisiti02leah",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lenin-state-revolution": {
+    "file": "lenin-state-revolution-original.webp",
+    "edition": "1926 English edition containing The State and Revolution (Russian original 1918) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/imperialismstate0000nlen",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "levi-history-of-magic": {
+    "file": "levi-history-of-magic-original.webp",
+    "edition": "William Rider, London, 1922 printing of the first English translation (A. E. Waite, 1913; French original 1860)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyofmagicin00lv",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "levi-transcendental-magic": {
+    "file": "levi-transcendental-magic-original.webp",
+    "edition": "Germer Bailliere, Paris, 1861 (second edition; first 1854-56)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b24884340_0002",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lewis-the-monk": {
+    "file": "lewis-the-monk-original.webp",
+    "edition": "J. Bell, London, 1796 (first edition, vol. 1); Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_the-monk-a-romance-in-_lewis-m-g_1796_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "limborch": {
+    "file": "limborch-original.webp",
+    "edition": "London, 1731 (first English translation by Samuel Chandler; Latin original 1692)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/theinquisition00limb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lippmann-phantom-public": {
+    "file": "lippmann-phantom-public-original.webp",
+    "edition": "Harcourt, Brace, 1925 first edition title page (red Withdrawn library stamp)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/phantompublic0000walt",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lippmann-public-opinion": {
+    "file": "lippmann-public-opinion-original.webp",
+    "edition": "Harcourt, Brace, 1922 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/publicopinion0000walt_g1l7",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "llorente": {
+    "file": "llorente-original.webp",
+    "edition": "G. B. Whittaker, London, 1826 (English abridged translation; French original 1817-18); low-resolution Google scan",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyinquisit01llorgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "luther-babylonian-captivity": {
+    "file": "luther-babylonian-captivity-original.webp",
+    "edition": "Johann Pruss, Strasbourg, 1520 (early edition, first year of publication) title page; the scan shows the front of a plain later binding with the title lettered on it",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/case_c_6552_518",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "machiavelli-prince": {
+    "file": "machiavelli-prince-original.webp",
+    "edition": "Domenico Giglio, Venice, 1554 edition (first edition 1532 not available) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ilprencipedinico00mach",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "mackay-popular-delusions": {
+    "file": "mackay-popular-delusions-original.webp",
+    "edition": "Richard Bentley, London, 1841 (first edition, vol. 3; original red blind-stamped cloth)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/b33487960_0003",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "maimonides-guide-perplexed": {
+    "file": "maimonides-guide-perplexed-original.webp",
+    "edition": "George Routledge, London, 1904 (Friedlander translation, second edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/guideforperplexe00maimiala",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "malthus-principle-population": {
+    "file": "malthus-principle-population-original.webp",
+    "edition": "J. Johnson, London, 1798 (first edition, published anonymously) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/essayonprinciple00malt_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "man-machine": {
+    "file": "man-machine-original.webp",
+    "edition": "W. Owen, London, 1749 (first English translation; French original Leiden 1747/48) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b30535591",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "marx-capital-vol-1": {
+    "file": "marx-capital-vol-1-original.webp",
+    "edition": "Otto Meissner, Hamburg, 1867 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/daskapitalkritik67marx",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "marx-engels-communist-manifesto": {
+    "file": "marx-engels-communist-manifesto-original.webp",
+    "edition": "London, February 1848 (first edition) printed wrapper",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/manifest-der-kommunistischen-partei_202204",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "mather": {
+    "file": "mather-original.webp",
+    "edition": "Benjamin Harris, Boston, 1693 (first edition); section title page The Tryals of Several Witches; Early English Books microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "maturin-melmoth-wanderer": {
+    "file": "maturin-melmoth-wanderer-original.webp",
+    "edition": "Archibald Constable, Edinburgh, 1820 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/melmothwanderert01matu",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "michelet": {
+    "file": "michelet-original.webp",
+    "edition": "E. Dentu (Collection Hetzel), Paris, 1862 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/1862lasorcire00mich",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "mutual-aid": {
+    "file": "mutual-aid-original.webp",
+    "edition": "William Heinemann, London, 1904 printing (first edition 1902); blue cloth with gilt title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/mutualaidfactoro0000pete",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "new-lands": {
+    "file": "new-lands-original.webp",
+    "edition": "Boni and Liveright, New York, 1923 (first edition; cloth with stamped title)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/newlands00fort",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "nietzsche-antichrist": {
+    "file": "nietzsche-antichrist-original.webp",
+    "edition": "Alfred A. Knopf, New York, 1918 (first separate English edition, H. L. Mencken translation; German original 1895)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/antichrist0000niet_z1z4",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "nietzsche-beyond-good-evil": {
+    "file": "nietzsche-beyond-good-evil-original.webp",
+    "edition": "C. G. Naumann, Leipzig, 1886 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bub_gb_YIURAAAAYAAJ",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "nietzsche-zarathustra": {
+    "file": "nietzsche-zarathustra-original.webp",
+    "edition": "C. G. Naumann, Leipzig, 1895 edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/alsosprachzarat00nietgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "paine": {
+    "file": "paine-original.webp",
+    "edition": "R. Bell, Philadelphia, 1776 (first edition, published anonymously) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/commonsenseaddre00pain_2",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "paine-age-of-reason": {
+    "file": "paine-age-of-reason-original.webp",
+    "edition": "Printed for the Booksellers, London, 1796 (Part 2; Part 1 first published Paris 1794)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ageofreasonbeing1796pain",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "pico-laughing-boy": {
+    "file": "pico-laughing-boy-original.webp",
+    "edition": "Literary Guild of America, 1929 (book club issue of the 1929 first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/laughingboy0000oliv_a6n7",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "pike-morals-and-dogma": {
+    "file": "pike-morals-and-dogma-original.webp",
+    "edition": "Robert Macoy, New York, 1878 printing (first edition Charleston 1871)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924030324994",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "porete-mirror-simple-souls": {
+    "file": "porete-mirror-simple-souls-original.webp",
+    "edition": "Burns, Oates and Washbourne / Benziger Brothers, 1927 (first modern English edition, Clare Kirchberger; author then unidentified)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/mirrorofsimpleso00unse",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "protocols-elders-zion": {
+    "file": "protocols-elders-zion-original.webp",
+    "edition": "The Britons, London, 1920, third edition (first English edition appeared earlier the same year) title page of the forgery",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/jewishperilproto00nilu",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "proudhon": {
+    "file": "proudhon-original.webp",
+    "edition": "Benj. R. Tucker, Princeton, Mass., 1876 (first English translation; French original 1840) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/what-is-property",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "renan-life-jesus": {
+    "file": "renan-life-jesus-original.webp",
+    "edition": "Michel Levy freres, Paris, 1863 (first year of publication) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/viedejsus00renauoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rights": {
+    "file": "rights-original.webp",
+    "edition": "J. S. Jordan, London, 1792 printing of Part 1 (first published 1791) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_rights-of-man-being-an-_paine-thomas_1792_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "robison-proofs-conspiracy": {
+    "file": "robison-proofs-conspiracy-original.webp",
+    "edition": "Creech, Edinburgh, and Cadell and Davies, London, 1797 (first edition) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_proofs-of-a-conspiracy-a_robison-john_1797",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rosenberg-myth-twentieth-century": {
+    "file": "rosenberg-myth-twentieth-century-original.webp",
+    "edition": "Hoheneichen-Verlag, Munich, 1930 (first edition) title page; the facing author photograph is deliberately not included",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/dermythusdes20ja0000rose",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rousseau-emile": {
+    "file": "rousseau-emile-original.webp",
+    "edition": "Jean Neaulme, Amsterdam, 1762 (first edition year, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/mileoudelduc01rous",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sacher-masoch-venus-in-furs": {
+    "file": "sacher-masoch-venus-in-furs-original.webp",
+    "edition": "J. G. Cotta, Stuttgart, 1878 edition of Das Vermaechtniss Kains part 1, the cycle containing Venus im Pelz (first 1870); Bavarian State Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/11722313bsb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sade-justine": {
+    "file": "sade-justine-original.webp",
+    "edition": "Hollande [Paris], 1797 expanded version, vol. 4 (original Justine 1791 not scanned)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/lanouvellejusti00sadegoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sade-philosophy-bedroom": {
+    "file": "sade-philosophy-bedroom-original.webp",
+    "edition": "London [actually Paris], 1795 (first edition, vol. 1); Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_la-philosophie-dans-le-b_sade-doatien-alphonse-f_1795_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sanger-pivot-of-civilization": {
+    "file": "sanger-pivot-of-civilization-original.webp",
+    "edition": "Brentanos, 1922 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/pivotofcivilizat00sanguoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sanger-what-every-girl": {
+    "file": "sanger-what-every-girl-original.webp",
+    "edition": "Sentinel Printing, Reading, Penn., 1913 (early pamphlet edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b28091188",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sanger-woman-new-race": {
+    "file": "sanger-woman-new-race-original.webp",
+    "edition": "Truth Publishing, New York, 1921 printing (first edition Brentanos 1920 uses the same cover design); teal cloth with title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/bwb_W9-DJN-340",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "scot-discoverie-witchcraft": {
+    "file": "scot-discoverie-witchcraft-original.webp",
+    "edition": "Elliot Stock, London, 1886 reprint of the 1584 first edition (no 1584 scan available)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/discoverieofwitc00scot",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sinclair-moneychangers": {
+    "file": "sinclair-moneychangers-original.webp",
+    "edition": "B. W. Dodge, New York, 1908 (first edition; green cloth with illustration)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/cu31924021690957",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sinclair-oil": {
+    "file": "sinclair-oil-original.webp",
+    "edition": "Albert and Charles Boni, New York, 1927 (first edition, third printing)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/oil0000upto",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sinclair-profits-of-religion": {
+    "file": "sinclair-profits-of-religion-original.webp",
+    "edition": "Published by the author, Pasadena, 1918 (first edition; red cloth with stamped title)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/profitsofreligion00sincrich",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "social-contract": {
+    "file": "social-contract-original.webp",
+    "edition": "Marc-Michel Rey, Amsterdam, 1762 (first edition year) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ducontratso00rous",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sorel-reflections-on-violence": {
+    "file": "sorel-reflections-on-violence-original.webp",
+    "edition": "Marcel Riviere, Paris, 1910 (second edition; first book edition 1908) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/rflexionssurla00soreuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "stirner-ego-own": {
+    "file": "stirner-ego-own-original.webp",
+    "edition": "Otto Wigand, Leipzig, 1845 on title page (first edition, issued late 1844) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/dereinzigeundsei00stir",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "stopes-married-love": {
+    "file": "stopes-married-love-original.webp",
+    "edition": "G. P. Putnams Sons, London, 1919 seventh edition (first edition Fifield 1918)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b32810386",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "strauss-life-jesus": {
+    "file": "strauss-life-jesus-original.webp",
+    "edition": "C. F. Osiander, Tubingen, first edition, vol. 2 title page (vol. 1 appeared 1835, vol. 2 1836)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bub_gb_vn4sAAAAYAAJ",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "tarbell-standard-oil": {
+    "file": "tarbell-standard-oil-original.webp",
+    "edition": "McClure, Phillips, vol. 1 title page dated 1905 (MCMV), copyright 1904; orange publisher device",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyofstandar00tarbuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "thoreau-civil-disobedience": {
+    "file": "thoreau-civil-disobedience-original.webp",
+    "edition": "Elizabeth Peabody, Boston, 1849 (first publication of Resistance to Civil Government) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/aestheticpapers00peabrich",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "tyndale-new-testament": {
+    "file": "tyndale-new-testament-original.webp",
+    "edition": "Samuel Bagster, London, 1836 reprint of the 1526 Tyndale text (no 1526 scan available)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/newtestamentofo00tynd",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "veblen-business-enterprise": {
+    "file": "veblen-business-enterprise-original.webp",
+    "edition": "Scribner's, 1904 first edition title page, stamped United States Steel Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/theoryofbusiness0000thor_a6q2",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "vestiges": {
+    "file": "vestiges-original.webp",
+    "edition": "John Churchill, London, 1844 (first edition, published anonymously) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/vestigesnatural00chagoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "walker-appeal": {
+    "file": "walker-appeal-original.webp",
+    "edition": "Boston, 1830 (third and last edition; first edition 1829)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/walkersappealinf00walk",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "walpole-castle-otranto": {
+    "file": "walpole-castle-otranto-original.webp",
+    "edition": "William Bathoe and Thomas Lownds, London, 1765 (second edition; first edition dated 1765, issued December 1764)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/castleofotrantog00walp_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "weyer-de-praestigiis-daemonum": {
+    "file": "weyer-de-praestigiis-daemonum-original.webp",
+    "edition": "Johannes Oporinus, Basel, 1563 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/depraestigiisdae00weye",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "weyer-pseudomonarchia-daemonum": {
+    "file": "weyer-pseudomonarchia-daemonum-original.webp",
+    "edition": "Oporinus, Basel, 1577 edition (first to include the Pseudomonarchia daemonum appendix)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/JohannisWieriDePraestigiisDaemonumE",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "witch-cult": {
+    "file": "witch-cult-original.webp",
+    "edition": "Clarendon Press, Oxford, 1921 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/witchcultinweste21murr",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "zola-the-soil": {
+    "file": "zola-the-soil-original.webp",
+    "edition": "Vizetelly, London, 1888 (the English edition that led to Vizetellys prosecution)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/thesoil00zolauoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  }
+});

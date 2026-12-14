@@ -1,4 +1,4 @@
-import {historicCovers} from './historic-covers.js?v=desk-1';
+import {historicCovers} from './historic-covers.js?v=desk-2';
 import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
 
 // All books have a local, typeset jacket. Scans, when verified, replace only the
