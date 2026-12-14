@@ -21,12 +21,22 @@ function featured(data){
  const host=get('featured-book'), controls=get('feature-controls'), toggle=get('feature-toggle'), motion=matchMedia('(prefers-reduced-motion: reduce)');
  const books=new Map(data.map(b=>[String(b.id),b])); const items=featureEditions.filter(([id])=>books.has(id));
  if(!items.length){host.textContent='Featured books are unavailable. Browse the shelves below.';return;}
- let index=0, paused=motion.matches, timer;
- function arm(){clearTimeout(timer);if(paused||items.length<2)return;timer=setTimeout(()=>{
+ let index=0, paused=motion.matches, timer, explicitChoice=false, keyboardFocus=false;
+ const cadence=9000;
+ const eligible=()=>{
   const rect=host.getBoundingClientRect();
-  if(!document.hidden&&!get('home').hidden&&!dialog.open&&rect.bottom>0&&rect.top<innerHeight&&!host.contains(document.activeElement)&&!controls.contains(document.activeElement)&&!(matchMedia('(hover: hover)').matches&&host.matches(':hover')))move(1);
-  else arm();
- },14000);}
+  return !document.hidden&&!get('home').hidden&&!dialog.open&&rect.bottom>0&&rect.top<innerHeight&&
+    !(keyboardFocus&&(host.contains(document.activeElement)||controls.contains(document.activeElement)));
+ };
+ function arm(){
+  clearTimeout(timer);
+  if(paused||items.length<2)return;
+  timer=setTimeout(()=>{if(eligible())move(1);else arm();},cadence);
+ }
+ document.addEventListener('visibilitychange',arm);
+ window.addEventListener('pageshow',arm);
+ document.addEventListener('keydown',e=>{if(e.key==='Tab')keyboardFocus=true;},true);
+ document.addEventListener('pointerdown',()=>{keyboardFocus=false;},true);
  function link(label,href,style){const a=el('a',label,style);a.href=href;return a;}
  function render(){
   const [id,art,credit,summary,kind]=items[index], b=books.get(id);
@@ -46,8 +56,9 @@ function featured(data){
  function move(dir){index=(index+dir+items.length)%items.length;render();arm();}
  get('feature-prev').onclick=()=>move(-1);get('feature-next').onclick=()=>move(1);
  function setToggle(){toggle.textContent=paused?'Play':'Pause';toggle.setAttribute('aria-label',paused?'Play featured rotation':'Pause featured rotation');}
- toggle.onclick=()=>{paused=!paused;setToggle();arm();};
- motion.addEventListener?.('change',e=>{if(e.matches){paused=true;setToggle();arm();}});
+ toggle.onclick=()=>{explicitChoice=true;paused=!paused;keyboardFocus=false;setToggle();arm();};
+ const motionChanged=e=>{if(e.matches||!explicitChoice){paused=e.matches;setToggle();arm();}};
+ if(motion.addEventListener)motion.addEventListener('change',motionChanged);else motion.addListener?.(motionChanged);
  controls.hidden=false;setToggle();render();arm();
 }
 function recommendations(data){
