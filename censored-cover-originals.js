@@ -792,5 +792,133 @@ window.ForgottenCensoredOriginals={
     "kind": "Illustrated cover · not an original jacket",
     "rights": "Newly generated artwork; no publisher jacket reproduced.",
     "interpretation": "Translucent circles and pinholes suggest cell lineage and the book’s questions about consent."
+  },
+  "debord-society-spectacle": {
+    "row": 114,
+    "file": "debord-society-spectacle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Crumpled ticket booth against a halo of glare evokes Debord’s critique of mediated experience."
+  },
+  "packard-status-seekers": {
+    "row": 118,
+    "file": "packard-status-seekers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A too-large footprint on a lacquered stair evokes Packard’s analysis of status seeking."
+  },
+  "burgess-wanting-seed": {
+    "row": 214,
+    "file": "burgess-wanting-seed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An inverted greenhouse evokes the novel’s satire of population anxiety and social engineering."
+  },
+  "brunner-sheep-look-up": {
+    "row": 215,
+    "file": "brunner-sheep-look-up-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Small white traces under a heavy graphite horizon evoke the novel’s environmental collapse."
+  },
+  "knight-the-brotherhood": {
+    "row": 280,
+    "file": "knight-the-brotherhood-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A clear circle in frosted glass evokes the book’s inquiry into a closed institution."
+  },
+  "baigent-leigh-lincoln-holy-blood": {
+    "row": 283,
+    "file": "baigent-leigh-lincoln-holy-blood-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Disconnected marks across wax evoke the book’s disputed lineage hypothesis."
+  },
+  "creature-from-jekyll-island": {
+    "row": 290,
+    "file": "creature-from-jekyll-island-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A marsh shoreline becomes a circular groove, evoking the location at the center of the book’s banking-origin account."
+  },
+  "cooper-behold-pale-horse": {
+    "row": 292,
+    "file": "cooper-behold-pale-horse-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A white horse-shaped absence reflects the book’s title and speculative tone."
+  },
+  "allen-none-dare-conspiracy": {
+    "row": 293,
+    "file": "allen-none-dare-conspiracy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interrupted blocks of type evoke the authors’ argument, without depicting it as established history."
+  },
+  "coleman-committee-of-300": {
+    "row": 294,
+    "file": "coleman-committee-of-300-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An incomplete counting frame evokes the book’s numerical premise without asserting its claims."
+  },
+  "estulin-bilderberg-group": {
+    "row": 295,
+    "file": "estulin-bilderberg-group-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lifted conference rug suggests the book’s attempt to look behind closed meetings."
+  },
+  "truth-drug-companies": {
+    "row": 330,
+    "file": "truth-drug-companies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abacus casting elongated shadows evokes the book’s critique of pharmaceutical-industry economics."
+  },
+  "bad-pharma": {
+    "row": 332,
+    "file": "bad-pharma-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gaps in a folded carton’s grid evoke the book’s argument about incomplete evidence."
+  },
+  "jones": {
+    "row": 340,
+    "file": "jones-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unopened envelope casts a courthouse shadow, evoking the history of ethical betrayal."
+  },
+  "fred-gray": {
+    "row": 341,
+    "file": "fred-gray-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An open folder and a sealed one evoke the book’s legal history."
+  },
+  "radium-girls": {
+    "row": 343,
+    "file": "radium-girls-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing clock numeral evokes the dial workers’ trade and the absence of accountability."
   }
 };
