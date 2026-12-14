@@ -1645,5 +1645,23 @@ window.ForgottenCensoredOriginals={
     "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#goffman-asylums",
     "rights": "Newly generated art; no original book jacket reproduced.",
     "interpretation": "The architecture and records of a closed institution."
+  },
+  "stoddard-rising-tide": {
+    "row": 158,
+    "file": "stoddard-rising-tide-original.webp",
+    "edition": "1920 Charles Scribner’s Sons, first edition",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dust_jacket%2C_first_edition_of_The_Rising_Tide_of_Color_Against_White_World-Supremacy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dust_jacket,_first_edition_of_The_Rising_Tide_of_Color_Against_White_World-Supremacy.jpg",
+    "rights": "US public domain: published in 1920. Shown as a historical artifact."
+  },
+  "marx-engels-communist-manifesto": {
+    "row": 127,
+    "file": "marx-communist-manifesto-spc.webp",
+    "edition": "Socialist Party of Canada, c. 1918, Whitehead Library no. 1 (later edition)",
+    "kind": "Original publisher’s wrapper · later edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a6/SPC-Communist-Manifesto-1918.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SPC-Communist-Manifesto-1918.jpg",
+    "rights": "US public-domain wrapper; source records digitizer’s public-domain dedication."
   }
 };
