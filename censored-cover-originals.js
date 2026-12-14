@@ -696,5 +696,101 @@ window.ForgottenCensoredOriginals={
     "kind": "Illustrated cover · not an original jacket",
     "rights": "Newly generated artwork; no publisher jacket reproduced.",
     "interpretation": "Misregistered speech shapes reflect the book’s study of diagnostic categories and social conflict."
+  },
+  "herman-chomsky-manufacturing-consent": {
+    "row": 112,
+    "file": "herman-chomsky-manufacturing-consent-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Marbled printed columns evoke the book’s argument about media filters."
+  },
+  "amusing-ourselves": {
+    "row": 115,
+    "file": "amusing-ourselves-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A wax impression dissolves into confetti, evoking Postman’s argument about public discourse and entertainment."
+  },
+  "technopoly": {
+    "row": 116,
+    "file": "technopoly-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A warped glazed measuring grid represents the book’s questions about measurement and judgment."
+  },
+  "dick-scanner-darkly": {
+    "row": 210,
+    "file": "dick-scanner-darkly-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Offset print patterns refuse to resolve into one figure, suggesting the novel’s fractured identities."
+  },
+  "roth-plot-against-america": {
+    "row": 213,
+    "file": "roth-plot-against-america-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined neighborhood fading into a radio shadow suggests a family’s changing sense of safety."
+  },
+  "knight-lomas-hiram-key": {
+    "row": 281,
+    "file": "knight-lomas-hiram-key-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A plumb line above limestone suggests the authors’ interpretation of Masonic symbolism."
+  },
+  "baigent-leigh-temple-lodge": {
+    "row": 282,
+    "file": "baigent-leigh-temple-lodge-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Separate enameled shapes suggest a connection the authors propose, rather than an established historical link."
+  },
+  "quigley-anglo-american": {
+    "row": 287,
+    "file": "quigley-anglo-american-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two misaligned thresholds suggest the book’s inquiry into institutional ties."
+  },
+  "skousen-naked-communist": {
+    "row": 289,
+    "file": "skousen-naked-communist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Accordion-fold paper suggests how Cold War arguments unfold in the author’s account."
+  },
+  "mullins-secrets-federal-reserve": {
+    "row": 291,
+    "file": "mullins-secrets-federal-reserve-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Unresolved letterpress marks evoke the book’s interpretation of banking, not evidence for its claims."
+  },
+  "mad-in-america": {
+    "row": 328,
+    "file": "mad-in-america-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Displaced brass numbers evoke the book’s historical criticism of institutions."
+  },
+  "skloot-henrietta-lacks": {
+    "row": 339,
+    "file": "skloot-henrietta-lacks-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent circles and pinholes suggest cell lineage and the book’s questions about consent."
   }
 };
