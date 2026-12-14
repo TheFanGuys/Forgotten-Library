@@ -5035,3 +5035,37 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "The holding library identifies parchment manuscript binding with a clasp. The binding date is not verified. The photograph does not depict the modern English edition linked on the book card."
   }
 });
+
+// Four reviewed original illustrations.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "sade-120-days": {
+    "file": "sade-120-days-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb33874255d",
+    "rights": "Original typographic composition and geometric illustration; no publisher jacket or archival image reproduced.",
+    "interpretation": "An empty gray ledger and a single gold folio tab evoke a manuscript kept in an archival collection, without depicting any scene."
+  },
+  "school-index-14077448": {
+    "file": "school-index-14077448-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A brass conductor ticket with an elephant-shaped punch and rail tracks evokes the traveling circus and Rosie in Gruen’s novel."
+  },
+  "school-index-2085579": {
+    "file": "school-index-2085579-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://gregorymaguire.com/publication/519/",
+    "rights": "Newly generated artwork; no publisher jacket or adaptation imagery reproduced.",
+    "interpretation": "A folded green municipal map turns rigid planning into tangled streets, suggesting an unfamiliar political view of Oz."
+  },
+  "school-index-22414371": {
+    "file": "school-index-22414371-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light refracts through pool lane markings on dark water, evoking the swimmer at the center of the novel."
+  }
+});
