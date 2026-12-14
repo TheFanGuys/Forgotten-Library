@@ -4947,3 +4947,70 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "A red composition notebook and orange mug on jade kitchen linoleum suggest family secrets in a familiar Chicago home."
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "grand-grimoire": {
+    "file": "grand-grimoire-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined closed felt slipcase in a beam of light suggests an uncertain textual history without depicting any authentic object or practice."
+  },
+  "lesser-key-of-solomon": {
+    "file": "lesser-key-of-solomon-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abstract staircase of layered paper edges evokes stories and sources collected across a manuscript tradition; neither a real manuscript nor a depiction of a practice."
+  },
+  "school-index-20112883": {
+    "file": "school-index-20112883-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Overlapping purple relief shapes suggest the intersections of social histories."
+  },
+  "school-index-17852384": {
+    "file": "school-index-17852384-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Watercolor orange peel unfurls above a simple plate, recalling the sensory memories at the heart of the memoir."
+  },
+  "school-index-16900280": {
+    "file": "school-index-16900280-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A cobalt balsa model of an imagined ribbed vault shows medieval form from underneath."
+  },
+  "school-index-14867837": {
+    "file": "school-index-14867837-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Flat lavender and lime printed strips form an abstract impression of depth, suggesting how material traces give a historical object context. No actual artifact depicted."
+  },
+  "school-index-16849840": {
+    "file": "school-index-16849840-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An invented red-figure vessel silhouette joins an architectural profile to represent two Greek arts."
+  },
+  "school-index-17440727": {
+    "file": "school-index-17440727-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An invented spatial collage juxtaposes carved volcanic stone, a modernist screen, and a painted courtyard."
+  },
+  "servetus": {
+    "file": "servetus-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A broad bend of saffron light crosses an interruption in white leaded glass, a visual metaphor for religious reform and conscience."
+  }
+});
