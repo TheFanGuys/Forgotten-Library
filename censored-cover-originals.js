@@ -3109,3 +3109,599 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "Diplomatic chairs in orange-and-black linocut"
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "grossman-everything-flows": {
+    "row": 180,
+    "file": "grossman-everything-flows-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A flowing river and time-worn paper"
+  },
+  "platonov-chevengur": {
+    "row": 182,
+    "file": "platonov-chevengur-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A deliberately empty fictional settlement"
+  },
+  "fisk-great-war-for-civilisation": {
+    "row": 23,
+    "file": "fisk-great-war-for-civilisation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Documentary visual of war reporting and its aftermath"
+  },
+  "hitchens-trial-kissinger": {
+    "row": 100,
+    "file": "hitchens-trial-kissinger-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An editorial composition about the record of accountability"
+  },
+  "velikovsky-earth-in-upheaval": {
+    "row": 427,
+    "file": "velikovsky-earth-in-upheaval-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Paper relief of abrupt topography"
+  },
+  "cook-hunt-for-zero-point": {
+    "row": 459,
+    "file": "cook-hunt-for-zero-point-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Investigative spotlight photography"
+  },
+  "marshall-iran-contra-connection": {
+    "row": 55,
+    "file": "marshall-iran-contra-connection-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Purple microfiche and archival markings"
+  },
+  "mills-underground-empire": {
+    "row": 56,
+    "file": "mills-underground-empire-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sepia city cutaway illustration"
+  },
+  "ross-cia-doctors": {
+    "row": 31,
+    "file": "ross-cia-doctors-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Amber window and a silhouetted figure"
+  },
+  "lifton-thought-reform": {
+    "row": 42,
+    "file": "lifton-thought-reform-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Engraved letterpress blocks on cream"
+  },
+  "kuhl-nazi-connection": {
+    "row": 308,
+    "file": "kuhl-nazi-connection-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Archival paperwork without insignia"
+  },
+  "ellsberg-doomsday-machine": {
+    "row": 73,
+    "file": "ellsberg-doomsday-machine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Nonrepresentational painted marks"
+  },
+  "shirer-third-reich": {
+    "row": 167,
+    "file": "shirer-third-reich-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Monochrome architectural ruin"
+  },
+  "allen-nazi-seizure": {
+    "row": 168,
+    "file": "allen-nazi-seizure-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cyanotype local storefronts"
+  },
+  "bamford-shadow-factory": {
+    "row": 12,
+    "file": "bamford-shadow-factory-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet-lit charcoal punch card"
+  },
+  "jones-human-factor": {
+    "row": 22,
+    "file": "jones-human-factor-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue and orange porcelain fingerprint installation"
+  },
+  "keyhoe-flying-saucers-space": {
+    "row": 442,
+    "file": "keyhoe-flying-saucers-space-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Bright acetate period collage"
+  },
+  "jacobsen-area-51": {
+    "row": 68,
+    "file": "jacobsen-area-51-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract salt-crystal print"
+  },
+  "scheflin-opton-mind-manipulators": {
+    "row": 35,
+    "file": "scheflin-opton-mind-manipulators-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Orange brush lettering on chalk-rubbed file card"
+  },
+  "winn-manipulated-mind": {
+    "row": 43,
+    "file": "winn-manipulated-mind-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Soft woven fabric panels with a loose cobalt thread"
+  },
+  "dawidowicz-war-against-jews": {
+    "row": 169,
+    "file": "dawidowicz-war-against-jews-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Embroidered burgundy textile"
+  },
+  "hilberg-destruction-european-jews": {
+    "row": 170,
+    "file": "hilberg-destruction-european-jews-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Quiet ceramic doorway"
+  },
+  "browning-ordinary-men": {
+    "row": 392,
+    "file": "browning-ordinary-men-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical research composition"
+  },
+  "turse-kill-anything-moves": {
+    "row": 412,
+    "file": "turse-kill-anything-moves-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Documentary abstraction about civilian experience"
+  },
+  "rush-to-judgment": {
+    "row": 81,
+    "file": "rush-to-judgment-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A split wax seal"
+  },
+  "meagher-accessories-after-the-fact": {
+    "row": 83,
+    "file": "meagher-accessories-after-the-fact-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gold thread across translucent purple index pages"
+  },
+  "chavkin-mind-stealers": {
+    "row": 36,
+    "file": "chavkin-mind-stealers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Copper type over velvet recesses"
+  },
+  "thomas-journey-into-madness": {
+    "row": 37,
+    "file": "thomas-journey-into-madness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An icy monotype landscape"
+  },
+  "crossfire-marrs": {
+    "row": 85,
+    "file": "crossfire-marrs-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Editorial inquiry front illustration"
+  },
+  "trail-assassins": {
+    "row": 86,
+    "file": "trail-assassins-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Investigative records front illustration"
+  },
+  "valentine-cia-as-organized-crime": {
+    "row": 15,
+    "file": "valentine-cia-as-organized-crime-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ivory domino columns on magenta"
+  },
+  "valentine-strength-of-the-wolf": {
+    "row": 16,
+    "file": "valentine-strength-of-the-wolf-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cyanotype snow and copper calligraphy"
+  },
+  "franklin-cover-up": {
+    "row": 57,
+    "file": "franklin-cover-up-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A neutral design about the public record"
+  },
+  "franklin-scandal": {
+    "row": 58,
+    "file": "franklin-scandal-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A neutral design about media scrutiny"
+  },
+  "thomas-keith-octopus": {
+    "row": 59,
+    "file": "thomas-keith-octopus-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Converging lines of a disputed investigation"
+  },
+  "loftus-aarons-secret-war": {
+    "row": 63,
+    "file": "loftus-aarons-secret-war-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical inquiry depicted through abstract archival evidence"
+  },
+  "man-who-knew-too-much": {
+    "row": 90,
+    "file": "man-who-knew-too-much-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Frosted green metal corridor"
+  },
+  "summers-conspiracy": {
+    "row": 94,
+    "file": "summers-conspiracy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Orange and ultramarine screenprinted tiles"
+  },
+  "meerloo-rape-of-the-mind": {
+    "row": 40,
+    "file": "meerloo-rape-of-the-mind-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Purple blown glass on aqua"
+  },
+  "hunter-brainwashing": {
+    "row": 41,
+    "file": "hunter-brainwashing-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cardboard signs at dusk"
+  },
+  "loftus-belarus-secret": {
+    "row": 64,
+    "file": "loftus-belarus-secret-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original historical research composition"
+  },
+  "jacobsen-paperclip": {
+    "row": 67,
+    "file": "jacobsen-paperclip-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original artwork about archival accountability"
+  },
+  "moldea-killing-robert-kennedy": {
+    "row": 95,
+    "file": "moldea-killing-robert-kennedy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Neutral investigative composition"
+  },
+  "act-of-state-pepper": {
+    "row": 96,
+    "file": "act-of-state-pepper-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Editorial art about a legal inquiry"
+  },
+  "prouty-secret-team": {
+    "row": 6,
+    "file": "prouty-secret-team-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original metaphor about institutional secrecy"
+  },
+  "conboy-morrison-cia-tibet": {
+    "row": 13,
+    "file": "conboy-morrison-cia-tibet-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract landscape and historical memory"
+  },
+  "dieugenio-destiny-betrayed": {
+    "row": 88,
+    "file": "dieugenio-destiny-betrayed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original artwork about a disputed historical account"
+  },
+  "orders-to-kill-pepper": {
+    "row": 97,
+    "file": "orders-to-kill-pepper-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Neutral documentary composition"
+  },
+  "lanctot-the-medical-mafia": {
+    "row": 317,
+    "file": "lanctot-the-medical-mafia-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dust rose interlocking woodcut"
+  },
+  "kennedy-the-real-anthony-fauci": {
+    "row": 335,
+    "file": "kennedy-the-real-anthony-fauci-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Backdrop and unbranded microphones"
+  },
+  "thompson-six-seconds-in-dallas": {
+    "row": 82,
+    "file": "thompson-six-seconds-in-dallas-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cold archival magnifier and sleeves"
+  },
+  "weisberg-whitewash": {
+    "row": 84,
+    "file": "weisberg-whitewash-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Uneven ivory whitewash over olive wall"
+  },
+  "hersh-chain-of-command": {
+    "row": 76,
+    "file": "hersh-chain-of-command-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Frosted turquoise chain"
+  },
+  "valentine-phoenix-program": {
+    "row": 14,
+    "file": "valentine-phoenix-program-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ochre torn-print rooftops"
+  },
+  "russell-knights-of-bushido": {
+    "row": 402,
+    "file": "russell-knights-of-bushido-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Archival cyanotype"
+  },
+  "russell-scourge-of-swastika": {
+    "row": 403,
+    "file": "russell-scourge-of-swastika-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract fluted relief"
+  },
+  "albarelli-terrible-mistake": {
+    "row": 32,
+    "file": "albarelli-terrible-mistake-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Inked microfiche and paper texture"
+  },
+  "kinzer-poisoner-in-chief": {
+    "row": 33,
+    "file": "kinzer-poisoner-in-chief-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Walnut and oak marquetry"
+  },
+  "hudson-killing-fields": {
+    "row": 409,
+    "file": "hudson-killing-fields-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical remembrance"
+  },
+  "hersh-my-lai-4": {
+    "row": 413,
+    "file": "hersh-my-lai-4-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Documentary reporting and remembrance"
+  },
+  "jacobsen-surprise-kill-vanish": {
+    "row": 70,
+    "file": "jacobsen-surprise-kill-vanish-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dark blue stamp impressions"
+  },
+  "hersh-samson-option": {
+    "row": 75,
+    "file": "hersh-samson-option-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gouache diplomacy scale"
+  },
+  "williams-wallace-unit-731": {
+    "row": 400,
+    "file": "williams-wallace-unit-731-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Archival remembrance"
+  },
+  "harris-factories-of-death": {
+    "row": 401,
+    "file": "harris-factories-of-death-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical remembrance"
+  },
+  "kendrick-great-cholesterol-con": {
+    "row": 331,
+    "file": "kendrick-great-cholesterol-con-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cyan stencil and newsprint question mark"
+  },
+  "ciba-poisoned-patient": {
+    "row": 337,
+    "file": "ciba-poisoned-patient-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent geometry and staggered serif"
+  },
+  "bowart-operation-mind-control": {
+    "row": 38,
+    "file": "bowart-operation-mind-control-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fraying cotton cord and cork on terracotta"
+  },
+  "poisoners-handbook": {
+    "row": 342,
+    "file": "poisoners-handbook-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Jazz Age civic architectural papercut"
+  },
+  "mcbean-poisoned-needle": {
+    "row": 336,
+    "file": "mcbean-poisoned-needle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ceramic catalogue label and tape"
+  },
+  "breitman-assassination-malcolm-x": {
+    "row": 99,
+    "file": "breitman-assassination-malcolm-x-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Forest and violet printed broadsheets"
+  },
+  "reich-mass-psychology": {
+    "row": 165,
+    "file": "reich-mass-psychology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet and green optical moiré"
+  },
+  "owen-no-easy-day": {
+    "row": 25,
+    "file": "owen-no-easy-day-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Warm-white sculptured print folds"
+  },
+  "mussolini-gentile-doctrine": {
+    "row": 154,
+    "file": "mussolini-gentile-doctrine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Clear optical wedge separating layers of paper"
+  },
+  "raspail-camp-of-saints": {
+    "row": 161,
+    "file": "raspail-camp-of-saints-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A brittle chalk boundary crumbling on plum"
+  }
+});
