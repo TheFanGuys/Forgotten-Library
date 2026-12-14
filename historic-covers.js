@@ -902,3 +902,182 @@ Object.assign(historicCovers,{
     "backSource": "https://upload.wikimedia.org/wikipedia/commons/9/9b/From_the_Heart_of_a_Friend_-_back_book_cover.png"
   }
 });
+
+Object.assign(historicCovers, {
+  "11667": {
+    "path": "assets/covers/pg11667-historical.webp",
+    "width": 519,
+    "height": 820,
+    "date": 1667,
+    "credit": "Internet Archive, gentlemeasures00abborich",
+    "source": "https://archive.org/details/gentlemeasures00abborich",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Harper & Brothers, New York, 1871 (first edition)"
+  },
+  "16317": {
+    "path": "assets/covers/pg16317-historical.webp",
+    "width": 520,
+    "height": 818,
+    "date": 1631,
+    "credit": "Internet Archive, artofpublicspeak00esenrich",
+    "source": "https://archive.org/details/artofpublicspeak00esenrich",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Home Correspondence School, Springfield, 1915 (first edition; library barcode)"
+  },
+  "21291": {
+    "path": "assets/covers/pg21291-historical.webp",
+    "width": 509,
+    "height": 820,
+    "date": 1894,
+    "credit": "Internet Archive, pushingtofrontor1894mard",
+    "source": "https://archive.org/details/pushingtofrontor1894mard",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Houghton Mifflin, Boston, 1894 (first edition)"
+  },
+  "2274": {
+    "path": "assets/covers/pg2274-historical.webp",
+    "width": 520,
+    "height": 818,
+    "date": 1910,
+    "credit": "Internet Archive, cu31924032303954",
+    "source": "https://archive.org/details/cu31924032303954",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "George H. Doran, New York, 1910 (first US edition; UK first was 1908; worn)"
+  },
+  "23347": {
+    "path": "assets/covers/pg23347-historical.webp",
+    "width": 520,
+    "height": 820,
+    "date": 1911,
+    "credit": "Internet Archive, mentalefficiency00benn",
+    "source": "https://archive.org/details/mentalefficiency00benn",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "George H. Doran, New York, c1911"
+  },
+  "23820": {
+    "path": "assets/covers/pg23820-historical.webp",
+    "width": 516,
+    "height": 820,
+    "date": 1903,
+    "credit": "Internet Archive, cu31924031216678",
+    "source": "https://archive.org/details/cu31924031216678",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Little, Brown, Boston, 1903 (first edition; handwritten shelf mark top left)"
+  },
+  "2397": {
+    "path": "assets/covers/pg2397-historical.webp",
+    "width": 520,
+    "height": 812,
+    "date": 1903,
+    "credit": "Internet Archive, storyofmylife0000hele_s9x8",
+    "source": "https://archive.org/details/storyofmylife0000hele_s9x8",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "1903 per archive.org record; publisher not stated on the record, check before labeling as first edition"
+  },
+  "27963": {
+    "path": "assets/covers/pg27963-historical.webp",
+    "width": 513,
+    "height": 820,
+    "date": 1899,
+    "credit": "Internet Archive, historyofducati00seel",
+    "source": "https://archive.org/details/historyofducati00seel",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "American Book Company, 1899 first edition; clean title page from a Library of Congress copy"
+  },
+  "31827": {
+    "path": "assets/covers/pg31827-historical.webp",
+    "width": 520,
+    "height": 778,
+    "date": 1827,
+    "credit": "Internet Archive, etnahistoryofmou00rodw",
+    "source": "https://archive.org/details/etnahistoryofmou00rodw",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "C. Kegan Paul, London, 1878 (first edition; original green cloth with gilt title)"
+  },
+  "31934": {
+    "path": "assets/covers/pg31934-historical.webp",
+    "width": 520,
+    "height": 794,
+    "date": 1934,
+    "credit": "Internet Archive, memoirsofmadamev0002vige",
+    "source": "https://archive.org/details/memoirsofmadamev0002vige",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Doubleday, Page, New York, 1903 (first edition of the Strachey translation; original green cloth with gilt emblem, no title on front)"
+  },
+  "37607": {
+    "path": "assets/covers/pg37607-historical.webp",
+    "width": 520,
+    "height": 820,
+    "date": 1892,
+    "credit": "Internet Archive, gardendesignarch00robi",
+    "source": "https://archive.org/details/gardendesignarch00robi",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "John Murray, London, 1892 (first edition; blue cloth with gilt title)"
+  },
+  "45496": {
+    "path": "assets/covers/pg45496-historical.webp",
+    "width": 514,
+    "height": 820,
+    "date": 1857,
+    "credit": "Internet Archive, b28059827",
+    "source": "https://archive.org/details/b28059827",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "John Murray, London, 1857 new edition; green cloth with gilt spider, the most attractive surviving cover"
+  },
+  "6158": {
+    "path": "assets/covers/pg6158-historical.webp",
+    "width": 520,
+    "height": 771,
+    "date": 1900,
+    "credit": "Internet Archive, truecitizen0000wfma",
+    "source": "https://archive.org/details/truecitizen0000wfma",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "American Book Company, New York, 1900 (first edition)"
+  },
+  "73116": {
+    "path": "assets/covers/pg73116-historical.webp",
+    "width": 520,
+    "height": 712,
+    "date": 1913,
+    "credit": "Internet Archive, awayoflifeanaddr00osleuoft",
+    "source": "https://archive.org/details/awayoflifeanaddr00osleuoft",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Constable, London, 1913 (first edition; library barcode and call-number labels)"
+  },
+  "75631": {
+    "path": "assets/covers/pg75631-historical.webp",
+    "width": 520,
+    "height": 792,
+    "date": 1915,
+    "credit": "Internet Archive, whither00unse",
+    "source": "https://archive.org/details/whither00unse",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Houghton Mifflin, 1915 (original paper jacket)"
+  },
+  "78885": {
+    "path": "assets/covers/pg78885-historical.webp",
+    "width": 520,
+    "height": 755,
+    "date": 1894,
+    "credit": "Internet Archive, islandgarden00thax",
+    "source": "https://archive.org/details/islandgarden00thax",
+    "kind": "historical",
+    "rights": "Public domain in the U.S.",
+    "edition": "Houghton Mifflin, Boston, 1894 (first edition; green cloth with gilt flower design by Sarah Wyman Whitman)"
+  }
+});
