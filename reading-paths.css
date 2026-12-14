@@ -10,3 +10,33 @@
 .path-arrows[hidden]{display:none!important}
 
 #reading-path-dialog>form{position:sticky;top:0;display:flex;justify-content:flex-end;background:#38232c;z-index:1;padding-bottom:.2rem} #reading-path-dialog .close{min-height:44px}
+
+#path-dialog-body ol{padding:0;list-style:none}
+#path-dialog-body .path-detail-heading{display:grid;grid-template-columns:clamp(66px,20vw,108px) minmax(0,1fr);gap:14px;align-items:center;cursor:pointer;list-style:none;padding:.12rem}
+.path-detail-heading::-webkit-details-marker{display:none}
+.path-detail-heading:focus-visible{outline:2px solid #ffdaa3;outline-offset:3px}
+.path-detail-cover{width:100%;aspect-ratio:2/3;display:block;overflow:hidden;border-radius:4px;container-type:inline-size}
+.path-detail-cover .book-jacket{width:100%;height:100%}
+.path-book-copy strong{display:block;font:600 clamp(1rem,4.8vw,1.25rem)/1.2 Georgia,serif;overflow-wrap:anywhere}
+.path-book-copy small{margin:.34rem 0;color:#ead7ce;font-size:.82rem}
+.path-book-expand{display:inline-block;color:#ffdaa3;font-weight:650;font-size:.81rem}
+.path-book-expand::after{content:' +'}
+.path-detail-card[open] .path-book-expand::after{content:' −'}
+.path-detail-info{padding:.65rem .18rem .1rem;line-height:1.55}
+.path-detail-info h4{margin:.55rem 0 0;color:#ffdaa3;font-size:.88rem}
+.path-book-actions{display:flex;flex-wrap:wrap;gap:.15rem .85rem;margin-top:.5rem}
+#path-dialog-body .path-book-actions a{min-height:44px;padding:.62rem 0;box-sizing:border-box}
+
+/* The shelf art describes the reading path, not an individual book edition. */
+#cover-home .path-jacket{position:relative;isolation:isolate;overflow:hidden}
+#cover-home .path-jacket .path-list-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0;pointer-events:none}
+#cover-home .path-jacket.has-path-art .path-list-art{opacity:1}
+#cover-home .path-jacket.has-path-art::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#180c17ac 0%,transparent 30%,#180c1755 50%,#180c17e8 91%);pointer-events:none}
+#cover-home .path-jacket.has-path-art strong{text-shadow:0 2px 9px #130a12,0 1px 4px #130a12}
+.path-bible-cover .book-jacket{--jacket-cloth:#29201c!important}
+.path-bible-cover .book-jacket-face{border:3px double #b89b62}
+.path-bible-cover .book-jacket-title{color:#f3dd9c}
+.path-summary-label{color:#e8ccb0;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em}
+#cover-home .path-jacket.has-path-art small{margin-bottom:auto;text-shadow:0 1px 4px #130a12}
+#cover-home .path-jacket.has-path-art strong{margin:0 0 .42rem}
+#cover-home .path-jacket.has-path-art::after{background:linear-gradient(180deg,#180c17ad 0%,transparent 28%,transparent 46%,#180c176b 66%,#180c17ef 94%)}
