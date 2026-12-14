@@ -1179,5 +1179,113 @@ window.ForgottenCensoredOriginals={
     "kind": "Historical front binding · Etruscan border, attributed to Edwards of Halifax",
     "source": "https://commons.wikimedia.org/wiki/File:The_Castle_of_Otranto_-_Upper_cover_(c154i20).jpg",
     "rights": "British Library image released CC0; historic binding in the public domain."
+  },
+  "mills-underground-empire": {
+    "row": 56,
+    "file": "mills-underground-empire-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#mills-underground-empire",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A cargo crate accumulates overlapping official records."
+  },
+  "thomas-keith-octopus": {
+    "row": 59,
+    "file": "thomas-keith-octopus-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#thomas-keith-octopus",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A magnifier breaks one question into disconnected reflections."
+  },
+  "seymour-last-circle": {
+    "row": 60,
+    "file": "seymour-last-circle-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#seymour-last-circle",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A contract and an invoice fail to line up on a microfilm reader."
+  },
+  "new-confessions-economic-hit-man": {
+    "row": 62,
+    "file": "new-confessions-economic-hit-man-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#new-confessions-economic-hit-man",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A reservoir forms the negative space between sovereign debt contracts."
+  },
+  "nagorski-nazi-hunters": {
+    "row": 65,
+    "file": "nagorski-nazi-hunters-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#nagorski-nazi-hunters",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An anonymous immigration portrait with two identification tabs."
+  },
+  "jacobsen-pentagons-brain": {
+    "row": 69,
+    "file": "jacobsen-pentagons-brain-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#jacobsen-pentagons-brain",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A punch card casts shadows of a university, a laboratory and a federal office."
+  },
+  "school-index-13120910": {
+    "row": 491,
+    "file": "school-index-13120910-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-13120910",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "An unsent letter in the inside pocket of a lavender dress."
+  },
+  "school-index-1580873": {
+    "row": 493,
+    "file": "school-index-1580873-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-1580873",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A primer’s immaculate home and a second neighborhood reflected in its sleeve."
+  },
+  "school-index-13627091": {
+    "row": 494,
+    "file": "school-index-13627091-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-13627091",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Old family photos trace a path toward an open window."
+  },
+  "packard-status-seekers": {
+    "row": 118,
+    "file": "packard-status-seekers-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#packard-status-seekers",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "Suburban house keys hang on a ladder; one shadow does not fit."
+  },
+  "lasch-culture-of-narcissism": {
+    "row": 120,
+    "file": "lasch-culture-of-narcissism-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#lasch-culture-of-narcissism",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A spotlight finds a human-shaped absence cut from a sheet of mirrors."
+  },
+  "burnham-machiavellians": {
+    "row": 123,
+    "file": "burnham-machiavellians-illustrated.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#burnham-machiavellians",
+    "rights": "Newly generated art; no original book jacket reproduced.",
+    "interpretation": "A civic stage opens to reveal pulleys behind the formal benches."
   }
 };
