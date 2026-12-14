@@ -11,10 +11,33 @@ let openedBy=null;
 const jacket=b=>{const c=el('span','','cover-slot');c.append(bookCover({...b,subjectTags:[slug(b.subject)]}));return c;};
 function openBook(b,button){openedBy=button;const content=el('div'),heading=el('h2',b.title);heading.id='detail-title';content.append(el('p',b.subject,'eyebrow'),heading,el('p',[b.author,labelYear(b.year)].filter(Boolean).join(' · '),'author'));if(b.edition_check||b.note)content.append(el('p',b.edition_check||b.note));if(b.words)content.append(el('p',Number(b.words).toLocaleString('en-US')+' words'));const actions=el('div','','actions');const link=(label,href)=>{const a=el('a',label);a.href=href;if(label==='Read')a.addEventListener('click',()=>dialog.close());actions.append(a);};link('Read','#read/'+encodeURIComponent(b.id)+'/1');const download=b.download&&safeURL(b.download);if(download)link('Download',download);const source=(b.edition_source||b.source)&&safeURL(b.edition_source||b.source);if(source)link('Edition source',source);const borrow=b.borrow&&safeURL(b.borrow),buy=b.buy&&safeURL(b.buy);if(borrow)link('Borrow',borrow);if(buy)link('Buy',buy);content.append(actions);detail.replaceChildren(jacket(b),content);dialog.showModal();}
 dialog.addEventListener('close',()=>openedBy?.focus({preventScroll:true}));dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});jump.addEventListener('change',()=>{if(jump.value)get(jump.value)?.scrollIntoView({block:'start'});});
-function makeRow(subject,books,i){const row=el('section','','row');row.id='category-'+i;const heading=el('h2',subject);heading.id='shelf-'+i;row.setAttribute('aria-labelledby',heading.id);const top=el('div','','rowhead'),name=el('div'),nav=el('div','','arrows'),rail=el('div','','rail');rail.tabIndex=0;rail.setAttribute('aria-label',subject+' book covers');name.append(heading,el('span',books.length+' '+(books.length===1?'book':'books'),'count')); for(const [d,symbol,word] of [[-1,'‹','Previous covers'],[1,'›','Next covers']]){const b=el('button',symbol,'arrow');b.type='button';b.setAttribute('aria-label',word+' in '+subject);b.onclick=()=>rail.scrollBy({left:d*rail.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});nav.append(b);} top.append(name,nav);row.append(top,rail);
-const add=b=>{const button=el('button','','book');button.type='button';button.setAttribute('aria-label',b.title+' by '+b.author);button.append(jacket(b),el('strong',b.title,'booktitle'),el('span',b.author,'author'));button.onclick=()=>openBook(b,button);rail.append(button);};
-let n=0;const append=()=>{const end=Math.min(books.length,n+20);for(;n<end;n++)add(books[n]);};append();
-const check=()=>{if(rail.scrollWidth-rail.clientWidth-rail.scrollLeft<190&&n<books.length)append();const remaining=rail.scrollWidth-rail.clientWidth-rail.scrollLeft;nav.firstElementChild.disabled=rail.scrollLeft<2;nav.lastElementChild.disabled=remaining<2&&n===books.length;};rail.addEventListener('scroll',check,{passive:true});requestAnimationFrame(check);const opt=el('option',subject);opt.value=row.id;jump.append(opt);return row;}
+const categoryTool=window.ForgottenShelves;
+function bookTile(b){const button=el('button','','book');button.type='button';button.setAttribute('aria-label',b.title+' by '+b.author);button.append(jacket(b),el('strong',b.title,'booktitle'),el('span',b.author,'author'));button.onclick=()=>openBook(b,button);return button;}
+function makeRow(subject,books,i){
+ const row=el('section','','row');row.id='category-'+i;
+ const heading=el('h2',subject);heading.id='shelf-'+i;row.setAttribute('aria-labelledby',heading.id);
+ const top=el('div','','rowhead'), name=el('div'), nav=el('div','','arrows'), rail=el('div','','rail');
+ const isCategory=i!=='recommendations', hasMore=isCategory&&books.length>categoryTool.limit;
+ rail.tabIndex=0;rail.setAttribute('aria-label',subject+' book covers');
+ name.append(heading,el('span',books.length+' '+(books.length===1?'book':'books')+(hasMore?' · '+categoryTool.limit+' picks':''),'count'));
+ function action(label,aria,fn,cls='arrow'){const b=el('button',label,cls);b.type='button';b.setAttribute('aria-label',aria);b.onclick=fn;return b;}
+ function move(dir){rail.scrollBy({left:dir*rail.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
+ const prev=action('‹','Previous covers in '+subject,()=>move(-1)),next=action('›','Next covers in '+subject,()=>move(1));
+ nav.append(prev,next);
+ function view(trigger){categoryTool.open({label:subject,items:books,trigger,root:get('cover-home'),card:bookTile});}
+ function check(){prev.disabled=rail.scrollLeft<2;next.disabled=rail.scrollWidth-rail.clientWidth-rail.scrollLeft<2;}
+ function render(refresh=false){
+  const items=isCategory?categoryTool.picks(books,subject,refresh):books;
+  rail.replaceChildren(...items.map(bookTile));
+  if(hasMore){const more=action('View all '+books.length,'View all '+books.length+' titles in '+subject,()=>view(more),'category-view-more category-more-end');rail.append(more);}
+  rail.scrollLeft=0;requestAnimationFrame(check);
+ }
+ if(hasMore){const all=action('View all','View all titles in '+subject,()=>view(all),'category-view-more');nav.append(all);}
+ if(isCategory&&books.length>1){const refresh=action('↻','Refresh picks in '+subject,()=>render(true),'arrow category-refresh');refresh.title='Refresh picks';nav.append(refresh);}
+ top.append(name,nav);row.append(top,rail);
+ rail.addEventListener('scroll',check,{passive:true});render();
+ const opt=el('option',subject);opt.value=row.id;jump.append(opt);return row;
+}
 const hasArchiveCover=b=>Boolean(historicCovers[b.id]?.path || illustratedCovers[b.id]?.path);
 const featureEditions=[["66640","editorial/croton-dam.webp","Plate XI · Below the Croton Dam · 1843","Tower follows the aqueduct that brought Croton River water to Manhattan. His engravings show how engineers carried a steady flow over valleys, through hills, and into a growing city.","engineering"],["65196","assets/figures/roscoe-65196-plate-01.webp","Plate I · Crocus · 1831","Margaret Roscoe follows a flower garden through the seasons. Her notes on when plants bloom and how to grow them sit alongside 55 hand-colored botanical plates.","botanical"],["71669","assets/figures/violletleduc-71669-i_f004.webp","Frontispiece · The old château · 1874 English edition","Viollet-le-Duc turns the building of a country house into a lesson in architecture. Through plans and drawings, he shows how the rooms, structure, materials, and workmanship fit together.","architecture"],["66668","assets/figures/kelman-66668-i_frontispiece.webp","Frontispiece · Silver-washed and pearl-bordered fritillaries","Theodore Wood invites young readers to follow butterflies and moths from egg to caterpillar to adult. Janet Harvey Kelman’s colored plates show wing patterns and other details to look for in the field.","botanical"],["78228","assets/figures/ceylon-78228-b0022_frontispiece.webp","Frontispiece · The summit of Adam’s Peak · 1901 edition","Gordon Cumming records two years of travel through colonial Ceylon, now Sri Lanka. Her accounts of temples, plantations, and mountain landscapes are illustrated with her own drawings.","travel"]];
 function featured(data){

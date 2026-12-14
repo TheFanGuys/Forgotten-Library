@@ -47,7 +47,7 @@
   const fragment=document.createDocumentFragment();
   for(const [room,entries] of groups){const wrap=make('section','','screen-row'),head=make('div','','screen-rowhead'),name=make('div'),rail=make('div','','screen-rail'),arrows=make('div','','screen-nav');
    const total=roomCounts.get(room)||entries.length;
-   const countLabel=entries.length+' '+(entries.length===1?'entry':'entries')+(entries.length>categoryTool.limit?' · 20 picks':'');
+   const countLabel=entries.length+' '+(entries.length===1?'entry':'entries')+(entries.length>categoryTool.limit?' · '+categoryTool.limit+' picks':'');
    name.append(make('h3',room),make('span',countLabel,'screen-small'));rail.tabIndex=0;rail.setAttribute('aria-label',room+' book covers');
    const scroll=d=>rail.scrollBy({left:d*rail.clientWidth*.82,behavior:motion.matches?'auto':'smooth'});
    const prev=button('‹',()=>scroll(-1),'Previous covers in '+room), next=button('›',()=>scroll(1),'Next covers in '+room);
