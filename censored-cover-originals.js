@@ -2911,5 +2911,101 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "kind": "Illustrated cover · not an original jacket",
     "rights": "Newly generated artwork; no publisher jacket reproduced.",
     "interpretation": "Abacus made of varied gemstones"
+  },
+  "crossman-god-that-failed": {
+    "row": 184,
+    "file": "crossman-god-that-failed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fractured prism of bright colored panes"
+  },
+  "chang-halliday-mao": {
+    "row": 190,
+    "file": "chang-halliday-mao-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Warm double exposure of Mao and a mountainous void"
+  },
+  "god-of-the-witches": {
+    "row": 252,
+    "file": "god-of-the-witches-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet antler inkblot over opened folio"
+  },
+  "lever-sade-biography": {
+    "row": 371,
+    "file": "lever-sade-biography-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Broken bronze writer’s nameplate"
+  },
+  "helter-skelter": {
+    "row": 387,
+    "file": "helter-skelter-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Typographic courtroom folder tabs"
+  },
+  "the-stranger-beside-me": {
+    "row": 388,
+    "file": "the-stranger-beside-me-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two unoccupied crisis hotline desks"
+  },
+  "keyhoe": {
+    "row": 441,
+    "file": "keyhoe-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Loose letterpress type before a silver horizon"
+  },
+  "invisible-college": {
+    "row": 446,
+    "file": "invisible-college-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent lavender optical panels"
+  },
+  "sutton-wall-street-bolshevik": {
+    "row": 469,
+    "file": "sutton-wall-street-bolshevik-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn certificates and early financial grid"
+  },
+  "hornblum-against-their-will": {
+    "row": 49,
+    "file": "hornblum-against-their-will-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded attendance slip with three punched holes"
+  },
+  "undue-risk": {
+    "row": 50,
+    "file": "undue-risk-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Emerald privacy louvers and fine white type"
+  },
+  "kwitny-crimes-of-patriots": {
+    "row": 53,
+    "file": "kwitny-crimes-of-patriots-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Unmarked ledger passed across a warm-lit table"
   }
 });
