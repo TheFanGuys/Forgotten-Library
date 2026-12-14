@@ -25,7 +25,7 @@ export function forms(w) {
  return [...out];
 }
 
-let manifest, shardList;
+let manifest, shardList, supplement;
 const shards = new Map();
 async function gunzipJSON(url) {
  const res = await fetch(url);
@@ -34,7 +34,7 @@ async function gunzipJSON(url) {
  return JSON.parse(text);
 }
 export async function loadManifest() {
- if (!manifest) manifest = fetch('./search/manifest.json').then(r => { if (!r.ok) throw Error('Search index unavailable'); return r.json(); })
+ if (!manifest) manifest = fetch('./search/manifest.json',{cache:'no-cache'}).then(r => { if (!r.ok) throw Error('Search index unavailable'); return r.json(); })
   .then(m => { shardList = new Set(m.shards); return m; })
   .catch(e => { manifest = undefined; throw e; });
  return manifest;
@@ -44,13 +44,25 @@ function shardFor(w) {
  return null;
 }
 async function postings(w) {
+ if (!supplement) supplement = loadManifest().then(m => m.supplement
+   ? gunzipJSON('./search/' + m.supplement.file + '.json.gz')
+   : null).catch(e => { supplement=undefined; throw e; });
+ const overlay = supplement.then(d=>d&&Object.hasOwn(d,w)?d[w]:null);
  const key = shardFor(w);
- if (!key) return null;
+ if (!key) {
+   const add=await overlay;
+   if(!add)return null;
+   const result=new Map();
+   for(let i=0;i<add.length;i+=2)result.set(add[i],add[i+1]);
+   return result;
+ }
  if (!shards.has(key)) shards.set(key, gunzipJSON('./search/shards/' + key + '.json.gz').catch(e => { shards.delete(key); throw e; }));
- const flat = (await shards.get(key))[w];
- if (!flat) return null;
+ const [shard,add] = await Promise.all([shards.get(key),overlay]);
+ const flat=Object.hasOwn(shard,w)?shard[w]:null;
+ if(!flat&&!add)return null;
  const m = new Map();
- for (let i = 0, b = 0; i < flat.length; i += 2) { b += flat[i]; m.set(b, flat[i + 1]); }
+ if(flat)for (let i = 0, b = 0; i < flat.length; i += 2) { b += flat[i]; m.set(b, flat[i + 1]); }
+ if(add)for(let i=0;i<add.length;i+=2)m.set(add[i],add[i+1]);
  return m;
 }
 

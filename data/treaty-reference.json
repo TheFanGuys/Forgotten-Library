@@ -1,0 +1,832 @@
+[
+  {
+    "id": "alliance-france-1778",
+    "title": "Treaty of Alliance with France",
+    "year": 1778,
+    "signed": "1778-02-06",
+    "era": "Founding era",
+    "parties": "United States and France",
+    "synopsis": "Established a military alliance during the American Revolution and barred either ally from making a separate peace with Britain.",
+    "source": "https://www.archives.gov/milestone-documents/treaty-of-alliance-with-france",
+    "access": "full text"
+  },
+  {
+    "id": "treaty-of-paris-1783",
+    "title": "Treaty of Paris (1783)",
+    "year": 1783,
+    "signed": "1783-09-03",
+    "era": "Founding era",
+    "parties": "United States and Great Britain",
+    "synopsis": "Britain recognized American independence and agreed to boundaries extending west to the Mississippi; other articles covered fishing, debts, withdrawal and navigation.",
+    "source": "https://www.archives.gov/milestone-documents/treaty-of-paris",
+    "access": "full text",
+    "internal": "./#read/treaty-of-paris-1783/1",
+    "aliases": [
+      "Paris Treaty",
+      "Definitive Treaty of Peace"
+    ]
+  },
+  {
+    "id": "jay-treaty-1794",
+    "title": "Jay Treaty",
+    "year": 1794,
+    "signed": "1794-11-19",
+    "era": "Founding era",
+    "parties": "United States and Great Britain",
+    "synopsis": "Provided for British evacuation of frontier posts and commissions to settle outstanding claims. Averted immediate conflict while leaving maritime disputes unresolved.",
+    "source": "https://avalon.law.yale.edu/18th_century/jay.asp",
+    "access": "full text"
+  },
+  {
+    "id": "pinckneys-treaty-1795",
+    "title": "Pinckney’s Treaty (Treaty of San Lorenzo)",
+    "year": 1795,
+    "signed": "1795-10-27",
+    "era": "Founding era",
+    "parties": "United States and Spain",
+    "synopsis": "Fixed most of the southern border at the 31st parallel, secured Mississippi navigation, and granted a right to deposit goods at New Orleans.",
+    "source": "https://avalon.law.yale.edu/18th_century/sp1795.asp",
+    "access": "full text"
+  },
+  {
+    "id": "greenville-treaty-1795",
+    "title": "Treaty of Greenville",
+    "year": 1795,
+    "signed": "1795-08-03",
+    "era": "Founding era",
+    "parties": "United States and Native nations of the Great Lakes and Ohio Valley",
+    "synopsis": "Ended the Northwest Indian War and established a boundary under which Native signatories ceded much of present-day Ohio and other sites.",
+    "source": "https://avalon.law.yale.edu/18th_century/greenvil.asp",
+    "access": "full text"
+  },
+  {
+    "id": "tripoli-treaty-1796",
+    "title": "Treaty of Tripoli (1796; ratified 1797)",
+    "year": 1796,
+    "signed": "1796-11-04",
+    "era": "Founding era",
+    "parties": "United States and Tripoli",
+    "synopsis": "Provided for peace and protection of shipping. Article 11 of the English version ratified by the U.S. in 1797 says the U.S. government is not founded on the Christian religion; that passage has no counterpart in the surviving Arabic text.",
+    "source": "https://avalon.law.yale.edu/18th_century/bar1796t.asp",
+    "access": "full text"
+  },
+  {
+    "id": "louisiana-purchase-1803",
+    "title": "Louisiana Purchase Treaty",
+    "year": 1803,
+    "signed": "1803-04-30",
+    "era": "Expansion",
+    "parties": "United States and France",
+    "synopsis": "France ceded Louisiana to the United States, nearly doubling the country’s area. Separate conventions established the purchase terms and addressed claims.",
+    "source": "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty",
+    "access": "full text"
+  },
+  {
+    "id": "treaty-of-ghent-1814",
+    "title": "Treaty of Ghent",
+    "year": 1814,
+    "signed": "1814-12-24",
+    "era": "Expansion",
+    "parties": "United States and Great Britain",
+    "synopsis": "Ended the War of 1812 once ratifications were exchanged in February 1815. It largely restored the prewar territorial position.",
+    "source": "https://www.archives.gov/milestone-documents/treaty-of-ghent",
+    "access": "full text"
+  },
+  {
+    "id": "rush-bagot-1817",
+    "title": "Rush–Bagot Agreement",
+    "year": 1817,
+    "signed": "1817-04-28/29",
+    "era": "Expansion",
+    "parties": "United States and Great Britain",
+    "synopsis": "Limited, rather than eliminated, naval armaments on the Great Lakes and Lake Champlain. Concluded through an exchange of notes and proclaimed by the United States in 1818.",
+    "source": "https://www.treaty-accord.gc.ca/text-texte.aspx?id=101662",
+    "access": "full text"
+  },
+  {
+    "id": "treaty-of-1818",
+    "title": "Convention of 1818",
+    "year": 1818,
+    "signed": "1818-10-20",
+    "era": "Expansion",
+    "parties": "United States and Great Britain",
+    "synopsis": "Set the 49th parallel from the Lake of the Woods area to the Rocky Mountains as part of the boundary and provided for joint access to the Oregon Country.",
+    "source": "https://avalon.law.yale.edu/19th_century/conv1818.asp",
+    "access": "full text"
+  },
+  {
+    "id": "adams-onis-treaty-1819",
+    "title": "Adams–Onís Treaty",
+    "year": 1819,
+    "signed": "1819-02-22",
+    "era": "Expansion",
+    "parties": "United States and Spain",
+    "synopsis": "Spain ceded Florida and both countries agreed to a transcontinental boundary. Ratifications were exchanged in 1821.",
+    "source": "https://avalon.law.yale.edu/19th_century/sp1819.asp",
+    "access": "full text"
+  },
+  {
+    "id": "new-echota-1835",
+    "title": "Treaty of New Echota",
+    "year": 1835,
+    "signed": "1835-12-29",
+    "era": "Expansion",
+    "parties": "United States and Cherokee signatories",
+    "synopsis": "A minority Cherokee delegation signed away eastern Cherokee lands despite opposition from the elected Cherokee government. The United States used the treaty to enforce removal along the Trail of Tears.",
+    "source": "https://americanindian.si.edu/nk360/removal-six-nations/pdf/cherokee-treaty.pdf",
+    "access": "scan"
+  },
+  {
+    "id": "webster-ashburton-1842",
+    "title": "Webster–Ashburton Treaty",
+    "year": 1842,
+    "signed": "1842-08-09",
+    "era": "Expansion",
+    "parties": "United States and Great Britain",
+    "synopsis": "Settled the disputed Maine–New Brunswick boundary and other border segments. It also addressed extradition and naval efforts against the Atlantic slave trade.",
+    "source": "https://avalon.law.yale.edu/19th_century/br-1842.asp",
+    "access": "full text"
+  },
+  {
+    "id": "oregon-treaty-1846",
+    "title": "Oregon Treaty",
+    "year": 1846,
+    "signed": "1846-06-15",
+    "era": "Expansion",
+    "parties": "United States and Great Britain",
+    "synopsis": "Extended the 49th-parallel boundary west toward the Pacific while leaving Vancouver Island under British control.",
+    "source": "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg869.pdf",
+    "access": "scan"
+  },
+  {
+    "id": "guadalupe-hidalgo-1848",
+    "title": "Treaty of Guadalupe Hidalgo",
+    "year": 1848,
+    "signed": "1848-02-02",
+    "era": "Expansion",
+    "parties": "United States and Mexico",
+    "synopsis": "Ended the Mexican–American War. Mexico ceded California and a large portion of the present-day Southwest; the treaty also addressed property and citizenship.",
+    "source": "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo",
+    "access": "full text"
+  },
+  {
+    "id": "fort-laramie-1851",
+    "title": "Treaty of Fort Laramie (1851)",
+    "year": 1851,
+    "signed": "1851-09-17",
+    "era": "Expansion",
+    "parties": "United States and eight Plains nations",
+    "synopsis": "Recognized tribal territories and addressed overland routes, forts, and annuities. This agreement preceded the separate 1868 Treaty of Fort Laramie.",
+    "source": "https://americanindian.si.edu/nationtonation/pdf/Horse-Creek-Treaty-1851.pdf",
+    "access": "scan"
+  },
+  {
+    "id": "gadsden-purchase-1853",
+    "title": "Gadsden Purchase Treaty (1853; effective 1854)",
+    "year": 1853,
+    "signed": "1853-12-30",
+    "era": "Expansion",
+    "parties": "United States and Mexico",
+    "synopsis": "Transferred land now in southern Arizona and New Mexico. The treaty was signed in 1853 and amended and brought into force in 1854.",
+    "source": "https://avalon.law.yale.edu/19th_century/mx1853.asp",
+    "access": "full text"
+  },
+  {
+    "id": "kanagawa-treaty-1854",
+    "title": "Convention of Kanagawa",
+    "year": 1854,
+    "signed": "1854-03-31",
+    "era": "Expansion",
+    "parties": "United States and Japan",
+    "synopsis": "Opened Shimoda and Hakodate to American ships for supplies, arranged aid for shipwrecked sailors, and permitted a U.S. consul. Broader commercial rights followed under the 1858 Harris Treaty.",
+    "source": "https://avalon.law.yale.edu/19th_century/japan002.asp",
+    "access": "full text"
+  },
+  {
+    "id": "alaska-cession-1867",
+    "title": "Treaty of Cession of Alaska",
+    "year": 1867,
+    "signed": "1867-03-30",
+    "era": "Expansion",
+    "parties": "United States and Russia",
+    "synopsis": "Russia ceded Alaska for $7.2 million. The formal transfer took place in October 1867.",
+    "source": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1234",
+    "access": "scan"
+  },
+  {
+    "id": "fort-laramie-1868",
+    "title": "Treaty of Fort Laramie (1868)",
+    "year": 1868,
+    "signed": "1868-04-29",
+    "era": "Expansion",
+    "parties": "United States, Sioux (including Lakota) bands, and Northern Arapaho",
+    "synopsis": "Established the Great Sioux Reservation, including the Black Hills, for Sioux use and occupation. The United States later took the Black Hills; the Supreme Court ruled in 1980 that compensation was owed.",
+    "source": "https://www.archives.gov/milestone-documents/fort-laramie-treaty",
+    "access": "full text"
+  },
+  {
+    "id": "treaty-of-washington-1871",
+    "title": "Treaty of Washington (1871)",
+    "year": 1871,
+    "signed": "1871-05-08",
+    "era": "Expansion",
+    "parties": "United States and Great Britain",
+    "synopsis": "Referred the Alabama Claims over British-built Confederate raiders to international arbitration; an award in 1872 followed. It also addressed fisheries and the San Juan boundary dispute.",
+    "source": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv012/lltreaties-ustbv012.pdf#page=197",
+    "access": "scan"
+  },
+  {
+    "id": "paris-1898",
+    "title": "Treaty of Paris (1898)",
+    "year": 1898,
+    "signed": "1898-12-10",
+    "effective": "1899-04-11",
+    "parties": "United States; Spain",
+    "synopsis": "Ended the Spanish–American War. Spain relinquished sovereignty over Cuba and ceded Puerto Rico, Guam, and the Philippines to the United States.",
+    "source": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg1754.pdf",
+    "access": "scan",
+    "era": "Becoming a world power",
+    "aliases": [
+      "Paris Treaty",
+      "Spanish American War"
+    ]
+  },
+  {
+    "id": "hay-bunau-varilla-1903",
+    "title": "Hay–Bunau-Varilla Treaty",
+    "year": 1903,
+    "signed": "1903-11-18",
+    "effective": "1904-02-26",
+    "parties": "United States; Panama",
+    "synopsis": "Gave the United States control of the Canal Zone and the right to build, operate, and protect a canal across Panama.",
+    "source": "https://avalon.law.yale.edu/20th_century/pan001.asp",
+    "access": "full text",
+    "era": "Becoming a world power"
+  },
+  {
+    "id": "portsmouth-1905",
+    "title": "Treaty of Portsmouth",
+    "year": 1905,
+    "signed": "1905-09-05",
+    "effective": "1905-11-25",
+    "parties": "Japan; Russia",
+    "synopsis": "Ended the Russo-Japanese War after U.S. mediation. The agreement covered Korea, Manchuria, and the division of Sakhalin.",
+    "source": "https://history.state.gov/historicaldocuments/frus1905/d915",
+    "access": "full text",
+    "era": "Becoming a world power"
+  },
+  {
+    "id": "danish-west-indies-1916",
+    "title": "Convention for Cession of the Danish West Indies",
+    "year": 1916,
+    "signed": "1916-08-04",
+    "effective": "1917-01-17",
+    "parties": "United States; Denmark",
+    "synopsis": "Transferred Denmark’s Caribbean islands to the United States for $25 million. The islands formally changed hands on March 31, 1917.",
+    "source": "https://www.govinfo.gov/app/details/STATUTE-39/STATUTE-39-Pg1706",
+    "access": "scan",
+    "era": "Becoming a world power"
+  },
+  {
+    "id": "versailles-1919",
+    "title": "Treaty of Versailles",
+    "year": 1919,
+    "signed": "1919-06-28",
+    "effective": "1920-01-10",
+    "parties": "Germany; Allied and Associated Powers",
+    "synopsis": "Set the peace terms with Germany and established the League of Nations. The U.S. Senate withheld consent, and the United States did not ratify the treaty.",
+    "source": "https://history.state.gov/historicaldocuments/frus1919Parisv13",
+    "access": "full text",
+    "era": "Becoming a world power"
+  },
+  {
+    "id": "washington-naval-1922",
+    "title": "Washington Naval Treaty",
+    "year": 1922,
+    "signed": "1922-02-06",
+    "effective": "1923-08-17",
+    "parties": "United States; British Empire; Japan; France; Italy",
+    "synopsis": "The Five-Power Treaty restricted capital ships and aircraft carriers and limited fortification of certain Pacific possessions.",
+    "source": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv002/lltreaties-ustbv002.pdf#page=359",
+    "access": "scan",
+    "era": "Becoming a world power"
+  },
+  {
+    "id": "kellogg-briand-1928",
+    "title": "Kellogg–Briand Pact",
+    "year": 1928,
+    "signed": "1928-08-27",
+    "effective": "1929-07-24",
+    "parties": "United States; France; other signatories",
+    "synopsis": "Parties renounced war as an instrument of national policy and agreed to settle disputes peacefully. The pact did not prevent renewed war.",
+    "source": "https://avalon.law.yale.edu/20th_century/kbpact.asp",
+    "access": "full text",
+    "era": "Becoming a world power"
+  },
+  {
+    "id": "un-charter-1945",
+    "title": "Charter of the United Nations",
+    "year": 1945,
+    "signed": "1945-06-26",
+    "effective": "1945-10-24",
+    "parties": "United Nations founding states",
+    "synopsis": "Created the United Nations, defined its main bodies, and established rules for collective security and the use of force.",
+    "source": "https://www.un.org/en/about-us/un-charter/full-text",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "north-atlantic-1949",
+    "title": "North Atlantic Treaty",
+    "year": 1949,
+    "signed": "1949-04-04",
+    "effective": "1949-08-24",
+    "parties": "United States; Canada; ten European founding members",
+    "synopsis": "Established NATO. Under Article 5, an armed attack against one or more allies is considered an attack against all, and each ally takes the action it deems necessary.",
+    "source": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "san-francisco-1951",
+    "title": "Treaty of Peace with Japan (San Francisco)",
+    "year": 1951,
+    "signed": "1951-09-08",
+    "effective": "1952-04-28",
+    "parties": "Japan; Allied signatory states",
+    "synopsis": "Ended the state of war between Japan and the participating Allied powers and addressed territorial renunciations and war-related claims.",
+    "source": "https://treaties.un.org/doc/publication/unts/volume%20136/v136.pdf#page=227",
+    "access": "scan",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "antarctic-1959",
+    "title": "Antarctic Treaty",
+    "year": 1959,
+    "signed": "1959-12-01",
+    "effective": "1961-06-23",
+    "parties": "Twelve founding signatories",
+    "synopsis": "Reserved Antarctica for peaceful purposes, protected scientific cooperation, and set aside sovereignty disputes without resolving them.",
+    "source": "https://documents.ats.aq/cephandbook/Treaty_e.pdf",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "limited-test-ban-1963",
+    "title": "Limited Test Ban Treaty",
+    "year": 1963,
+    "signed": "1963-08-05",
+    "effective": "1963-10-10",
+    "parties": "United States; United Kingdom; Soviet Union; other parties",
+    "synopsis": "Prohibited nuclear test explosions in the atmosphere, in outer space, and underwater. Underground tests were not categorically prohibited.",
+    "source": "https://www.archives.gov/milestone-documents/test-ban-treaty",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "outer-space-1967",
+    "title": "Outer Space Treaty",
+    "year": 1967,
+    "signed": "1967-01-27",
+    "effective": "1967-10-10",
+    "parties": "United States; United Kingdom; Soviet Union; other parties",
+    "synopsis": "Barred national appropriation of celestial bodies and placing nuclear or other weapons of mass destruction in orbit. It reserved the Moon and other celestial bodies for peaceful purposes.",
+    "source": "https://www.acq.osd.mil/ncbdp/nppm/sdc/ost-treaty-text.html",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "npt-1968",
+    "title": "Treaty on the Non-Proliferation of Nuclear Weapons",
+    "year": 1968,
+    "signed": "1968-07-01",
+    "effective": "1970-03-05",
+    "parties": "Multilateral; United States, United Kingdom, and Soviet Union depositaries",
+    "synopsis": "Combined commitments against spreading nuclear weapons with safeguards, peaceful nuclear cooperation, and a commitment to pursue disarmament negotiations.",
+    "source": "https://www.un.org/en/conf/npt/2005/npttreaty.html",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "salt-interim-1972",
+    "title": "SALT I Interim Agreement",
+    "year": 1972,
+    "signed": "1972-05-26",
+    "effective": "1972-10-03",
+    "parties": "United States; Soviet Union",
+    "synopsis": "The two countries agreed to temporary limits on certain strategic offensive arms while continuing negotiations.",
+    "source": "https://1997-2001.state.gov/global/arms/treaties/interim1.html",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "abm-1972",
+    "title": "Anti-Ballistic Missile Treaty",
+    "year": 1972,
+    "signed": "1972-05-26",
+    "effective": "1972-10-03",
+    "parties": "United States; Soviet Union",
+    "synopsis": "Limited strategic missile-defense systems under a separate agreement negotiated alongside SALT I.",
+    "source": "https://2009-2017.state.gov/t/isn/trty/16332.htm",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "panama-canal-1977",
+    "title": "Panama Canal Treaty",
+    "year": 1977,
+    "signed": "1977-09-07",
+    "effective": "1979-10-01",
+    "parties": "United States; Panama",
+    "synopsis": "Replaced the 1903 canal arrangement and set a transition that ended with Panama assuming full control at the end of 1999.",
+    "source": "https://digitallibrary.un.org/record/656189/files/A_33_174-EN.pdf",
+    "access": "scan",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "panama-neutrality-1977",
+    "title": "Treaty Concerning the Permanent Neutrality and Operation of the Panama Canal",
+    "year": 1977,
+    "signed": "1977-09-07",
+    "effective": "1979-10-01",
+    "parties": "United States; Panama",
+    "synopsis": "Established a permanent neutrality regime intended to keep the canal open to vessels of all nations on equal terms.",
+    "source": "https://digitallibrary.un.org/record/656189/files/A_33_174-EN.pdf#page=7",
+    "access": "scan",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "camp-david-middle-east-1978",
+    "title": "Camp David Accords: Framework for Peace in the Middle East",
+    "year": 1978,
+    "signed": "1978-09-17",
+    "parties": "Egypt; Israel; United States witnessed",
+    "synopsis": "Proposed a negotiating process for the West Bank and Gaza, including transitional self-government. It was a framework rather than a final settlement.",
+    "source": "https://www.jimmycarterlibrary.gov/research/additional-resources/camp-david-accords/framework-for-peace-in-the-middle-east",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "camp-david-egypt-israel-1978",
+    "title": "Camp David Accords: Framework for an Egypt–Israel Peace Treaty",
+    "year": 1978,
+    "signed": "1978-09-17",
+    "parties": "Egypt; Israel; United States witnessed",
+    "synopsis": "Set out principles for negotiating an Egypt–Israel peace treaty, including Israeli withdrawal from Sinai. The separate peace treaty was signed in March 1979.",
+    "source": "https://www.presidency.ucsb.edu/documents/camp-david-meeting-the-middle-east-documents-agreed-camp-david",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "inf-1987",
+    "title": "Intermediate-Range Nuclear Forces Treaty",
+    "year": 1987,
+    "signed": "1987-12-08",
+    "effective": "1988-06-01",
+    "parties": "United States; Soviet Union",
+    "synopsis": "Eliminated a category of U.S. and Soviet land-based missiles and established verification arrangements. U.S. withdrawal took effect in August 2019.",
+    "source": "https://1997-2001.state.gov/global/arms/treaties/inf1.html",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "start-i-1991",
+    "title": "Strategic Arms Reduction Treaty (START I)",
+    "year": 1991,
+    "signed": "1991-07-31",
+    "effective": "1994-12-05",
+    "parties": "United States; Soviet Union",
+    "synopsis": "Required large reductions in strategic nuclear arms and established verification. Its implementation after the Soviet breakup involved successor states.",
+    "source": "https://2009-2017.state.gov/t/avc/trty/146007.htm",
+    "access": "full text",
+    "era": "World War II and the Cold War"
+  },
+  {
+    "id": "nafta-1992",
+    "title": "North American Free Trade Agreement (NAFTA)",
+    "year": 1992,
+    "era": "Modern era",
+    "parties": "Canada, Mexico, and the United States",
+    "synopsis": "Signed December 17, 1992; effective January 1, 1994. The agreement phased out many barriers to regional trade and was replaced by USMCA in 2020.",
+    "source": "https://sice.oas.org/trade/nafta/naftatce.asp",
+    "access": "full text"
+  },
+  {
+    "id": "usmca-2018",
+    "title": "United States–Mexico–Canada Agreement (USMCA)",
+    "year": 2018,
+    "era": "Modern era",
+    "parties": "United States, Mexico, and Canada",
+    "synopsis": "Signed November 30, 2018, and amended by protocol in 2019. It replaced NAFTA on July 1, 2020, and revised rules on trade, labor, and digital commerce.",
+    "source": "https://ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/agreement-between",
+    "access": "full text"
+  },
+  {
+    "id": "chemical-weapons-convention-1993",
+    "title": "Chemical Weapons Convention",
+    "year": 1993,
+    "era": "Modern era",
+    "parties": "Multilateral",
+    "synopsis": "Opened for signature January 13, 1993, and entered into force April 29, 1997. It prohibits chemical weapons and requires their destruction under international verification.",
+    "source": "https://www.opcw.org/chemical-weapons-convention",
+    "access": "full text"
+  },
+  {
+    "id": "new-start-2010",
+    "title": "New START Treaty",
+    "year": 2010,
+    "era": "Modern era",
+    "parties": "United States and Russian Federation",
+    "synopsis": "Signed April 8, 2010, and effective February 5, 2011. It limited deployed strategic nuclear forces and provided for verification; the treaty expired February 5, 2026.",
+    "source": "https://www.govinfo.gov/content/pkg/CDOC-111tdoc5/html/CDOC-111tdoc5.htm",
+    "access": "full text",
+    "status_source": "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-of-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29"
+  },
+  {
+    "id": "paris-agreement-2015",
+    "title": "Paris Agreement",
+    "year": 2016,
+    "era": "Modern era",
+    "parties": "Parties to the United Nations Framework Convention on Climate Change",
+    "synopsis": "Adopted December 12, 2015, opened for signature April 22, 2016, and entered into force November 4, 2016. Parties submit national climate pledges under a framework aimed at limiting global warming.",
+    "source": "https://unfccc.int/sites/default/files/english_paris_agreement.pdf",
+    "access": "full text",
+    "display_year": 2015,
+    "status_source": "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf"
+  },
+  {
+    "id": "peace-of-westphalia-munster-1648",
+    "title": "Peace of Westphalia: Treaty of Münster",
+    "year": 1648,
+    "era": "Beyond the United States",
+    "parties": "Holy Roman Emperor and France, with allies and estates of the Empire",
+    "synopsis": "Signed October 24, 1648. This was one of the main Westphalian agreements that ended the Thirty Years’ War and rearranged political and territorial rights within the Holy Roman Empire.",
+    "source": "https://avalon.law.yale.edu/17th_century/westphal.asp",
+    "access": "full text"
+  },
+  {
+    "id": "peace-of-westphalia-osnabruck-1648",
+    "title": "Peace of Westphalia: Treaty of Osnabrück",
+    "year": 1648,
+    "era": "Beyond the United States",
+    "parties": "Holy Roman Emperor and Sweden, with allies and estates of the Empire",
+    "synopsis": "Signed October 24, 1648. The treaty addressed religious rights and territorial settlements in the Empire as part of the peace ending the Thirty Years’ War.",
+    "source": "https://reparations.qub.ac.uk/assets/uploads/1648-Osnabr%C3%BCck-Peace-Treaty.pdf",
+    "access": "full text"
+  },
+  {
+    "id": "treaty-of-utrecht-1713",
+    "title": "Treaty of Utrecht: Great Britain and Spain",
+    "year": 1713,
+    "era": "Beyond the United States",
+    "parties": "Great Britain and Spain",
+    "synopsis": "Signed July 13, 1713, as part of the wider Utrecht settlement ending the War of the Spanish Succession. This agreement ceded Gibraltar and Minorca to Britain and set terms for Anglo-Spanish commerce.",
+    "source": "https://en.wikisource.org/wiki/Peace_and_Friendship_Treaty_of_Utrecht_between_Spain_and_Great_Britain",
+    "access": "full text"
+  },
+  {
+    "id": "treaty-of-utrecht-france-1713",
+    "title": "Treaty of Utrecht: Great Britain and France",
+    "year": 1713,
+    "era": "Beyond the United States",
+    "parties": "Great Britain and France",
+    "synopsis": "Signed April 11, 1713 (March 31 Old Style), as part of the Utrecht settlement. France ceded claims to Hudson Bay, Acadia, and Newfoundland to Britain while retaining specified fishing rights; the agreement also addressed the separation of the French and Spanish crowns.",
+    "source": "https://primarydocuments.ca/the-treaty-of-utrecht-1713/",
+    "access": "full text",
+    "edition_source": "https://collections.mun.ca/digital/collection/cns/id/41545/"
+  },
+  {
+    "id": "congress-of-vienna-final-act-1815",
+    "title": "Final Act of the Congress of Vienna",
+    "year": 1815,
+    "era": "Beyond the United States",
+    "parties": "European powers assembled at Vienna",
+    "synopsis": "Signed June 9, 1815. The final act redrew territorial boundaries after the Napoleonic Wars and gathered agreements affecting Poland, German states, Switzerland, and other parts of Europe.",
+    "source": "https://en.wikisource.org/wiki/Final_Act_of_the_Congress_of_Vienna/General_Treaty",
+    "access": "full text"
+  },
+  {
+    "id": "treaty-of-rome-1957",
+    "title": "Treaty of Rome Establishing the European Economic Community",
+    "year": 1957,
+    "era": "Beyond the United States",
+    "parties": "Belgium, France, Italy, Luxembourg, the Netherlands, and West Germany",
+    "synopsis": "Signed March 25, 1957, and effective January 1, 1958. It created the European Economic Community and laid the groundwork for a common market; a separate treaty signed the same day created Euratom.",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A11957E%2FTXT",
+    "access": "full text"
+  },
+  {
+    "id": "bouvier-law-dictionary",
+    "title": "Bouvier’s Law Dictionary",
+    "author": "John Bouvier",
+    "year": 1839,
+    "era": "Legal Reference",
+    "synopsis": "An early American legal dictionary built around the U.S. Constitution and laws of the states. Its definitions cite American decisions while noting terms from civil law and other legal systems.",
+    "source": "https://tarlton.law.utexas.edu/early-law-dictionaries/bouvier",
+    "publisher": "T. & J. W. Johnson, Philadelphia",
+    "access": "record",
+    "transcript_source": "https://constitution.org/1-Constitution/bouv/bouvier.htm",
+    "editions": [
+      {
+        "label": "1848 edition, volume I",
+        "url": "https://archive.org/details/lawdictionar_bouv_1848_01_201602"
+      },
+      {
+        "label": "1848 edition, volume II",
+        "url": "https://archive.org/details/lawdictionar_bouv_1848_02_20160211"
+      },
+      {
+        "label": "1856 revised sixth edition, searchable transcription",
+        "url": "https://constitution.org/1-Constitution/bouv/bouvier.htm"
+      }
+    ],
+    "rights": "Historical editions public domain in the United States.",
+    "aliases": []
+  },
+  {
+    "id": "burrill-law-dictionary",
+    "title": "A New Law Dictionary and Glossary",
+    "author": "Alexander Mansfield Burrill",
+    "year": 1850,
+    "era": "Legal Reference",
+    "synopsis": "A two-volume dictionary of common- and civil-law terminology that explains historical usages and translates legal phrases and maxims, including terms from Latin and Law French.",
+    "source": "https://tarltonapps.law.utexas.edu/exhibits/US_dictionaries/burrill.html",
+    "publisher": "John S. Voorhies, New York",
+    "access": "record",
+    "editions": [
+      {
+        "label": "First edition, volume I (1850)",
+        "url": "https://archive.org/details/anewlawdictiona00unkngoog"
+      },
+      {
+        "label": "First edition, volume II (1851)",
+        "url": "https://archive.org/details/anewlawdictiona02burrill"
+      }
+    ],
+    "rights": "Historical editions public domain in the United States.",
+    "aliases": []
+  },
+  {
+    "id": "wharton-law-lexicon",
+    "title": "The Law Lexicon, or Dictionary of Jurisprudence",
+    "author": "John Jane Smith Wharton",
+    "year": 1848,
+    "era": "Legal Reference",
+    "synopsis": "Wharton explains technical terms in English law and commerce, and gives both literal translations and explanations of Latin legal maxims.",
+    "source": "https://books.google.com/books?id=rooDAAAAQAAJ",
+    "publisher": "Spettigue and Farrance, London",
+    "access": "scan",
+    "editions": [
+      {
+        "label": "First edition (1848)",
+        "url": "https://archive.org/details/lawlexiconordic00whargoog"
+      },
+      {
+        "label": "Bavarian State Library scan (1848)",
+        "url": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10563702-4"
+      }
+    ],
+    "rights": "1848 edition public domain in the United States.",
+    "aliases": []
+  },
+  {
+    "id": "jacob-new-law-dictionary",
+    "title": "A New Law-Dictionary",
+    "author": "Giles Jacob",
+    "year": 1729,
+    "era": "Legal Reference",
+    "synopsis": "An alphabetical guide to English legal terms and practice, with historical explanations drawn from statutes, court reports, and older legal books. Its entries were widely circulated in colonial America.",
+    "source": "https://tarlton.law.utexas.edu/law-dictionaries/1729-jacob",
+    "publisher": "E. and R. Nutt and R. Gosling, London",
+    "access": "record",
+    "editions": [
+      {
+        "label": "Open scan of the 1739 edition",
+        "url": "https://archive.org/details/newlawdictionar00jacouoft"
+      },
+      {
+        "label": "1729 first-edition catalog record",
+        "url": "https://wellcomecollection.org/works/ckx2hyd6"
+      }
+    ],
+    "rights": "Historical editions public domain in the United States.",
+    "aliases": []
+  },
+  {
+    "id": "blackstone-commentaries-laws-of-england",
+    "title": "Commentaries on the Laws of England",
+    "author": "William Blackstone",
+    "year": 1765,
+    "era": "Legal Reference",
+    "synopsis": "Blackstone organizes eighteenth-century English law around the rights of persons, property, civil remedies, and crimes. His exposition helps explain the common-law vocabulary inherited by early American jurists.",
+    "source": "https://avalon.law.yale.edu/subject_menus/blackstone.asp",
+    "access": "full text",
+    "edition_note": "Oxford: Clarendon Press, first edition in four books, 1765–1769. Chapter transcriptions at Yale Law School.",
+    "editions": [
+      {
+        "label": "Book 1: The Rights of Persons",
+        "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book1",
+        "access": "full text"
+      },
+      {
+        "label": "Book 2: The Rights of Things",
+        "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book2",
+        "access": "full text"
+      },
+      {
+        "label": "Book 3: Of Private Wrongs",
+        "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book3",
+        "access": "full text"
+      },
+      {
+        "label": "Book 4: Of Public Wrongs",
+        "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book4",
+        "access": "full text"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "kent-commentaries-on-american-law",
+    "title": "Commentaries on American Law",
+    "author": "James Kent",
+    "year": 1826,
+    "era": "Legal Reference",
+    "synopsis": "Drawing on his Columbia lectures, Kent explains early U.S. constitutional law, the law of nations, and the common-law rules governing personal rights, commerce, and property.",
+    "source": "https://lonang.com/library/reference/kent-commentaries-american-law/",
+    "access": "full text",
+    "edition_note": "First published in New York, 1826–1830. The linked reading edition is based on the first edition, with modernized spelling and relocated notes by the LONANG Institute; link to, do not republish its modernization.",
+    "editions": [
+      {
+        "label": "Volume 1 (1826) — PDF reading edition",
+        "url": "https://lonang.com/wp-content/download/Kent-CommentariesVol-1.pdf",
+        "access": "full text"
+      },
+      {
+        "label": "Volume 2 (1827) — PDF reading edition",
+        "url": "https://lonang.com/wp-content/download/Kent-CommentariesVol-2.pdf",
+        "access": "full text"
+      },
+      {
+        "label": "Volume 3 (1828) — PDF reading edition",
+        "url": "https://lonang.com/wp-content/download/Kent-CommentariesVol-3.pdf",
+        "access": "full text"
+      },
+      {
+        "label": "Volume 4 (1830) — PDF reading edition",
+        "url": "https://lonang.com/wp-content/download/Kent-CommentariesVol-4.pdf",
+        "access": "full text"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "story-commentaries-on-the-constitution",
+    "title": "Commentaries on the Constitution of the United States",
+    "author": "Joseph Story",
+    "year": 1833,
+    "era": "Legal Reference",
+    "synopsis": "Justice Story traces the colonies and the Articles of Confederation before examining the U.S. Constitution clause by clause. He describes the debates, cases, and principles behind its early interpretation.",
+    "source": "https://commons.wikimedia.org/wiki/Category:Commentaries_on_the_Constitution_of_the_United_States_by_Joseph_Story",
+    "access": "scan",
+    "edition_note": "Boston: Hilliard, Gray and Company; Cambridge: Brown, Shattuck, and Co., 1833. Complete first-edition facsimile in three volumes. The alternate reading transcription omits §§ 1002–1006.",
+    "editions": [
+      {
+        "label": "First edition, Volume I (1833 scan)",
+        "url": "https://commons.wikimedia.org/wiki/File:Joseph_Story,_Commentaries_on_the_Constitution_of_the_United_States_(1st_ed,_1833,_vol_I).pdf",
+        "access": "scan"
+      },
+      {
+        "label": "First edition, Volume II (1833 scan)",
+        "url": "https://commons.wikimedia.org/wiki/File:Joseph_Story,_Commentaries_on_the_Constitution_of_the_United_States_(1st_ed,_1833,_vol_II).pdf",
+        "access": "scan"
+      },
+      {
+        "label": "First edition, Volume III (1833 scan)",
+        "url": "https://commons.wikimedia.org/wiki/File:Joseph_Story,_Commentaries_on_the_Constitution_of_the_United_States_(1st_ed,_1833,_vol_III).pdf",
+        "access": "scan"
+      },
+      {
+        "label": "Searchable transcription (omits §§ 1002–1006)",
+        "url": "https://federaldeskbook.com/story/",
+        "access": "partial text"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "blacks-law-1891",
+    "title": "Black’s Law Dictionary",
+    "author": "Henry Campbell Black",
+    "year": 1891,
+    "era": "Legal Reference",
+    "synopsis": "First edition, published as A Dictionary of Law. It defines terms in American and English jurisprudence and includes legal maxims and terms from Roman and international law. The in-library text is uncorrected OCR.",
+    "source": "https://archive.org/details/dictionaryof_blac_1891_00_20160211",
+    "internal": "./#read/blacks-law-1891/1",
+    "access": "scan",
+    "aliases": [
+      "A Dictionary of Law",
+      "Blacks Law"
+    ]
+  }
+]

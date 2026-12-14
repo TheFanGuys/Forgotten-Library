@@ -1,11 +1,11 @@
 import {editionFigures} from './edition-figures.js?v=moths-1';
 import {editionGallery} from './edition-gallery.js?v=moths-1';
-import {bookCover, readerJacket} from './book-covers.js?v=pd-covers-9';
+import {bookCover, readerJacket} from './book-covers.js?v=legal-reference-1';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';
-import {lookup,findInBook,findInSection,marked,forms,words} from './search.js?v=search-nav-3';
-const $=x=>document.getElementById(x), input=await fetch('./catalog.json').then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
+import {lookup,findInBook,findInSection,marked,forms,words} from './search.js?v=legal-reference-1';
+const $=x=>document.getElementById(x), input=await fetch('./catalog.json',{cache:'no-cache'}).then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
 const cache=new Map();
 const maxCachedBooks=8;
@@ -21,7 +21,7 @@ function load(r){
    partsData.push(await f.blob());
   }
   const raw=await new Response(new Blob(partsData).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-  const s=new TextDecoder().decode(raw), a=s.match(/^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$/m),b=s.match(/^[ \t]*\*\*\* END OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$/m);
+  const s=new TextDecoder().decode(raw), a=s.match(/^\*\*\* START OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$/m),b=s.match(/^[ \t]*\*\*\* END OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$/m);
   if(!a||!b)throw Error('Missing book markers');
   const parts=s.slice(a.index+a[0].length,b.index).trim().split(/\r?\n\s*\r?\n/).filter(x=>x.trim());
   const chunks=[];for(let i=0;i<parts.length;i+=50)chunks.push(parts.slice(i,i+50).join('\n\n'));
@@ -414,7 +414,9 @@ async function render({page=0}={}){
  for(const b of $('eras').children)b.setAttribute('aria-pressed',String(b.dataset.era===era));
  $('clearFilters').hidden=!(subject||era||author||q);
  $('shelfTitle').textContent=subject?displaySubject(subjects.find(s=>s.id===subject)):author?authors.find(a=>a.id===author).label:era?eras.find(e=>e.id===era).label:'Browse the shelves';
- const metadata=r=>(r.title+' '+r.author).toLowerCase().includes(q);
+ const normalizeMetadata=value=>value.toLowerCase().replace(/['’]/g,'');
+ const needle=normalizeMetadata(q);
+ const metadata=r=>[r.title+' '+r.author,...(r.aliases||[])].some(field=>normalizeMetadata(field).includes(needle));
  if(!(searchInside&&q&&mode==='text')){
   resultKind='title';drawRelated(null);
   if(mode==='text'&&q){
@@ -478,6 +480,14 @@ function setReaderReturn(id){
  link.textContent=fromList?(back.query?'← Back to results for '+quote(back.query):'← Back to results'):'← Back to shelves';
  return fromList?back:null;
 }
+function documentFacsimile(item){
+ const box=by('details','');box.className='reader-back-cover';
+ box.append(by('summary',item.label));
+ const image=by('img','');image.src='./'+item.path;image.width=item.width;image.height=item.height;
+ image.loading='lazy'; image.alt='Handwritten treaty signature page with four signatures and seals.';
+ const link=by('a','View the full signed document at the National Archives');link.href=item.source;
+ box.append(image,by('p',item.credit),link);return box;
+}
 async function route(){
  const continueReading=continueReadingAt===location.hash;
  continueReadingAt=undefined;
@@ -506,7 +516,7 @@ async function route(){
  const chosen=active;
  const back=setReaderReturn(chosen.id);
  const findQuery=!note&&params.get('find')?.trim();
- if($('readerGallery').dataset.book!==chosen.id){const g=editionGallery(chosen);$('readerGallery').replaceChildren(...(g?[g]:[]));$('readerGallery').dataset.book=chosen.id;}
+ if($('readerGallery').dataset.book!==chosen.id){const g=editionGallery(chosen);$('readerGallery').replaceChildren(...(g?[g]:[])); if(chosen.facsimile)$('readerGallery').append(documentFacsimile(chosen.facsimile));$('readerGallery').dataset.book=chosen.id;}
  if($('readerCover').dataset.book!==chosen.id){$('readerCover').replaceChildren(readerJacket(chosen));$('readerCover').dataset.book=chosen.id;}
  $('readerResearch').hidden=true;$('title').textContent=chosen.title;$('body').textContent='Opening book…';if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);$('download').removeAttribute('href');
  let bookData;
@@ -553,7 +563,7 @@ async function route(){
  }else $('body').textContent=section;
  const blob=new Blob([bookData.raw],{type:'text/plain;charset=utf-8'});
  if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);
- $('download').href=URL.createObjectURL(blob);$('download').download='pg'+r.id+'.txt';$('source').href=r.edition_source||r.source;
+ $('download').href=URL.createObjectURL(blob);$('download').download=/^\d+$/.test(r.id)?'pg'+r.id+'.txt':r.id+'.txt';$('source').href=r.edition_source||r.source;
  syncPageNav(r.sections);$('readingPages').hidden=false;
  if(findQuery&&currentHit()){scrollToHit();}else if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else if(panel==='illustrations'&&$('readerGallery').firstElementChild){const gallery=$('readerGallery').firstElementChild;gallery.open=true;gallery.scrollIntoView({block:'start'});}else if(continueReading){$('body').focus({preventScroll:true});$('body').scrollIntoView({block:'start'});}else window.scrollTo(0,0);
 }

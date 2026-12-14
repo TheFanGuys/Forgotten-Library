@@ -11,6 +11,8 @@ philosophy|Philosophy
 psychology|Psychology
 personal-development|Personal Development
 government-law|Government & Law
+legal-reference|Legal Reference
+treaties|Treaties
 economics|Economics
 business|Business
 engineering|Engineering
@@ -43,7 +45,7 @@ reference|Reference Works
 philosophy-wisdom|Philosophy & Wisdom|philosophy,personal-development
 medicine-health|Medicine & Health|medicine,botanical-medicine,nutrition
 religion-theology|Religion & Theology|christianity,mythology
-government-liberty|Government, Law & Liberty|government-law,strategy
+government-liberty|Government, Law & Liberty|government-law,legal-reference,treaties,strategy
 psychology-human-nature|Psychology & Human Nature|psychology
 history-civilizations|History & Civilizations|ancient-civilizations,world-history
 economics-business|Economics & Business|economics,business
@@ -73,6 +75,7 @@ great-works-history|Great Works of History|world-history,ancient-civilizations|E
     '1404':['Alexander Hamilton','John Jay','James Madison'],
     '20772':['C. W. Burkett','F. L. Stevens','D. H. Hill']
   };
+  const legalReferenceIds = new Set(['2449','41759','75835','72240','71297']);
   function data(input){
     const rows = Array.from(new Map(input.filter(r=>r && r.id!=null).map(r=>[String(r.id),r])).values()).map(r=>{
       const id=String(r.id);
@@ -87,6 +90,7 @@ great-works-history|Great Works of History|world-history,ancient-civilizations|E
           if(science[id])subjectTags.add(science[id]);
         }
       }
+      if(legalReferenceIds.has(id))subjectTags.add('legal-reference');
       const names=(Array.isArray(r.authors) && r.authors.length ? r.authors : authorOverrides[id] || [r.author]).filter(n=>typeof n==='string'&&n.trim()).map(n=>n.trim());
       const rawYear=r.original_year ?? r.year;
       const year=(rawYear==null||String(rawYear).trim()===''||!Number.isInteger(Number(rawYear)))?null:Number(rawYear);

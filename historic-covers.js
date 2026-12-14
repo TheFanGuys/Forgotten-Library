@@ -1,4 +1,5 @@
 export const historicCovers = {
+  "blacks-law-1891": {"path": "assets/covers/blacks-law-1891-front.webp", "width": 180, "height": 264, "date": 1891, "credit": "Georgetown University Law Library, via Internet Archive", "source": "https://archive.org/details/dictionaryof_blac_1891_00_20160211", "alt": "Brown cloth binding of the 1891 first edition"},
   "113": {
     "path": "assets/covers/pg113-historical.webp",
     "width": 520,

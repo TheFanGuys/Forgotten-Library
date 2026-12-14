@@ -11,7 +11,7 @@ Fails (exit 1) and lists the problem books if:
   - a shard named in search/manifest.json is missing
 Fix the last four with: python3 tools/build-search-index.py
 """
-import hashlib, json, os, sys
+import gzip, hashlib, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -48,6 +48,16 @@ def main():
     extra = sorted(indexed - {r['id'] for r in rows})
     shard_dir = os.path.join(ROOT, 'search', 'shards')
     lost = [k for k in manifest.get('shards', []) if not os.path.isfile(os.path.join(shard_dir, k + '.json.gz'))]
+    delta = manifest.get('supplement')
+    if delta:
+        try:
+            with gzip.open(os.path.join(ROOT, 'search', delta['file'] + '.json.gz'), 'rt') as stream:
+                supplement = json.load(stream)
+            found = {i for posting in supplement.values() for i in posting[::2]}
+            if found != set(range(delta['firstBook'], len(manifest['books']))):
+                lost.append('supplement coverage')
+        except (OSError, ValueError, KeyError, TypeError):
+            lost.append('supplement missing or invalid')
     print('Catalog books: %d  Indexed: %d  Up to date: %d' % (len(rows), len(indexed & {r['id'] for r in rows}), len(rows) - len(broken) - len(missing) - len(stale)))
     report = [('Book files missing from books/ (fix the book, then rebuild)', broken),
               ('Not in the search index', missing), ('Changed since the index was built', stale),
