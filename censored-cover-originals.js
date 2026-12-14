@@ -5014,3 +5014,24 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "A broad bend of saffron light crosses an interruption in white leaded glass, a visual metaphor for religious reform and conscience."
   }
 });
+
+// Reviewed illustrated and archival fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "spinoza-treatise": {
+    "file": "spinoza-treatise-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://www.spinozaweb.org/works/4",
+    "rights": "Newly generated artwork; no publisher jacket or source image reproduced.",
+    "interpretation": "Offset copper and blue-black printing impressions separated by daylight evoke anonymous printing and open inquiry."
+  },
+  "hammer-witches": {
+    "file": "hammer-witches-liege-xvb17-front.webp",
+    "edition": "Cologne, Johann Koelhoff, 1494 · University of Liège copy XV.B17",
+    "kind": "Historical front binding · not a first edition",
+    "front": "https://donum.uliege.be/retrieve/39472/XVB017.pdf.1.jpg",
+    "source": "https://donum.uliege.be/handle/2268.1/1023",
+    "rights": "Public domain per the University of Liège DONum record. Credit: Université de Liège, Réseau des Bibliothèques, DONum, XV.B17.",
+    "interpretation": "The holding library identifies parchment manuscript binding with a clasp. The binding date is not verified. The photograph does not depict the modern English edition linked on the book card."
+  }
+});
