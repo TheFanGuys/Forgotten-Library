@@ -4140,3 +4140,336 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "An indeterminate mark over a graphite desert landscape evokes the uncertainty of the author’s account without depicting a specific craft."
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "disposable-people": {
+    "file": "disposable-people-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Shipping pallet lifted from a cyan ceramic impression, suggesting the hidden imprint of forced labor in global supply chains."
+  },
+  "amorth-exorcist-tells-his-story": {
+    "file": "amorth-exorcist-tells-his-story-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Daytime Italian stucco and shutters evoke the personal memoir’s Roman context. Title lettering is for the original Italian work, not the English translation."
+  },
+  "hostage-to-the-devil": {
+    "file": "hostage-to-the-devil-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet slits of light evoke the atmosphere of confinement in Martin’s testimonial narrative without depicting an event or supernatural entity."
+  },
+  "betrayal-spotlight": {
+    "file": "betrayal-spotlight-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Invented microfilm-style streetscapes and grease-pencil research marks, focusing on investigative reporting."
+  },
+  "case-of-pope": {
+    "file": "case-of-pope-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two blank seals on an oxblood folio, evoking a legal case about institutional accountability without depicting a verdict."
+  },
+  "secret-life-of-a-satanist": {
+    "file": "secret-life-of-a-satanist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blank photographic film strips interrupted by black velvet suggest the selective access of an authorized biography."
+  },
+  "boys-of-the-dark": {
+    "file": "boys-of-the-dark-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An invented Florida cypress landscape with two lights against dark water, using place and memory rather than depicting abuse."
+  },
+  "whistleblower-bolkovac": {
+    "file": "whistleblower-bolkovac-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Green poster art with interrupted cream waves and a black dash escaping the pattern, symbolizing speaking out."
+  },
+  "devil-and-all-his-works": {
+    "file": "devil-and-all-his-works-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A museum-like arrangement of invented, unmarked fragments evokes the author’s survey of occult history."
+  },
+  "the-devil-rides-out": {
+    "file": "the-devil-rides-out-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A painted road through the English countryside sets the mood for an interwar occult thriller without depicting a ritual or event."
+  },
+  "perversion-of-justice": {
+    "file": "perversion-of-justice-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A bronze courthouse form with a column out of place, symbolic of scrutiny of institutional accountability. Plum and fuchsia editorial design."
+  },
+  "spider-levine": {
+    "file": "spider-levine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Overlapping slate and fawn file-folder silhouettes on marigold, an abstract investigative motif without a spider or web."
+  },
+  "natashas": {
+    "file": "natashas-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blank papers in a fictional service window visually frame the reporter’s inquiry into trafficking and displaced identities without illustrating a specific case."
+  },
+  "filthy-rich": {
+    "file": "filthy-rich-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lustrous nacre layer peels back to reveal grit underneath, suggesting scrutiny of wealth and appearances."
+  },
+  "the-assassinations-anthology": {
+    "file": "the-assassinations-anthology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blank terracotta printing blocks and their shadows suggest a collected series of investigative writings."
+  },
+  "killing-of-a-president": {
+    "file": "killing-of-a-president-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty civic memorial recess and a beam of light represent absence and public memory."
+  },
+  "lie-too-big-to-fail": {
+    "file": "lie-too-big-to-fail-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded paper tabs beneath a heavy terrazzo slab evoke the weight of examining the documentary record."
+  },
+  "last-investigation": {
+    "file": "last-investigation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A desk lamp illuminating the curved edge of an open folder, representing a congressional investigator’s review of incomplete records."
+  },
+  "road-to-dallas-kaiser": {
+    "file": "road-to-dallas-kaiser-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A distant Dallas skyline with abstract layers of archival paper, representing the author's archival historical research."
+  },
+  "assassination-rfk-turner": {
+    "file": "assassination-rfk-turner-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Offset glass panes fracture the view of an otherwise blank shape, suggesting conflicting readings of a disputed record."
+  },
+  "baigent-leigh-inquisition": {
+    "file": "baigent-leigh-inquisition-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red-ochre rubbing of closed folios evokes layers of historical record keeping."
+  },
+  "black-arts": {
+    "file": "black-arts-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fragments of antique bindings in a specimen drawer frame the book as a historical survey of occult thought."
+  },
+  "road-lost-innocence": {
+    "file": "road-lost-innocence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue shadow shapes cast on sunlit plaster suggest uncertain recollection without illustrating or corroborating the memoir’s claims. Revised art, no cords or vessels."
+  },
+  "the-compleat-witch": {
+    "file": "the-compleat-witch-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Geometric paper theater masks symbolize self-presentation and persuasion. Revised artwork replacing the previous optical compact concept."
+  },
+  "welsome-plutonium-files": {
+    "file": "welsome-plutonium-files-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An alabaster keyhole-shaped relief on ultramarine linen, evoking an investigation that opened secret records to public scrutiny."
+  },
+  "natalie-the-program": {
+    "file": "natalie-the-program-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An opaque chartreuse layer lifts to reveal a new color beneath it; a simple metaphor for uncovering what an institution concealed."
+  },
+  "school-index-13079206": {
+    "file": "school-index-13079206-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A translucent kite and bent string suggest the novel’s connection between a shared pastime and a fraught friendship."
+  },
+  "school-index-16400104": {
+    "file": "school-index-16400104-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A narrow home assembled from cut paper at the center of fragmented street maps evokes Esperanza’s close observation of her neighborhood."
+  },
+  "bamford-puzzle-palace": {
+    "file": "bamford-puzzle-palace-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fictitious basalt façade lit through narrow brass seams evokes the opacity of an intelligence institution."
+  },
+  "pico-naked-ape": {
+    "file": "pico-naked-ape-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A footprint composed of grass and a cream thumbprint evoke the relationship between human behavior and the natural world."
+  },
+  "admati-bankers-new-clothes": {
+    "file": "admati-bankers-new-clothes-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty tailored suit with a highlighted structural seam, a metaphor for the book’s argument about strengthening bank capital."
+  },
+  "palast-best-democracy": {
+    "file": "palast-best-democracy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A barcode projected over a municipal lectern, a metaphor for the author’s investigations into how wealth shapes public power."
+  },
+  "krakauer-under-the-banner": {
+    "file": "krakauer-under-the-banner-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A black specimen tray holding contrasting mineral strata, evoking scrutiny of clashing historical layers."
+  },
+  "wall-stolen-innocence": {
+    "file": "wall-stolen-innocence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A sculptural metal flower unfolding against lavender, evoking survival and finding a public voice."
+  },
+  "school-index-15048624": {
+    "file": "school-index-15048624-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Copper-lit paper opens to a single bright stroke, evoking the preservation of humanity through words."
+  },
+  "school-index-15719684": {
+    "file": "school-index-15719684-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A bubble escapes a thin slice of ice, suggesting the difficult recovery of speech."
+  },
+  "school-index-21945401": {
+    "file": "school-index-21945401-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Broad painted surfaces twist and interlock in an imagined sculptural object, suggesting diverse modes of visual expression."
+  },
+  "school-index-4962600": {
+    "file": "school-index-4962600-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Angular lettering, torn papers and sweeping brush marks evoke avant-garde experimentation."
+  },
+  "klein-shock-doctrine": {
+    "file": "klein-shock-doctrine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A frame pushes through a disrupted plaster wall, evoking Klein’s argument that economic and political changes are sometimes driven through during crises."
+  },
+  "stockwell-praetorian-guard": {
+    "file": "stockwell-praetorian-guard-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layers of empty proscenium arches behind a public stage suggest an account of power beyond what is visible to the public."
+  },
+  "cia-cult-of-intelligence": {
+    "file": "cia-cult-of-intelligence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cream relief blocks and empty spaces with hunter-green lettering, a symbolic take on contested publication, not a reproduction of redactions."
+  },
+  "snepp-decent-interval": {
+    "file": "snepp-decent-interval-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Indigo gouache cityscape with rain-dark roofs and one warm window, evoking the period without depicting or asserting a specific event."
+  },
+  "school-index-7389262": {
+    "file": "school-index-7389262-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone ceramic chair stands apart from orderly suspended rows in a raspberry atrium, evoking tension between individuality and enforced conformity."
+  },
+  "sutton-wall-street-hitler": {
+    "file": "sutton-wall-street-hitler-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An archival ledger in a shaft of daylight, representing the author’s use of financial records to argue for business links."
+  },
+  "trotsky-revolution-betrayed": {
+    "file": "trotsky-revolution-betrayed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fracture in a terrazzo slab displaces the original pattern, evoking Trotsky’s critique of the Soviet political order."
+  },
+  "kazantzakis-last-temptation": {
+    "file": "kazantzakis-last-temptation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A solitary loaf divides the sunrise shadows, an abstract choice between an ordinary life and sacrifice."
+  },
+  "burroughs-naked-lunch": {
+    "file": "burroughs-naked-lunch-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A single distorted chrome spoon on a cool teal diner counter evokes an ordinary setting displaced by surreal language."
+  }
+});
