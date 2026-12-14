@@ -23,8 +23,21 @@ function addCards(list){
   const year=Number.isFinite(b.year)?(b.year<0?Math.abs(b.year)+' BCE':b.year):'', count=b.words?Number(b.words).toLocaleString()+' words':'';
   meta.textContent=[author,year,b.subject,count].filter(Boolean).join(' · ');
   cover.replaceChildren(bookCover({...b,title,author,subjectTags:[(b.subject||'').toLowerCase().replace(/[^a-z0-9]+/g,'-')]}));
-  for(const [text,href] of [['Download',b.download],['Edition source',b.edition_source||b.source]]){
-   if(!href)continue;try{const u=new URL(href,location.href);if(!['https:','http:'].includes(u.protocol))continue;const a=make('a',text);a.href=u.href;actions.append(a);}catch{}
+  const edition=typeof b.edition_check==='string'?b.edition_check.trim():'';
+  if(edition){
+   actions.before(make('h4','Edition in this library'),make('p',edition));
+  }
+  const safeUrl=href=>{
+   if(typeof href!=='string'||!href.trim())return '';
+   try{const u=new URL(href,location.href);return ['https:','http:'].includes(u.protocol)?u.href:'';}catch{return '';}
+  };
+  const download=safeUrl(b.download),source=safeUrl(b.edition_source)||safeUrl(b.source);
+  const links=download&&download===source
+   ?[['Source & download formats',source]]
+   :[['Download',download],['Edition source',source]];
+  for(const [text,href] of links){
+   if(!href)continue;
+   const a=make('a',text);a.href=href;actions.append(a);
   }
  }});
 }
