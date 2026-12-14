@@ -3009,3 +3009,103 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "Unmarked ledger passed across a warm-lit table"
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "herrnstein-murray-bell-curve": {
+    "row": 162,
+    "file": "herrnstein-murray-bell-curve-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Laser-cut bell curve interrupted by colored sample marks"
+  },
+  "adorno-authoritarian-personality": {
+    "row": 166,
+    "file": "adorno-authoritarian-personality-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Labeled cabinets and overlapping angular silhouettes"
+  },
+  "solzhenitsyn-gulag-archipelago": {
+    "row": 171,
+    "file": "solzhenitsyn-gulag-archipelago-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Monochrome linocut islands formed from archive files"
+  },
+  "solzhenitsyn-ivan-denisovich": {
+    "row": 172,
+    "file": "solzhenitsyn-ivan-denisovich-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Battered spoon in amber watercolor dawn"
+  },
+  "platonov-foundation-pit": {
+    "row": 181,
+    "file": "platonov-foundation-pit-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A quarry incision in architectural negative space"
+  },
+  "fukuyama-our-posthuman-future": {
+    "row": 312,
+    "file": "fukuyama-our-posthuman-future-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Porcelain futurist profile on vermilion"
+  },
+  "hare-without-conscience": {
+    "row": 395,
+    "file": "hare-without-conscience-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ripped-paper suit on plum"
+  },
+  "velikovsky-worlds-in-collision": {
+    "row": 426,
+    "file": "velikovsky-worlds-in-collision-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue-black mirror in cyan celestial light"
+  },
+  "velikovsky-ages-in-chaos": {
+    "row": 428,
+    "file": "velikovsky-ages-in-chaos-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Saffron and oxblood archaeological block print"
+  },
+  "communion-strieber": {
+    "row": 454,
+    "file": "communion-strieber-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An isolated light in an abstract nocturnal composition"
+  },
+  "cockburn-whiteout": {
+    "row": 52,
+    "file": "cockburn-whiteout-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Painted-over archival collage on white"
+  },
+  "kwitny-endless-enemies": {
+    "row": 54,
+    "file": "kwitny-endless-enemies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Diplomatic chairs in orange-and-black linocut"
+  }
+});
