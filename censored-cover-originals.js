@@ -91,15 +91,6 @@ window.ForgottenCensoredOriginals={
     "source": "https://commons.wikimedia.org/wiki/File:Lenin_book_1902.jpg",
     "rights": "Explicit US public domain"
   },
-  "blavatsky-secret-doctrine": {
-    "row": 254,
-    "edition": "1888 edition",
-    "kind": "original front binding",
-    "file": "blavatsky-secret-doctrine.webp",
-    "front": "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_Secret_Doctrine.gif",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Secret_Doctrine.gif",
-    "rights": "Public Domain Mark"
-  },
   "ulysses": {
     "row": 360,
     "edition": "1922 Paris Shakespeare and Company first edition",
@@ -445,5 +436,153 @@ window.ForgottenCensoredOriginals={
     "front": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Robert_Moses_with_Battery_Bridge_model.jpg",
     "source": "https://hdl.loc.gov/loc.pnp/cph.3c36079",
     "rights": "Public-domain gift documentation: https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model.jpg"
+  },
+  "road-serfdom": {
+    "row": 148,
+    "file": "hayek-road-to-serfdom.webp",
+    "edition": "1944 George Routledge & Sons first British edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:The-Road-to-Serfdom-First-Edition1.jpg",
+    "rights": "Wikimedia Commons marks the typography and simple rules as ineligible for copyright."
+  },
+  "grant-passing-great-race": {
+    "row": 157,
+    "file": "grant-passing-great-race.webp",
+    "edition": "1916 Charles Scribner’s Sons first U.S. edition",
+    "kind": "Original title-stamped front publisher’s board",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Passing_of_the_Great_Race_book_cover.jpg",
+    "rights": "Explicit U.S. public domain. Commons identifies first edition. Keep existing eugenics context; historical source not endorsement. Dealer-origin image cropped square to binding."
+  },
+  "school-index-2823020": {
+    "row": 197,
+    "file": "school-index-2823020-original.webp",
+    "edition": "1945 first U.K.",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Animal_Farm_-_1st_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Animal_Farm_-_1st_edition.jpg",
+    "rights": "The archive classifies this typographic and geometric cover design as copyright-ineligible; this claim does not cover the novel."
+  },
+  "huxley-brave-new-world-revisited": {
+    "row": 199,
+    "file": "huxley-brave-new-world-revisited-original.webp",
+    "edition": "1958 first American edition",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bnwr-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bnwr-1.jpg",
+    "rights": "Commons marks public domain/common-property no original authorship; visual comparison required."
+  },
+  "lewis-it-cant-happen-here": {
+    "row": 203,
+    "file": "lewis-it-cant-happen-here-original.webp",
+    "edition": "1935 first U.S. jacket",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/64/%22It_Can%27t_Happen_Here%22%2C_by_Sinclair_Lewis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22It_Can%27t_Happen_Here%22%2C_by_Sinclair_Lewis.jpg",
+    "rights": "Commons U.S. public-domain jacket; no notice on separate jacket"
+  },
+  "kafka-the-trial": {
+    "row": 207,
+    "file": "kafka-the-trial.webp",
+    "edition": "1925 first German edition, Verlag Die Schmiede, Berlin; Der Prozess",
+    "kind": "Original publisher’s front board",
+    "rights": "U.S. public-domain reproduction of the 1925 original publisher’s binding.",
+    "source": "https://www.gutenberg.org/cache/epub/69327/pg69327-images.html"
+  },
+  "dick-man-high-castle": {
+    "row": 209,
+    "file": "dick-man-high-castle-original.webp",
+    "edition": "1962 Putnam first jacket",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Man_in_the_High_Castle_%281962%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Man_in_the_High_Castle_%281962%29.jpg",
+    "rights": "Commons PD-US nonrenewal for jacket"
+  },
+  "frazer-golden-bough": {
+    "row": 253,
+    "file": "frazer-golden-bough-original.webp",
+    "edition": "London: Macmillan, 1890, Wellcome copy",
+    "kind": "Original front binding",
+    "front": "https://iiif.wellcomecollection.org/image/b21904455_0001.jp2/full/800,/0/default.jpg",
+    "source": "https://wellcomecollection.org/works/qvpb86j6",
+    "rights": "Wellcome Public Domain Mark; first edition with matching publisher mistletoe device."
+  },
+  "descent": {
+    "row": 314,
+    "file": "descent-1871-front.webp",
+    "source": "https://www.biodiversitylibrary.org/item/192632",
+    "edition": "1871 John Murray London first edition, volume I",
+    "kind": "Original publisher binding · matching front and back",
+    "rights": "Smithsonian Libraries scan of the same copy, marked not in copyright by Biodiversity Heritage Library."
+  },
+  "joyce-dubliners": {
+    "row": 361,
+    "file": "joyce-dubliners.webp",
+    "edition": "1914 Grant Richards first edition, London",
+    "kind": "Historical publisher binding · front board",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubliners_(IA_dubliners00joycrich).pdf",
+    "rights": "U.S. public-domain scan from California Digital Library; gilt title on burgundy publisher cloth."
+  },
+  "veblen-leisure-class": {
+    "row": 466,
+    "file": "veblen-leisure-class.webp",
+    "edition": "1899 Macmillan first edition",
+    "kind": "Historical publisher binding · front board",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Theory_of_the_Leisure_Class.pdf",
+    "rights": "U.S. public-domain scan; dark ruled publisher board matches independently documented copies."
+  },
+  "school-index-14459738": {
+    "row": 492,
+    "file": "school-index-14459738-original.webp",
+    "edition": "1987 Knopf first front",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beloved_%281987_1st_ed_dust_jacket_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beloved_%281987_1st_ed_dust_jacket_cover%29.jpg",
+    "rights": "Commons treats the typography-only front as copyright-ineligible; this does not cover the novel or the rear photograph."
+  },
+  "ellison-invisible-man": {
+    "row": 497,
+    "file": "ellison-invisible-man.webp",
+    "edition": "1952 Random House first U.S. edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:Invisible_Man_(1952_1st_ed_jacket_cover).jpg",
+    "rights": "Wikimedia Commons documents U.S. public-domain status for the first-edition jacket as issued without a separate notice."
+  },
+  "stoddard-rising-tide": {
+    "row": 158,
+    "file": "stoddard-rising-tide-original.webp",
+    "edition": "1920 Charles Scribner’s Sons, first edition",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dust_jacket%2C_first_edition_of_The_Rising_Tide_of_Color_Against_White_World-Supremacy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dust_jacket,_first_edition_of_The_Rising_Tide_of_Color_Against_White_World-Supremacy.jpg",
+    "rights": "US public domain: published in 1920. Shown as a historical artifact."
+  },
+  "galton-hereditary-genius": {
+    "row": 297,
+    "file": "galton-hereditary-genius-wellcome.webp",
+    "edition": "1869 London: Macmillan",
+    "kind": "Publisher-style maroon cloth front with gilt pedigree device",
+    "source": "https://wellcomecollection.org/works/sagkkbwg",
+    "rights": "Wellcome Collection Public Domain Mark"
+  },
+  "school-index-12087037": {
+    "file": "school-index-12087037.webp",
+    "edition": "1937 J. B. Lippincott first edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:Their_Eyes_Were_Watching_God_(1937)_front_cover,_first_edition.jpg",
+    "rights": "Wikimedia Commons documents no separate U.S. copyright notice on the Smithsonian scan of the full jacket."
+  },
+  "cabell-jurgen": {
+    "file": "cabell-jurgen.webp",
+    "edition": "1919 Robert M. McBride first U.S. edition",
+    "kind": "Original front dust jacket by Russel Crofoot",
+    "source": "https://commons.wikimedia.org/wiki/File:Jurgen_Jacket_1919.jpg",
+    "rights": "Explicit U.S. public domain; 1919 cover sourced to Silver Stallion’s Cabell bibliography."
+  },
+  "dreiser-american-tragedy": {
+    "file": "dreiser-american-tragedy.webp",
+    "edition": "1925 Boni & Liveright first U.S. edition, volume II",
+    "kind": "Original front and matching rear dust-jacket panels",
+    "source": "https://commons.wikimedia.org/wiki/File:An_American_Tragedy_volume_2_dust_jacket.jpg",
+    "rights": "Explicit U.S. public domain; front and rear cropped from same Royal Books jacket spread. Source spine explicitly names volume II. Archive spread preserved separately."
   }
 };
