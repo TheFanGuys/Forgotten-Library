@@ -8,3 +8,5 @@
 #reading-path-dialog{box-sizing:border-box;width:min(620px,calc(100% - 24px));max-height:85vh;max-height:85dvh;overflow:auto;padding:clamp(14px,4vw,26px);border:1px solid #ac7881;border-radius:14px;background:#38232c;color:#fff0dc;font:16px/1.5 system-ui,sans-serif}
 #reading-path-dialog::backdrop{background:#100b10d9}#reading-path-dialog h2{margin:.35rem 0;font:600 clamp(1.45rem,6vw,2rem)/1.1 Georgia,serif;color:#fff0dc}#reading-path-dialog .close,#cover-home .path-arrows button{background:#462534;color:#fff0dc;border-color:#ac7881}
 .path-arrows[hidden]{display:none!important}
+
+#reading-path-dialog>form{position:sticky;top:0;display:flex;justify-content:flex-end;background:#38232c;z-index:1;padding-bottom:.2rem} #reading-path-dialog .close{min-height:44px}

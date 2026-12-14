@@ -14,7 +14,7 @@ if(section){
    document.getElementById('path-dialog-title').textContent=title.textContent;
    document.getElementById('path-dialog-body').replaceChildren(p,list.cloneNode(true));
    try{dialog.showModal();}catch{return}
-   e.preventDefault();trigger=tile;reading=false;
+   e.preventDefault();dialog.scrollTop=0;trigger=tile;reading=false;
   });
   dialog.addEventListener('click',e=>{if(e.target.closest('a[href^="#read/"]')){reading=true;dialog.close();}});
   dialog.addEventListener('close',()=>{if(!reading)trigger?.focus({preventScroll:true});trigger=null;});
