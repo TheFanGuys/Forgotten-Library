@@ -584,5 +584,117 @@ window.ForgottenCensoredOriginals={
     "kind": "Original front and matching rear dust-jacket panels",
     "source": "https://commons.wikimedia.org/wiki/File:An_American_Tragedy_volume_2_dust_jacket.jpg",
     "rights": "Explicit U.S. public domain; front and rear cropped from same Royal Books jacket spread. Source spine explicitly names volume II. Archive spread preserved separately."
+  },
+  "packard-hidden-persuaders": {
+    "row": 117,
+    "file": "packard-hidden-persuaders-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An advertising collage reflects Packard’s critique of hidden persuasion."
+  },
+  "packard-people-shapers": {
+    "row": 119,
+    "file": "packard-people-shapers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Modular porcelain pieces reflect the book’s concern with shaping behavior."
+  },
+  "lasch-culture-of-narcissism": {
+    "row": 120,
+    "file": "lasch-culture-of-narcissism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A tarnished mirror frames the book’s critique of self-image."
+  },
+  "mills-power-elite": {
+    "row": 124,
+    "file": "mills-power-elite-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Converging stained glass prisms represent the institutions Mills examines."
+  },
+  "zuboff-surveillance-capitalism": {
+    "row": 125,
+    "file": "zuboff-surveillance-capitalism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Footprints on a receipt reflect the book’s argument about monetizing behavior."
+  },
+  "james-children-of-men": {
+    "row": 211,
+    "file": "james-children-of-men-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unfinished paper mobile evokes a world without births."
+  },
+  "king-running-man": {
+    "row": 212,
+    "file": "king-running-man-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An anonymous figure dissolves into studio light, evoking entertainment as coercion."
+  },
+  "shea-wilson-illuminatus": {
+    "row": 284,
+    "file": "shea-wilson-illuminatus-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A punk-zine vortex evokes the novel’s fractured clues and stories."
+  },
+  "wilson-cosmic-trigger": {
+    "row": 285,
+    "file": "wilson-cosmic-trigger-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Nested porcelain spheres suggest the book’s shifting models of belief."
+  },
+  "quigley-tragedy-hope": {
+    "row": 286,
+    "file": "quigley-tragedy-hope-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A changing embroidered thread represents the book’s long sweep of history."
+  },
+  "skousen-naked-capitalist": {
+    "row": 288,
+    "file": "skousen-naked-capitalist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty suit casting a boardroom shadow illustrates the author’s thesis."
+  },
+  "conrad-medicalization": {
+    "row": 319,
+    "file": "conrad-medicalization-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Measuring cups in a kitchen evoke the extension of diagnosis into daily life."
+  },
+  "goffman-asylums": {
+    "row": 325,
+    "file": "goffman-asylums-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A cyanotype floor plan evokes the ordered routines of a closed institution."
+  },
+  "metzl-protest-psychosis": {
+    "row": 327,
+    "file": "metzl-protest-psychosis-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Misregistered speech shapes reflect the book’s study of diagnostic categories and social conflict."
   }
 };
