@@ -1825,3 +1825,903 @@ Object.assign(window.ForgottenCensoredOriginals,{
     "interpretation": "Sight lines from a ruled notebook emphasize Hynek’s study of reports rather than an explanation."
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "stockwell-search-enemies": {
+    "row": 18,
+    "file": "stockwell-search-enemies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A reflected map nearly disappears behind amber condensation, evoking Stockwell’s reassessment of how the agency saw its enemies."
+  },
+  "baer-company-we-keep": {
+    "row": 20,
+    "file": "baer-company-we-keep-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two places at a café table evoke a memoir of colleagues becoming partners."
+  },
+  "baer-see-no-evil": {
+    "row": 21,
+    "file": "baer-see-no-evil-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn notebook leaves form an eye-shaped gap, evoking the memoir’s tension between witnessing and silence."
+  },
+  "harding-snowden-files": {
+    "row": 28,
+    "file": "harding-snowden-files-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Pinpoints of light pierce folded magenta note sheets, evoking reporting through layers of secrecy."
+  },
+  "weiner-legacy-of-ashes": {
+    "row": 29,
+    "file": "weiner-legacy-of-ashes-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layers of eroded newsprint expose vermilion, evoking an institutional history pieced together through the public record."
+  },
+  "talbot-devils-chessboard": {
+    "row": 30,
+    "file": "talbot-devils-chessboard-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A filing drawer throws fractured shadows across linen, evoking the biography’s account of institutional influence."
+  },
+  "bain-control-of-candy-jones": {
+    "row": 39,
+    "file": "bain-control-of-candy-jones-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A blank silhouette interrupts illegible transcript marks, evoking a disputed account."
+  },
+  "jacobsen-pentagons-brain": {
+    "row": 69,
+    "file": "jacobsen-pentagons-brain-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent sheets form a pentagonal mass, evoking research conducted behind layers of secrecy."
+  },
+  "jfk-unspeakable": {
+    "row": 87,
+    "file": "jfk-unspeakable-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Unused microphones at a conference table evoke diplomacy and what the author sees as left unsaid."
+  },
+  "best-evidence": {
+    "row": 91,
+    "file": "best-evidence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Parallel ink traces on a catalog folder evoke Lifton’s contested interpretation of the record."
+  },
+  "case-closed-posner": {
+    "row": 92,
+    "file": "case-closed-posner-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A shut archive box and diagonal blue label evoke scrutiny of the case record."
+  },
+  "bugliosi-reclaiming-history": {
+    "row": 93,
+    "file": "bugliosi-reclaiming-history-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Differently bound transcripts and a purple page flag foreground Bugliosi’s review of the evidentiary record."
+  },
+  "bradbury-fahrenheit-451": {
+    "row": 200,
+    "file": "bradbury-fahrenheit-451-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red notch crosses fading letterpress type, evoking the novel’s suppression of reading."
+  },
+  "atwood-handmaids-tale": {
+    "row": 202,
+    "file": "atwood-handmaids-tale-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A closed door disappears into narrow ink marks, evoking the novel’s restrictions and isolation."
+  },
+  "cremo-thompson-forbidden-archeology": {
+    "row": 435,
+    "file": "cremo-thompson-forbidden-archeology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A classification ribbon winds through cut-paper strata, suggesting competing interpretations of archaeological finds."
+  },
+  "vallee-dimensions": {
+    "row": 448,
+    "file": "vallee-dimensions-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A prism separates archival fragments, echoing Vallée’s comparison of witness accounts and folklore."
+  },
+  "school-index-23484801": {
+    "row": 201,
+    "file": "school-index-23484801-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded page lifts above regimented violet shadows, evoking the novel’s conflict over free will and its omitted final chapter."
+  },
+  "chariots-gods": {
+    "row": 433,
+    "file": "chariots-gods-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A brass museum placard reflected in ceramic suggests interpretation rather than corroboration."
+  },
+  "sitchin-twelfth-planet": {
+    "row": 434,
+    "file": "sitchin-twelfth-planet-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A translucent lilac square interrupts clay-like rubbings, evoking a modern speculative interpretation laid over ancient material."
+  },
+  "hancock-magicians-gods": {
+    "row": 437,
+    "file": "hancock-magicians-gods-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unfinished spiral on a torn map evokes Hancock’s speculative reading of gaps in the historical record."
+  },
+  "messengers-deception": {
+    "row": 447,
+    "file": "messengers-deception-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A broken stripe passes through a letter tray into a blind slot, evoking Vallée’s critique of message manipulation."
+  },
+  "vallee-confrontations": {
+    "row": 449,
+    "file": "vallee-confrontations-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Amber-lit transcript fragments face each other, evoking comparison of witness accounts."
+  },
+  "vallee-revelations": {
+    "row": 450,
+    "file": "vallee-revelations-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet halftone peels back from blurred newsprint, evoking an inquiry into claims and disinformation."
+  },
+  "good-above-top-secret": {
+    "row": 455,
+    "file": "good-above-top-secret-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A rising column of paper folds evokes layers of access and the book’s claims about secrecy."
+  },
+  "good-alien-liaison": {
+    "row": 456,
+    "file": "good-alien-liaison-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Misaligned acetate sheets evoke accounts that do not quite line up."
+  },
+  "leslie-kean-ufos": {
+    "row": 457,
+    "file": "leslie-kean-ufos-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Staggered index tabs in earth and sky tones evoke a reporter sorting witness accounts."
+  },
+  "day-after-roswell": {
+    "row": 458,
+    "file": "day-after-roswell-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty archive envelope evokes the memoir’s claims of concealed records without presenting them as established."
+  },
+  "coulthart-in-plain-sight": {
+    "row": 460,
+    "file": "coulthart-in-plain-sight-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A blank frame interrupts a photographic contact sheet, evoking reporting on unresolved sightings."
+  },
+  "laing-politics-experience": {
+    "row": 322,
+    "file": "laing-politics-experience-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A tear opens onto a face-shaped absence, evoking the gap between institutional descriptions and lived experience."
+  },
+  "gotzsche-deadly-medicines": {
+    "row": 333,
+    "file": "gotzsche-deadly-medicines-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Citron cut vinyl crosses stacked ledgers, evoking the author’s scrutiny of pharmaceutical industry finances."
+  },
+  "school-index-2941996": {
+    "row": 372,
+    "file": "school-index-2941996-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Empty foil price tags on immaculate paper evoke compulsive status consumption and the emptiness beneath it."
+  },
+  "mccarthy-road": {
+    "row": 374,
+    "file": "mccarthy-road-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two sizes of footprints cross ash-gray ground, evoking the father and son’s fragile care for one another."
+  },
+  "the-exorcist": {
+    "row": 379,
+    "file": "the-exorcist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A familiar townhouse plan narrows toward one dark doorway, evoking the novel’s unsettling domestic setting."
+  },
+  "seltzer-omen": {
+    "row": 381,
+    "file": "seltzer-omen-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Weathered film negatives wind around a small bell whose shadow resembles a doorway, evoking the novel’s mounting foreboding."
+  },
+  "fromm-human-destructiveness": {
+    "row": 389,
+    "file": "fromm-human-destructiveness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A slender line ends at a fracture in terracotta, evoking Fromm’s distinction between defensive aggression and destructive behavior."
+  },
+  "milgram-obedience-authority": {
+    "row": 391,
+    "file": "milgram-obedience-authority-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone chair sits on a grid that changes direction, evoking the tension between conformity and independent judgment."
+  },
+  "power-problem-from-hell": {
+    "row": 406,
+    "file": "power-problem-from-hell-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing seat interrupts an empty council dais, evoking the book’s critique of international inaction."
+  },
+  "bass-blood-telegram": {
+    "row": 411,
+    "file": "bass-blood-telegram-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded navy paper framed by a dashed orange line evokes the diplomatic record and its human stakes."
+  },
+  "school-index-1580873": {
+    "row": 493,
+    "file": "school-index-1580873-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A vivid blue fragment in a winter garden evokes longing for a beauty ideal imposed from outside."
+  },
+  "school-index-13627091": {
+    "row": 494,
+    "file": "school-index-13627091-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Amber fragments branch into a family tree, evoking the novel’s exploration of ancestry and flight."
+  },
+  "zimbardo-lucifer-effect": {
+    "row": 390,
+    "file": "zimbardo-lucifer-effect-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cobalt shadows stop short of a white cutout, evoking questions about situational influence."
+  },
+  "cleckley-mask-sanity": {
+    "row": 394,
+    "file": "cleckley-mask-sanity-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent slices of a porcelain mask evoke a contrast between outward appearance and what it conceals."
+  },
+  "chang-rape-of-nanking": {
+    "row": 399,
+    "file": "chang-rape-of-nanking-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Muted rooftops framed by torn white paper evoke the city and the act of remembrance."
+  },
+  "hochschild-king-leopolds-ghost": {
+    "row": 404,
+    "file": "hochschild-king-leopolds-ghost-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "River channels cross a pale ledger, and a blank seal evokes what the commercial record leaves out."
+  },
+  "lindqvist-exterminate-all-brutes": {
+    "row": 405,
+    "file": "lindqvist-exterminate-all-brutes-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty journal opens onto a worn horizon, evoking Lindqvist’s journey through colonial history."
+  },
+  "gourevitch-we-wish-to-inform": {
+    "row": 407,
+    "file": "gourevitch-we-wish-to-inform-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Warm light grazes an empty threshold, evoking the absence and remembered testimony central to Gourevitch’s account."
+  },
+  "ung-first-they-killed-my-father": {
+    "row": 408,
+    "file": "ung-first-they-killed-my-father-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A small folded cloth against faded field colors evokes childhood and memory."
+  },
+  "bevins-jakarta-method": {
+    "row": 414,
+    "file": "bevins-jakarta-method-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded map with dotted lines fading into its margins evokes the historical connections Bevins traces across countries."
+  },
+  "schlesinger-kinzer-bitter-fruit": {
+    "row": 415,
+    "file": "schlesinger-kinzer-bitter-fruit-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An orange printed off-register on a shipping label evokes the intersection of commodity interests and political history."
+  },
+  "kinzer-overthrow": {
+    "row": 416,
+    "file": "kinzer-overthrow-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Recurring breaks in a gilded frame evoke the book’s account of repeated foreign interventions."
+  },
+  "brown-bury-heart-wounded-knee": {
+    "row": 419,
+    "file": "brown-bury-heart-wounded-knee-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A prairie horizon fades into a blank ledger margin, evoking dispossession and gaps in the historical record."
+  },
+  "stannard-american-holocaust": {
+    "row": 420,
+    "file": "stannard-american-holocaust-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A copper line severs a print of coastal contours, evoking rupture in the historical record of colonization."
+  },
+  "bernays-engineering-consent": {
+    "row": 103,
+    "file": "bernays-engineering-consent-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Stacked type and an unprinted space evoke the book’s treatment of how public messages are constructed."
+  },
+  "hoffer-true-believer": {
+    "row": 109,
+    "file": "hoffer-true-believer-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A swarm of ink marks gathers around a white opening, evoking Hoffer’s study of belonging in mass movements."
+  },
+  "ellul-propaganda": {
+    "row": 110,
+    "file": "ellul-propaganda-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A unified screenprint resolves into misregistered fragments, evoking Ellul’s account of how social forces align attitudes."
+  },
+  "ellul-technological-society": {
+    "row": 111,
+    "file": "ellul-technological-society-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A handmade hole interrupts a perforated grid, evoking Ellul’s idea of technique as more than machinery."
+  },
+  "burnham-managerial-revolution": {
+    "row": 122,
+    "file": "burnham-managerial-revolution-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Stacked desk surfaces form an imposing wedge, evoking Burnham’s account of managerial power."
+  },
+  "burnham-machiavellians": {
+    "row": 123,
+    "file": "burnham-machiavellians-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cut-paper masks evoke Burnham’s analysis of power and appearances."
+  },
+  "milosz-captive-mind": {
+    "row": 185,
+    "file": "milosz-captive-mind-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A keyhole interrupted by disjoint passages evokes pressures toward intellectual conformity."
+  },
+  "conquest-harvest-sorrow": {
+    "row": 187,
+    "file": "conquest-harvest-sorrow-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Missing stalks interrupt a grain texture, evoking the famine the book documents."
+  },
+  "courtois-black-book-communism": {
+    "row": 188,
+    "file": "courtois-black-book-communism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Obscured rows of archive volumes evoke historical accounting and what remains contested."
+  },
+  "chang-wild-swans": {
+    "row": 189,
+    "file": "chang-wild-swans-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Three silk slips cast different shadows, evoking the memoir’s three generations."
+  },
+  "li-private-life-mao": {
+    "row": 191,
+    "file": "li-private-life-mao-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded paper screens leave a private passage partly hidden, evoking the memoir’s limited vantage point."
+  },
+  "kang-aquariums": {
+    "row": 195,
+    "file": "kang-aquariums-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A seam of pale light breaks through layered aqua glass, evoking confinement and memory."
+  },
+  "solzhenitsyn-cancer-ward": {
+    "row": 173,
+    "file": "solzhenitsyn-cancer-ward-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light through a woven curtain evokes hospital life and human vulnerability."
+  },
+  "solzhenitsyn-first-circle": {
+    "row": 174,
+    "file": "solzhenitsyn-first-circle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A spiral of closed writing drawers evokes intellectual confinement."
+  },
+  "bulgakov-master-margarita": {
+    "row": 177,
+    "file": "bulgakov-master-margarita-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An illuminated handwritten line spills onto empty cobbles, evoking satire and authorship."
+  },
+  "bulgakov-heart-of-dog": {
+    "row": 178,
+    "file": "bulgakov-heart-of-dog-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red collar laid across an empty government form evokes the satire’s collision of identity and bureaucracy."
+  },
+  "grossman-life-fate": {
+    "row": 179,
+    "file": "grossman-life-fate-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two empty places at a family table face a lavender horizon, evoking distance and endurance."
+  },
+  "koestler-darkness-noon": {
+    "row": 183,
+    "file": "koestler-darkness-noon-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A narrow sunbeam stops short against a sealed wall, evoking the novel’s themes of isolation and authority."
+  },
+  "mccarthy-blood-meridian": {
+    "row": 373,
+    "file": "mccarthy-blood-meridian-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "White fissures break an ultramarine horizon, evoking the novel’s stark landscape and moral desolation."
+  },
+  "kosinski-painted-bird": {
+    "row": 375,
+    "file": "kosinski-painted-bird-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone painted feather above an empty branch evokes isolation."
+  },
+  "fowles-collector": {
+    "row": 376,
+    "file": "fowles-collector-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light through a cloudy specimen case evokes the novel’s themes of obsession and confinement."
+  },
+  "banks-wasp-factory": {
+    "row": 377,
+    "file": "banks-wasp-factory-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fractured olive window frames an abstract shape, evoking the ritual and secrecy of the novel."
+  },
+  "school-index-13120910": {
+    "row": 491,
+    "file": "school-index-13120910-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Hand-dyed thread crosses letter folds, evoking the voices and correspondence at the novel’s center."
+  },
+  "cormier-chocolate-war": {
+    "row": 499,
+    "file": "cormier-chocolate-war-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "One red mark breaks rows of tally squares, evoking resistance to conformity."
+  },
+  "black-war-against-weak": {
+    "row": 307,
+    "file": "black-war-against-weak-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Bureaucratic card with a human-shaped absence."
+  },
+  "kevles-name-of-eugenics": {
+    "row": 310,
+    "file": "kevles-name-of-eugenics-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cracked specimen tag evokes the history of eugenic classification."
+  },
+  "mukherjee-the-gene": {
+    "row": 311,
+    "file": "mukherjee-the-gene-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Embroidered family tree evokes heredity across generations."
+  },
+  "foucault-madness-civilization": {
+    "row": 323,
+    "file": "foucault-madness-civilization-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interrupted stone crossing evokes exclusion."
+  },
+  "foucault-birth-clinic": {
+    "row": 324,
+    "file": "foucault-birth-clinic-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Architectural cutaway evokes the institutional medical gaze."
+  },
+  "washington-medical-apartheid": {
+    "row": 338,
+    "file": "washington-medical-apartheid-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Hospital partition evokes structural barriers in medicine."
+  },
+  "starr-social-transformation": {
+    "row": 345,
+    "file": "starr-social-transformation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An office becomes a hospital to evoke the growth of medical institutions."
+  },
+  "sutton-secret-establishment": {
+    "row": 472,
+    "file": "sutton-secret-establishment-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Collegiate geometry evokes the university networks discussed by Sutton."
+  },
+  "morgan": {
+    "row": 474,
+    "file": "morgan-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imposing bank facade evokes the rise of a financial dynasty."
+  },
+  "ferguson-house-of-rothschild": {
+    "row": 475,
+    "file": "ferguson-house-of-rothschild-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Correspondence evokes the historical banking network."
+  },
+  "great-crash-1929": {
+    "row": 479,
+    "file": "great-crash-1929-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Broken ticker tape evokes the collapse of the stock market."
+  },
+  "bakan-corporation": {
+    "row": 480,
+    "file": "bakan-corporation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A molded empty suit evokes the corporation as an institution."
+  },
+  "agee-inside-company": {
+    "row": 2,
+    "file": "agee-inside-company-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layered diary pages evoke an insider's account."
+  },
+  "marks-manchurian-candidate": {
+    "row": 4,
+    "file": "marks-manchurian-candidate-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fractured spotlight evokes a historical inquiry into coercive research."
+  },
+  "mccoy-politics-of-heroin": {
+    "row": 5,
+    "file": "mccoy-politics-of-heroin-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded river landscape evokes the book's regional and political focus."
+  },
+  "wise-ross-invisible-government": {
+    "row": 7,
+    "file": "wise-ross-invisible-government-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Negative space beneath a pediment evokes the book's account of hidden institutions."
+  },
+  "wright-spycatcher": {
+    "row": 9,
+    "file": "wright-spycatcher-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Courtroom architecture behind rippled glass evokes the publication dispute."
+  },
+  "bamford-body-secrets": {
+    "row": 11,
+    "file": "bamford-body-secrets-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A distant telescope silhouette evokes the history of surveillance institutions."
+  },
+  "shaffer-operation-dark-heart": {
+    "row": 24,
+    "file": "shaffer-operation-dark-heart-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn sheets frame an ink-dark void, evoking redaction."
+  },
+  "permanent-record": {
+    "row": 26,
+    "file": "permanent-record-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A crystalline form dissolving into pixels evokes the permanence of digital records."
+  },
+  "no-place-hide": {
+    "row": 27,
+    "file": "no-place-hide-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "City windows glimpsed through condensation evoke the tension between privacy and surveillance."
+  },
+  "webb-dark-alliance": {
+    "row": 51,
+    "file": "webb-dark-alliance-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A newspaper press evokes Webb's investigative reporting."
+  },
+  "ellsberg-secrets": {
+    "row": 72,
+    "file": "ellsberg-secrets-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layers of torn paper evoke the disclosure at the center of Ellsberg's memoir."
+  },
+  "sharlet-the-family": {
+    "row": 79,
+    "file": "sharlet-the-family-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light falling across an empty table evokes Sharlet's investigation of religion and political influence."
+  },
+  "fanon-wretched-earth": {
+    "row": 140,
+    "file": "fanon-wretched-earth-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Plow throwing seeds beyond a rigid field boundary"
+  },
+  "fanon-black-skin-white-masks": {
+    "row": 141,
+    "file": "fanon-black-skin-white-masks-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Suspended paper mask in a stage setting"
+  },
+  "popper-open-society": {
+    "row": 149,
+    "file": "popper-open-society-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Open architectural cutaway"
+  },
+  "paxton-anatomy-fascism": {
+    "row": 150,
+    "file": "paxton-anatomy-fascism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Hinged civic forms closing together"
+  },
+  "gould-mismeasure": {
+    "row": 163,
+    "file": "gould-mismeasure-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Irregularly graduated measuring ruler"
+  },
+  "arendt-origins-totalitarianism": {
+    "row": 164,
+    "file": "arendt-origins-totalitarianism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Empty chair in a monumental institutional portico"
+  },
+  "rushdie-satanic-verses": {
+    "row": 234,
+    "file": "rushdie-satanic-verses-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Theater coat unraveling above an imagined city"
+  },
+  "jung-red-book": {
+    "row": 275,
+    "file": "jung-red-book-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Luminous stair descending into a geode"
+  },
+  "ehrlich-population-bomb": {
+    "row": 303,
+    "file": "ehrlich-population-bomb-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Houses multiplying across a finite map"
+  },
+  "limits-growth": {
+    "row": 305,
+    "file": "limits-growth-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Roots curling inside a transparent vessel"
+  },
+  "lewis-abolition-of-man": {
+    "row": 313,
+    "file": "lewis-abolition-of-man-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Compass rose dissolving from within"
+  },
+  "trumbo-johnny-got-his-gun": {
+    "row": 397,
+    "file": "trumbo-johnny-got-his-gun-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Flowerpot and window in black scratchboard"
+  }
+});
