@@ -4831,3 +4831,119 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "Raspberry and white graphic fields meet on an S curve, symbolizing psychological distance through design rather than depicting crimes."
   }
 });
+
+// Original illustrations commissioned for the Forgotten Library.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "bierce": {
+    "file": "bierce-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two tiny letterpress sorts prop up a large basalt slab, a visual joke about words and convention."
+  },
+  "the-monster-of-florence": {
+    "file": "the-monster-of-florence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Chalk panorama of Florence with olive foliage, emphasizing place rather than crime."
+  },
+  "hassan-the-cult-of-trump": {
+    "file": "hassan-the-cult-of-trump-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layered teal and amber smoked glass reflects anonymous silhouettes to evoke group affiliation and reflected identities without endorsing the book’s thesis."
+  },
+  "pico-soul-on-ice": {
+    "file": "pico-soul-on-ice-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A typewritten manuscript glimpsed through a pane of dark teal ice evokes prison essays reaching readers outside confinement."
+  },
+  "school-index-2246805": {
+    "file": "school-index-2246805-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lavender creek and two yellow pebbles in paper relief evoke the friendship and imagined place at the center of the book."
+  },
+  "school-index-14890547": {
+    "file": "school-index-14890547-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A yellow road stripe curls into a basketball net, tracing a young cartoonist’s route between two school communities."
+  },
+  "school-index-11775370": {
+    "file": "school-index-11775370-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A violet cassette unspools into the amber light of an empty gym floor, evoking the music in Charlie’s world and his effort to participate instead of watch from the margins."
+  },
+  "school-index-19219776": {
+    "file": "school-index-19219776-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A forest-green microphone and orange sound waves in geometric relief evoke Starr’s decision to speak up."
+  },
+  "pico-down-these-mean-streets": {
+    "file": "pico-down-these-mean-streets-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A black-and-yellow relief-print streetscape beneath an elevated train evokes the urban setting of Thomas’s Spanish Harlem memoir; the street is illustrative, not a specific location."
+  },
+  "pico-hughes-anthology": {
+    "file": "pico-hughes-anthology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn-paper profiles and layered speech shapes evoke the many writers and voices gathered in the anthology."
+  },
+  "pico-go-ask-alice": {
+    "file": "pico-go-ask-alice-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A ceramic exclamation mark and its fading impression in plum velvet evoke an uncertain diarist’s voice."
+  },
+  "school-index-16773714": {
+    "file": "school-index-16773714-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A small unfinished architectural model stands on a rose-colored desert ledge, conveying the contrast between the father's imagined house and the memoir’s childhood realities."
+  },
+  "school-index-18887872": {
+    "file": "school-index-18887872-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two cross-sections from an imagined coastal limestone formation appear in opposing orientations and levels, representing half-sisters Effia and Esi at Cape Coast Castle and the two family histories that unfold on opposite shores."
+  },
+  "school-index-23147373": {
+    "file": "school-index-23147373-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interrupted golden strips evoke lines of verse; two scarlet strips cross the black field as a voice breaks through."
+  },
+  "school-index-22192095": {
+    "file": "school-index-22192095-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two touching shadows at a scalloped brass threshold on rain-dark pavement in silver gelatin tones."
+  },
+  "school-index-20344173": {
+    "file": "school-index-20344173-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red composition notebook and orange mug on jade kitchen linoleum suggest family secrets in a familiar Chicago home."
+  }
+});
