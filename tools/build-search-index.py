@@ -19,8 +19,8 @@ from multiprocessing import Pool
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'search')
-START = re.compile(r'^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$', re.M)
-END = re.compile(r'^[ \t]*\*\*\* END OF (?:THE|THIS) PROJECT GUTENBERG.*\*\*\*\s*$', re.M)
+START = re.compile(r'^\*\*\* START OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$', re.M)
+END = re.compile(r'^[ \t]*\*\*\* END OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$', re.M)
 TOKEN = re.compile(r'[a-z0-9]+')
 
 
