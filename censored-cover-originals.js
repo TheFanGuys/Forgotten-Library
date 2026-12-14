@@ -3765,3 +3765,378 @@ Object.assign(window.ForgottenCensoredOriginals,{
     "rights": "Public domain in the U.S.; Internet Archive scan"
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "cheese-and-worms": {
+    "file": "cheese-and-worms-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sculpted cheese, worms, and an imagined cosmos evoke the miller Menocchio’s account, not a historical depiction."
+  },
+  "night-battles": {
+    "file": "night-battles-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dark scratchboard field and moonlit fennel refer to the Friulian benandanti beliefs discussed by Carlo Ginzburg."
+  },
+  "carson": {
+    "file": "carson-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Luminous grass-green photogram of an empty nest and feather shadows, evoking the book’s account of threats to bird life."
+  },
+  "poison-squad": {
+    "file": "poison-squad-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Oxblood and ivory tile mosaic of a banquet place setting; evokes the history of food safety testing without depicting methods or substances."
+  },
+  "big-short": {
+    "file": "big-short-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A shared missing punch in layered data cards evokes a hidden structural weakness in mortgage-backed assets."
+  },
+  "going-clear": {
+    "file": "going-clear-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A single tall bay of milky glass partly clears, an abstract image of investigative visibility into a closed institution."
+  },
+  "lords-finance": {
+    "file": "lords-finance-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Four bowed gold-alloy forms tug a shared cord, evoking four central bankers defending a brittle monetary system."
+  },
+  "attention-merchants": {
+    "file": "attention-merchants-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A linocut-style market display of paper eyes literalizes attention as a commodity."
+  },
+  "filter-bubble": {
+    "file": "filter-bubble-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A refractive orange dome narrows a model village view, an editorial metaphor for personalized information filtering."
+  },
+  "crucible": {
+    "file": "crucible-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Spreading ink on vellum alludes to rumor turning into judgment in Miller’s Salem witch-trial drama."
+  },
+  "nickel": {
+    "file": "nickel-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two chalk marks crossing the floor of an empty institution suggest the diverging paths of the two boys in Whitehead’s novel."
+  },
+  "dark-money": {
+    "file": "dark-money-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A dark thread connecting two ballots, a metaphor for hidden ties between money and politics."
+  },
+  "enron": {
+    "file": "enron-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty glass tower opening on vivid scarlet, a metaphor for hollow corporate performance."
+  },
+  "spanish-inquisition-kamen": {
+    "file": "spanish-inquisition-kamen-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract vermilion Mediterranean contours allude to geography, not documented boundaries."
+  },
+  "witch-hunt-levack": {
+    "file": "witch-hunt-levack-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interlocked textile fragments in pale green suggest networks of testimony."
+  },
+  "butchering-art": {
+    "file": "butchering-art-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Empty Victorian lecture theater in sepia etched ink; there are no methods or graphic elements."
+  },
+  "lobotomist": {
+    "file": "lobotomist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet and vermilion abstract silkscreen, with translucent rectangles interrupting red beams. No medical methods shown."
+  },
+  "unfollow": {
+    "file": "unfollow-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cobalt stroke leaves a regimented field of graphite marks, reflecting the memoir’s theme of leaving a closed community."
+  },
+  "witness-wore-red": {
+    "file": "witness-wore-red-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Red silk in strong contrast against black and plaster suggests the witness’s resolve to speak."
+  },
+  "master-switch": {
+    "file": "master-switch-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A single cast object throws several signal-tower shadows, representing centralization across information industries."
+  },
+  "weapons-math": {
+    "file": "weapons-math-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gouache and paper squares collect unevenly on stepped blocks, a metaphor for disparities created by automated decisions."
+  },
+  "emperor-maladies": {
+    "file": "emperor-maladies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layered amber resin evokes looking through successive eras of cancer history without depicting medical detail."
+  },
+  "great-influenza": {
+    "file": "great-influenza-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fictional, empty period train platform evokes the pandemic’s disruption of public life."
+  },
+  "ascent-money": {
+    "file": "ascent-money-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Clay, a bound vellum volume and silicon suggest the changing media that carry records of value."
+  },
+  "price-of-inequality": {
+    "file": "price-of-inequality-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "One large sheet and many disproportionately small fragments represent uneven distribution."
+  },
+  "devil-in-massachusetts": {
+    "file": "devil-in-massachusetts-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An embossed stamp and a cluster of abstract impressions evoke the Salem trial records and the spread of accusations."
+  },
+  "devils-of-loudun": {
+    "file": "devils-of-loudun-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A distorted, empty convent nave evokes Huxley’s historical account without purporting to show the actual building."
+  },
+  "american-way-death": {
+    "file": "american-way-death-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue linocut of a satin ribbon turning into a cash-register receipt, reflecting the book's critique of the funeral industry."
+  },
+  "double-helix": {
+    "file": "double-helix-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Paired lights recede into overexposure. Symbolic only, not a real scientific image or diagram."
+  },
+  "future-shock": {
+    "file": "future-shock-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A motion-smeared escalator suggests disorientation amid accelerating change."
+  },
+  "third-wave": {
+    "file": "third-wave-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Three distinct material specimens evoke the agricultural, industrial and information eras."
+  },
+  "life-30": {
+    "file": "life-30-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Porcelain loops grow from a seed pod, blurring organic and engineered forms."
+  },
+  "net-delusion": {
+    "file": "net-delusion-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Raising one theatre curtain only reveals another, a metaphor for the limits of online openness."
+  },
+  "understanding-media": {
+    "file": "understanding-media-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Overlapping dot-screen and line-screen printed textures shape a human profile, a metaphor for media form shaping perception."
+  },
+  "wiener": {
+    "file": "wiener-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An ultramarine palm impression interrupts machinelike square texture, suggesting the importance of human agency in automation."
+  },
+  "spider-network": {
+    "file": "spider-network-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abstract spider composed of separated shapes, evoking the ties behind the manipulation of a financial benchmark."
+  },
+  "treasure-islands": {
+    "file": "treasure-islands-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An island whose coastline resembles a keyhole, evoking offshore financial secrecy."
+  },
+  "robbins-witchcraft-demonology": {
+    "file": "robbins-witchcraft-demonology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ochre-lit stone index slabs on a rust field; a visual metaphor for the historical reference work."
+  },
+  "panama-papers": {
+    "file": "panama-papers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Imagined embossed nautical chart with fictitious islands and an ink blot, evoking the book's offshore finance investigation."
+  },
+  "the-shallows": {
+    "file": "the-shallows-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "High-gloss pink pool with broken cobalt reflections, symbolizing fragmented online attention."
+  },
+  "rougemont-devils-share": {
+    "file": "rougemont-devils-share-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing and lightly outlined portion of a vermilion disk interprets the title and the book’s focus on moral responsibility."
+  },
+  "the-devils-delusion": {
+    "file": "the-devils-delusion-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An intricate miniature stair structure evokes philosophical argument and conceptual loops."
+  },
+  "superintelligence": {
+    "file": "superintelligence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An outsized origami structure rises from a small square, suggesting rapid gains in capability."
+  },
+  "the-age-of-ai": {
+    "file": "the-age-of-ai-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A series of successive thresholds on woven indigo fabric evokes transformations across social and political life."
+  },
+  "seductive-poison": {
+    "file": "seductive-poison-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A ribbon lifting from blank paper symbolizes a memoirist breaking silence."
+  },
+  "thousand-lives": {
+    "file": "thousand-lives-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Individual paper chairs gathered in an open circle suggest community bonds and individual lives. The arrangement is symbolic, not a historical scene."
+  },
+  "covid-19-the-great-reset": {
+    "file": "covid-19-the-great-reset-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty public forum evokes the costs of interruption and debate over economic recovery."
+  },
+  "the-fourth-industrial-revolution": {
+    "file": "the-fourth-industrial-revolution-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A handmade wood-and-metal automaton sculpture evokes rapid changes in industry."
+  },
+  "slave-next-door": {
+    "file": "slave-next-door-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Anonymous black paper-cut townhouses and one blue porch light, evoking the book's examination of exploitation hidden in everyday places."
+  },
+  "american-cosmic": {
+    "file": "american-cosmic-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A suburban street at dawn meets the uncertain, suggestive arch of a misty sky."
+  },
+  "the-global-village": {
+    "file": "the-global-village-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A stitched model of connected communities conveys the reach of electronic media."
+  },
+  "goodman-the-money-game": {
+    "file": "goodman-the-money-game-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An isolated pawn on a cork maze evokes the book’s insider account of investing as a game."
+  },
+  "imminent-elizondo": {
+    "file": "imminent-elizondo-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An indeterminate mark over a graphite desert landscape evokes the uncertainty of the author’s account without depicting a specific craft."
+  }
+});
