@@ -4473,3 +4473,157 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "A single distorted chrome spoon on a cool teal diner counter evokes an ordinary setting displaced by surreal language."
   }
 });
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "condon-manchurian-candidate": {
+    "file": "condon-manchurian-candidate-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lavender sculptural prism and misaligned shadow evoke the fictional disconnect between appearance and agency."
+  },
+  "fort-wild": {
+    "file": "fort-wild-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A porcelain dinner plate floats above gingham in an explicitly fanciful rendering, reflecting the book’s catalog of uncanny anecdotes."
+  },
+  "ortega-revolt-masses": {
+    "file": "ortega-revolt-masses-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A spreading cobalt ink blot overtakes quiet newspaper-column marks, an editorial metaphor for mass opinion shaping the public sphere."
+  },
+  "yardley-american-black-chamber": {
+    "file": "yardley-american-black-chamber-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two dark lacquer panels meet across a narrow green glint, an abstract metaphor for institutional secrecy."
+  },
+  "robber-barons": {
+    "file": "robber-barons-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Rows of smokestacks cast a shared shadow across a small neighborhood, evoking the concentration of industrial power."
+  },
+  "butler-war-is-racket": {
+    "file": "butler-war-is-racket-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A rising row of blank factory timecards in a copper tray, evoking the economics of war without military imagery."
+  },
+  "the-guru-papers": {
+    "file": "the-guru-papers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A large black lacquer disk balanced on a slender pedestal, an unstable visual metaphor for concentrated authority."
+  },
+  "davis-children-of-god": {
+    "file": "davis-children-of-god-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A white chalk aperture emits a narrow lavender light; an abstract metaphor for leaving a closed organization and recounting that experience."
+  },
+  "fort-lo": {
+    "file": "fort-lo-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A torn grid offers a glimpse of an unexpected lavender landscape, an invitation to consider overlooked observations rather than assert an explanation.",
+    "archiveNote": "Sacred Texts is the linked Claude Kendall text, not verified front art. A first-edition dealer listing was found but no suitable documented, reusable exact front was verified. Prefer a verified, lawfully reusable archival front if one is found."
+  },
+  "taylor-biological-time-bomb": {
+    "file": "taylor-biological-time-bomb-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fraying line of yellow wool crosses one felt band toward the next, an abstract metaphor for rapid change exceeding expectations."
+  },
+  "kinzer-all-shahs-men": {
+    "file": "kinzer-all-shahs-men-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing tile in an Iranian courtyard mosaic represents a political order disrupted."
+  },
+  "kinzer-dulles-brothers": {
+    "file": "kinzer-dulles-brothers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A pair of spectacle lenses with differing shadows evokes a joint biography of two brothers who influenced Cold War foreign policy."
+  },
+  "ronson-men-who-stare-at-goats": {
+    "file": "ronson-men-who-stare-at-goats-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined linocut goat looms over an institutional doorway, reflecting the absurdist tone of Ronson’s investigation."
+  },
+  "forster-machine-stops": {
+    "file": "forster-machine-stops-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "An isolated porcelain sitting room suspended in a red void evokes the story’s machine-dependent solitude.",
+    "archiveNote": "First published in the November 1909 Oxford and Cambridge Review; no exact issue front verified for reuse."
+  },
+  "goldman-living-my-life": {
+    "file": "goldman-living-my-life-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "An unfolded rose-colored letter on blue suggests the public voice and private memories of Goldman’s autobiography.",
+    "archiveNote": "The 1931 Knopf volume was identified; no exact, reusable original front was verified."
+  },
+  "walter-martin-kingdom-of-cults": {
+    "file": "walter-martin-kingdom-of-cults-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "Lime lithograph field, dark navy blackletter, and separate illustrative glyphs suggest a theological survey."
+  },
+  "singer-lalich-cults-in-our-midst": {
+    "file": "singer-lalich-cults-in-our-midst-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "A vermilion wedge emerges behind a graphite corner against blue, symbolically suggesting concealed coercion rather than depicting it."
+  },
+  "begg-black-virgin": {
+    "file": "begg-black-virgin-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An original work in the tradition of Madonna-and-child devotional images, reflecting Begg’s study of religious veneration."
+  },
+  "miller-bare-faced-messiah": {
+    "file": "miller-bare-faced-messiah-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A cutout in an upright sheet suggests the space between a public profile and the surviving record, without depicting Hubbard."
+  },
+  "wells-huxley-science-of-life": {
+    "file": "wells-huxley-science-of-life-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined wood engraving of a bird among alder leaves evokes the book’s survey of organisms and their surroundings."
+  },
+  "hassan-combatting-cult-mind-control": {
+    "file": "hassan-combatting-cult-mind-control-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light at a seam in plaster, gently held open by a small wedge, symbolizes reclaiming self-direction. The original 1988 title has two Ts; later editions use Combating."
+  }
+});
