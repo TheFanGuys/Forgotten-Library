@@ -5,6 +5,7 @@ import {bookCover, readerJacket} from './book-covers.js?v=free-1';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';
+import {bookUrls} from './book-shelves.js?v=shelves-1';
 import {lookup,findInBook,findInSection,marked,forms,words} from './search.js?v=legal-reference-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json',{cache:'no-cache'}).then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
@@ -17,8 +18,9 @@ function load(r){
   const files=r.parts||['pg'+r.id+'.txt.gz'];
   const partsData=[];
   for(const file of files){
-   const f=await fetch('./books/'+file);
-   if(!f.ok)throw Error('Book not available');
+   let f;
+   for(const url of bookUrls(r.id,file)){try{f=await fetch(url);if(f.ok)break;}catch(e){f=undefined;}}
+   if(!f||!f.ok)throw Error('Book not available');
    partsData.push(await f.blob());
   }
   const raw=await new Response(new Blob(partsData).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
