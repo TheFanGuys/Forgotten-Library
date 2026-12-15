@@ -476,8 +476,8 @@ function applyListParams(params){
 function setReaderReturn(id){
  const back=readReturn(), link=$('readerBack');
  const fromList=back&&back.book===id&&back.list?.startsWith('#shelf');
- link.href=fromList?back.list:'#shelf';
- link.textContent=fromList?(back.query?'← Back to results for '+quote(back.query):'← Back to results'):'← Back to shelves';
+ link.href=fromList?back.list:'./home.html';
+ link.textContent=fromList?(back.query?'← Back to results for '+quote(back.query):'← Back to results'):'← Back to the library';
  return fromList?back:null;
 }
 function documentFacsimile(item){
