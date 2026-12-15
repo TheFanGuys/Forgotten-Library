@@ -4,6 +4,9 @@ const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=nu
 if(/preview/i.test(location.pathname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title}
 // id, name, color, one line about it
 const SHELVES=[
+  ['sept11','9/11','#c9a0a0','The official reports, and the independent groups that question them.'],
+  ['covid','COVID and the pandemic drills','#9fc3a6','The practice runs before 2020, and the fight over what happened.'],
+  ['global','Global plans and big meetings','#a5b4d8','The UN, the World Economic Forum and others, in their own words.'],
   ['spy','Spying and secret programs','#b1a3d2','What agencies did when no one was looking.'],
   ['war','War and foreign policy','#cb9269','How the decisions were really made.'],
   ['wh','Presidents and Congress','#8fb4e0','Scandals and investigations, with how each one ended.'],
@@ -17,7 +20,7 @@ const SHELVES=[
   ['mind','Famous studies, tested again','#9cc7bd','Some held up. Some did not.'],
   ['ufo','UFO files','#8fd0c8','What the government has released.']
 ];
-const START=['doc-1','doc-3','doc-2','doc-4','doc-10','doc-101','doc-31','doc-125','doc-106','doc-90'];
+const START=['doc-1','doc-3','doc-2','doc-4','doc-10','doc-101','doc-31','doc-125','sept11-nist7','global-2030','covid-event201'];
 const shelfOf=d=>SHELVES.find(s=>s[0]===d.shelf),norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
 const count=n=>n+(n===1?' document':' documents'),longDate=s=>new Date(s+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 let docs=[],news=[],byId=new Map();
@@ -26,7 +29,7 @@ const PAGE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 function card(d){
   const c=el('button','card'),p=el('div','poster'),plate=el('span','plate'),mark=el('span'),cap=el('div','cap');c.type='button';c.setAttribute('aria-label',d.title+', '+(d.year||longDate(d.date)));
   plate.style.setProperty('--tone',shelfOf(d)?.[2]||'#e2b45c');mark.innerHTML=PAGE;plate.append(el('span','yr',String(d.year||d.date.slice(0,4))),el('b',d.title.length>30?'long':'',d.title),mark);
-  p.append(plate);if(d.internal)p.append(el('span','tag','Full text'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);c.onclick=()=>openDoc(d);return c;
+  p.append(plate);if(d.internal)p.append(el('span','tag','Full text'));else if(d.independent)p.append(el('span','tag indie','Independent'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);c.onclick=()=>openDoc(d);return c;
 }
 function addRow(id,title,list,tagline,opts={}){
   const s=el('section','row'+(opts.big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(opts.big?' big':''));
@@ -57,6 +60,7 @@ function openDoc(d){
   const body=shell(d.title);history.replaceState(null,'','#'+d.id);
   if(d.status)body.append(el('span','status',d.status));
   body.append(el('h2',null,d.title),el('div','by',d.official||[d.year,shelfOf(d)[1]].join(' · ')),el('p',null,d.shows));
+  if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');if(d.independent)w.append(el('span','badge','NOT A GOVERNMENT SOURCE'));body.append(w)}
   const box=el('div','sources');
   if(d.internal)box.append(source('Read it here in full','./read.html#read/'+d.internal+'/1',true));
   if(d.inside)box.append(source('Read here: '+d.inside.label,'./read.html#read/'+d.inside.id+'/1',true));
@@ -89,8 +93,8 @@ const top_=$('top'),onScroll=()=>top_.classList.toggle('solid',scrollY>20);addEv
 function fromHash(){const id=location.hash.slice(1);if(!id)return;if(byId.has(id))openDoc(byId.get(id));else if($(id)?.matches('.row'))goTo(id)}
 try{
   const res=await fetch('./data/documents.json',{cache:'no-cache'});if(!res.ok)throw Error('documents');({news,documents:docs}=await res.json());
-  byId=new Map([...news,...docs].map(d=>[d.id,d]));for(const d of byId.values()){d._t=norm(d.title+' '+(d.official||''));d._x=norm([d.year||d.date,d.shows,d.mind,d.where,shelfOf(d)?.[1],...(d.points||[])].join(' '))}
-  $('rows').replaceChildren();addNews();addRow('start','Start with these',START.map(i=>byId.get(i)).filter(Boolean),'Ten that changed how people see their government, or big companies.',{big:true,kick:'The collection'});
+  byId=new Map([...news,...docs].map(d=>[d.id,d]));for(const d of byId.values()){d._t=norm(d.title+' '+(d.official||''));d._x=norm([d.year||d.date,d.by,d.independent?'independent':'',d.shows,d.mind,d.where,shelfOf(d)?.[1],...(d.points||[])].join(' '))}
+  $('rows').replaceChildren();addNews();addRow('start','Start with these',START.map(i=>byId.get(i)).filter(Boolean),'Some of the most asked about.',{big:true,kick:'The collection'});
   for(const [id,name,,line] of SHELVES)addRow(id,name,inShelf(id),line);
   document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go[b.dataset.go]());fromHash();addEventListener('hashchange',fromHash);
 }catch(e){console.error(e);$('rows').replaceChildren(el('p','empty','The documents could not load. Check your connection and reload.'))}

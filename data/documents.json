@@ -580,6 +580,10 @@
      "label": "The report (PDF)",
      "url": "https://phmpt.org/wp-content/uploads/2021/11/5.3.6-postmarketing-experience.pdf"
     }
+   ],
+   "also": [
+    "covid-intel",
+    "doc-111"
    ]
   },
   {
@@ -755,9 +759,9 @@
     39,
     139
    ],
-   "title": "9/11: the “28 Pages” and the hearings",
+   "title": "The “28 Pages” and the 9/11 hearings",
    "year": 2016,
-   "shelf": "war",
+   "shelf": "sept11",
    "shows": "The long-secret pages on possible Saudi ties to the hijackers, plus the 9/11 Commission’s public hearings.",
    "mind": "The pages list leads, not findings. The Commission later said it found no evidence the Saudi government as an institution funded the attack. The Commission’s report is in the library in full.",
    "inside": {
@@ -781,6 +785,12 @@
      "label": "9/11 Commission archive",
      "url": "https://govinfo.library.unt.edu/911/archive/index.htm"
     }
+   ],
+   "by": "Congress and the 9/11 Commission",
+   "also": [
+    "sept11-commission",
+    "sept11-fbi-files",
+    "sept11-families"
    ]
   },
   {
@@ -1877,6 +1887,10 @@
     {
      "label": "Senate Intelligence Committee",
      "url": "https://www.intelligence.senate.gov/2014/12/09/press-committee-releases-study-cias-detention-and-interrogation-program/"
+    },
+    {
+     "label": "Independent: task force on detainee treatment",
+     "url": "https://detaineetaskforce.org/report/"
     }
    ],
    "also": [
@@ -2456,6 +2470,10 @@
     {
      "label": "2000 House report",
      "url": "https://www.govinfo.gov/content/pkg/CRPT-106hrpt1037/html/CRPT-106hrpt1037.htm"
+    },
+    {
+     "label": "Independent: Cato Institute on Waco",
+     "url": "https://www.cato.org/policy-analysis/no-confidence-unofficial-account-waco-incident"
     }
    ]
   },
@@ -2706,6 +2724,10 @@
     {
      "label": "The 2016 count",
      "url": "https://www.dni.gov/files/documents/Newsroom/Summary-of-2016-Information-Regarding-United-States-Counterterrorism-Strikes-Outside-Areas-of-Active-Hostilities.pdf"
+    },
+    {
+     "label": "Independent: the Bureau’s drone count",
+     "url": "https://www.thebureauinvestigates.com/projects/drone-war"
     }
    ]
   },
@@ -2771,6 +2793,906 @@
    ],
    "also": [
     "doc-152"
+   ]
+  },
+  {
+   "id": "sept11-commission",
+   "title": "The 9/11 Commission Report",
+   "year": 2004,
+   "shelf": "sept11",
+   "by": "Government commission, half Republicans and half Democrats",
+   "shows": "The main official account: the plot, the missed warnings, and the day itself.",
+   "mind": "The Commission’s own leaders later said they were short on time and money, and that some agencies were slow to hand things over.",
+   "internal": "nine-eleven-commission",
+   "links": [],
+   "also": [
+    "sept11-families",
+    "sept11-cia-ig",
+    "doc-39"
+   ]
+  },
+  {
+   "id": "sept11-pdb",
+   "title": "“Bin Ladin Determined to Strike in US”",
+   "year": 2001,
+   "shelf": "sept11",
+   "by": "CIA",
+   "shows": "The president’s daily briefing from August 6, 2001, five weeks before the attacks.",
+   "mind": "It warned of hijackings but gave no date, place or plan. People still argue over whether more should have been done.",
+   "links": [
+    {
+     "label": "Read the briefing",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB116/"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "sept11-cia-ig",
+   "title": "What the CIA’s watchdog found",
+   "year": 2005,
+   "shelf": "sept11",
+   "by": "CIA inspector general",
+   "shows": "The CIA’s own review of what it missed before 9/11, including not telling others that two future hijackers had reached the U.S.",
+   "mind": "It said no single person was to blame. The CIA chose not to discipline anyone.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://www.cia.gov/readingroom/docs/DOC_0006184107.pdf"
+    }
+   ],
+   "also": [
+    "sept11-fbi-ig"
+   ]
+  },
+  {
+   "id": "sept11-fbi-ig",
+   "title": "What the FBI missed",
+   "year": 2006,
+   "shelf": "sept11",
+   "by": "Justice Department inspector general",
+   "shows": "How the FBI handled the clues it had, including the two hijackers living in San Diego.",
+   "links": [
+    {
+     "label": "The report",
+     "url": "https://oig.justice.gov/special/s0606/index.htm"
+    }
+   ],
+   "also": [
+    "sept11-cia-ig"
+   ]
+  },
+  {
+   "id": "sept11-fbi-files",
+   "title": "The FBI’s 9/11 files",
+   "year": 2021,
+   "shelf": "sept11",
+   "by": "FBI",
+   "shows": "Records released after victims’ families pushed for them, including the FBI’s look at Saudi contacts with the hijackers.",
+   "mind": "Saudi Arabia denies any role. The families’ lawsuit is still going, and they want more released.",
+   "links": [
+    {
+     "label": "FBI Vault",
+     "url": "https://vault.fbi.gov/9-11-attacks-investigation-and-related-materials"
+    }
+   ],
+   "also": [
+    "doc-39",
+    "sept11-families"
+   ]
+  },
+  {
+   "id": "sept11-money",
+   "title": "Following the 9/11 money",
+   "year": 2004,
+   "shelf": "sept11",
+   "by": "9/11 Commission staff",
+   "shows": "How the attacks were paid for, and how the money moved.",
+   "mind": "It could not say where al Qaeda’s money first came from.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://govinfo.library.unt.edu/911/staff_statements/911_TerrFin_Monograph.pdf"
+    }
+   ],
+   "also": [
+    "sept11-commission",
+    "doc-39"
+   ]
+  },
+  {
+   "id": "sept11-moussaoui",
+   "title": "The Moussaoui trial exhibits",
+   "year": 2006,
+   "shelf": "sept11",
+   "by": "Federal court",
+   "shows": "Evidence shown at the only U.S. criminal trial over the 9/11 plot.",
+   "links": [
+    {
+     "label": "Court exhibits",
+     "url": "https://www.vaed.uscourts.gov/notablecases/moussaoui/exhibits/"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "sept11-fema",
+   "title": "FEMA’s World Trade Center study",
+   "year": 2002,
+   "shelf": "sept11",
+   "by": "FEMA and the American Society of Civil Engineers",
+   "shows": "The first engineering study of the buildings. It said more work was needed, above all on Building 7.",
+   "mind": "It was an early look. The larger NIST study came after it.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/fema403-wtc"
+    }
+   ],
+   "also": [
+    "sept11-nist",
+    "sept11-nist7"
+   ]
+  },
+  {
+   "id": "sept11-nist",
+   "title": "Why the Twin Towers fell",
+   "year": 2005,
+   "shelf": "sept11",
+   "by": "National Institute of Standards and Technology (government)",
+   "shows": "The official study. It says the planes cut columns and knocked off fireproofing, and fire did the rest.",
+   "mind": "Critics say it stopped at the moment the collapse began and did not study the fall itself in detail.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1.pdf"
+    },
+    {
+     "label": "Project page",
+     "url": "https://www.nist.gov/world-trade-center-investigation"
+    }
+   ],
+   "also": [
+    "sept11-nist7",
+    "sept11-ae911"
+   ]
+  },
+  {
+   "id": "sept11-nist7",
+   "title": "Building 7: the official report",
+   "year": 2008,
+   "shelf": "sept11",
+   "by": "National Institute of Standards and Technology (government)",
+   "shows": "The 47-story tower no plane hit. NIST says fires burned for hours until a key column failed.",
+   "mind": "NIST agreed the building fell at free-fall speed for about two seconds. It has not released all of its computer model data.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf"
+    },
+    {
+     "label": "NIST’s questions and answers",
+     "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation"
+    }
+   ],
+   "also": [
+    "sept11-uaf7",
+    "sept11-ae911"
+   ]
+  },
+  {
+   "id": "sept11-uaf7",
+   "title": "Building 7: the University of Alaska study",
+   "year": 2020,
+   "shelf": "sept11",
+   "by": "University of Alaska Fairbanks",
+   "shows": "A four-year computer study that disagrees with NIST. It says fire did not bring down Building 7 and that nearly every column failed at once.",
+   "independent": true,
+   "mind": "It was paid for by Architects & Engineers for 9/11 Truth, a group that already disputed the official story. Other engineers have challenged its methods. It does not say what made the columns fail.",
+   "links": [
+    {
+     "label": "Study and data",
+     "url": "https://ine.uaf.edu/wtc7"
+    }
+   ],
+   "also": [
+    "sept11-nist7",
+    "sept11-ae911"
+   ]
+  },
+  {
+   "id": "sept11-ae911",
+   "title": "Architects & Engineers for 9/11 Truth",
+   "year": 2006,
+   "shelf": "sept11",
+   "by": "Nonprofit that wants a new investigation",
+   "shows": "The best-known group of building professionals who dispute the official account and say the buildings were brought down on purpose.",
+   "independent": true,
+   "mind": "Official studies and most published engineering papers reject controlled demolition. No physical evidence of explosives was confirmed by the official investigations.",
+   "links": [
+    {
+     "label": "Their website",
+     "url": "https://www.ae911truth.org/"
+    }
+   ],
+   "also": [
+    "sept11-nist",
+    "sept11-nist7",
+    "sept11-uaf7"
+   ]
+  },
+  {
+   "id": "sept11-pentagon",
+   "title": "The Pentagon building study",
+   "year": 2003,
+   "shelf": "sept11",
+   "by": "American Society of Civil Engineers",
+   "shows": "Engineers walked the damage at the Pentagon and explained how the building held up and where it failed.",
+   "mind": "It backs up the finding that a jet hit the building.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "http://fire.nist.gov/bfrlpubs/build03/PDF/b03017.pdf"
+    }
+   ],
+   "also": [
+    "sept11-fema"
+   ]
+  },
+  {
+   "id": "sept11-air",
+   "title": "The air at Ground Zero",
+   "year": 2003,
+   "shelf": "sept11",
+   "by": "EPA inspector general",
+   "shows": "The EPA told New Yorkers the air was safe. Its own watchdog said it did not have enough data to say that, and that the White House changed its press releases.",
+   "mind": "Thousands of responders later got sick.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://www.epa.gov/sites/default/files/2015-12/documents/wtc_report_20030821.pdf"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "sept11-families",
+   "title": "The 9/11 families’ questions",
+   "year": 2004,
+   "shelf": "sept11",
+   "by": "Family Steering Committee",
+   "shows": "Relatives of the victims forced the government to create the 9/11 Commission, then graded its work and listed the questions it left open.",
+   "independent": true,
+   "links": [
+    {
+     "label": "Their website",
+     "url": "http://www.911independentcommission.org/"
+    }
+   ],
+   "also": [
+    "sept11-commission",
+    "sept11-fbi-files"
+   ]
+  },
+  {
+   "id": "sept11-pnac",
+   "title": "Rebuilding America’s Defenses",
+   "year": 2000,
+   "shelf": "sept11",
+   "by": "Project for the New American Century, a think tank",
+   "shows": "A plan for a bigger military from people who later served under President Bush. It said change would be slow without “a new Pearl Harbor.”",
+   "independent": true,
+   "mind": "Some see a motive in that line. The report is about military budgets and does not describe or call for an attack.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/rebuilding-americas-defenses_202301"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "covid-event201",
+   "title": "Event 201",
+   "year": 2019,
+   "shelf": "covid",
+   "by": "Johns Hopkins, World Economic Forum and Gates Foundation",
+   "shows": "A practice run for a made-up coronavirus pandemic, held in New York on October 18, 2019, about two months before COVID was reported.",
+   "independent": true,
+   "mind": "Hopkins says it was not a prediction. Planners had run drills like this for years. The timing is why people still ask about it, but the records show no link to the real outbreak.",
+   "links": [
+    {
+     "label": "The exercise and videos",
+     "url": "https://centerforhealthsecurity.org/event201/"
+    },
+    {
+     "label": "Hopkins’s statement",
+     "url": "https://www.centerforhealthsecurity.org/news/center-news/2020/2020-01-24-Statement-of-Clarification-Event201.html"
+    }
+   ],
+   "also": [
+    "covid-spars",
+    "covid-cladex",
+    "covid-crimson"
+   ]
+  },
+  {
+   "id": "covid-crimson",
+   "title": "Crimson Contagion",
+   "year": 2019,
+   "shelf": "covid",
+   "by": "U.S. Department of Health and Human Services",
+   "shows": "A government drill for a flu pandemic starting in China. It found the country was badly unprepared, months before COVID.",
+   "mind": "It was based on flu, not a coronavirus.",
+   "links": [],
+   "also": [
+    "covid-event201"
+   ]
+  },
+  {
+   "id": "covid-cladex",
+   "title": "Clade X",
+   "year": 2018,
+   "shelf": "covid",
+   "by": "Johns Hopkins Center for Health Security",
+   "shows": "A drill with former officials, built around a lab-made virus released on purpose.",
+   "independent": true,
+   "mind": "The virus and the story were made up.",
+   "links": [],
+   "also": [
+    "covid-event201",
+    "covid-darkwinter"
+   ]
+  },
+  {
+   "id": "covid-spars",
+   "title": "The SPARS Pandemic",
+   "year": 2017,
+   "shelf": "covid",
+   "by": "Johns Hopkins Center for Health Security",
+   "shows": "A made-up story set in 2025 to 2028, about a new coronavirus and how officials would talk to the public about a rushed drug and vaccine.",
+   "independent": true,
+   "mind": "It was written to train health officials on communication. It is labeled as fiction.",
+   "links": [
+    {
+     "label": "Read it (PDF)",
+     "url": "https://www.centerforhealthsecurity.org/our-work/pubs_archive/pubs-pdfs/2017/spars-pandemic-scenario.pdf"
+    }
+   ],
+   "also": [
+    "covid-event201"
+   ]
+  },
+  {
+   "id": "covid-lockstep",
+   "title": "Rockefeller’s “Lock Step”",
+   "year": 2010,
+   "shelf": "covid",
+   "by": "Rockefeller Foundation and Global Business Network",
+   "shows": "One of four made-up futures. In this one a pandemic leads governments to tighten control, and people push back.",
+   "independent": true,
+   "mind": "It is one of four “what if” stories, not a plan. The other three go in different directions.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/scenarios-for-the-future-of-technology-and-international-development-rockefeller-foundation-2010"
+    }
+   ],
+   "also": [
+    "covid-event201",
+    "global-2030"
+   ]
+  },
+  {
+   "id": "covid-darkwinter",
+   "title": "Dark Winter",
+   "year": 2001,
+   "shelf": "covid",
+   "by": "Johns Hopkins and partners",
+   "shows": "A June 2001 drill on a smallpox attack in the U.S. It showed how fast things could fall apart.",
+   "independent": true,
+   "mind": "The attack in the drill was made up.",
+   "links": [],
+   "also": [
+    "covid-cladex"
+   ]
+  },
+  {
+   "id": "covid-gpmb",
+   "title": "A World at Risk",
+   "year": 2019,
+   "shelf": "covid",
+   "by": "Board set up by the WHO and World Bank",
+   "shows": "A September 2019 warning that the world was not ready for a fast-moving pandemic.",
+   "mind": "It called for more money and power for global health groups, which critics objected to.",
+   "links": [
+    {
+     "label": "The report",
+     "url": "https://www.gpmb.org/reports/annual-report-2019"
+    }
+   ],
+   "also": [
+    "covid-event201"
+   ]
+  },
+  {
+   "id": "covid-intel",
+   "title": "What U.S. spy agencies think started COVID",
+   "year": 2023,
+   "shelf": "covid",
+   "by": "Director of National Intelligence",
+   "shows": "The declassified reports on where the virus came from. The agencies do not agree.",
+   "mind": "The FBI, Energy Department and CIA lean toward a lab accident, the last two with low confidence. Others leaned toward an animal source. They agreed it was not made as a weapon.",
+   "links": [
+    {
+     "label": "2021 assessment (PDF)",
+     "url": "https://www.dni.gov/files/ODNI/documents/assessments/Declassified-Assessment-on-COVID-19-Origins.pdf"
+    },
+    {
+     "label": "2023 report (PDF)",
+     "url": "https://www.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf"
+    },
+    {
+     "label": "2026 release (PDF)",
+     "url": "https://archive.dni.gov/files/documents/Newsroom/Reports%20and%20Pubs/COVID-19_Release_DNI_Gabbard_6-18_Part-1.pdf"
+    }
+   ],
+   "also": [
+    "covid-house",
+    "covid-who"
+   ]
+  },
+  {
+   "id": "covid-house",
+   "title": "The House COVID report",
+   "year": 2024,
+   "shelf": "covid",
+   "by": "House subcommittee, Republican majority",
+   "shows": "A two-year investigation. It says the virus likely came from a lab and criticizes lockdowns, school closings and mask rules.",
+   "mind": "Democrats on the panel put out their own report and said the lab claim was not proven.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2024/12/2024.12.04-SSCP-FINAL-REPORT-ANS.pdf"
+    }
+   ],
+   "also": [
+    "covid-intel",
+    "covid-who"
+   ]
+  },
+  {
+   "id": "covid-who",
+   "title": "The WHO’s experts on COVID’s origin",
+   "year": 2025,
+   "shelf": "covid",
+   "by": "Scientists appointed by the WHO",
+   "shows": "They said most of the available evidence points to animals, but that nothing can be ruled out because China has not shared key records.",
+   "mind": "China’s missing data is the biggest gap, whichever answer is right.",
+   "links": [],
+   "also": [
+    "covid-intel",
+    "covid-house"
+   ]
+  },
+  {
+   "id": "covid-nih",
+   "title": "NIH grants and the Wuhan lab",
+   "year": 2023,
+   "shelf": "covid",
+   "by": "Health Department inspector general",
+   "shows": "The watchdog found the NIH and EcoHealth Alliance did not properly track U.S. money that went to the Wuhan lab.",
+   "mind": "It did not look at where COVID came from.",
+   "links": [
+    {
+     "label": "The audit",
+     "url": "https://oig.hhs.gov/oas/reports/region5/52100025.asp"
+    }
+   ],
+   "also": [
+    "covid-defuse",
+    "covid-intel"
+   ]
+  },
+  {
+   "id": "covid-defuse",
+   "title": "The DEFUSE proposal",
+   "year": 2018,
+   "shelf": "covid",
+   "by": "Published by DRASTIC, a group of volunteer researchers",
+   "shows": "A 2018 grant request from EcoHealth Alliance and the Wuhan lab to study and alter bat coronaviruses. The Pentagon’s research agency turned it down.",
+   "independent": true,
+   "mind": "It was never funded. No one has shown the work was done anyway.",
+   "links": [
+    {
+     "label": "The documents",
+     "url": "https://drasticresearch.org/2021/09/21/the-defuse-project-documents/"
+    }
+   ],
+   "also": [
+    "covid-nih",
+    "covid-intel"
+   ]
+  },
+  {
+   "id": "covid-gbd",
+   "title": "The Great Barrington Declaration",
+   "year": 2020,
+   "shelf": "covid",
+   "by": "Three professors from Harvard, Oxford and Stanford",
+   "shows": "It said to end broad lockdowns and protect the old and sick instead.",
+   "independent": true,
+   "mind": "Many health experts said it would cost lives. Emails later showed top officials wanted it publicly taken down.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://gbdeclaration.org/"
+    }
+   ],
+   "also": [
+    "covid-jsm"
+   ]
+  },
+  {
+   "id": "covid-jsm",
+   "title": "The John Snow Memorandum",
+   "year": 2020,
+   "shelf": "covid",
+   "by": "A group of health researchers",
+   "shows": "The answer to Great Barrington. It said letting the virus spread among the young would fail and cost lives.",
+   "independent": true,
+   "mind": "The two sides still argue over which approach did more harm.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.johnsnowmemo.com/"
+    }
+   ],
+   "also": [
+    "covid-gbd"
+   ]
+  },
+  {
+   "id": "covid-cochrane",
+   "title": "Do masks slow the spread?",
+   "year": 2023,
+   "shelf": "covid",
+   "by": "Cochrane, an independent medical research group",
+   "shows": "A review of 78 studies. It could not show that asking people to wear masks made a clear difference.",
+   "independent": true,
+   "mind": "Cochrane’s editor said it does not prove masks don’t work, because many people in the studies did not wear them.",
+   "links": [
+    {
+     "label": "The review",
+     "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006207.pub6/full"
+    }
+   ],
+   "also": [
+    "covid-house"
+   ]
+  },
+  {
+   "id": "global-21",
+   "title": "Agenda 21",
+   "year": 1992,
+   "shelf": "global",
+   "by": "United Nations",
+   "shows": "A 300-page plan for growth and the environment, adopted by 178 countries at the Rio Earth Summit.",
+   "mind": "It is not a treaty and has no force of law in the U.S. Critics see it as a threat to property rights and local control. The text does not call for ending private property.",
+   "links": [
+    {
+     "label": "Read it (PDF)",
+     "url": "https://sustainabledevelopment.un.org/content/documents/Agenda21.pdf"
+    },
+    {
+     "label": "The critics’ side (Heritage)",
+     "url": "https://www.heritage.org/economic-and-property-rights/report/focus-agenda-21-should-not-divert-attention-homegrown-anti"
+    }
+   ],
+   "also": [
+    "global-2030"
+   ]
+  },
+  {
+   "id": "global-2030",
+   "title": "Agenda 2030",
+   "year": 2015,
+   "shelf": "global",
+   "by": "United Nations",
+   "shows": "The follow-up to Agenda 21: 17 goals on poverty, health, schools, energy and more, to be met by 2030.",
+   "mind": "It is not legally binding. The U.S. signed on in 2015 and rejected it in March 2025, calling it soft global governance.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://sdgs.un.org/2030agenda"
+    }
+   ],
+   "also": [
+    "global-21",
+    "global-pact"
+   ]
+  },
+  {
+   "id": "global-pact",
+   "title": "The Pact for the Future",
+   "year": 2024,
+   "shelf": "global",
+   "by": "United Nations",
+   "shows": "A newer UN agreement on security, technology and how the UN itself should change.",
+   "mind": "It is not legally binding. Some countries objected that it gives the UN too much say.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.un.org/pact-for-the-future/en"
+    }
+   ],
+   "also": [
+    "global-2030"
+   ]
+  },
+  {
+   "id": "global-reset",
+   "title": "The Great Reset",
+   "year": 2020,
+   "shelf": "global",
+   "by": "World Economic Forum",
+   "shows": "The World Economic Forum’s call to use the COVID recovery to change how economies work.",
+   "independent": true,
+   "mind": "Critics on the right and left say it gives big business and unelected people too much influence. The Forum has no power to make laws.",
+   "links": [
+    {
+     "label": "Forum page",
+     "url": "https://www.weforum.org/great-reset/"
+    },
+    {
+     "label": "Klaus Schwab’s article",
+     "url": "https://www.weforum.org/agenda/2020/06/now-is-the-time-for-a-great-reset/"
+    }
+   ],
+   "also": [
+    "global-nothing",
+    "global-redesign",
+    "global-tni"
+   ]
+  },
+  {
+   "id": "global-nothing",
+   "title": "“You’ll own nothing”",
+   "year": 2016,
+   "shelf": "global",
+   "by": "Ida Auken, for the World Economic Forum",
+   "shows": "The essay behind the famous line. It imagines a city in 2030 where everything is rented.",
+   "independent": true,
+   "mind": "The writer, a Danish politician, says it was meant to start a discussion and is not her wish. The Forum used the line in a video.",
+   "links": [
+    {
+     "label": "Read the essay",
+     "url": "https://www.forbes.com/sites/worldeconomicforum/2016/11/10/shopping-i-cant-really-remember-what-that-is-or-how-differently-well-live-in-2030/"
+    }
+   ],
+   "also": [
+    "global-reset"
+   ]
+  },
+  {
+   "id": "global-redesign",
+   "title": "Everybody’s Business",
+   "year": 2010,
+   "shelf": "global",
+   "by": "World Economic Forum",
+   "shows": "A 600-page plan for sharing world decisions among governments, companies and other groups.",
+   "independent": true,
+   "mind": "Supporters say problems now cross borders. Critics say no one voted for the companies.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "http://www3.weforum.org/docs/WEF_GRI_EverybodysBusiness_Report_2010.pdf"
+    }
+   ],
+   "also": [
+    "global-wefun",
+    "global-tni"
+   ]
+  },
+  {
+   "id": "global-wefun",
+   "title": "The Forum and the UN sign a deal",
+   "year": 2019,
+   "shelf": "global",
+   "by": "World Economic Forum and United Nations",
+   "shows": "The agreement to work together on Agenda 2030.",
+   "independent": true,
+   "mind": "Hundreds of citizen groups asked the UN to end it, saying it gave companies special access.",
+   "links": [
+    {
+     "label": "The announcement",
+     "url": "https://www.weforum.org/press/2019/06/world-economic-forum-and-un-sign-strategic-partnership-framework/"
+    }
+   ],
+   "also": [
+    "global-2030",
+    "global-tni"
+   ]
+  },
+  {
+   "id": "global-tni",
+   "title": "Davos and its danger to democracy",
+   "year": 2016,
+   "shelf": "global",
+   "by": "Transnational Institute, a left-leaning research group",
+   "shows": "A critic’s case that the World Economic Forum is quietly replacing elected governments with a club of companies.",
+   "independent": true,
+   "mind": "This is an argument, not an investigation.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.tni.org/en/article/davos-and-its-danger-to-democracy"
+    }
+   ],
+   "also": [
+    "global-reset",
+    "global-redesign"
+   ]
+  },
+  {
+   "id": "global-nwo",
+   "title": "Bush’s “new world order” speech",
+   "year": 1990,
+   "shelf": "global",
+   "by": "President George H. W. Bush",
+   "shows": "The speech to Congress that made the phrase famous, given September 11, 1990, after Iraq invaded Kuwait.",
+   "mind": "He meant countries working together after the Cold War. Others took it as a plan for world government.",
+   "links": [
+    {
+     "label": "Read the speech",
+     "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-persian-gulf-crisis-and-the-federal-budget"
+    }
+   ],
+   "also": [
+    "global-wells",
+    "global-trilateral"
+   ]
+  },
+  {
+   "id": "global-wells",
+   "title": "The New World Order, by H. G. Wells",
+   "year": 1940,
+   "shelf": "global",
+   "by": "H. G. Wells, author of The War of the Worlds",
+   "shows": "A famous writer openly argues for one world government to end war.",
+   "independent": true,
+   "mind": "It is one man’s opinion, written early in World War II.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/TheNewWorldOrder"
+    }
+   ],
+   "also": [
+    "global-nwo"
+   ]
+  },
+  {
+   "id": "global-trilateral",
+   "title": "The Crisis of Democracy",
+   "year": 1975,
+   "shelf": "global",
+   "by": "Trilateral Commission",
+   "shows": "A report that said democracies were getting hard to govern because people were asking for too much.",
+   "independent": true,
+   "mind": "Critics across the spectrum called it anti-democratic. Some of the group’s own members disagreed with it.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/crisis_of_democracy"
+    }
+   ],
+   "also": [
+    "global-nwo",
+    "global-bilderberg"
+   ]
+  },
+  {
+   "id": "global-bilderberg",
+   "title": "The Bilderberg meetings",
+   "year": 1954,
+   "shelf": "global",
+   "by": "Bilderberg Meetings",
+   "shows": "A private yearly meeting of leaders from government, business and the press. The group now posts its guest lists and topics.",
+   "independent": true,
+   "mind": "What is said stays private, which is the main complaint. It says it makes no decisions.",
+   "links": [
+    {
+     "label": "Official website",
+     "url": "https://www.bilderbergmeetings.org/"
+    }
+   ],
+   "also": [
+    "global-trilateral"
+   ]
+  },
+  {
+   "id": "global-nssm",
+   "title": "The Kissinger Report on population",
+   "year": 1974,
+   "shelf": "global",
+   "by": "National Security Council",
+   "shows": "A once-secret study that treated population growth in poorer countries as a U.S. security problem. Released in 1989.",
+   "mind": "Critics tie it to pressure for birth control overseas. It became U.S. policy in 1975.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://pdf.usaid.gov/pdf_docs/PCAAB500.pdf"
+    }
+   ],
+   "also": [
+    "global-limits"
+   ]
+  },
+  {
+   "id": "global-limits",
+   "title": "The Limits to Growth",
+   "year": 1972,
+   "shelf": "global",
+   "by": "MIT researchers, for the Club of Rome",
+   "shows": "A computer model that said growth would hit the planet’s limits within 100 years.",
+   "independent": true,
+   "mind": "Critics say it left out new technology and prices. Some later studies say the trends have tracked it.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/TheLimitsToGrowth"
+    }
+   ],
+   "also": [
+    "global-nssm",
+    "global-2030"
+   ]
+  },
+  {
+   "id": "global-iron",
+   "title": "Report from Iron Mountain (a hoax)",
+   "year": 1967,
+   "shelf": "global",
+   "by": "Leonard Lewin, satirist",
+   "shows": "A fake secret report saying the government needs war to survive. It fooled a lot of people and is still passed around as real.",
+   "independent": true,
+   "mind": "The author admitted in 1972 that he wrote it as satire. It is here so you know what it is.",
+   "links": [
+    {
+     "label": "Scan and the author’s 1972 admission",
+     "url": "https://archive.org/details/lewin-l.-c.-report-from-iron-mountain-and-nyt-article-1967"
+    }
+   ],
+   "also": [
+    "global-nwo"
+   ]
+  },
+  {
+   "id": "global-who",
+   "title": "The WHO pandemic agreement",
+   "year": 2025,
+   "shelf": "global",
+   "by": "World Health Organization",
+   "shows": "A treaty on how countries share vaccines, drugs and virus samples in the next pandemic.",
+   "mind": "The text says it gives the WHO no power to order lockdowns or mandates. The U.S. is leaving the WHO and rejected its related rule changes.",
+   "links": [
+    {
+     "label": "The U.S. rejection",
+     "url": "https://www.hhs.gov/press-room/state-department-hhs-rejects-amendments-to-international-health-regulations.html"
+    }
+   ],
+   "also": [
+    "covid-gpmb",
+    "global-pact"
    ]
   }
  ]
