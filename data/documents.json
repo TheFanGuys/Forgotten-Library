@@ -3353,6 +3353,7 @@
   },
   {
    "id": "covid-event201",
+   "cover": "assets/document-covers/covid-event201.webp",
    "title": "Event 201",
    "year": 2019,
    "shelf": "covid",
@@ -3398,6 +3399,7 @@
   },
   {
    "id": "covid-cladex",
+   "cover": "assets/document-covers/covid-cladex.webp",
    "title": "Clade X",
    "year": 2018,
    "shelf": "covid",
@@ -3413,6 +3415,7 @@
   },
   {
    "id": "covid-spars",
+   "cover": "assets/document-covers/covid-spars.webp",
    "title": "The SPARS Pandemic",
    "year": 2017,
    "shelf": "covid",
@@ -3432,6 +3435,7 @@
   },
   {
    "id": "covid-lockstep",
+   "cover": "assets/document-covers/covid-lockstep.webp",
    "title": "Rockefeller’s “Lock Step”",
    "year": 2010,
    "shelf": "covid",
@@ -3452,6 +3456,7 @@
   },
   {
    "id": "covid-darkwinter",
+   "cover": "assets/document-covers/covid-darkwinter.webp",
    "title": "Dark Winter",
    "year": 2001,
    "shelf": "covid",
@@ -3466,6 +3471,7 @@
   },
   {
    "id": "covid-gpmb",
+   "cover": "assets/document-covers/covid-gpmb.webp",
    "title": "A World at Risk",
    "year": 2019,
    "shelf": "covid",
@@ -3518,6 +3524,7 @@
   },
   {
    "id": "covid-house",
+   "cover": "assets/document-covers/covid-house.webp",
    "title": "The House COVID report",
    "year": 2024,
    "shelf": "covid",
@@ -3537,6 +3544,7 @@
   },
   {
    "id": "covid-who",
+   "cover": "assets/document-covers/covid-who.webp",
    "title": "The WHO’s experts on COVID’s origin",
    "year": 2025,
    "shelf": "covid",
@@ -3551,6 +3559,7 @@
   },
   {
    "id": "covid-nih",
+   "cover": "assets/document-covers/covid-nih.webp",
    "title": "NIH grants and the Wuhan lab",
    "year": 2023,
    "shelf": "covid",
@@ -3570,6 +3579,7 @@
   },
   {
    "id": "covid-defuse",
+   "cover": "assets/document-covers/covid-defuse.webp",
    "title": "The DEFUSE proposal",
    "year": 2018,
    "shelf": "covid",
@@ -3590,6 +3600,7 @@
   },
   {
    "id": "covid-gbd",
+   "cover": "assets/document-covers/covid-gbd.webp",
    "title": "The Great Barrington Declaration",
    "year": 2020,
    "shelf": "covid",
@@ -3609,6 +3620,7 @@
   },
   {
    "id": "covid-jsm",
+   "cover": "assets/document-covers/covid-jsm.webp",
    "title": "The John Snow Memorandum",
    "year": 2020,
    "shelf": "covid",
@@ -3628,6 +3640,7 @@
   },
   {
    "id": "covid-cochrane",
+   "cover": "assets/document-covers/covid-cochrane.webp",
    "title": "Do masks slow the spread?",
    "year": 2023,
    "shelf": "covid",
