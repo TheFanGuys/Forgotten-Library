@@ -166,7 +166,7 @@ function runSearch(){
   const raw=$('q').value.trim(),words=norm(raw).split(' ').filter(Boolean),out=$('results');out.replaceChildren();
   if(!words.length){out.append(el('h3',null,'Browse by era'),eraPills());return}
   const hits=all.map(r=>{let s=0;for(const w of words){if(r._t.includes(w))s+=4;else if(r._x.includes(w))s+=1;else return null}return{r,s}}).filter(Boolean).sort((a,b)=>b.s-a.s||byYear(a.r,b.r)).map(h=>h.r);
-  const lib=link(`Search the whole library for “${raw}” ›`,'./index.html#shelf?'+new URLSearchParams({q:raw}),'s-inside');
+  const lib=link(`Search the whole library for “${raw}” ›`,'./home.html#search?'+new URLSearchParams({q:raw}),'s-inside');
   if(!hits.length){const e=el('div','empty','No matches. Try a title, year, or country.');e.setAttribute('role','status');out.append(lib,e);return}
   const h=el('h3',null,countOf(hits)),g=el('div','grid');h.setAttribute('role','status');g.append(...hits.map(r=>card(r)));g.style.marginBottom='22px';out.append(h,g,lib);
 }

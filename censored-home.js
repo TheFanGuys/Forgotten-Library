@@ -209,7 +209,7 @@ function runSearch(){
     [...rooms].sort((a,b)=>b[1].length-a[1].length).forEach(([r,l])=>{const c=el('button','chip',r);c.onclick=()=>{closeSearch();openShelf(r,mix(l,10))};w.append(c)});out.append(w);return;
   }
   const hits=all.map(b=>{let s=0;for(const w of words){if(b.nt.includes(w))s+=6;else if(b.na.includes(w))s+=4;else if(b.text.includes(w))s+=1;else return null}return{b,s:s-(recordOnly(b)?.5:0)}}).filter(Boolean).sort((a,b)=>b.s-a.s).map(h=>h.b);
-  const lib=el('a','s-inside',`Search the whole library for “${raw}” ›`);lib.href='./index.html#shelf?'+new URLSearchParams({q:raw});
+  const lib=el('a','s-inside',`Search the whole library for “${raw}” ›`);lib.href='./home.html#search?'+new URLSearchParams({q:raw});
   if(!hits.length){out.append(lib,el('div','empty','Nothing in this collection matches.'));return}
   out.append(el('h3',null,`${hits.length} ${hits.length>1?'matches':'match'}`));
   const g=el('div','grid');hits.slice(0,60).forEach(b=>g.append(card(b)));out.append(g);
