@@ -1,0 +1,3978 @@
+{
+ "news": [
+  {
+   "id": "farm-bill-2026",
+   "title": "The 2026 Farm Bill",
+   "official": "Farm, Food, and National Security Act of 2026 (H.R. 11270)",
+   "date": "2026-12-14",
+   "status": "Passed the House. Waiting on the Senate. Not law yet.",
+   "checked": "2026-12-15",
+   "shows": "The five-year law that sets the rules for farm programs, crop insurance, food aid and rural lending. The last one passed in 2018 and has been running on extensions.",
+   "points": [
+    "States would get two more years before they have to pay part of food stamp (SNAP) costs.",
+    "Gas stations could sell E15, gas with 15% ethanol, all year.",
+    "Beef sold in stores would have to show its country of origin again.",
+    "Stores could not be charged fees for taking food stamp cards."
+   ],
+   "where": "The House passed it 376 to 43 on December 11. The Senate voted 83 to 6 on December 14 to start on it. It still needs a final Senate vote and the president’s signature.",
+   "mind": "Farm groups and leaders of both parties pushed for it. Some conservatives object to the cost of the food stamp delay. Some oil-state senators object to year-round E15. Some health and environmental groups object to what it says on pesticides.",
+   "links": [
+    {
+     "label": "Read the bill",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/xhtml/BILLS-119hr11270rds.html"
+    },
+    {
+     "label": "House committee summary",
+     "url": "https://agriculture.house.gov/uploadedfiles/titlesummary_negotiated_ffns26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "uap-release-9",
+   "title": "The new UFO files",
+   "official": "PURSUE Release 09, Department of War",
+   "date": "2026-12-11",
+   "status": "Released. More batches are expected.",
+   "checked": "2026-12-15",
+   "shows": "The Pentagon’s ninth batch of UFO records this year: 81 files, including three audio recordings. That makes 602 in all.",
+   "points": [
+    "Most came from the Pentagon. Twelve came from the FAA and two from the National Archives.",
+    "They include records on the 1952 sightings over Washington, D.C."
+   ],
+   "where": "The releases began May 8, 2026.",
+   "mind": "A file means someone reported something. It does not prove what it was. Some headlines about this batch go further than the records do.",
+   "links": [
+    {
+     "label": "See the files",
+     "url": "https://www.war.gov/ufo/"
+    }
+   ],
+   "also": [
+    "doc-17",
+    "doc-18",
+    "doc-90"
+   ]
+  },
+  {
+   "id": "fbi-review-2026",
+   "title": "The FBI’s review of its Trump–Russia case",
+   "official": "FBI Internal Affairs report on Crossfire Hurricane",
+   "date": "2026-12-09",
+   "status": "Released with parts blacked out.",
+   "checked": "2026-12-15",
+   "shows": "The FBI’s own look at how its agents handled the investigation of the 2016 Trump campaign. It runs 447 pages and was kept private until this month.",
+   "points": [
+    "It sent 13 employees’ cases on for possible discipline.",
+    "Some agents told investigators the evidence was thin."
+   ],
+   "where": "It was declassified December 3 and released by the White House December 9.",
+   "mind": "The news coverage is sharply split, and some claims go past what the pages show. We have not read the full report yet. The 2019 watchdog review also found serious FBI errors, but said there was a valid reason to open the case.",
+   "links": [
+    {
+     "label": "The 2019 watchdog review",
+     "url": "https://www.justice.gov/storage/120919-examination.pdf"
+    }
+   ],
+   "missing": "We are still looking for the official copy of the new report.",
+   "also": [
+    "doc-152",
+    "doc-153"
+   ],
+   "read": [
+    {
+     "id": "fisa-review-2019",
+     "label": "Read here: the 2019 watchdog review"
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "id": "doc-1",
+   "nums": [
+    1
+   ],
+   "title": "Pentagon Papers",
+   "year": 1971,
+   "shelf": "war",
+   "shows": "The Defense Department’s own secret history of how the U.S. got into Vietnam. It showed officials telling the public one thing while planning another.",
+   "links": [
+    {
+     "label": "National Archives",
+     "url": "https://www.archives.gov/research/pentagon-papers"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/UnitedStatesVietnamRelations1945to1967VolI"
+    }
+   ],
+   "read": [
+    {
+     "id": "pentagon-papers-air-war",
+     "label": "Read here: One volume: the air war, 1965–66"
+    }
+   ],
+   "cover": "assets/documents/pentagon-papers-air-war.webp"
+  },
+  {
+   "id": "doc-2",
+   "nums": [
+    2
+   ],
+   "title": "Tuskegee Syphilis Study",
+   "year": 1972,
+   "shelf": "body",
+   "shows": "For 40 years the Public Health Service watched hundreds of Black men with syphilis go untreated, and never told them the truth. A federal panel called it wrong and it was shut down.",
+   "mind": "The men were not injected with syphilis. They already had it, and treatment was withheld.",
+   "links": [
+    {
+     "label": "CDC",
+     "url": "https://www.cdc.gov/tuskegee/about/index.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-3",
+   "nums": [
+    3
+   ],
+   "title": "MKUltra hearings",
+   "year": 1977,
+   "shelf": "body",
+   "shows": "Senate hearings on CIA drug and mind-control experiments, some on people who never agreed to them.",
+   "mind": "Most of the files were destroyed in 1973, so the full story is not known.",
+   "links": [
+    {
+     "label": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf"
+    }
+   ],
+   "also": [
+    "doc-9",
+    "doc-21"
+   ],
+   "read": [
+    {
+     "id": "mkultra-hearing",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/mkultra-hearing.webp"
+  },
+  {
+   "id": "doc-4",
+   "nums": [
+    4
+   ],
+   "title": "Operation Northwoods",
+   "year": 1962,
+   "shelf": "spy",
+   "shows": "A plan by the Joint Chiefs to stage fake attacks and blame Cuba, as a reason to invade.",
+   "mind": "It was proposed and turned down. It was never carried out.",
+   "links": [
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/news/20010430/northwoods.pdf"
+    }
+   ],
+   "read": [
+    {
+     "id": "northwoods-1962",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/northwoods-1962.webp"
+  },
+  {
+   "id": "doc-5",
+   "nums": [
+    5
+   ],
+   "title": "Church Committee reports",
+   "year": 1976,
+   "shelf": "spy",
+   "shows": "The Senate’s big investigation of the CIA, FBI and NSA. It found spying on Americans and plots to kill foreign leaders.",
+   "mind": "The assassination plots report is already in the library in full. The other volumes are not yet.",
+   "links": [
+    {
+     "label": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/resources/intelligence-related-commissions"
+    }
+   ],
+   "also": [
+    "doc-6",
+    "doc-10"
+   ],
+   "read": [
+    {
+     "id": "church-foreign-intelligence",
+     "label": "Read here: Church Committee Book I"
+    },
+    {
+     "id": "assassination-plots",
+     "label": "Read here: The assassination plots report"
+    }
+   ],
+   "cover": "assets/documents/church-foreign-intelligence.webp"
+  },
+  {
+   "id": "doc-6",
+   "nums": [
+    6
+   ],
+   "title": "COINTELPRO files",
+   "year": 1971,
+   "shelf": "spy",
+   "shows": "FBI files on secret efforts to watch, smear and break up political and civil rights groups, including Dr. King’s.",
+   "links": [
+    {
+     "label": "FBI Vault",
+     "url": "https://vault.fbi.gov/cointel-pro"
+    }
+   ]
+  },
+  {
+   "id": "doc-7",
+   "nums": [
+    7
+   ],
+   "title": "The Snowden disclosures",
+   "year": 2013,
+   "shelf": "spy",
+   "shows": "Documents taken by a government contractor that showed how widely the NSA was collecting phone and internet records.",
+   "mind": "We do not host or link the leaked files. These are the official reports on the programs.",
+   "links": [
+    {
+     "label": "Privacy board report",
+     "url": "https://documents.pclob.gov/prod/Documents/OversightReport/823399ae-92ea-447a-ab60-0da28b555437/702-Report-2.pdf"
+    },
+    {
+     "label": "Released records",
+     "url": "https://www.intelligence.gov/ic-on-the-record"
+    }
+   ],
+   "also": [
+    "doc-147",
+    "doc-141"
+   ]
+  },
+  {
+   "id": "doc-8",
+   "nums": [
+    8
+   ],
+   "title": "The Downing Street Memo",
+   "year": 2002,
+   "shelf": "war",
+   "shows": "Notes from a British meeting eight months before the Iraq war. They say intelligence was being “fixed around the policy.”",
+   "mind": "People still argue over what “fixed” meant. It is one side’s notes, not a recording.",
+   "links": [
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB328/II-Doc14.pdf"
+    }
+   ]
+  },
+  {
+   "id": "doc-9",
+   "nums": [
+    9,
+    89
+   ],
+   "title": "Stargate Project files",
+   "year": 1995,
+   "shelf": "spy",
+   "shows": "The government spent about 20 years testing whether psychics could spy from a distance. The CIA has released the files.",
+   "mind": "A 1995 review ended it and said it never produced useful intelligence.",
+   "links": [
+    {
+     "label": "CIA Reading Room",
+     "url": "https://www.cia.gov/readingroom/collection/stargate"
+    }
+   ],
+   "also": [
+    "doc-3"
+   ]
+  },
+  {
+   "id": "doc-10",
+   "nums": [
+    10
+   ],
+   "title": "The CIA “Family Jewels”",
+   "year": 1973,
+   "shelf": "spy",
+   "shows": "The CIA’s own list of things it had done that might be illegal, including break-ins, wiretaps and opening mail.",
+   "links": [
+    {
+     "label": "CIA Reading Room",
+     "url": "https://www.cia.gov/readingroom/collection/family-jewels"
+    },
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB222/"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/CIA-Family-Jewels"
+    }
+   ],
+   "also": [
+    "doc-5"
+   ]
+  },
+  {
+   "id": "doc-11",
+   "nums": [
+    11,
+    19
+   ],
+   "title": "Operation Paperclip files",
+   "year": 1946,
+   "shelf": "spy",
+   "shows": "Records on bringing German scientists to the U.S. after the war, including some with Nazi pasts.",
+   "links": [
+    {
+     "label": "National Archives",
+     "url": "https://www.archives.gov/iwg/declassified-records/rg-330-defense-secretary"
+    }
+   ],
+   "also": [
+    "doc-64"
+   ]
+  },
+  {
+   "id": "doc-12",
+   "nums": [
+    12
+   ],
+   "title": "Gulf of Tonkin records",
+   "year": 2005,
+   "shelf": "war",
+   "shows": "The NSA’s own history found that the second attack used to justify war in Vietnam did not happen.",
+   "mind": "The first attack, two days earlier, did happen.",
+   "links": [
+    {
+     "label": "NSA",
+     "url": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/Gulf-of-Tonkin/"
+    }
+   ],
+   "also": [
+    "doc-1"
+   ]
+  },
+  {
+   "id": "doc-13",
+   "nums": [
+    13
+   ],
+   "title": "Finding the 1918 flu virus",
+   "year": 2005,
+   "shelf": "med",
+   "shows": "How scientists recovered the 1918 flu from a grave in Alaska, and what it taught them.",
+   "mind": "This covers the history only.",
+   "links": [
+    {
+     "label": "CDC",
+     "url": "https://www.cdc.gov/flu/pandemic-resources/reconstruction-1918-virus.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-14",
+   "nums": [
+    14
+   ],
+   "title": "Guantánamo detainee files",
+   "year": 2011,
+   "shelf": "war",
+   "shows": "Leaked military write-ups on the men held at Guantánamo.",
+   "mind": "We do not host or link the leaked files. What they say about each man was never proved in court.",
+   "links": []
+  },
+  {
+   "id": "doc-15",
+   "nums": [
+    15
+   ],
+   "title": "Panama Papers",
+   "year": 2016,
+   "shelf": "money",
+   "shows": "Reporters used 11.5 million leaked records to show how the rich and powerful hide money offshore.",
+   "mind": "An offshore company is not proof of a crime. The full leak was never made public.",
+   "links": [
+    {
+     "label": "Reporters’ site (ICIJ)",
+     "url": "https://www.icij.org/investigations/panama-papers/"
+    },
+    {
+     "label": "Search the offshore database",
+     "url": "https://offshoreleaks.icij.org/"
+    }
+   ]
+  },
+  {
+   "id": "doc-16",
+   "nums": [
+    16
+   ],
+   "title": "Paradise Papers",
+   "year": 2017,
+   "shelf": "money",
+   "shows": "A second big leak on offshore money, this time tied to major companies and public figures.",
+   "mind": "Being named is not proof of a crime. Only some of the records are public.",
+   "links": [
+    {
+     "label": "Reporters’ site (ICIJ)",
+     "url": "https://www.icij.org/investigations/paradise-papers/"
+    }
+   ]
+  },
+  {
+   "id": "doc-17",
+   "nums": [
+    17,
+    100
+   ],
+   "title": "Pentagon UAP reports",
+   "year": 2021,
+   "shelf": "ufo",
+   "shows": "The government’s official reports on UFOs, now called UAPs, starting with the 2021 assessment.",
+   "mind": "Most cases stay open because the data is poor. The Pentagon’s office says it has found no proof of alien technology.",
+   "links": [
+    {
+     "label": "Director of National Intelligence",
+     "url": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
+    },
+    {
+     "label": "Pentagon UAP office",
+     "url": "https://www.aaro.mil/UAP-Records/"
+    }
+   ],
+   "also": [
+    "doc-18",
+    "doc-90"
+   ]
+  },
+  {
+   "id": "doc-18",
+   "nums": [
+    18
+   ],
+   "title": "CIA UFO records",
+   "year": 1978,
+   "shelf": "ufo",
+   "shows": "What the CIA collected on UFO sightings over the years.",
+   "links": [
+    {
+     "label": "CIA Reading Room",
+     "url": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction"
+    }
+   ],
+   "also": [
+    "doc-17",
+    "doc-90"
+   ]
+  },
+  {
+   "id": "doc-20",
+   "nums": [
+    20
+   ],
+   "title": "Nuremberg trial records",
+   "year": 1946,
+   "shelf": "atro",
+   "shows": "The trials of Nazi leaders after World War II, with judgments, testimony and evidence.",
+   "mind": "There was one main trial, then 12 more.",
+   "links": [
+    {
+     "label": "Yale Law School",
+     "url": "https://avalon.law.yale.edu/subject_menus/imt.asp"
+    },
+    {
+     "label": "Harvard Law School",
+     "url": "https://nuremberg.law.harvard.edu/"
+    }
+   ],
+   "also": [
+    "doc-99",
+    "doc-59"
+   ],
+   "read": [
+    {
+     "id": "54899",
+     "label": "Read here: The Doctors’ Trial, Volume I"
+    },
+    {
+     "id": "54905",
+     "label": "Read here: The Doctors’ Trial, Volume II"
+    }
+   ]
+  },
+  {
+   "id": "doc-21",
+   "nums": [
+    21
+   ],
+   "title": "Guatemala STD experiments",
+   "year": 1948,
+   "shelf": "body",
+   "shows": "U.S. researchers deliberately exposed prisoners, soldiers and mental patients in Guatemala to disease. It came out in 2010, and the U.S. apologized.",
+   "links": [
+    {
+     "label": "Bioethics commission report",
+     "url": "https://bioethicsarchive.georgetown.edu/pcsbi/node/654.html"
+    },
+    {
+     "label": "The study’s own records",
+     "url": "https://www.archives.gov/research/health/cdc-cutler-records"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/ethicallyimpossi00unit"
+    }
+   ],
+   "read": [
+    {
+     "id": "guatemala-std",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/guatemala-std.webp"
+  },
+  {
+   "id": "doc-22",
+   "nums": [
+    22
+   ],
+   "title": "Holmesburg Prison experiments",
+   "year": 1974,
+   "shelf": "body",
+   "shows": "For about 20 years, inmates in Philadelphia were paid to test skin products, drugs and chemicals.",
+   "mind": "The link is to a borrowable book. No single official report has been found yet.",
+   "links": [
+    {
+     "label": "Borrow the book",
+     "url": "https://archive.org/details/acresofskinhuman00alle"
+    }
+   ]
+  },
+  {
+   "id": "doc-23",
+   "nums": [
+    23
+   ],
+   "title": "Willowbrook hepatitis studies",
+   "year": 1970,
+   "shelf": "body",
+   "shows": "Doctors gave hepatitis to children with disabilities at a New York state school to study it.",
+   "mind": "The doctors said parents agreed and most children would have caught it anyway. Critics say parents had little real choice.",
+   "links": []
+  },
+  {
+   "id": "doc-24",
+   "nums": [
+    24
+   ],
+   "title": "Milgram’s obedience experiments",
+   "year": 1963,
+   "shelf": "mind",
+   "shows": "Ordinary people kept giving what they thought were painful shocks because a man in a lab coat told them to.",
+   "mind": "Later looks at the recordings show many people doubted the shocks were real.",
+   "links": [
+    {
+     "label": "Yale archives",
+     "url": "https://archives.yale.edu/repositories/12/resources/4865"
+    }
+   ]
+  },
+  {
+   "id": "doc-25",
+   "nums": [
+    25
+   ],
+   "title": "Stanford Prison Experiment",
+   "year": 1971,
+   "shelf": "mind",
+   "shows": "College students played guards and prisoners, and it was stopped after six days.",
+   "mind": "Recordings later showed guards were coached. Many experts no longer trust it.",
+   "links": [
+    {
+     "label": "Stanford’s own archive",
+     "url": "https://exhibits.stanford.edu/spe"
+    }
+   ]
+  },
+  {
+   "id": "doc-26",
+   "nums": [
+    26
+   ],
+   "title": "Mengele’s twin experiments",
+   "year": 1944,
+   "shelf": "atro",
+   "shows": "What is known about the experiments on twins at Auschwitz, from survivors and surviving records.",
+   "mind": "No complete set of his files survives.",
+   "links": [
+    {
+     "label": "U.S. Holocaust Museum",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/josef-mengele"
+    }
+   ]
+  },
+  {
+   "id": "doc-27",
+   "nums": [
+    27
+   ],
+   "title": "Pfizer vaccine safety report",
+   "year": 2021,
+   "shelf": "med",
+   "shows": "Pfizer’s report to the FDA on problems reported after the first months of its COVID vaccine.",
+   "mind": "The long list at the end is things to watch for. It is not a list of proven side effects.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://phmpt.org/wp-content/uploads/2021/11/5.3.6-postmarketing-experience.pdf"
+    }
+   ],
+   "also": [
+    "covid-intel",
+    "doc-111"
+   ]
+  },
+  {
+   "id": "doc-28",
+   "nums": [
+    28
+   ],
+   "title": "Framingham Heart Study",
+   "year": 1948,
+   "shelf": "med",
+   "shows": "The study of one Massachusetts town that taught doctors what causes heart disease.",
+   "mind": "Patient records are private. The findings are public.",
+   "links": [
+    {
+     "label": "Study website",
+     "url": "https://www.framinghamheartstudy.org/"
+    }
+   ]
+  },
+  {
+   "id": "doc-29",
+   "nums": [
+    29
+   ],
+   "title": "Nurses’ Health Study",
+   "year": 1976,
+   "shelf": "med",
+   "shows": "One of the longest studies of women’s health, following more than 100,000 nurses.",
+   "mind": "Patient records are private. The findings are public.",
+   "links": [
+    {
+     "label": "Study website",
+     "url": "https://nurseshealthstudy.org/"
+    }
+   ]
+  },
+  {
+   "id": "doc-30",
+   "nums": [
+    30
+   ],
+   "title": "The sugar industry papers",
+   "year": 2016,
+   "shelf": "corp",
+   "shows": "Old letters show the sugar industry paid Harvard researchers in the 1960s to play down sugar’s role in heart disease.",
+   "mind": "Some historians say paying for studies was normal then, and the case is less simple.",
+   "links": [
+    {
+     "label": "JAMA paper",
+     "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2548255"
+    }
+   ]
+  },
+  {
+   "id": "doc-31",
+   "nums": [
+    31
+   ],
+   "title": "Tobacco industry documents",
+   "year": 1998,
+   "shelf": "corp",
+   "shows": "Millions of pages the cigarette makers had to hand over. They show what the companies knew about cancer and nicotine.",
+   "links": [
+    {
+     "label": "Industry documents library",
+     "url": "https://www.industrydocuments.ucsf.edu/tobacco/"
+    }
+   ]
+  },
+  {
+   "id": "doc-32",
+   "nums": [
+    32
+   ],
+   "title": "Exxon climate documents",
+   "year": 1982,
+   "shelf": "corp",
+   "shows": "Exxon’s own scientists made good predictions about global warming decades ago.",
+   "mind": "Exxon says its critics cherry-pick, and that its work was open and published.",
+   "links": [
+    {
+     "label": "Exxon documents",
+     "url": "https://www.climatefiles.com/exxonmobil/"
+    }
+   ]
+  },
+  {
+   "id": "doc-33",
+   "nums": [
+    33
+   ],
+   "title": "Purdue Pharma and OxyContin",
+   "year": 2020,
+   "shelf": "corp",
+   "shows": "Court and government records on how OxyContin was sold. The company pleaded guilty to federal crimes in 2007 and 2020.",
+   "links": [
+    {
+     "label": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/opioid-manufacturer-purdue-pharma-pleads-guilty-fraud-and-kickback-conspiracies"
+    },
+    {
+     "label": "Industry documents library",
+     "url": "https://www.industrydocuments.ucsf.edu/opioids/"
+    }
+   ],
+   "also": [
+    "doc-82"
+   ]
+  },
+  {
+   "id": "doc-34",
+   "nums": [
+    34
+   ],
+   "title": "Leaded gasoline",
+   "year": 1985,
+   "shelf": "corp",
+   "shows": "How lead got into gasoline in the 1920s, what was known about the danger, and how long it took to get it out.",
+   "links": [
+    {
+     "label": "EPA history",
+     "url": "https://www.epa.gov/archive/epa/aboutepa/lead-poisoning-historical-perspective.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-35",
+   "nums": [
+    35
+   ],
+   "title": "Thalidomide",
+   "year": 1962,
+   "shelf": "med",
+   "shows": "The drug that caused thousands of birth defects overseas, and the FDA reviewer who kept it off the U.S. market.",
+   "links": [
+    {
+     "label": "FDA",
+     "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+    }
+   ]
+  },
+  {
+   "id": "doc-36",
+   "nums": [
+    36
+   ],
+   "title": "DES",
+   "year": 1971,
+   "shelf": "med",
+   "shows": "A drug given to pregnant women for decades, later tied to a rare cancer in their daughters.",
+   "links": [
+    {
+     "label": "National Cancer Institute",
+     "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/hormones/des-fact-sheet"
+    }
+   ]
+  },
+  {
+   "id": "doc-37",
+   "nums": [
+    37
+   ],
+   "title": "Human radiation experiments",
+   "year": 1995,
+   "shelf": "body",
+   "shows": "The federal report on Cold War radiation tests done on people, many of whom were never told.",
+   "links": [],
+   "read": [
+    {
+     "id": "human-radiation",
+     "label": "Read it here in full"
+    }
+   ]
+  },
+  {
+   "id": "doc-39",
+   "nums": [
+    39,
+    139
+   ],
+   "title": "The “28 Pages” and the 9/11 hearings",
+   "year": 2016,
+   "shelf": "sept11",
+   "shows": "The long-secret pages on possible Saudi ties to the hijackers, plus the 9/11 Commission’s public hearings.",
+   "mind": "The pages list leads, not findings. The Commission later said it found no evidence the Saudi government as an institution funded the attack. The Commission’s report is in the library in full.",
+   "links": [
+    {
+     "label": "The 28 Pages (PDF)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/documents/CRPT-107srpt351-5.pdf"
+    },
+    {
+     "label": "9/11 records",
+     "url": "https://www.archives.gov/research/9-11"
+    },
+    {
+     "label": "Joint Inquiry report",
+     "url": "https://www.congress.gov/107/crpt/hrpt792/CRPT-107hrpt792.pdf"
+    },
+    {
+     "label": "9/11 Commission archive",
+     "url": "https://govinfo.library.unt.edu/911/archive/index.htm"
+    },
+    {
+     "label": "Scan of the 28 Pages",
+     "url": "https://archive.org/details/declasspart4_201904"
+    }
+   ],
+   "by": "Congress and the 9/11 Commission",
+   "also": [
+    "sept11-commission",
+    "sept11-fbi-files",
+    "sept11-families"
+   ],
+   "read": [
+    {
+     "id": "nine-eleven-commission",
+     "label": "Read here: The 9/11 Commission Report"
+    }
+   ]
+  },
+  {
+   "id": "doc-40",
+   "nums": [
+    40
+   ],
+   "title": "Fed crisis transcripts",
+   "year": 2008,
+   "shelf": "money",
+   "shows": "Word-for-word records of the Federal Reserve’s meetings as the economy came apart.",
+   "links": [
+    {
+     "label": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm"
+    }
+   ]
+  },
+  {
+   "id": "doc-41",
+   "nums": [
+    41
+   ],
+   "title": "Operation Car Wash",
+   "year": 2014,
+   "shelf": "money",
+   "shows": "Brazil’s huge bribery case, which reached companies and leaders across Latin America.",
+   "mind": "Many convictions were later thrown out, and the judge was found to be biased.",
+   "links": [
+    {
+     "label": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/odebrecht-and-braskem-plead-guilty-and-agree-pay-least-35-billion-global-penalties-resolve"
+    }
+   ]
+  },
+  {
+   "id": "doc-42",
+   "nums": [
+    42
+   ],
+   "title": "The Epstein records",
+   "year": 2024,
+   "shelf": "rights",
+   "shows": "Court and government records released by the Justice Department.",
+   "mind": "A name in an address book or flight log is not proof of anything. We link only to official releases and keep no list of names.",
+   "links": [
+    {
+     "label": "Justice Department",
+     "url": "https://www.justice.gov/epstein"
+    }
+   ],
+   "also": [
+    "doc-43",
+    "doc-44"
+   ]
+  },
+  {
+   "id": "doc-43",
+   "nums": [
+    43
+   ],
+   "title": "The Maxwell trial",
+   "year": 2021,
+   "shelf": "rights",
+   "shows": "Ghislaine Maxwell was convicted of helping Jeffrey Epstein abuse girls and got 20 years.",
+   "mind": "Some exhibits are sealed to protect victims.",
+   "links": [
+    {
+     "label": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
+    }
+   ],
+   "also": [
+    "doc-42",
+    "doc-44"
+   ]
+  },
+  {
+   "id": "doc-44",
+   "nums": [
+    44
+   ],
+   "title": "Maxwell’s deposition",
+   "year": 2020,
+   "shelf": "rights",
+   "shows": "Her sworn answers from an earlier civil lawsuit, unsealed in 2020.",
+   "mind": "This is a separate case from the criminal trial.",
+   "links": [
+    {
+     "label": "Court file",
+     "url": "https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/"
+    }
+   ],
+   "also": [
+    "doc-42",
+    "doc-43"
+   ]
+  },
+  {
+   "id": "doc-45",
+   "nums": [
+    45
+   ],
+   "title": "The Lockerbie bombing",
+   "year": 2001,
+   "shelf": "war",
+   "shows": "Court rulings on the 1988 bombing of Pan Am 103, which killed 270 people.",
+   "mind": "Some victims’ relatives still question the conviction.",
+   "links": []
+  },
+  {
+   "id": "doc-46",
+   "nums": [
+    46
+   ],
+   "title": "Iraq and Afghanistan war logs",
+   "year": 2010,
+   "shelf": "war",
+   "shows": "Leaked field reports from both wars.",
+   "mind": "We do not host or link the leaked files. Each entry is one unit’s report, not a checked fact.",
+   "links": []
+  },
+  {
+   "id": "doc-47",
+   "nums": [
+    47
+   ],
+   "title": "SIGAR and the Afghanistan Papers",
+   "year": 2019,
+   "shelf": "war",
+   "shows": "The government’s own watchdog on 20 years of waste in Afghanistan, and interviews where officials admitted it was going badly.",
+   "links": [
+    {
+     "label": "SIGAR",
+     "url": "https://www.sigar.mil/"
+    },
+    {
+     "label": "The interviews (Washington Post)",
+     "url": "https://www.washingtonpost.com/graphics/2019/investigations/afghanistan-papers/documents-database/"
+    }
+   ]
+  },
+  {
+   "id": "doc-48",
+   "nums": [
+    48
+   ],
+   "title": "Nixon and the 1968 peace talks",
+   "year": 1968,
+   "shelf": "wh",
+   "shows": "Evidence that Nixon’s campaign secretly urged South Vietnam to stay away from peace talks before the election.",
+   "mind": "The contacts are well documented. Whether they changed the outcome is still argued.",
+   "links": [
+    {
+     "label": "Nixon Library",
+     "url": "https://www.nixonlibrary.gov/"
+    }
+   ]
+  },
+  {
+   "id": "doc-49",
+   "nums": [
+    49
+   ],
+   "title": "Chiquita’s payments in Colombia",
+   "year": 2007,
+   "shelf": "corp",
+   "shows": "The banana company pleaded guilty to paying a group the U.S. had labeled terrorists.",
+   "mind": "Chiquita says it paid to protect its workers.",
+   "links": [
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/project/chiquita-papers"
+    }
+   ]
+  },
+  {
+   "id": "doc-51",
+   "nums": [
+    51
+   ],
+   "title": "The Flint water crisis",
+   "year": 2016,
+   "shelf": "safe",
+   "shows": "State emails and reports on how Flint, Michigan ended up with lead in its water.",
+   "links": [
+    {
+     "label": "State of Michigan",
+     "url": "https://www.michigan.gov/flintwater"
+    }
+   ]
+  },
+  {
+   "id": "doc-52",
+   "nums": [
+    52
+   ],
+   "title": "Hinkley and PG&E",
+   "year": 1996,
+   "shelf": "corp",
+   "shows": "State cleanup records from the California town in “Erin Brockovich,” where a utility polluted the groundwater.",
+   "links": [
+    {
+     "label": "California water board",
+     "url": "https://www.waterboards.ca.gov/lahontan/water_issues/projects/pge/"
+    }
+   ]
+  },
+  {
+   "id": "doc-53",
+   "nums": [
+    53
+   ],
+   "title": "Love Canal",
+   "year": 1978,
+   "shelf": "safe",
+   "shows": "A neighborhood built on a chemical dump in New York. It led to the Superfund cleanup law.",
+   "links": [
+    {
+     "label": "EPA",
+     "url": "https://www.epa.gov/archive/epa/aboutepa/love-canal-tragedy.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-54",
+   "nums": [
+    54
+   ],
+   "title": "Three Mile Island and Chernobyl",
+   "year": 1979,
+   "shelf": "safe",
+   "shows": "Official reports on the two best-known nuclear power accidents, one in Pennsylvania and one in Soviet Ukraine.",
+   "mind": "These were very different in scale. Three Mile Island released little radiation.",
+   "links": [
+    {
+     "label": "Nuclear Regulatory Commission",
+     "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+    },
+    {
+     "label": "Chernobyl report (UN agency)",
+     "url": "https://www-pub.iaea.org/MTCD/publications/PDF/Pub913e_web.pdf"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/needforchangeleg00unitrich"
+    }
+   ],
+   "read": [
+    {
+     "id": "kemeny-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/kemeny-report.webp"
+  },
+  {
+   "id": "doc-55",
+   "nums": [
+    55
+   ],
+   "title": "DuPont and “forever chemicals”",
+   "year": 2005,
+   "shelf": "corp",
+   "shows": "Records on the Teflon chemical PFOA, which got into drinking water and people’s blood.",
+   "links": [
+    {
+     "label": "EPA",
+     "url": "https://www.epa.gov/enforcement/ei-dupont-de-nemours-and-company-pfoa-settlements"
+    }
+   ]
+  },
+  {
+   "id": "doc-56",
+   "nums": [
+    56
+   ],
+   "title": "The Monsanto Papers",
+   "year": 2017,
+   "shelf": "corp",
+   "shows": "Company emails from the lawsuits over Roundup weed killer.",
+   "mind": "Experts disagree on cancer. A World Health Organization panel said it probably can cause it. The EPA said it is not likely to.",
+   "links": [
+    {
+     "label": "Industry documents library",
+     "url": "https://www.industrydocuments.ucsf.edu/chemical/"
+    }
+   ]
+  },
+  {
+   "id": "doc-57",
+   "nums": [
+    57
+   ],
+   "title": "Chevron and Ecuador",
+   "year": 2018,
+   "shelf": "corp",
+   "shows": "A long fight over oil pollution in the Amazon and a $9.5 billion judgment.",
+   "mind": "U.S. courts found the judgment was won by fraud. That did not settle who is responsible for the pollution.",
+   "links": [
+    {
+     "label": "Arbitration court",
+     "url": "https://pca-cpa.org/en/cases/49/"
+    }
+   ]
+  },
+  {
+   "id": "doc-58",
+   "nums": [
+    58
+   ],
+   "title": "London’s Great Smog",
+   "year": 1952,
+   "shelf": "safe",
+   "shows": "Five days of smog that killed thousands and led to clean air laws.",
+   "mind": "The first count was about 4,000 deaths. Later studies say up to 12,000.",
+   "links": [
+    {
+     "label": "UK weather service",
+     "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/case-studies/great-smog"
+    }
+   ]
+  },
+  {
+   "id": "doc-59",
+   "nums": [
+    59
+   ],
+   "title": "Nazi war crimes evidence",
+   "year": 1946,
+   "shelf": "atro",
+   "shows": "Captured German records gathered for the Nuremberg trials.",
+   "mind": "These cover far more than the regular German army.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/NaziConspiracyAndAggression"
+    }
+   ]
+  },
+  {
+   "id": "doc-60",
+   "nums": [
+    60
+   ],
+   "title": "The Armenian genocide: U.S. records",
+   "year": 1915,
+   "shelf": "atro",
+   "shows": "What American diplomats saw and reported as it happened, and the ambassador’s own book.",
+   "mind": "Turkey rejects the word genocide. The U.S. formally recognized it in 2021.",
+   "links": [
+    {
+     "label": "State Department cables",
+     "url": "https://history.state.gov/historicaldocuments/frus1915Supp"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/AmbassadorMorgenthausStory"
+    }
+   ],
+   "read": [
+    {
+     "id": "55343",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/55343.webp"
+  },
+  {
+   "id": "doc-61",
+   "nums": [
+    61
+   ],
+   "title": "Rwanda: the warnings",
+   "year": 1994,
+   "shelf": "atro",
+   "shows": "Cables and files showing what the U.S. and UN knew before and during the genocide.",
+   "links": [
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB53/"
+    }
+   ]
+  },
+  {
+   "id": "doc-62",
+   "nums": [
+    62
+   ],
+   "title": "Srebrenica",
+   "year": 2001,
+   "shelf": "atro",
+   "shows": "The war crimes court’s case on the 1995 killing of more than 7,000 Bosnian Muslim men and boys.",
+   "links": [
+    {
+     "label": "War crimes court",
+     "url": "https://www.icty.org/en/case/krstic"
+    }
+   ]
+  },
+  {
+   "id": "doc-63",
+   "nums": [
+    63
+   ],
+   "title": "The Holodomor",
+   "year": 1933,
+   "shelf": "atro",
+   "shows": "Records of the famine that killed millions in Soviet Ukraine, and the reporter who told the world.",
+   "mind": "Historians agree Stalin’s policies caused it. They differ on whether it fits the legal meaning of genocide.",
+   "links": [
+    {
+     "label": "Gareth Jones archive",
+     "url": "https://www.garethjones.org/"
+    },
+    {
+     "label": "Library of Congress",
+     "url": "https://www.loc.gov/exhibits/archives/ukra.html"
+    }
+   ],
+   "also": [
+    "doc-70"
+   ]
+  },
+  {
+   "id": "doc-64",
+   "nums": [
+    64
+   ],
+   "title": "Unit 731",
+   "year": 1947,
+   "shelf": "atro",
+   "shows": "U.S. records on Japan’s germ warfare unit, which killed thousands of prisoners, and the deal to protect its scientists.",
+   "links": [
+    {
+     "label": "National Archives",
+     "url": "https://www.archives.gov/files/iwg/japanese-war-crimes/select-documents.pdf"
+    }
+   ]
+  },
+  {
+   "id": "doc-65",
+   "nums": [
+    65,
+    91
+   ],
+   "title": "The Katyn massacre",
+   "year": 1952,
+   "shelf": "atro",
+   "shows": "Soviet police killed about 22,000 Polish officers and leaders in 1940, then blamed Germany. Moscow admitted it in 1990.",
+   "links": [
+    {
+     "label": "National Archives",
+     "url": "https://www.archives.gov/research/foreign-policy/katyn-massacre"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/KatynForestMassacreHearings"
+    }
+   ],
+   "also": [
+    "doc-70"
+   ],
+   "read": [
+    {
+     "id": "katyn-hearings-1",
+     "label": "Read here: The Katyn hearings, Parts 1–4"
+    },
+    {
+     "id": "katyn-hearings-2",
+     "label": "Read here: Parts 5–7"
+    }
+   ],
+   "cover": "assets/documents/katyn-hearings-1.webp"
+  },
+  {
+   "id": "doc-67",
+   "nums": [
+    67
+   ],
+   "title": "Chile and the 1973 coup",
+   "year": 1975,
+   "shelf": "war",
+   "shows": "Released U.S. files on secret efforts against Chile’s elected president.",
+   "mind": "The files show the U.S. worked to weaken him. They do not show it ran the coup itself.",
+   "links": [
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB8/nsaebb8i.htm"
+    },
+    {
+     "label": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94chile.pdf"
+    }
+   ],
+   "also": [
+    "doc-105",
+    "doc-68"
+   ],
+   "read": [
+    {
+     "id": "chile-covert-action",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/chile-covert-action.webp"
+  },
+  {
+   "id": "doc-68",
+   "nums": [
+    68
+   ],
+   "title": "Argentina: Nunca Más",
+   "year": 1984,
+   "shelf": "atro",
+   "shows": "The national report on people who “disappeared” under military rule.",
+   "mind": "The report lists almost 9,000. Human rights groups say up to 30,000.",
+   "links": [
+    {
+     "label": "The report in English",
+     "url": "http://www.desaparecidos.org/nuncamas/web/english/library/nevagain/nevagain_001.htm"
+    }
+   ],
+   "also": [
+    "doc-105"
+   ]
+  },
+  {
+   "id": "doc-69",
+   "nums": [
+    69
+   ],
+   "title": "The Stasi files",
+   "year": 1990,
+   "shelf": "spy",
+   "shows": "The East German secret police kept files on millions of its own people. They can now ask to read them.",
+   "mind": "Personal files are protected by privacy rules.",
+   "links": [
+    {
+     "label": "Stasi archive",
+     "url": "https://www.stasi-unterlagen-archiv.de/en/archives/"
+    }
+   ]
+  },
+  {
+   "id": "doc-70",
+   "nums": [
+    70
+   ],
+   "title": "Stalin’s secret police files",
+   "year": 1937,
+   "shelf": "atro",
+   "shows": "Soviet records on the Great Purge, when hundreds of thousands were shot.",
+   "links": [
+    {
+     "label": "Library of Congress",
+     "url": "https://www.loc.gov/exhibits/archives/intn.html"
+    }
+   ],
+   "also": [
+    "doc-65",
+    "doc-63"
+   ]
+  },
+  {
+   "id": "doc-71",
+   "nums": [
+    71
+   ],
+   "title": "Asch’s conformity studies",
+   "year": 1951,
+   "shelf": "mind",
+   "shows": "People gave answers they could see were wrong because everyone else did.",
+   "mind": "Most answers were still correct, and later results vary by country and era.",
+   "links": [
+    {
+     "label": "Explained",
+     "url": "https://www.simplypsychology.org/asch-conformity.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-72",
+   "nums": [
+    72
+   ],
+   "title": "The Hawthorne studies",
+   "year": 1939,
+   "shelf": "mind",
+   "shows": "The factory studies behind the idea that people work harder when they are watched.",
+   "mind": "Later looks at the numbers found little sign of that effect.",
+   "links": [
+    {
+     "label": "Borrow the book",
+     "url": "https://archive.org/details/managementworker00roet"
+    }
+   ]
+  },
+  {
+   "id": "doc-74",
+   "nums": [
+    74
+   ],
+   "title": "The Robbers Cave experiment",
+   "year": 1954,
+   "shelf": "mind",
+   "shows": "Two groups of boys at summer camp became enemies, then made peace by solving problems together.",
+   "mind": "The researchers pushed the conflict along more than they first let on.",
+   "links": [
+    {
+     "label": "Read the study",
+     "url": "https://psychclassics.yorku.ca/Sherif/"
+    }
+   ]
+  },
+  {
+   "id": "doc-75",
+   "nums": [
+    75
+   ],
+   "title": "The Mozart effect",
+   "year": 1993,
+   "shelf": "mind",
+   "shows": "The study that made people think classical music makes babies smarter.",
+   "mind": "It tested college students for about 15 minutes, not babies, and later studies found little.",
+   "links": [
+    {
+     "label": "Original paper",
+     "url": "https://www.nature.com/articles/365611a0",
+     "unchecked": true
+    }
+   ]
+  },
+  {
+   "id": "doc-76",
+   "nums": [
+    76
+   ],
+   "title": "The marshmallow test, redone",
+   "year": 2018,
+   "shelf": "mind",
+   "shows": "Kids who could wait for a second marshmallow were said to do better in life. A bigger study found much less to it.",
+   "mind": "Family background explained most of the difference.",
+   "links": [
+    {
+     "label": "The 2018 study",
+     "url": "https://journals.sagepub.com/doi/10.1177/0956797618761661"
+    }
+   ]
+  },
+  {
+   "id": "doc-77",
+   "nums": [
+    77
+   ],
+   "title": "AllTrials",
+   "year": 2013,
+   "shelf": "med",
+   "shows": "A campaign to make drug companies publish every study, including the ones that fail.",
+   "mind": "This is a campaign, not one document.",
+   "links": [
+    {
+     "label": "AllTrials",
+     "url": "https://www.alltrials.net/"
+    }
+   ]
+  },
+  {
+   "id": "doc-78",
+   "nums": [
+    78
+   ],
+   "title": "Redoing 100 psychology studies",
+   "year": 2015,
+   "shelf": "mind",
+   "shows": "Scientists repeated 100 published studies. Only about 36% held up by the usual test.",
+   "mind": "Other ways of measuring gave somewhat better results.",
+   "links": [
+    {
+     "label": "Project files",
+     "url": "https://osf.io/ezcuj/"
+    }
+   ],
+   "also": [
+    "doc-79"
+   ]
+  },
+  {
+   "id": "doc-79",
+   "nums": [
+    79
+   ],
+   "title": "Why Most Published Research Findings Are False",
+   "year": 2005,
+   "shelf": "mind",
+   "shows": "A famous paper on why so many studies turn out wrong.",
+   "mind": "It is an argument built on math, not a count of bad studies.",
+   "links": [
+    {
+     "label": "Read the paper (free)",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124"
+    }
+   ],
+   "also": [
+    "doc-78"
+   ]
+  },
+  {
+   "id": "doc-80",
+   "nums": [
+    80
+   ],
+   "title": "Henrietta Lacks",
+   "year": 1951,
+   "shelf": "body",
+   "shows": "Doctors took her cancer cells without asking. They became one of the most important tools in medicine.",
+   "mind": "This was common practice then. Her family settled with one company in 2023.",
+   "links": [
+    {
+     "label": "Johns Hopkins",
+     "url": "https://www.hopkinsmedicine.org/henrietta-lacks"
+    }
+   ]
+  },
+  {
+   "id": "doc-81",
+   "nums": [
+    81
+   ],
+   "title": "Vioxx",
+   "year": 2004,
+   "shelf": "corp",
+   "shows": "Records on a painkiller pulled from the market after it was tied to heart attacks.",
+   "links": [
+    {
+     "label": "Industry documents library",
+     "url": "https://www.industrydocuments.ucsf.edu/drug/"
+    }
+   ]
+  },
+  {
+   "id": "doc-82",
+   "nums": [
+    82
+   ],
+   "title": "Drug company payments to doctors",
+   "year": 2013,
+   "shelf": "corp",
+   "shows": "Look up what drug and device companies paid any doctor.",
+   "mind": "A payment is not proof of wrongdoing.",
+   "links": [
+    {
+     "label": "Search the payments",
+     "url": "https://openpaymentsdata.cms.gov/"
+    }
+   ],
+   "also": [
+    "doc-33"
+   ]
+  },
+  {
+   "id": "doc-83",
+   "nums": [
+    83
+   ],
+   "title": "Boeing 737 MAX",
+   "year": 2020,
+   "shelf": "corp",
+   "shows": "The House report on the design choices and weak oversight behind two crashes that killed 346 people.",
+   "links": [
+    {
+     "label": "House report (PDF)",
+     "url": "https://democrats-transportation.house.gov/imo/media/doc/2020.09.15%20FINAL%20737%20MAX%20Report%20for%20Public%20Release.pdf"
+    },
+    {
+     "label": "FAA records",
+     "url": "https://www.faa.gov/foia/electronic_reading_room/boeing_reading_room"
+    }
+   ]
+  },
+  {
+   "id": "doc-84",
+   "nums": [
+    84
+   ],
+   "title": "Juul’s marketing records",
+   "year": 2022,
+   "shelf": "corp",
+   "shows": "Company records on how Juul sold vaping and reached teenagers.",
+   "mind": "Juul settled and denied targeting kids.",
+   "links": [
+    {
+     "label": "Industry documents library",
+     "url": "https://www.industrydocuments.ucsf.edu/tobacco/collections/juul-labs-collection/"
+    }
+   ]
+  },
+  {
+   "id": "doc-85",
+   "nums": [
+    85
+   ],
+   "title": "The Facebook whistleblower",
+   "year": 2021,
+   "shelf": "corp",
+   "shows": "Testimony about what the company’s own research said about Instagram and teens.",
+   "mind": "Meta said the studies were small and taken out of context.",
+   "links": [
+    {
+     "label": "Senate hearing",
+     "url": "https://www.commerce.senate.gov/2021/10/protecting%20kids%20online:%20testimony%20from%20a%20facebook%20whistleblower"
+    }
+   ]
+  },
+  {
+   "id": "doc-86",
+   "nums": [
+    86
+   ],
+   "title": "Cambridge Analytica",
+   "year": 2019,
+   "shelf": "corp",
+   "shows": "The British Parliament’s report on how millions of Facebook users’ data was taken for political ads.",
+   "mind": "How much the ads changed any vote was never shown.",
+   "links": [
+    {
+     "label": "UK Parliament report",
+     "url": "https://publications.parliament.uk/pa/cm201719/cmselect/cmcumeds/1791/179102.htm"
+    }
+   ]
+  },
+  {
+   "id": "doc-87",
+   "nums": [
+    87
+   ],
+   "title": "Google’s Meena chatbot",
+   "year": 2020,
+   "shelf": "mind",
+   "shows": "Conversations from an early AI chatbot, released with the research.",
+   "links": [
+    {
+     "label": "Conversations (Google)",
+     "url": "https://github.com/google-research/google-research/tree/master/meena"
+    }
+   ]
+  },
+  {
+   "id": "doc-88",
+   "nums": [
+    88
+   ],
+   "title": "National Park cold cases",
+   "year": 2024,
+   "shelf": "rights",
+   "shows": "The Park Service’s official list of unsolved cases.",
+   "mind": "Claims of a hidden pattern come from books, not from these files.",
+   "links": [
+    {
+     "label": "National Park Service",
+     "url": "https://www.nps.gov/orgs/1563/cold-cases.htm"
+    }
+   ]
+  },
+  {
+   "id": "doc-90",
+   "nums": [
+    90
+   ],
+   "title": "Project Blue Book",
+   "year": 1969,
+   "shelf": "ufo",
+   "shows": "The Air Force looked into 12,618 UFO reports from 1947 to 1969. 701 were never explained.",
+   "mind": "The Air Force found no sign of a threat or of visitors from space. A 1956 book by the man who ran it is in the library in full.",
+   "links": [
+    {
+     "label": "National Archives",
+     "url": "https://www.archives.gov/research/military/air-force/ufos"
+    },
+    {
+     "label": "Blue Book Special Report 14",
+     "url": "https://archive.org/details/ProjectBlueBookSpecialReport14"
+    }
+   ],
+   "also": [
+    "doc-17",
+    "doc-18"
+   ],
+   "read": [
+    {
+     "id": "17346",
+     "label": "Read here: The 1956 book"
+    }
+   ]
+  },
+  {
+   "id": "doc-92",
+   "nums": [
+    92
+   ],
+   "title": "Enigma and Bletchley Park",
+   "year": 1945,
+   "shelf": "spy",
+   "shows": "How British codebreakers read Germany’s secret messages.",
+   "links": [
+    {
+     "label": "Bletchley Park",
+     "url": "https://bletchleypark.org.uk/"
+    }
+   ]
+  },
+  {
+   "id": "doc-93",
+   "nums": [
+    93
+   ],
+   "title": "Scientology in court",
+   "year": 1989,
+   "shelf": "rights",
+   "shows": "The Supreme Court ruled that payments for church counseling sessions were not tax-deductible gifts.",
+   "mind": "The IRS and the church settled in 1993, and the church became tax-exempt. This is one case of many.",
+   "links": [
+    {
+     "label": "Supreme Court ruling",
+     "url": "https://supreme.justia.com/cases/federal/us/490/680/"
+    }
+   ]
+  },
+  {
+   "id": "doc-94",
+   "nums": [
+    94
+   ],
+   "title": "The State Department cables",
+   "year": 2010,
+   "shelf": "war",
+   "shows": "Leaked messages from U.S. embassies around the world.",
+   "mind": "We do not host or link the leaked files. A cable can pass along a rumor.",
+   "links": []
+  },
+  {
+   "id": "doc-95",
+   "nums": [
+    95
+   ],
+   "title": "Rebuilding Iraq: Hard Lessons",
+   "year": 2009,
+   "shelf": "war",
+   "shows": "The official history of how $50 billion was spent, and wasted, rebuilding Iraq.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/HardLessonsTheIraqReconstructionExperience"
+    }
+   ],
+   "read": [
+    {
+     "id": "hard-lessons-iraq",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/hard-lessons-iraq.webp"
+  },
+  {
+   "id": "doc-96",
+   "nums": [
+    96
+   ],
+   "title": "The Great Molasses Flood",
+   "year": 1919,
+   "shelf": "safe",
+   "shows": "A tank burst in Boston and a wave of molasses killed 21 people. The court blamed the company.",
+   "mind": "The link is to a borrowable book. The court records are still to be found.",
+   "links": [
+    {
+     "label": "Borrow the book",
+     "url": "https://archive.org/details/darktide00step"
+    }
+   ]
+  },
+  {
+   "id": "doc-97",
+   "nums": [
+    97
+   ],
+   "title": "Hillsborough",
+   "year": 2012,
+   "shelf": "safe",
+   "shows": "The report that cleared Liverpool fans of blame for a deadly stadium crush, and showed police statements were changed.",
+   "mind": "The death count is now 97.",
+   "links": [
+    {
+     "label": "UK government",
+     "url": "https://www.gov.uk/government/publications/hillsborough-the-report-of-the-hillsborough-independent-panel"
+    }
+   ]
+  },
+  {
+   "id": "doc-98",
+   "nums": [
+    98
+   ],
+   "title": "The Bengal famine",
+   "year": 1945,
+   "shelf": "atro",
+   "shows": "The official inquiry into a famine that killed millions in British India.",
+   "mind": "How much to blame wartime British policy is still argued.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/in.ernet.dli.2015.206311"
+    }
+   ]
+  },
+  {
+   "id": "doc-99",
+   "nums": [
+    99
+   ],
+   "title": "The Nuremberg Code",
+   "year": 1947,
+   "shelf": "body",
+   "shows": "Ten rules for experiments on people, written after the Nazi doctors’ trial. The first is that people must agree to it.",
+   "links": [
+    {
+     "label": "U.S. Holocaust Museum",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-code"
+    }
+   ],
+   "also": [
+    "doc-20",
+    "doc-2"
+   ],
+   "read": [
+    {
+     "id": "54905",
+     "label": "Read here: The judgment, with the Nuremberg Code (Volume II)"
+    },
+    {
+     "id": "54899",
+     "label": "Read here: The trial testimony (Volume I)"
+    }
+   ],
+   "cover": "assets/documents/54905.webp"
+  },
+  {
+   "id": "doc-101",
+   "nums": [
+    101
+   ],
+   "title": "The Watergate “Road Map”",
+   "year": 1974,
+   "shelf": "wh",
+   "shows": "The grand jury’s evidence against President Nixon, sealed until 2018.",
+   "links": [
+    {
+     "label": "National Archives",
+     "url": "https://www.archives.gov/research/investigations/watergate/roadmap"
+    }
+   ]
+  },
+  {
+   "id": "doc-102",
+   "nums": [
+    102
+   ],
+   "title": "Iran–Contra: the Walsh report",
+   "year": 1993,
+   "shelf": "wh",
+   "shows": "How Reagan officials secretly sold arms to Iran and funded rebels in Nicaragua, and who was charged.",
+   "mind": "The report found no proof that Reagan broke the law, but said he set the stage.",
+   "links": [
+    {
+     "label": "Read the report",
+     "url": "https://irp.fas.org/offdocs/walsh/"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/WalshReport"
+    }
+   ],
+   "also": [
+    "doc-129"
+   ],
+   "read": [
+    {
+     "id": "walsh-report-1",
+     "label": "Read here: The Walsh report, Volume I"
+    },
+    {
+     "id": "walsh-report-2",
+     "label": "Read here: Volume II: the court papers"
+    },
+    {
+     "id": "walsh-report-3",
+     "label": "Read here: Volume III: replies from those named"
+    }
+   ],
+   "cover": "assets/documents/walsh-report-1.webp"
+  },
+  {
+   "id": "doc-103",
+   "nums": [
+    103
+   ],
+   "title": "The 1953 Iran coup",
+   "year": 1953,
+   "shelf": "war",
+   "shows": "State Department records on the U.S. and British operation that removed Iran’s prime minister.",
+   "mind": "Historians differ on how much was the CIA and how much was Iranian politics.",
+   "links": [
+    {
+     "label": "State Department history",
+     "url": "https://history.state.gov/historicaldocuments/frus1951-54IranEd2"
+    }
+   ]
+  },
+  {
+   "id": "doc-104",
+   "nums": [
+    104
+   ],
+   "title": "Indonesia’s mass killings",
+   "year": 1965,
+   "shelf": "atro",
+   "shows": "U.S. embassy cables written while hundreds of thousands were being killed.",
+   "links": [
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/indonesia/2017-10-17/indonesia-mass-murder-1965-us-embassy-files"
+    }
+   ]
+  },
+  {
+   "id": "doc-105",
+   "nums": [
+    105
+   ],
+   "title": "Operation Condor",
+   "year": 1975,
+   "shelf": "atro",
+   "shows": "The founding record of a secret pact by South American dictators to hunt down opponents across borders.",
+   "links": [
+    {
+     "label": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/document/21754-document-01"
+    }
+   ],
+   "also": [
+    "doc-67",
+    "doc-68"
+   ]
+  },
+  {
+   "id": "doc-106",
+   "nums": [
+    106
+   ],
+   "title": "The CIA “torture report”",
+   "year": 2014,
+   "shelf": "war",
+   "shows": "The Senate’s summary of CIA detention and interrogation after 9/11. It found the methods were brutal and did not work as claimed.",
+   "mind": "The CIA and Republican members disagreed, and their replies are part of the record. The full study is still secret.",
+   "links": [
+    {
+     "label": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/2014/12/09/press-committee-releases-study-cias-detention-and-interrogation-program/"
+    },
+    {
+     "label": "Independent: task force on detainee treatment",
+     "url": "https://detaineetaskforce.org/report/"
+    }
+   ],
+   "also": [
+    "doc-142"
+   ]
+  },
+  {
+   "id": "doc-107",
+   "nums": [
+    107
+   ],
+   "title": "The Baha Mousa inquiry",
+   "year": 2011,
+   "shelf": "war",
+   "shows": "An Iraqi hotel worker died in British custody with 93 injuries. This is the official inquiry.",
+   "links": [
+    {
+     "label": "UK government",
+     "url": "https://www.gov.uk/government/publications/the-baha-mousa-public-inquiry-report"
+    }
+   ]
+  },
+  {
+   "id": "doc-108",
+   "nums": [
+    108
+   ],
+   "title": "The Infected Blood inquiry",
+   "year": 2024,
+   "shelf": "med",
+   "shows": "How more than 30,000 people in Britain got HIV or hepatitis from blood treatments, and how it was covered up.",
+   "links": [
+    {
+     "label": "UK government",
+     "url": "https://www.gov.uk/government/publications/infected-blood-inquiry-reports"
+    }
+   ]
+  },
+  {
+   "id": "doc-109",
+   "nums": [
+    109
+   ],
+   "title": "Relf v. Weinberger",
+   "year": 1974,
+   "shelf": "rights",
+   "shows": "The ruling that followed the sterilization of two young Black sisters in Alabama with federal money.",
+   "links": [
+    {
+     "label": "Court ruling",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/372/1196/1421341/"
+    }
+   ],
+   "also": [
+    "doc-110"
+   ]
+  },
+  {
+   "id": "doc-110",
+   "nums": [
+    110
+   ],
+   "title": "Indian Health Service sterilizations",
+   "year": 1976,
+   "shelf": "rights",
+   "shows": "A federal audit that found 3,406 sterilizations of Native women in four areas, with poor consent forms.",
+   "mind": "The audit did not interview the women. Others say the true number is higher.",
+   "links": [
+    {
+     "label": "GAO audit",
+     "url": "https://www.gao.gov/products/hrd-77-3"
+    }
+   ],
+   "also": [
+    "doc-109"
+   ]
+  },
+  {
+   "id": "doc-111",
+   "nums": [
+    111
+   ],
+   "title": "Restoring Study 329",
+   "year": 2015,
+   "shelf": "med",
+   "shows": "Researchers went back to the raw data on Paxil for teenagers and found it did not work and was not safe.",
+   "mind": "The original authors stood by their paper.",
+   "links": [
+    {
+     "label": "Read the paper (free)",
+     "url": "https://www.bmj.com/content/351/bmj.h4320"
+    }
+   ],
+   "also": [
+    "doc-112",
+    "doc-113"
+   ]
+  },
+  {
+   "id": "doc-112",
+   "nums": [
+    112
+   ],
+   "title": "The gabapentin trials",
+   "year": 2013,
+   "shelf": "med",
+   "shows": "Company files compared with what got published. They did not match.",
+   "links": [
+    {
+     "label": "Read the paper (free)",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001378"
+    }
+   ],
+   "also": [
+    "doc-113",
+    "doc-77"
+   ]
+  },
+  {
+   "id": "doc-113",
+   "nums": [
+    113
+   ],
+   "title": "Antidepressant studies that went missing",
+   "year": 2008,
+   "shelf": "med",
+   "shows": "Studies with good results were published. Most with bad results were not.",
+   "mind": "The drugs still beat a placebo, but by less than it looked.",
+   "links": [
+    {
+     "label": "Paper summary",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18199864/"
+    }
+   ],
+   "also": [
+    "doc-112",
+    "doc-111"
+   ]
+  },
+  {
+   "id": "doc-114",
+   "nums": [
+    114
+   ],
+   "title": "The FBI and Larry Nassar",
+   "year": 2021,
+   "shelf": "rights",
+   "shows": "The Justice Department’s watchdog on how the FBI sat on gymnasts’ reports of abuse while it went on.",
+   "links": [
+    {
+     "label": "Justice Department watchdog",
+     "url": "https://oig.justice.gov/reports/investigation-and-review-federal-bureau-investigations-handling-allegations-sexual-abuse"
+    }
+   ]
+  },
+  {
+   "id": "doc-115",
+   "nums": [
+    115
+   ],
+   "title": "Indian boarding schools",
+   "year": 2022,
+   "shelf": "rights",
+   "shows": "The federal investigation of schools that took Native children from their families, and the graves found at them.",
+   "mind": "The 1928 Meriam Report, which warned about the schools, is in the library in full.",
+   "links": [
+    {
+     "label": "Interior Department",
+     "url": "https://www.bia.gov/service/federal-indian-boarding-school-initiative"
+    }
+   ],
+   "also": [
+    "doc-116",
+    "doc-110"
+   ],
+   "read": [
+    {
+     "id": "meriam-report",
+     "label": "Read here: The Meriam Report"
+    }
+   ]
+  },
+  {
+   "id": "doc-116",
+   "nums": [
+    116
+   ],
+   "title": "Canada’s residential schools",
+   "year": 2015,
+   "shelf": "rights",
+   "shows": "The national commission’s reports on what was done to Indigenous children.",
+   "links": [
+    {
+     "label": "Canada’s national centre",
+     "url": "https://nctr.ca/publications-and-reports/reports/"
+    }
+   ],
+   "also": [
+    "doc-115"
+   ]
+  },
+  {
+   "id": "doc-117",
+   "nums": [
+    117
+   ],
+   "title": "New Zealand: abuse in care",
+   "year": 2024,
+   "shelf": "rights",
+   "shows": "The inquiry into abuse in state and church homes. It estimated up to 200,000 people were harmed.",
+   "links": [
+    {
+     "label": "The inquiry",
+     "url": "https://www.abuseincare.org.nz/reports/whanaketia"
+    }
+   ]
+  },
+  {
+   "id": "doc-118",
+   "nums": [
+    118
+   ],
+   "title": "The MOVE bombing victims’ remains",
+   "year": 2022,
+   "shelf": "rights",
+   "shows": "Philadelphia’s report on how the city mishandled the remains of people killed when police bombed a house in 1985.",
+   "links": [
+    {
+     "label": "City of Philadelphia",
+     "url": "https://www.phila.gov/documents/independent-report-on-the-history-and-handling-of-move-victims-remains/"
+    }
+   ]
+  },
+  {
+   "id": "doc-119",
+   "nums": [
+    119
+   ],
+   "title": "Ferguson, Missouri",
+   "year": 2015,
+   "shelf": "rights",
+   "shows": "The Justice Department found police and courts were used to raise money, mostly from Black residents.",
+   "mind": "A separate report did not support charges against the officer who shot Michael Brown.",
+   "links": [
+    {
+     "label": "Justice Department",
+     "url": "https://www.justice.gov/sites/default/files/opa/press-releases/attachments/2015/03/04/ferguson_police_department_report.pdf"
+    }
+   ],
+   "read": [
+    {
+     "id": "ferguson-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/ferguson-report.webp"
+  },
+  {
+   "id": "doc-120",
+   "nums": [
+    120
+   ],
+   "title": "Australia’s Robodebt",
+   "year": 2023,
+   "shelf": "rights",
+   "shows": "A computer system wrongly told hundreds of thousands of people they owed the government money.",
+   "links": [
+    {
+     "label": "The royal commission",
+     "url": "https://robodebt.royalcommission.gov.au/publications/report"
+    }
+   ]
+  },
+  {
+   "id": "doc-121",
+   "nums": [
+    121
+   ],
+   "title": "The Post Office scandal",
+   "year": 2021,
+   "shelf": "rights",
+   "shows": "Britain’s post office prosecuted its own workers over money that faulty software said was missing.",
+   "links": [
+    {
+     "label": "Court ruling",
+     "url": "https://www.judiciary.uk/judgments/hamilton-others-v-post-office-limited/"
+    }
+   ]
+  },
+  {
+   "id": "doc-122",
+   "nums": [
+    122
+   ],
+   "title": "How the SEC missed Madoff",
+   "year": 2009,
+   "shelf": "money",
+   "shows": "The watchdog report on years of warnings that regulators did not follow up.",
+   "links": [
+    {
+     "label": "SEC watchdog",
+     "url": "https://www.sec.gov/oig/oig-reports-investigation-failure-madoff-ponzi-scheme"
+    }
+   ]
+  },
+  {
+   "id": "doc-123",
+   "nums": [
+    123
+   ],
+   "title": "Wells Fargo’s fake accounts",
+   "year": 2016,
+   "shelf": "money",
+   "shows": "The order that fined the bank after workers opened accounts customers never asked for.",
+   "mind": "Wells Fargo agreed to the order without admitting or denying the findings.",
+   "links": [
+    {
+     "label": "The order (PDF)",
+     "url": "https://files.consumerfinance.gov/f/documents/092016_cfpb_WFBconsentorder.pdf"
+    }
+   ]
+  },
+  {
+   "id": "doc-124",
+   "nums": [
+    124
+   ],
+   "title": "The Grenfell Tower inquiry",
+   "year": 2024,
+   "shelf": "safe",
+   "shows": "Why a London apartment fire killed 72 people, and who knew the outside panels would burn.",
+   "links": [
+    {
+     "label": "UK government",
+     "url": "https://www.gov.uk/government/publications/publication-of-the-grenfell-tower-inquiry-phase-2-report"
+    }
+   ]
+  },
+  {
+   "id": "doc-125",
+   "nums": [
+    125
+   ],
+   "title": "Challenger: the decision to launch",
+   "year": 1986,
+   "shelf": "safe",
+   "shows": "Engineers warned it was too cold to launch. The commission explains why no one stopped it.",
+   "links": [
+    {
+     "label": "NASA",
+     "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm"
+    }
+   ],
+   "read": [
+    {
+     "id": "challenger-report",
+     "label": "Read it here in full"
+    }
+   ]
+  },
+  {
+   "id": "doc-126",
+   "nums": [
+    126
+   ],
+   "title": "BP’s Texas City refinery",
+   "year": 2007,
+   "shelf": "safe",
+   "shows": "The safety board on cost cutting and warnings before an explosion that killed 15 workers.",
+   "links": [
+    {
+     "label": "Chemical Safety Board",
+     "url": "https://www.csb.gov/bp-america-texas-city-refinery-explosion/"
+    }
+   ]
+  },
+  {
+   "id": "doc-127",
+   "nums": [
+    127
+   ],
+   "title": "Deepwater Horizon",
+   "year": 2011,
+   "shelf": "safe",
+   "shows": "The president’s commission on the Gulf oil spill and the choices that led to it.",
+   "links": [
+    {
+     "label": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/GPO-OILCOMMISSION/"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/deepwatergulfoil0000unit"
+    }
+   ],
+   "read": [
+    {
+     "id": "deepwater-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/deepwater-report.webp"
+  },
+  {
+   "id": "doc-128",
+   "nums": [
+    128
+   ],
+   "title": "Jackson’s drinking water",
+   "year": 2024,
+   "shelf": "safe",
+   "shows": "The EPA watchdog on how the state and federal governments let Jackson, Mississippi’s water fail.",
+   "links": [
+    {
+     "label": "EPA",
+     "url": "https://www.epa.gov/office-inspector-general/report-state-program-deficiencies-and-inadequate-epa-oversight-state"
+    }
+   ]
+  },
+  {
+   "id": "doc-129",
+   "nums": [
+    129
+   ],
+   "title": "The Iran–Contra pardons",
+   "year": 1992,
+   "shelf": "wh",
+   "shows": "President George H. W. Bush pardoned six officials, some before trial.",
+   "mind": "Bush said they acted out of patriotism. The prosecutor called it a cover-up.",
+   "links": [
+    {
+     "label": "GovInfo",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg2606.pdf"
+    }
+   ],
+   "also": [
+    "doc-102"
+   ]
+  },
+  {
+   "id": "doc-130",
+   "nums": [
+    130
+   ],
+   "title": "The BCCI bank scandal",
+   "year": 1992,
+   "shelf": "money",
+   "shows": "The Senate report on a global bank tied to crime and spies, and why U.S. agencies were slow to act.",
+   "links": [
+    {
+     "label": "Read the report",
+     "url": "https://irp.fas.org/congress/1992_rpt/bcci/index.html"
+    }
+   ],
+   "read": [
+    {
+     "id": "bcci-affair",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/bcci-affair.webp"
+  },
+  {
+   "id": "doc-131",
+   "nums": [
+    131
+   ],
+   "title": "Panama and Noriega",
+   "year": 1989,
+   "shelf": "war",
+   "shows": "A guide to White House records on the U.S. invasion of Panama.",
+   "mind": "This is a list of records, not the records themselves.",
+   "links": [
+    {
+     "label": "Bush Library",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/foia/records-panama-operation-just-cause",
+     "unchecked": true
+    }
+   ]
+  },
+  {
+   "id": "doc-132",
+   "nums": [
+    132
+   ],
+   "title": "The Persian Gulf War",
+   "year": 1991,
+   "shelf": "war",
+   "shows": "A guide to White House records on the war to push Iraq out of Kuwait.",
+   "mind": "This is a list of records, not the records themselves.",
+   "links": [
+    {
+     "label": "Bush Library",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/foia/records-persian-gulf-conflict",
+     "unchecked": true
+    }
+   ]
+  },
+  {
+   "id": "doc-133",
+   "nums": [
+    133
+   ],
+   "title": "The Clarence Thomas hearings",
+   "year": 1991,
+   "shelf": "wh",
+   "shows": "The full Senate hearings, including Anita Hill’s testimony and Thomas’s reply.",
+   "mind": "He denied her account. The Senate confirmed him 52 to 48.",
+   "links": [
+    {
+     "label": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/GPO-CHRG-THOMAS"
+    }
+   ]
+  },
+  {
+   "id": "doc-134",
+   "nums": [
+    134
+   ],
+   "title": "The Starr report and impeachment",
+   "year": 1998,
+   "shelf": "wh",
+   "shows": "The case against President Clinton over the Lewinsky affair, and the House and Senate record.",
+   "mind": "The Senate found him not guilty on both counts. The report has explicit sexual detail.",
+   "links": [
+    {
+     "label": "The Starr report",
+     "url": "https://www.govinfo.gov/app/details/CDOC-105hdoc310"
+    },
+    {
+     "label": "House hearing",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-105hhrg53367/html/CHRG-105hhrg53367.htm"
+    },
+    {
+     "label": "Senate evidence",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-CDOC-106sdoc3/html/GPO-CDOC-106sdoc3-1.htm",
+     "unchecked": true
+    }
+   ],
+   "also": [
+    "doc-135"
+   ]
+  },
+  {
+   "id": "doc-135",
+   "nums": [
+    135
+   ],
+   "title": "Whitewater",
+   "year": 1996,
+   "shelf": "wh",
+   "shows": "Investigations of an Arkansas land deal tied to the Clintons.",
+   "mind": "The last prosecutor said there was not enough evidence to charge either of them.",
+   "links": [
+    {
+     "label": "Senate report",
+     "url": "https://www.govinfo.gov/app/details/CRPT-104srpt280"
+    },
+    {
+     "label": "Prosecutor’s statement",
+     "url": "https://www.presidency.ucsb.edu/documents/remarks-independent-counsel-robert-ray-closing-the-whitewater-investigation"
+    }
+   ],
+   "also": [
+    "doc-134"
+   ]
+  },
+  {
+   "id": "doc-136",
+   "nums": [
+    136
+   ],
+   "title": "1996 campaign money",
+   "year": 1998,
+   "shelf": "wh",
+   "shows": "The Senate’s investigation of foreign and illegal donations in the 1996 election.",
+   "mind": "The minority report says both parties had problems.",
+   "links": [
+    {
+     "label": "Read the report",
+     "url": "https://irp.fas.org/congress/1998_rpt/sgo-sir/index.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-137",
+   "nums": [
+    137
+   ],
+   "title": "Waco",
+   "year": 1996,
+   "shelf": "wh",
+   "shows": "Congress on the 1993 siege in Texas, where nearly 80 people died, and a later look at new evidence.",
+   "mind": "A special counsel in 2000 found that federal agents did not start the fire or shoot into the building.",
+   "links": [
+    {
+     "label": "1995 hearings",
+     "url": "https://www.govinfo.gov/app/details/CHRG-104hhrg24809"
+    },
+    {
+     "label": "1996 House report",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-104hrpt749/html/CRPT-104hrpt749.htm"
+    },
+    {
+     "label": "2000 House report",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-106hrpt1037/html/CRPT-106hrpt1037.htm"
+    },
+    {
+     "label": "Independent: Cato Institute on Waco",
+     "url": "https://www.cato.org/policy-analysis/no-confidence-unofficial-account-waco-incident"
+    }
+   ]
+  },
+  {
+   "id": "doc-138",
+   "nums": [
+    138
+   ],
+   "title": "Ruby Ridge",
+   "year": 1995,
+   "shelf": "wh",
+   "shows": "Senate hearings and the Justice Department’s review of a deadly 1992 standoff in Idaho.",
+   "links": [
+    {
+     "label": "Justice Department review",
+     "url": "https://www.justice.gov/sites/default/files/opr/legacy/2006/11/09/rubyreportcover_39.pdf"
+    }
+   ]
+  },
+  {
+   "id": "doc-140",
+   "nums": [
+    140
+   ],
+   "title": "The Iraq weapons that weren’t there",
+   "year": 2005,
+   "shelf": "war",
+   "shows": "Why U.S. intelligence got Iraq’s weapons so wrong, and how leaders used it.",
+   "mind": "The 2005 commission found no political pressure on analysts. The 2008 Senate reports said leaders’ claims went beyond the evidence, and some Republicans disagreed.",
+   "links": [
+    {
+     "label": "2005 commission report",
+     "url": "https://georgewbush-whitehouse.archives.gov/wmd/report.html"
+    },
+    {
+     "label": "2008 Senate reports",
+     "url": "https://www.intelligence.senate.gov/2008/06/05/press-senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence/"
+    }
+   ],
+   "read": [
+    {
+     "id": "wmd-commission",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/wmd-commission.webp"
+  },
+  {
+   "id": "doc-141",
+   "nums": [
+    141
+   ],
+   "title": "The President’s Surveillance Program",
+   "year": 2009,
+   "shelf": "spy",
+   "shows": "Five watchdogs on the secret spying without warrants that began after 9/11.",
+   "links": [
+    {
+     "label": "Justice Department watchdog",
+     "url": "https://oig.justice.gov/news/doj-oig-announces-release-partially-declassified-version-its-2009-report-presidents"
+    }
+   ],
+   "also": [
+    "doc-147",
+    "doc-7"
+   ],
+   "read": [
+    {
+     "id": "surveillance-program-2009",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/surveillance-program-2009.webp"
+  },
+  {
+   "id": "doc-142",
+   "nums": [
+    142
+   ],
+   "title": "Detainee abuse",
+   "year": 2008,
+   "shelf": "war",
+   "shows": "A bipartisan Senate report tracing harsh treatment of prisoners up to decisions by senior officials.",
+   "links": [
+    {
+     "label": "Senate report",
+     "url": "https://www.govinfo.gov/app/details/CPRT-110SPRT48761"
+    },
+    {
+     "label": "Senate hearing",
+     "url": "https://www.govinfo.gov/app/details/CHRG-110shrg47298"
+    }
+   ],
+   "also": [
+    "doc-106",
+    "doc-107"
+   ],
+   "read": [
+    {
+     "id": "detainee-hearing",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/detainee-hearing.webp"
+  },
+  {
+   "id": "doc-143",
+   "nums": [
+    143
+   ],
+   "title": "Hurricane Katrina",
+   "year": 2006,
+   "shelf": "safe",
+   "shows": "“A Failure of Initiative”: the House report on what went wrong at every level of government.",
+   "mind": "Most House Democrats refused to take part and wanted an outside commission.",
+   "links": [
+    {
+     "label": "House report",
+     "url": "https://www.loc.gov/item/2006360984/"
+    },
+    {
+     "label": "Report supplement",
+     "url": "https://www.govinfo.gov/app/details/CRPT-109hrpt396"
+    },
+    {
+     "label": "Senate hearing",
+     "url": "https://www.govinfo.gov/app/details/CHRG-109shrg27030"
+    }
+   ],
+   "read": [
+    {
+     "id": "katrina-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/katrina-report.webp"
+  },
+  {
+   "id": "doc-144",
+   "nums": [
+    144
+   ],
+   "title": "Fast and Furious",
+   "year": 2012,
+   "shelf": "wh",
+   "shows": "The watchdog report on federal agents who let guns go to Mexican cartels and lost track of them.",
+   "mind": "It found no evidence that Attorney General Holder knew about it earlier.",
+   "links": [
+    {
+     "label": "House hearing",
+     "url": "https://www.govinfo.gov/app/details/CHRG-112hhrg76369"
+    },
+    {
+     "label": "Justice Department watchdog",
+     "url": "https://oig.justice.gov/reports/2012/s1209.pdf"
+    }
+   ],
+   "read": [
+    {
+     "id": "fast-and-furious-oig",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/fast-and-furious-oig.webp"
+  },
+  {
+   "id": "doc-145",
+   "nums": [
+    145
+   ],
+   "title": "Benghazi",
+   "year": 2016,
+   "shelf": "wh",
+   "shows": "The final House report on the 2012 attack that killed four Americans in Libya, and Hillary Clinton’s testimony.",
+   "mind": "Republicans and Democrats on the committee wrote separate conclusions.",
+   "links": [
+    {
+     "label": "House report",
+     "url": "https://www.govinfo.gov/app/details/CRPT-114hrpt848"
+    },
+    {
+     "label": "Clinton’s testimony",
+     "url": "https://www.govinfo.gov/app/details/CHRG-114hhrg98884"
+    }
+   ]
+  },
+  {
+   "id": "doc-146",
+   "nums": [
+    146
+   ],
+   "title": "The IRS and political groups",
+   "year": 2013,
+   "shelf": "wh",
+   "shows": "The watchdog found the IRS used words like “Tea Party” to pick groups for extra review.",
+   "mind": "A 2017 report found left-leaning words were used too.",
+   "links": [
+    {
+     "label": "Treasury watchdog",
+     "url": "https://content.govdelivery.com/accounts/USTREASTIGTA/bulletins/7af87e",
+     "unchecked": true
+    },
+    {
+     "label": "Treasury watchdog, 2017",
+     "url": "https://www.tigta.gov/articles/press-releases/agency-statement-audit-report-review-selected-criteria-used-identify-tax/"
+    },
+    {
+     "label": "House hearing",
+     "url": "https://www.govinfo.gov/app/details/CHRG-113hhrg81742"
+    }
+   ]
+  },
+  {
+   "id": "doc-147",
+   "nums": [
+    147
+   ],
+   "title": "NSA phone records",
+   "year": 2014,
+   "shelf": "spy",
+   "shows": "A federal privacy board said collecting everyone’s phone records had no clear legal basis and did little good.",
+   "mind": "Two of the five members disagreed about the law.",
+   "links": [
+    {
+     "label": "Senate Judiciary Committee",
+     "url": "https://www.judiciary.senate.gov/imo/media/doc/PCLOBReport.pdf"
+    }
+   ],
+   "also": [
+    "doc-141",
+    "doc-7"
+   ]
+  },
+  {
+   "id": "doc-148",
+   "nums": [
+    148
+   ],
+   "title": "Phoenix VA wait times",
+   "year": 2014,
+   "shelf": "wh",
+   "shows": "The watchdog on secret waiting lists that hid how long veterans waited for care.",
+   "mind": "It could not prove that the delays caused deaths.",
+   "links": [
+    {
+     "label": "VA watchdog",
+     "url": "https://vaoig.gov/reports/audit/review-alleged-patient-deaths-patient-wait-times-and-scheduling-practices-phoenix-va"
+    }
+   ]
+  },
+  {
+   "id": "doc-149",
+   "nums": [
+    149
+   ],
+   "title": "Solyndra",
+   "year": 2015,
+   "shelf": "wh",
+   "shows": "A solar company got a $535 million federal loan guarantee and went broke. The watchdog says it misled the government.",
+   "mind": "The report also faults the Energy Department’s checking.",
+   "links": [
+    {
+     "label": "Energy Department watchdog",
+     "url": "https://www.energy.gov/ig/articles/special-report-11-0078-i"
+    }
+   ]
+  },
+  {
+   "id": "doc-150",
+   "nums": [
+    150
+   ],
+   "title": "Drone strike numbers",
+   "year": 2016,
+   "shelf": "war",
+   "shows": "President Obama’s order to report deaths from strikes outside war zones, and the count for 2016.",
+   "mind": "Outside groups counted more civilian deaths. The reporting rule was dropped in 2019.",
+   "links": [
+    {
+     "label": "The order",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2016-07-07/html/2016-16295.htm"
+    },
+    {
+     "label": "The 2016 count",
+     "url": "https://www.dni.gov/files/documents/Newsroom/Summary-of-2016-Information-Regarding-United-States-Counterterrorism-Strikes-Outside-Areas-of-Active-Hostilities.pdf"
+    },
+    {
+     "label": "Independent: the Bureau’s drone count",
+     "url": "https://www.thebureauinvestigates.com/projects/drone-war"
+    }
+   ]
+  },
+  {
+   "id": "doc-151",
+   "nums": [
+    151
+   ],
+   "title": "Hillary Clinton’s emails",
+   "year": 2018,
+   "shelf": "wh",
+   "shows": "Two watchdog reports, one on her private server and one on how the FBI handled the case.",
+   "mind": "The second report faulted FBI leaders but found no proof that bias changed the decision not to charge her.",
+   "links": [
+    {
+     "label": "State Department watchdog",
+     "url": "https://www.stateoig.gov/report/esp-16-03"
+    },
+    {
+     "label": "Justice Department watchdog",
+     "url": "https://oig.justice.gov/sites/default/files/reports/18-04.pdf"
+    }
+   ],
+   "also": [
+    "doc-152"
+   ]
+  },
+  {
+   "id": "doc-152",
+   "nums": [
+    152
+   ],
+   "title": "The Carter Page wiretaps",
+   "year": 2019,
+   "shelf": "wh",
+   "shows": "The Justice Department’s watchdog found 17 serious errors in FBI requests to wiretap a Trump campaign adviser.",
+   "mind": "It also found the FBI had a valid reason to open the case, and no proof that bias drove the decision.",
+   "links": [
+    {
+     "label": "Justice Department watchdog",
+     "url": "https://oig.justice.gov/reports/review-four-fisa-applications-and-other-aspects-fbis-crossfire-hurricane-investigation"
+    }
+   ],
+   "also": [
+    "doc-153"
+   ],
+   "read": [
+    {
+     "id": "fisa-review-2019",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/fisa-review-2019.webp"
+  },
+  {
+   "id": "doc-153",
+   "nums": [
+    153
+   ],
+   "title": "Russia and the 2016 election",
+   "year": 2020,
+   "shelf": "wh",
+   "shows": "The Senate’s bipartisan report on Russian interference and contacts with the Trump campaign.",
+   "mind": "Republican and Democratic members drew different conclusions about whether it amounted to collusion.",
+   "links": [
+    {
+     "label": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/2020/08/18/press-senate-intel-releases-volume-5-bipartisan-russia-report/"
+    }
+   ],
+   "also": [
+    "doc-152"
+   ]
+  },
+  {
+   "id": "sept11-commission",
+   "title": "The 9/11 Commission Report",
+   "year": 2004,
+   "shelf": "sept11",
+   "by": "Government commission, half Republicans and half Democrats",
+   "shows": "The main official account: the plot, the missed warnings, and the day itself.",
+   "mind": "Its two chairmen later wrote that it was set up to fail, and that the Pentagon and FAA gave it accounts that turned out to be untrue.",
+   "links": [],
+   "also": [
+    "sept11-families",
+    "sept11-cia-ig",
+    "doc-39"
+   ],
+   "read": [
+    {
+     "id": "nine-eleven-commission",
+     "label": "Read it here in full"
+    }
+   ]
+  },
+  {
+   "id": "sept11-pdb",
+   "title": "“Bin Ladin Determined to Strike in US”",
+   "year": 2001,
+   "shelf": "sept11",
+   "by": "CIA",
+   "shows": "The president’s daily briefing from August 6, 2001, five weeks before the attacks.",
+   "mind": "It warned of hijackings but gave no date, place or plan. People still argue over whether more should have been done.",
+   "links": [
+    {
+     "label": "Read the briefing",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB116/"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "sept11-cia-ig",
+   "title": "What the CIA’s watchdog found",
+   "year": 2005,
+   "shelf": "sept11",
+   "by": "CIA inspector general",
+   "shows": "The CIA’s own review of what it missed before 9/11, including not telling others that two future hijackers had reached the U.S.",
+   "mind": "It said no single person was to blame. The CIA chose not to discipline anyone.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://www.cia.gov/readingroom/docs/DOC_0006184107.pdf"
+    }
+   ],
+   "also": [
+    "sept11-fbi-ig"
+   ],
+   "read": [
+    {
+     "id": "cia-ig-911",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/cia-ig-911.webp"
+  },
+  {
+   "id": "sept11-fbi-ig",
+   "title": "What the FBI missed",
+   "year": 2006,
+   "shelf": "sept11",
+   "by": "Justice Department inspector general",
+   "shows": "How the FBI handled the clues it had, including the two hijackers living in San Diego.",
+   "links": [
+    {
+     "label": "The report",
+     "url": "https://oig.justice.gov/special/s0606/index.htm"
+    }
+   ],
+   "also": [
+    "sept11-cia-ig"
+   ]
+  },
+  {
+   "id": "sept11-fbi-files",
+   "title": "The FBI’s 9/11 files",
+   "year": 2021,
+   "shelf": "sept11",
+   "by": "FBI",
+   "shows": "Records released after victims’ families pushed for them, including the FBI’s look at Saudi contacts with the hijackers.",
+   "mind": "Saudi Arabia denies any role. The families’ lawsuit is still going, and they want more released.",
+   "links": [
+    {
+     "label": "FBI Vault",
+     "url": "https://vault.fbi.gov/9-11-attacks-investigation-and-related-materials"
+    }
+   ],
+   "also": [
+    "doc-39",
+    "sept11-families"
+   ]
+  },
+  {
+   "id": "sept11-money",
+   "title": "Following the 9/11 money",
+   "year": 2004,
+   "shelf": "sept11",
+   "by": "9/11 Commission staff",
+   "shows": "How the attacks were paid for, and how the money moved.",
+   "mind": "It could not say where al Qaeda’s money first came from.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://govinfo.library.unt.edu/911/staff_statements/911_TerrFin_Monograph.pdf"
+    }
+   ],
+   "also": [
+    "sept11-commission",
+    "doc-39"
+   ]
+  },
+  {
+   "id": "sept11-moussaoui",
+   "title": "The Moussaoui trial exhibits",
+   "year": 2006,
+   "shelf": "sept11",
+   "by": "Federal court",
+   "shows": "Evidence shown at the only U.S. criminal trial over the 9/11 plot.",
+   "links": [
+    {
+     "label": "Court exhibits",
+     "url": "https://www.vaed.uscourts.gov/notablecases/moussaoui/exhibits/"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "sept11-fema",
+   "title": "FEMA’s World Trade Center study",
+   "year": 2002,
+   "shelf": "sept11",
+   "by": "FEMA and the American Society of Civil Engineers",
+   "shows": "The first engineering study of the buildings. It said more work was needed, above all on Building 7.",
+   "mind": "It was an early look. The larger NIST study came after it.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/fema403-wtc"
+    }
+   ],
+   "also": [
+    "sept11-nist",
+    "sept11-nist7"
+   ],
+   "read": [
+    {
+     "id": "fema-wtc",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/fema-wtc.webp"
+  },
+  {
+   "id": "sept11-nist",
+   "title": "Why the Twin Towers fell",
+   "year": 2005,
+   "shelf": "sept11",
+   "by": "National Institute of Standards and Technology (government)",
+   "shows": "The official study. It says the planes cut columns and knocked off fireproofing, and fire did the rest.",
+   "mind": "NIST’s model runs up to the moment the collapse began. Critics say the fall itself was never fully explained.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1.pdf"
+    },
+    {
+     "label": "Project page",
+     "url": "https://www.nist.gov/world-trade-center-investigation"
+    }
+   ],
+   "also": [
+    "sept11-nist7",
+    "sept11-ae911"
+   ],
+   "read": [
+    {
+     "id": "nist-towers",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/nist-towers.webp"
+  },
+  {
+   "id": "sept11-nist7",
+   "title": "Building 7: the official report",
+   "year": 2008,
+   "shelf": "sept11",
+   "by": "National Institute of Standards and Technology (government)",
+   "shows": "The 47-story tower no plane hit. NIST says fires burned for hours until a key column failed.",
+   "mind": "NIST first denied the building fell at free-fall speed, then agreed that it did for about two seconds. It has withheld some of its computer model data, citing public safety.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf"
+    },
+    {
+     "label": "NIST’s questions and answers",
+     "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation"
+    }
+   ],
+   "also": [
+    "sept11-uaf7",
+    "sept11-ae911"
+   ],
+   "read": [
+    {
+     "id": "nist-wtc7",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/nist-wtc7.webp"
+  },
+  {
+   "id": "sept11-uaf7",
+   "title": "Building 7: the University of Alaska study",
+   "year": 2020,
+   "shelf": "sept11",
+   "by": "University of Alaska Fairbanks",
+   "shows": "A four-year computer study that disagrees with NIST. It says fire did not bring down Building 7 and that nearly every column failed at once.",
+   "independent": true,
+   "mind": "NIST stands by its own study. Each side disputes the other’s computer model. This one was paid for by Architects & Engineers for 9/11 Truth. NIST’s was paid for by the government.",
+   "links": [
+    {
+     "label": "Study and data",
+     "url": "https://ine.uaf.edu/wtc7"
+    }
+   ],
+   "also": [
+    "sept11-nist7",
+    "sept11-ae911"
+   ]
+  },
+  {
+   "id": "sept11-ae911",
+   "title": "Architects & Engineers for 9/11 Truth",
+   "year": 2006,
+   "shelf": "sept11",
+   "by": "Nonprofit that wants a new investigation",
+   "shows": "Thousands of building professionals who signed a call for a new investigation. They point to Building 7’s free fall, reports of molten metal and witnesses who heard explosions, and say the buildings were brought down on purpose.",
+   "independent": true,
+   "mind": "NIST rejects this. NIST also says it never tested the debris for explosive residue.",
+   "links": [
+    {
+     "label": "Their website",
+     "url": "https://www.ae911truth.org/"
+    }
+   ],
+   "also": [
+    "sept11-nist",
+    "sept11-nist7",
+    "sept11-uaf7"
+   ]
+  },
+  {
+   "id": "sept11-pentagon",
+   "title": "The Pentagon building study",
+   "year": 2003,
+   "shelf": "sept11",
+   "by": "American Society of Civil Engineers",
+   "shows": "Engineers walked the damage at the Pentagon and explained how the building held up and where it failed.",
+   "mind": "It describes damage from a jet. People who question it want the government to release more of its video.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "http://fire.nist.gov/bfrlpubs/build03/PDF/b03017.pdf"
+    }
+   ],
+   "also": [
+    "sept11-fema"
+   ]
+  },
+  {
+   "id": "sept11-air",
+   "title": "The air at Ground Zero",
+   "year": 2003,
+   "shelf": "sept11",
+   "by": "EPA inspector general",
+   "shows": "The EPA told New Yorkers the air was safe. Its own watchdog said it did not have enough data to say that, and that the White House changed its press releases.",
+   "mind": "Thousands of responders later got sick.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://www.epa.gov/sites/default/files/2015-12/documents/wtc_report_20030821.pdf"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "sept11-families",
+   "title": "The 9/11 families’ questions",
+   "year": 2004,
+   "shelf": "sept11",
+   "by": "Family Steering Committee",
+   "shows": "Relatives of the victims forced the government to create the 9/11 Commission, then graded its work and listed the questions it left open.",
+   "independent": true,
+   "links": [
+    {
+     "label": "Their website",
+     "url": "http://www.911independentcommission.org/"
+    }
+   ],
+   "also": [
+    "sept11-commission",
+    "sept11-fbi-files"
+   ]
+  },
+  {
+   "id": "sept11-pnac",
+   "title": "Rebuilding America’s Defenses",
+   "year": 2000,
+   "shelf": "sept11",
+   "by": "Project for the New American Century, a think tank",
+   "shows": "A plan for a bigger military from people who later served under President Bush. It said change would be slow without “a new Pearl Harbor.”",
+   "independent": true,
+   "mind": "Many who question the official story point to that line. The authors say the report was about military budgets.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/rebuilding-americas-defenses_202301"
+    }
+   ],
+   "also": [
+    "sept11-commission"
+   ]
+  },
+  {
+   "id": "covid-event201",
+   "title": "Event 201",
+   "year": 2019,
+   "shelf": "covid",
+   "by": "Johns Hopkins, World Economic Forum and Gates Foundation",
+   "shows": "A practice run for a made-up coronavirus pandemic, held in New York on October 18, 2019, about two months before COVID was reported.",
+   "independent": true,
+   "mind": "Hopkins says it was not a prediction. Many people find the timing, the sponsors and the topics, including how to control false information, hard to accept as chance. No record released so far shows the planners knew about the real virus.",
+   "links": [
+    {
+     "label": "The exercise and videos",
+     "url": "https://centerforhealthsecurity.org/event201/"
+    },
+    {
+     "label": "Hopkins’s statement",
+     "url": "https://www.centerforhealthsecurity.org/news/center-news/2020/2020-01-24-Statement-of-Clarification-Event201.html"
+    }
+   ],
+   "also": [
+    "covid-spars",
+    "covid-cladex",
+    "covid-crimson"
+   ]
+  },
+  {
+   "id": "covid-crimson",
+   "title": "Crimson Contagion",
+   "year": 2019,
+   "shelf": "covid",
+   "by": "U.S. Department of Health and Human Services",
+   "shows": "A government drill for a flu pandemic starting in China, run from January to August 2019. It found the country was badly unprepared.",
+   "mind": "The draft report was marked “do not distribute.” The public saw it only after COVID had spread.",
+   "links": [],
+   "also": [
+    "covid-event201"
+   ],
+   "read": [
+    {
+     "id": "crimson-contagion",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/crimson-contagion.webp"
+  },
+  {
+   "id": "covid-cladex",
+   "title": "Clade X",
+   "year": 2018,
+   "shelf": "covid",
+   "by": "Johns Hopkins Center for Health Security",
+   "shows": "A drill with former officials, built around a lab-made virus released on purpose.",
+   "independent": true,
+   "mind": "It called for faster vaccine work and stronger global health powers, ideas that returned in 2020.",
+   "links": [],
+   "also": [
+    "covid-event201",
+    "covid-darkwinter"
+   ]
+  },
+  {
+   "id": "covid-spars",
+   "title": "The SPARS Pandemic",
+   "year": 2017,
+   "shelf": "covid",
+   "by": "Johns Hopkins Center for Health Security",
+   "shows": "A made-up story set in 2025 to 2028, about a new coronavirus and how officials would talk to the public about a rushed drug and vaccine.",
+   "independent": true,
+   "mind": "Readers point to how closely parts of it match what came later. Hopkins says it was written as fiction to train health officials.",
+   "links": [
+    {
+     "label": "Read it (PDF)",
+     "url": "https://www.centerforhealthsecurity.org/our-work/pubs_archive/pubs-pdfs/2017/spars-pandemic-scenario.pdf"
+    }
+   ],
+   "also": [
+    "covid-event201"
+   ]
+  },
+  {
+   "id": "covid-lockstep",
+   "title": "Rockefeller’s “Lock Step”",
+   "year": 2010,
+   "shelf": "covid",
+   "by": "Rockefeller Foundation and Global Business Network",
+   "shows": "One of four made-up futures. In this one a pandemic leads governments to tighten control, and people push back.",
+   "independent": true,
+   "mind": "Readers point to how much of it came true in 2020. Rockefeller wrote it as one of four different “what if” stories.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/scenarios-for-the-future-of-technology-and-international-development-rockefeller-foundation-2010"
+    }
+   ],
+   "also": [
+    "covid-event201",
+    "global-2030"
+   ]
+  },
+  {
+   "id": "covid-darkwinter",
+   "title": "Dark Winter",
+   "year": 2001,
+   "shelf": "covid",
+   "by": "Johns Hopkins and partners",
+   "shows": "A June 2001 drill on a smallpox attack in the U.S. It showed how fast things could fall apart.",
+   "independent": true,
+   "mind": "It was held less than three months before 9/11 and the anthrax letters. The attack in the drill was made up.",
+   "links": [],
+   "also": [
+    "covid-cladex"
+   ]
+  },
+  {
+   "id": "covid-gpmb",
+   "title": "A World at Risk",
+   "year": 2019,
+   "shelf": "covid",
+   "by": "Board set up by the WHO and World Bank",
+   "shows": "A September 2019 warning that the world was not ready for a fast-moving pandemic.",
+   "mind": "It called for more money and power for global health groups, which critics objected to.",
+   "links": [
+    {
+     "label": "The report",
+     "url": "https://www.gpmb.org/reports/annual-report-2019"
+    }
+   ],
+   "also": [
+    "covid-event201"
+   ]
+  },
+  {
+   "id": "covid-intel",
+   "title": "What U.S. spy agencies think started COVID",
+   "year": 2023,
+   "shelf": "covid",
+   "by": "Director of National Intelligence",
+   "shows": "The declassified reports on where the virus came from. The agencies do not agree.",
+   "mind": "The FBI, Energy Department and CIA lean toward a lab accident, the last two with low confidence. Others leaned toward an animal source. They agreed it was not made as a weapon.",
+   "links": [
+    {
+     "label": "2021 assessment (PDF)",
+     "url": "https://www.dni.gov/files/ODNI/documents/assessments/Declassified-Assessment-on-COVID-19-Origins.pdf"
+    },
+    {
+     "label": "2023 report (PDF)",
+     "url": "https://www.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf"
+    },
+    {
+     "label": "2026 release (PDF)",
+     "url": "https://archive.dni.gov/files/documents/Newsroom/Reports%20and%20Pubs/COVID-19_Release_DNI_Gabbard_6-18_Part-1.pdf"
+    }
+   ],
+   "also": [
+    "covid-house",
+    "covid-who"
+   ],
+   "read": [
+    {
+     "id": "covid-origins-2021",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/covid-origins-2021.webp"
+  },
+  {
+   "id": "covid-house",
+   "title": "The House COVID report",
+   "year": 2024,
+   "shelf": "covid",
+   "by": "House subcommittee, Republican majority",
+   "shows": "A two-year investigation. It says the virus likely came from a lab and criticizes lockdowns, school closings and mask rules.",
+   "mind": "Democrats on the panel put out their own report and said the lab claim was not proven.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2024/12/2024.12.04-SSCP-FINAL-REPORT-ANS.pdf"
+    }
+   ],
+   "also": [
+    "covid-intel",
+    "covid-who"
+   ]
+  },
+  {
+   "id": "covid-who",
+   "title": "The WHO’s experts on COVID’s origin",
+   "year": 2025,
+   "shelf": "covid",
+   "by": "Scientists appointed by the WHO",
+   "shows": "They said most of the available evidence points to animals, but that nothing can be ruled out because China has not shared key records.",
+   "mind": "China’s missing data is the biggest gap, whichever answer is right.",
+   "links": [],
+   "also": [
+    "covid-intel",
+    "covid-house"
+   ]
+  },
+  {
+   "id": "covid-nih",
+   "title": "NIH grants and the Wuhan lab",
+   "year": 2023,
+   "shelf": "covid",
+   "by": "Health Department inspector general",
+   "shows": "The watchdog found the NIH and EcoHealth Alliance did not properly track U.S. money that went to the Wuhan lab.",
+   "mind": "It did not look at where COVID came from.",
+   "links": [
+    {
+     "label": "The audit",
+     "url": "https://oig.hhs.gov/oas/reports/region5/52100025.asp"
+    }
+   ],
+   "also": [
+    "covid-defuse",
+    "covid-intel"
+   ]
+  },
+  {
+   "id": "covid-defuse",
+   "title": "The DEFUSE proposal",
+   "year": 2018,
+   "shelf": "covid",
+   "by": "Published by DRASTIC, a group of volunteer researchers",
+   "shows": "A 2018 grant request from EcoHealth Alliance and the Wuhan lab to study and alter bat coronaviruses. The Pentagon’s research agency turned it down.",
+   "independent": true,
+   "mind": "EcoHealth says the work was never done. Critics say the plan describes the same unusual feature later found in the COVID virus.",
+   "links": [
+    {
+     "label": "The documents",
+     "url": "https://drasticresearch.org/2021/09/21/the-defuse-project-documents/"
+    }
+   ],
+   "also": [
+    "covid-nih",
+    "covid-intel"
+   ]
+  },
+  {
+   "id": "covid-gbd",
+   "title": "The Great Barrington Declaration",
+   "year": 2020,
+   "shelf": "covid",
+   "by": "Three professors from Harvard, Oxford and Stanford",
+   "shows": "It said to end broad lockdowns and protect the old and sick instead.",
+   "independent": true,
+   "mind": "Many health experts said it would cost lives. Emails later showed top officials wanted it publicly taken down.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://gbdeclaration.org/"
+    }
+   ],
+   "also": [
+    "covid-jsm"
+   ]
+  },
+  {
+   "id": "covid-jsm",
+   "title": "The John Snow Memorandum",
+   "year": 2020,
+   "shelf": "covid",
+   "by": "A group of health researchers",
+   "shows": "The answer to Great Barrington. It said letting the virus spread among the young would fail and cost lives.",
+   "independent": true,
+   "mind": "The two sides still argue over which approach did more harm.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.johnsnowmemo.com/"
+    }
+   ],
+   "also": [
+    "covid-gbd"
+   ]
+  },
+  {
+   "id": "covid-cochrane",
+   "title": "Do masks slow the spread?",
+   "year": 2023,
+   "shelf": "covid",
+   "by": "Cochrane, an independent medical research group",
+   "shows": "A review of 78 studies. It could not show that asking people to wear masks made a clear difference.",
+   "independent": true,
+   "mind": "Cochrane’s editor said it does not prove masks don’t work, because many people in the studies did not wear them.",
+   "links": [
+    {
+     "label": "The review",
+     "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006207.pub6/full"
+    }
+   ],
+   "also": [
+    "covid-house"
+   ]
+  },
+  {
+   "id": "global-21",
+   "title": "Agenda 21",
+   "year": 1992,
+   "shelf": "global",
+   "by": "United Nations",
+   "shows": "A 300-page plan for growth and the environment, adopted by 178 countries at the Rio Earth Summit.",
+   "mind": "Critics say it opens the door to outside control of land, farming and where people live. Supporters say it is voluntary. It is not a treaty or a U.S. law.",
+   "links": [
+    {
+     "label": "Read it (PDF)",
+     "url": "https://sustainabledevelopment.un.org/content/documents/Agenda21.pdf"
+    },
+    {
+     "label": "The critics’ side (Heritage)",
+     "url": "https://www.heritage.org/economic-and-property-rights/report/focus-agenda-21-should-not-divert-attention-homegrown-anti"
+    }
+   ],
+   "also": [
+    "global-2030"
+   ],
+   "read": [
+    {
+     "id": "agenda-21",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/agenda-21.webp"
+  },
+  {
+   "id": "global-2030",
+   "title": "Agenda 2030",
+   "year": 2015,
+   "shelf": "global",
+   "by": "United Nations",
+   "shows": "The follow-up to Agenda 21: 17 goals on poverty, health, schools, energy and more, to be met by 2030.",
+   "mind": "It is not legally binding. The U.S. signed on in 2015 and rejected it in March 2025, calling it soft global governance.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://sdgs.un.org/2030agenda"
+    }
+   ],
+   "also": [
+    "global-21",
+    "global-pact"
+   ],
+   "read": [
+    {
+     "id": "agenda-2030",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/agenda-2030.webp"
+  },
+  {
+   "id": "global-pact",
+   "title": "The Pact for the Future",
+   "year": 2024,
+   "shelf": "global",
+   "by": "United Nations",
+   "shows": "A newer UN agreement on security, technology and how the UN itself should change.",
+   "mind": "It is not legally binding. Some countries objected that it gives the UN too much say.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.un.org/pact-for-the-future/en"
+    }
+   ],
+   "also": [
+    "global-2030"
+   ]
+  },
+  {
+   "id": "global-reset",
+   "title": "The Great Reset",
+   "year": 2020,
+   "shelf": "global",
+   "by": "World Economic Forum",
+   "shows": "The World Economic Forum’s call to use the COVID recovery to change how economies work.",
+   "independent": true,
+   "mind": "The Forum says it only offers ideas. Critics on the right and left say it gives big business and unelected people too much influence.",
+   "links": [
+    {
+     "label": "Forum page",
+     "url": "https://www.weforum.org/great-reset/"
+    },
+    {
+     "label": "Klaus Schwab’s article",
+     "url": "https://www.weforum.org/agenda/2020/06/now-is-the-time-for-a-great-reset/"
+    }
+   ],
+   "also": [
+    "global-nothing",
+    "global-redesign",
+    "global-tni"
+   ]
+  },
+  {
+   "id": "global-nothing",
+   "title": "“You’ll own nothing”",
+   "year": 2016,
+   "shelf": "global",
+   "by": "Ida Auken, for the World Economic Forum",
+   "shows": "The essay behind the famous line. It imagines a city in 2030 where everything is rented.",
+   "independent": true,
+   "mind": "The writer, a Danish politician, says it was meant to start a discussion and is not her wish. The Forum used the line in a video.",
+   "links": [
+    {
+     "label": "Read the essay",
+     "url": "https://www.forbes.com/sites/worldeconomicforum/2016/11/10/shopping-i-cant-really-remember-what-that-is-or-how-differently-well-live-in-2030/"
+    }
+   ],
+   "also": [
+    "global-reset"
+   ]
+  },
+  {
+   "id": "global-redesign",
+   "title": "Everybody’s Business",
+   "year": 2010,
+   "shelf": "global",
+   "by": "World Economic Forum",
+   "shows": "A 600-page plan for sharing world decisions among governments, companies and other groups.",
+   "independent": true,
+   "mind": "Supporters say problems now cross borders. Critics say no one voted for the companies.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "http://www3.weforum.org/docs/WEF_GRI_EverybodysBusiness_Report_2010.pdf"
+    }
+   ],
+   "also": [
+    "global-wefun",
+    "global-tni"
+   ]
+  },
+  {
+   "id": "global-wefun",
+   "title": "The Forum and the UN sign a deal",
+   "year": 2019,
+   "shelf": "global",
+   "by": "World Economic Forum and United Nations",
+   "shows": "The agreement to work together on Agenda 2030.",
+   "independent": true,
+   "mind": "Hundreds of citizen groups asked the UN to end it, saying it gave companies special access.",
+   "links": [
+    {
+     "label": "The announcement",
+     "url": "https://www.weforum.org/press/2019/06/world-economic-forum-and-un-sign-strategic-partnership-framework/"
+    }
+   ],
+   "also": [
+    "global-2030",
+    "global-tni"
+   ]
+  },
+  {
+   "id": "global-tni",
+   "title": "Davos and its danger to democracy",
+   "year": 2016,
+   "shelf": "global",
+   "by": "Transnational Institute, a left-leaning research group",
+   "shows": "A critic’s case that the World Economic Forum is quietly replacing elected governments with a club of companies.",
+   "independent": true,
+   "mind": "The Forum says it only brings people together to talk.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.tni.org/en/article/davos-and-its-danger-to-democracy"
+    }
+   ],
+   "also": [
+    "global-reset",
+    "global-redesign"
+   ]
+  },
+  {
+   "id": "global-nwo",
+   "title": "Bush’s “new world order” speech",
+   "year": 1990,
+   "shelf": "global",
+   "by": "President George H. W. Bush",
+   "shows": "The speech to Congress that made the phrase famous, given September 11, 1990, after Iraq invaded Kuwait.",
+   "mind": "He described it as countries working together under the rule of law. Others took it as an open statement of a plan for world government.",
+   "links": [
+    {
+     "label": "Read the speech",
+     "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-persian-gulf-crisis-and-the-federal-budget"
+    }
+   ],
+   "also": [
+    "global-wells",
+    "global-trilateral"
+   ]
+  },
+  {
+   "id": "global-wells",
+   "title": "The New World Order, by H. G. Wells",
+   "year": 1940,
+   "shelf": "global",
+   "by": "H. G. Wells, author of The War of the Worlds",
+   "shows": "A famous writer openly argues for one world government to end war.",
+   "independent": true,
+   "mind": "Wells was one of the best-known writers of his day, and his ideas about world rights influenced others.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/TheNewWorldOrder"
+    }
+   ],
+   "also": [
+    "global-nwo"
+   ]
+  },
+  {
+   "id": "global-trilateral",
+   "title": "The Crisis of Democracy",
+   "year": 1975,
+   "shelf": "global",
+   "by": "Trilateral Commission",
+   "shows": "A report that said democracies were getting hard to govern because people were asking for too much.",
+   "independent": true,
+   "mind": "Critics across the spectrum called it anti-democratic. Some of the group’s own members disagreed with it.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/crisis_of_democracy"
+    }
+   ],
+   "also": [
+    "global-nwo",
+    "global-bilderberg"
+   ]
+  },
+  {
+   "id": "global-bilderberg",
+   "title": "The Bilderberg meetings",
+   "year": 1954,
+   "shelf": "global",
+   "by": "Bilderberg Meetings",
+   "shows": "A private yearly meeting of leaders from government, business and the press. The group now posts its guest lists and topics.",
+   "independent": true,
+   "mind": "What is said stays private, which is the main complaint. It says it makes no decisions.",
+   "links": [
+    {
+     "label": "Official website",
+     "url": "https://www.bilderbergmeetings.org/"
+    }
+   ],
+   "also": [
+    "global-trilateral"
+   ]
+  },
+  {
+   "id": "global-nssm",
+   "title": "The Kissinger Report on population",
+   "year": 1974,
+   "shelf": "global",
+   "by": "National Security Council",
+   "shows": "A once-secret study that treated population growth in poorer countries as a U.S. security problem. Released in 1989.",
+   "mind": "Critics tie it to pressure for birth control overseas. It became U.S. policy in 1975.",
+   "links": [
+    {
+     "label": "The report (PDF)",
+     "url": "https://pdf.usaid.gov/pdf_docs/PCAAB500.pdf"
+    }
+   ],
+   "also": [
+    "global-limits"
+   ],
+   "read": [
+    {
+     "id": "nssm-200",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/nssm-200.webp"
+  },
+  {
+   "id": "global-limits",
+   "title": "The Limits to Growth",
+   "year": 1972,
+   "shelf": "global",
+   "by": "MIT researchers, for the Club of Rome",
+   "shows": "A computer model that said growth would hit the planet’s limits within 100 years.",
+   "independent": true,
+   "mind": "Critics say it left out new technology and prices. Some later studies say the trends have tracked it.",
+   "links": [
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/TheLimitsToGrowth"
+    }
+   ],
+   "also": [
+    "global-nssm",
+    "global-2030"
+   ]
+  },
+  {
+   "id": "global-iron",
+   "title": "Report from Iron Mountain (a hoax)",
+   "year": 1967,
+   "shelf": "global",
+   "by": "Leonard Lewin, satirist",
+   "shows": "A fake secret report saying the government needs war to survive. It fooled a lot of people and is still passed around as real.",
+   "independent": true,
+   "mind": "The author admitted in 1972 that he wrote it as satire. It is here so you know what it is.",
+   "links": [
+    {
+     "label": "Scan and the author’s 1972 admission",
+     "url": "https://archive.org/details/lewin-l.-c.-report-from-iron-mountain-and-nyt-article-1967"
+    }
+   ],
+   "also": [
+    "global-nwo"
+   ]
+  },
+  {
+   "id": "global-who",
+   "title": "The WHO pandemic agreement",
+   "year": 2025,
+   "shelf": "global",
+   "by": "World Health Organization",
+   "shows": "A treaty on how countries share vaccines, drugs and virus samples in the next pandemic.",
+   "mind": "The text says it gives the WHO no power to order lockdowns or mandates. The U.S. is leaving the WHO and rejected its related rule changes.",
+   "links": [
+    {
+     "label": "The agreement",
+     "url": "https://archive.org/details/who-pandemic-agreement"
+    },
+    {
+     "label": "The U.S. rejection",
+     "url": "https://www.hhs.gov/press-room/state-department-hhs-rejects-amendments-to-international-health-regulations.html"
+    }
+   ],
+   "also": [
+    "covid-gpmb",
+    "global-pact"
+   ]
+  }
+ ]
+}
