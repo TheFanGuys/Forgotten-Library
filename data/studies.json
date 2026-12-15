@@ -1,0 +1,852 @@
+[
+ {
+  "id": "flexner-report",
+  "title": "Medical Education in the United States and Canada",
+  "known": "The Flexner Report",
+  "author": "Abraham Flexner",
+  "year": 1910,
+  "shelf": "Health and medicine",
+  "found": "Flexner inspected the medical schools of the U.S. and Canada for the Carnegie Foundation. He found many had weak entry rules, poor labs and little contact with patients.",
+  "changed": "Weak schools closed or merged, and the rest moved to university and hospital training. It is a big reason medical school looks the way it does today.",
+  "debate": "Five of the seven Black medical schools closed, and Flexner’s own writing on Black doctors was racist. Historians differ on how much the report caused the closings and how much came from licensing boards and the American Medical Association.",
+  "source": "https://archive.org/details/medicaleducation00flexiala",
+  "cover": {
+   "path": "./assets/studies/flexner-report.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "jenner-cowpox",
+  "title": "An Inquiry into the Causes and Effects of the Variolae Vaccinae",
+  "known": "Jenner on cowpox",
+  "author": "Edward Jenner",
+  "year": 1798,
+  "shelf": "Health and medicine",
+  "found": "Jenner described people who had caught mild cowpox and then did not get smallpox, and tested the idea by giving cowpox on purpose.",
+  "changed": "It started vaccination. Smallpox was declared wiped out in 1980.",
+  "debate": "His evidence was a small set of cases, and he tested on children in a way no ethics board would allow now. Doctors of the day argued over it for years.",
+  "source": "https://archive.org/details/b24759247",
+  "text": "https://www.gutenberg.org/ebooks/29414",
+  "cover": {
+   "path": "./assets/studies/jenner-cowpox.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "snow-cholera",
+  "title": "On the Mode of Communication of Cholera",
+  "known": "Snow on cholera",
+  "author": "John Snow",
+  "year": 1855,
+  "shelf": "Health and medicine",
+  "found": "Snow traced London cholera deaths to dirty water, including the Broad Street pump, and compared homes served by different water companies.",
+  "changed": "It became a model for tracking down the source of an outbreak.",
+  "debate": "Most officials still blamed bad air, and his view won out only after his death. The outbreak was already fading when the pump handle came off.",
+  "source": "https://archive.org/details/b28985266",
+  "text": "https://www.gutenberg.org/ebooks/72894",
+  "cover": {
+   "path": "./assets/studies/snow-cholera.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "nightingale-mortality",
+  "title": "Mortality of the British Army",
+  "known": "Nightingale’s army charts",
+  "author": "Florence Nightingale (published without her name)",
+  "year": 1858,
+  "shelf": "Health and medicine",
+  "found": "Charts and tables showing that far more British soldiers died of disease than of battle wounds in the Crimean War.",
+  "changed": "The numbers helped push the army to clean up its barracks and hospitals. It is also an early example of using charts to win an argument.",
+  "debate": "Historians still discuss how much of the later drop in deaths came from her work and how much from the sanitary teams sent to the war.",
+  "lesser": true,
+  "source": "https://archive.org/details/mortalityofbriti00lond",
+  "cover": {
+   "path": "./assets/studies/nightingale-mortality.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "chadwick-sanitary",
+  "title": "Report on the Sanitary Condition of the Labouring Population of Great Britain",
+  "known": "The Chadwick Report",
+  "author": "Edwin Chadwick",
+  "year": 1842,
+  "shelf": "Cities and poverty",
+  "found": "Tied sickness and early death among British workers to bad drains, dirty water and crowded homes.",
+  "changed": "It led to Britain’s Public Health Act of 1848 and to modern sewers and water works.",
+  "debate": "Chadwick blamed filth and bad air and played down hunger and low pay, which other doctors of his time thought mattered just as much.",
+  "source": "https://archive.org/details/b21365143",
+  "text": "https://www.gutenberg.org/ebooks/65090",
+  "cover": {
+   "path": "./assets/studies/chadwick-sanitary.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "dix-memorial",
+  "title": "Memorial to the Legislature of Massachusetts",
+  "known": "Dix on the jailed mentally ill",
+  "author": "Dorothea Dix",
+  "year": 1843,
+  "shelf": "Health and medicine",
+  "found": "Dix visited jails and poorhouses across Massachusetts and reported mentally ill people kept in cages, closets and cellars.",
+  "changed": "The state expanded its hospital for the mentally ill, and she carried the campaign to many other states.",
+  "debate": "Some local officials called her account unfair. Many of the large asylums that followed later became crowded and abusive themselves.",
+  "lesser": true,
+  "source": "https://archive.org/details/memorialtolegis00dixd",
+  "cover": {
+   "path": "./assets/studies/dix-memorial.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "hookworm-porto-rico",
+  "title": "Uncinariasis (Hookworm Disease) in Porto Rico",
+  "known": "The Puerto Rico hookworm report",
+  "author": "Bailey K. Ashford and Pedro Gutiérrez Igaravídez",
+  "year": 1911,
+  "shelf": "Health and medicine",
+  "found": "Showed that a parasite picked up through bare feet was behind the weakness and anemia that was killing farm workers, and that it could be treated cheaply.",
+  "changed": "The mass treatment campaign became a model for fighting hookworm in the American South and abroad.",
+  "debate": "It grew out of U.S. rule over the island, and healthier workers also served the sugar and coffee growers. Treatment without shoes and toilets did not last.",
+  "lesser": true,
+  "source": "https://archive.org/details/uncinariasishook00ashf",
+  "cover": {
+   "path": "./assets/studies/hookworm-porto-rico.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "goldberger-pellagra",
+  "title": "The Treatment and Prevention of Pellagra",
+  "known": "Goldberger on pellagra",
+  "author": "Joseph Goldberger and others",
+  "year": 1914,
+  "shelf": "Health and medicine",
+  "found": "Pellagra was killing thousands in the South. Goldberger argued it came from a poor diet, not a germ, and could be prevented with better food.",
+  "changed": "He was right. The missing vitamin, niacin, was identified in the 1930s, and adding it to flour helped end the disease.",
+  "debate": "Many doctors and Southern leaders rejected a finding that pointed to poverty. Goldberger also tested diets on prisoners who were promised pardons.",
+  "lesser": true,
+  "source": "https://archive.org/details/jstor-4571457"
+ },
+ {
+  "id": "wiley-poison-squad",
+  "title": "Influence of Food Preservatives and Artificial Colors on Digestion and Health",
+  "known": "The Poison Squad study",
+  "author": "Harvey W. Wiley",
+  "year": 1904,
+  "shelf": "Land, food and roads",
+  "found": "Government chemists fed borax and other preservatives to young volunteers and recorded what happened to their health.",
+  "changed": "The publicity helped pass the Pure Food and Drug Act of 1906, the start of today’s FDA.",
+  "debate": "By today’s standards it was weak science: few people, no real comparison group, and real risk to the volunteers.",
+  "lesser": true,
+  "source": "https://archive.org/details/influenceoffoodp00wilerich",
+  "cover": {
+   "path": "./assets/studies/wiley-poison-squad.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "goldmark-nursing",
+  "title": "Nursing and Nursing Education in the United States",
+  "known": "The Goldmark Report",
+  "author": "Josephine Goldmark and the Committee for the Study of Nursing Education",
+  "year": 1923,
+  "shelf": "Health and medicine",
+  "found": "Found that hospitals were using student nurses as cheap labor instead of teaching them.",
+  "changed": "It pushed nursing toward university training, starting with a new nursing school at Yale.",
+  "debate": "Most hospital schools kept going for decades. Some nurses felt the push for degrees shut out working-class women.",
+  "lesser": true,
+  "source": "https://archive.org/details/nursingnursinged00comm",
+  "cover": {
+   "path": "./assets/studies/goldmark-nursing.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "hamilton-lead",
+  "title": "Lead Poisoning in Potteries, Tile Works, and Porcelain Enameled Sanitary Ware Factories",
+  "known": "Hamilton on lead",
+  "author": "Alice Hamilton",
+  "year": 1912,
+  "shelf": "Work and safety",
+  "found": "Hamilton went into the factories and found workers being poisoned by lead dust in the glaze.",
+  "changed": "Her reports helped create the field of workplace medicine in the U.S. and pushed states to pass safety rules.",
+  "debate": "She had no power to force changes and relied on persuading owners. Lead stayed in paint and gasoline for decades more.",
+  "lesser": true,
+  "source": "https://archive.org/details/leadpoisoninginp00hami",
+  "cover": {
+   "path": "./assets/studies/hamilton-lead.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "johnstown-infants",
+  "title": "Infant Mortality: Results of a Field Study in Johnstown, Pa.",
+  "known": "The Johnstown baby study",
+  "author": "Emma Duke, U.S. Children’s Bureau",
+  "year": 1915,
+  "shelf": "Health and medicine",
+  "found": "Government workers visited the family of every baby born in one steel town in one year. The poorer the family and the worse the housing, the more babies died.",
+  "changed": "It was the Children’s Bureau’s first field study, and helped build support for the first federal program for mothers and babies in 1921.",
+  "debate": "It mostly showed a link with income, not proof of one single cause. Some writers of the time preferred to blame mothers.",
+  "lesser": true,
+  "source": "https://archive.org/details/infantmortalityr00duke",
+  "cover": {
+   "path": "./assets/studies/johnstown-infants.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "smoking-health-1964",
+  "title": "Smoking and Health",
+  "known": "The 1964 Surgeon General’s report",
+  "author": "Advisory Committee to the Surgeon General",
+  "year": 1964,
+  "shelf": "Health and medicine",
+  "found": "After reviewing thousands of papers, the committee concluded that cigarette smoking causes lung cancer in men and raises the death rate.",
+  "changed": "Warning labels followed in 1965, and smoking began a long decline.",
+  "debate": "Tobacco companies disputed the science in public for decades. Court cases later showed their own researchers knew better.",
+  "source": "https://archive.org/details/SurgGen1964",
+  "cover": {
+   "path": "./assets/studies/smoking-health-1964.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "belmont-report",
+  "title": "The Belmont Report",
+  "known": "The Belmont Report",
+  "author": "National Commission for the Protection of Human Subjects",
+  "year": 1979,
+  "shelf": "Health and medicine",
+  "found": "Set three basic rules for research on people: respect them, do not harm them, and share the risks and benefits fairly.",
+  "changed": "Written after the Tuskegee syphilis study came to light, it is the base of U.S. rules on informed consent.",
+  "debate": "Critics say it gives principles without saying what to do when they conflict.",
+  "source": "https://archive.org/details/belmontreporteth00unit",
+  "cover": {
+   "path": "./assets/studies/belmont-report.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "human-radiation",
+  "title": "Final Report of the Advisory Committee on Human Radiation Experiments",
+  "known": "The radiation experiments report",
+  "author": "Advisory Committee on Human Radiation Experiments",
+  "year": 1995,
+  "shelf": "Government on the record",
+  "found": "Opened Cold War files and found that the government had sponsored radiation experiments on people, some of whom were never told or never agreed.",
+  "changed": "President Clinton apologized, and some families were paid.",
+  "debate": "Victims’ groups said it was too soft and did not name enough of the people responsible.",
+  "lesser": true,
+  "source": "https://archive.org/details/advisorycommitte00unit",
+  "cover": {
+   "path": "./assets/studies/human-radiation.webp",
+   "original": true,
+   "kind": "cover"
+  }
+ },
+ {
+  "id": "eastman-work-accidents",
+  "title": "Work-Accidents and the Law",
+  "known": "The Pittsburgh work deaths study",
+  "author": "Crystal Eastman",
+  "year": 1910,
+  "shelf": "Work and safety",
+  "found": "Eastman followed up every work death in the Pittsburgh area over one year. Many were not the worker’s fault, and most families got little or nothing.",
+  "changed": "It helped lead to workers’ compensation laws across the country.",
+  "debate": "Employers argued carelessness was the main cause. The deal that followed also limited a worker’s right to sue.",
+  "lesser": true,
+  "source": "https://archive.org/details/cu31924019223035",
+  "cover": {
+   "path": "./assets/studies/eastman-work-accidents.webp",
+   "original": true,
+   "kind": "cover"
+  }
+ },
+ {
+  "id": "factory-commission",
+  "title": "Preliminary Report of the Factory Investigating Commission",
+  "known": "The Triangle fire investigation",
+  "author": "New York State Factory Investigating Commission",
+  "year": 1912,
+  "shelf": "Work and safety",
+  "found": "Set up after the Triangle Shirtwaist fire killed 146 workers in 1911. Investigators found locked doors, missing fire escapes and filthy conditions across the state.",
+  "changed": "New York passed dozens of laws on fire safety, hours and factory conditions. Many other states copied them.",
+  "debate": "Real estate and business groups fought the rules as too costly.",
+  "source": "https://archive.org/details/preliminaryrepor01newyiala",
+  "cover": {
+   "path": "./assets/studies/factory-commission.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "industrial-relations",
+  "title": "Final Report of the Commission on Industrial Relations",
+  "known": "The Walsh Commission report",
+  "author": "U.S. Commission on Industrial Relations",
+  "year": 1916,
+  "shelf": "Work and safety",
+  "found": "Congress asked why labor fights were turning into gun battles. The staff report blamed low pay, unfair treatment and the power of a few very rich families.",
+  "changed": "Many of its ideas came back in the labor laws of the 1930s.",
+  "debate": "The members could not agree and put out separate reports. Business members called the main one biased.",
+  "lesser": true,
+  "source": "https://archive.org/details/finalreportofcom00unitiala",
+  "cover": {
+   "path": "./assets/studies/industrial-relations.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "taylor-scientific-management",
+  "title": "The Principles of Scientific Management",
+  "known": "Taylorism",
+  "author": "Frederick Winslow Taylor",
+  "year": 1911,
+  "shelf": "Work and safety",
+  "found": "Taylor argued that every job should be timed, broken into steps and done the one best way.",
+  "changed": "It shaped the assembly line, the time clock and how many warehouses still set quotas.",
+  "debate": "Workers went on strike over it and Congress held hearings. Historians found that he dressed up his most famous example.",
+  "source": "https://archive.org/details/principlesofscie1911tayl",
+  "text": "https://www.gutenberg.org/ebooks/6435",
+  "cover": {
+   "path": "./assets/studies/taylor-scientific-management.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "women-printing-trades",
+  "title": "Women in the Printing Trades",
+  "known": "Women in the Printing Trades",
+  "author": "J. Ramsay MacDonald (editor)",
+  "year": 1904,
+  "shelf": "Work and safety",
+  "found": "A close look at women who worked in British print shops: what they did, what they were paid and why skilled jobs went to men.",
+  "changed": "It gave later arguments over equal pay some hard facts to work from.",
+  "debate": "It mostly accepts the idea of its day that women were short-term workers.",
+  "lesser": true,
+  "internal": "./index.html#read/42275/1",
+  "cover": {
+   "path": "./assets/covers/pg42275-historical.webp",
+   "original": true
+  },
+  "source": "https://www.gutenberg.org/ebooks/42275"
+ },
+ {
+  "id": "honolulu-women",
+  "title": "The Industrial Condition of Women and Girls in Honolulu",
+  "known": "The Honolulu wage study",
+  "author": "Frances Blascoer",
+  "year": 1912,
+  "shelf": "Work and safety",
+  "found": "A field study of women’s pay, hours and living costs in Honolulu’s canneries, shops and laundries.",
+  "changed": "It is one of the few early records of how these women lived and worked.",
+  "debate": "It sorts workers by race in the way of its time, and reads as an outsider’s view.",
+  "lesser": true,
+  "internal": "./index.html#read/60735/1",
+  "cover": {
+   "path": "./assets/covers/pg60735-historical.webp",
+   "original": true
+  },
+  "source": "https://www.gutenberg.org/ebooks/60735"
+ },
+ {
+  "id": "riis-other-half",
+  "title": "How the Other Half Lives",
+  "known": "How the Other Half Lives",
+  "author": "Jacob A. Riis",
+  "year": 1890,
+  "shelf": "Cities and poverty",
+  "found": "A police reporter’s tour of New York’s crowded tenements, with photographs many readers found shocking.",
+  "changed": "It helped win new housing laws, and won Riis a friend in Theodore Roosevelt.",
+  "debate": "Riis leaned on harsh stereotypes about immigrant groups, and some photos were staged.",
+  "source": "https://archive.org/details/howotherhalflive00riis_1",
+  "text": "https://www.gutenberg.org/ebooks/45502",
+  "cover": {
+   "path": "./assets/studies/riis-other-half.webp",
+   "original": true,
+   "kind": "cover"
+  }
+ },
+ {
+  "id": "hull-house-maps",
+  "title": "Hull-House Maps and Papers",
+  "known": "Hull-House Maps and Papers",
+  "author": "Residents of Hull-House",
+  "year": 1895,
+  "shelf": "Cities and poverty",
+  "found": "Women living in a Chicago settlement house went door to door and mapped the pay and birthplace of their neighbors, block by block.",
+  "changed": "It was one of the first studies of its kind in America and backed early limits on child labor and sweatshops.",
+  "debate": "For years universities treated it as charity work instead of real social science.",
+  "lesser": true,
+  "source": "https://archive.org/details/hullhousemapspap00unse",
+  "cover": {
+   "path": "./assets/studies/hull-house-maps.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "weld-slavery",
+  "title": "American Slavery As It Is",
+  "known": "American Slavery As It Is",
+  "author": "Theodore Dwight Weld, Angelina Grimké Weld and Sarah Grimké",
+  "year": 1839,
+  "shelf": "Race and civil rights",
+  "found": "Built the case against slavery largely from slaveholders’ own words, including runaway ads in Southern newspapers that described scars and brands.",
+  "changed": "It was a best seller for the antislavery movement and a source for Uncle Tom’s Cabin.",
+  "debate": "Defenders of slavery called it exaggerated. Using the slaveholders’ own papers made that hard to argue.",
+  "lesser": true,
+  "source": "https://archive.org/details/americanslaverya00weld",
+  "cover": {
+   "path": "./assets/studies/weld-slavery.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "wells-red-record",
+  "title": "The Red Record",
+  "known": "The Red Record",
+  "author": "Ida B. Wells",
+  "year": 1895,
+  "shelf": "Race and civil rights",
+  "found": "Wells counted lynchings using white newspapers’ own reports and showed that the usual excuse often was not even claimed in the cases.",
+  "changed": "It made lynching a national and overseas issue and set the pattern for later counts.",
+  "debate": "She was attacked in the press and had already been driven out of Memphis. Her numbers held up.",
+  "source": "https://www.gutenberg.org/ebooks/14977"
+ },
+ {
+  "id": "philadelphia-negro",
+  "title": "The Philadelphia Negro",
+  "known": "The Philadelphia Negro",
+  "author": "W. E. B. Du Bois",
+  "year": 1899,
+  "shelf": "Race and civil rights",
+  "found": "Du Bois went house to house in one Philadelphia ward and showed that poverty and crime there came from history, prejudice and shut-out from jobs, not from race.",
+  "changed": "It is now seen as a founding work of American sociology.",
+  "debate": "White scholars mostly passed it over for decades. Later readers note how harshly Du Bois judged the poorest residents.",
+  "source": "https://archive.org/details/philadelphianegr00dubo",
+  "cover": {
+   "path": "./assets/studies/philadelphia-negro.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "negro-at-work",
+  "title": "The Negro at Work in New York City",
+  "known": "The Negro at Work in New York City",
+  "author": "George Edmund Haynes",
+  "year": 1912,
+  "shelf": "Race and civil rights",
+  "found": "Used census figures and interviews to show the jobs, pay and businesses of Black New Yorkers at the start of the Great Migration.",
+  "changed": "Haynes was a co-founder of the National Urban League, and the study helped guide its early work.",
+  "debate": "It stays cautious about blaming employers and unions, though the figures point to both.",
+  "lesser": true,
+  "internal": "./index.html#read/24712/1",
+  "cover": {
+   "path": "./assets/covers/pg24712-historical.webp",
+   "original": true
+  },
+  "source": "https://www.gutenberg.org/ebooks/24712"
+ },
+ {
+  "id": "thirty-years-lynching",
+  "title": "Thirty Years of Lynching in the United States, 1889–1918",
+  "known": "The NAACP lynching report",
+  "author": "National Association for the Advancement of Colored People",
+  "year": 1919,
+  "shelf": "Race and civil rights",
+  "found": "Counted 3,224 people killed by lynch mobs over thirty years, with names, places and the reasons given.",
+  "changed": "It was the main evidence for an antilynching bill. Congress did not make lynching a federal crime until 2022.",
+  "debate": "The count is known to be too low, because many killings never reached a newspaper.",
+  "internal": "./index.html#read/79816/1",
+  "cover": {
+   "path": "./assets/covers/pg79816-historical.webp",
+   "original": true
+  },
+  "source": "https://www.gutenberg.org/ebooks/79816"
+ },
+ {
+  "id": "meriam-report",
+  "title": "The Problem of Indian Administration",
+  "known": "The Meriam Report",
+  "author": "Lewis Meriam and the Institute for Government Research",
+  "year": 1928,
+  "shelf": "Race and civil rights",
+  "found": "Found deep poverty, poor health care and underfed children in government boarding schools for Native Americans, and blamed federal policy.",
+  "changed": "It led toward the Indian Reorganization Act of 1934, which ended the breakup of tribal land.",
+  "debate": "It still assumed Native people should move toward white ways, and few Native people had a say in it.",
+  "lesser": true,
+  "source": "https://archive.org/details/ERIC_ED087573",
+  "cover": {
+   "path": "./assets/studies/meriam-report.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "moynihan-report",
+  "title": "The Negro Family: The Case for National Action",
+  "known": "The Moynihan Report",
+  "author": "Daniel Patrick Moynihan, U.S. Department of Labor",
+  "year": 1965,
+  "shelf": "Race and civil rights",
+  "found": "Argued that slavery, joblessness and discrimination had weakened many Black families, and that Washington should act.",
+  "changed": "It was leaked and became one of the most argued-over government papers of the century.",
+  "debate": "Critics said it blamed the victims and treated Black family life as a sickness. Defenders say it was misread and that its warning about jobs was right.",
+  "source": "https://archive.org/details/negrofamily00offi",
+  "cover": {
+   "path": "./assets/studies/moynihan-report.webp",
+   "original": true,
+   "kind": "cover"
+  }
+ },
+ {
+  "id": "kerner-report",
+  "title": "Report of the National Advisory Commission on Civil Disorders",
+  "known": "The Kerner Report",
+  "author": "National Advisory Commission on Civil Disorders",
+  "year": 1968,
+  "shelf": "Race and civil rights",
+  "found": "Looked into the city riots of 1967 and blamed segregation, poor housing, joblessness and police conduct more than outside agitators.",
+  "changed": "The paperback sold in huge numbers. Most of its big spending plans were never carried out.",
+  "debate": "President Johnson kept his distance. Critics said it excused the rioters.",
+  "source": "https://archive.org/details/reportofnation00unit"
+ },
+ {
+  "id": "standard-oil",
+  "title": "The History of the Standard Oil Company",
+  "known": "The History of the Standard Oil Company",
+  "author": "Ida M. Tarbell",
+  "year": 1904,
+  "shelf": "Money and power",
+  "found": "Used court records and interviews to show how Rockefeller’s company used secret railroad deals and pressure to crush its rivals.",
+  "changed": "It built public support for the case that broke up Standard Oil in 1911.",
+  "debate": "Her father’s oil business had been hurt by Standard, and defenders say the company also made oil cheaper.",
+  "internal": "./index.html#read/60692/1",
+  "cover": {
+   "path": "./assets/covers/pg60692-historical.webp",
+   "original": true
+  },
+  "source": "https://www.gutenberg.org/ebooks/60692"
+ },
+ {
+  "id": "pujo-money-trust",
+  "title": "Money Trust Investigation",
+  "known": "The Pujo Committee",
+  "author": "U.S. House Banking and Currency Subcommittee",
+  "year": 1913,
+  "shelf": "Money and power",
+  "found": "Testimony, including J. P. Morgan’s own, on how a small group of bankers held seats across the biggest banks, railroads and companies.",
+  "changed": "It helped clear the way for the Federal Reserve Act and the Clayton Antitrust Act.",
+  "debate": "The bankers denied that any “money trust” existed. Economists still argue over whether their role helped or hurt.",
+  "lesser": true,
+  "source": "https://archive.org/details/moneytrustinves00currgoog",
+  "cover": {
+   "path": "./assets/studies/pujo-money-trust.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "brandeis-other-peoples-money",
+  "title": "Other People’s Money, and How the Bankers Use It",
+  "known": "Other People’s Money",
+  "author": "Louis D. Brandeis",
+  "year": 1914,
+  "shelf": "Money and power",
+  "found": "Turned the Pujo findings into plain English and argued that bankers controlled industry using the public’s savings.",
+  "changed": "It shaped Woodrow Wilson’s banking and antitrust plans. Brandeis later joined the Supreme Court.",
+  "debate": "It is an argument, not a neutral study. Critics said big companies were often simply more efficient.",
+  "internal": "./index.html#read/57819/1",
+  "cover": {
+   "path": "./assets/covers/pg57819-historical.webp",
+   "original": true
+  },
+  "source": "https://www.gutenberg.org/ebooks/57819"
+ },
+ {
+  "id": "pecora-report",
+  "title": "Stock Exchange Practices",
+  "known": "The Pecora Report",
+  "author": "U.S. Senate Committee on Banking and Currency",
+  "year": 1934,
+  "shelf": "Money and power",
+  "found": "Laid out how banks and brokers misled the public before the 1929 crash, rigged stock prices and paid little or no income tax.",
+  "changed": "The hearings behind it helped bring new securities laws, the split between ordinary and investment banks, and the SEC.",
+  "debate": "Historians disagree on how much these practices caused the Depression itself.",
+  "lesser": true,
+  "source": "https://archive.org/details/StockExchangePracticesReport1934",
+  "cover": {
+   "path": "./assets/studies/pecora-report.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "assassination-plots",
+  "title": "Alleged Assassination Plots Involving Foreign Leaders",
+  "known": "The Church Committee on assassination plots",
+  "author": "U.S. Senate Select Committee on Intelligence Activities (Church Committee)",
+  "year": 1975,
+  "shelf": "Government on the record",
+  "found": "A Senate committee found that U.S. officials had plotted to kill Fidel Castro and Patrice Lumumba, and looked at three other cases.",
+  "changed": "President Ford banned political assassination by U.S. officials in 1976, and Congress set up permanent intelligence committees.",
+  "debate": "It could not settle whether presidents gave the orders. The Ford White House fought its release, and some said it hurt the CIA.",
+  "source": "https://archive.org/details/allegedassassina00unit",
+  "cover": {
+   "path": "./assets/studies/assassination-plots.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "smyth-report",
+  "title": "Atomic Energy for Military Purposes",
+  "known": "The Smyth Report",
+  "author": "Henry DeWolf Smyth",
+  "year": 1945,
+  "shelf": "Government on the record",
+  "found": "The government’s own public account of how the atomic bomb was built, released days after Hiroshima and Nagasaki.",
+  "changed": "It set the limits on what scientists could talk about and is how most people first learned of the Manhattan Project.",
+  "debate": "Some officials thought it gave away too much. Others note that it says little about radiation or the people who were bombed.",
+  "source": "https://archive.org/details/atomicenergyform00smytrich"
+ },
+ {
+  "id": "challenger-report",
+  "title": "Report of the Presidential Commission on the Space Shuttle Challenger Accident",
+  "known": "The Rogers Commission report",
+  "author": "Presidential Commission on the Space Shuttle Challenger Accident",
+  "year": 1986,
+  "shelf": "Government on the record",
+  "found": "Traced the loss of seven astronauts to a rubber seal that failed in the cold, and to managers who launched after engineers warned them.",
+  "changed": "It is still taught as a lesson in what happens when bad news does not move up the chain.",
+  "debate": "Commission member Richard Feynman thought it went easy on NASA and added his own sharper notes.",
+  "source": "https://archive.org/details/reporttopreside00unit",
+  "cover": {
+   "path": "./assets/studies/challenger-report.webp",
+   "original": true,
+   "kind": "cover"
+  }
+ },
+ {
+  "id": "nine-eleven-commission",
+  "title": "The 9/11 Commission Report",
+  "known": "The 9/11 Commission Report",
+  "author": "National Commission on Terrorist Attacks Upon the United States",
+  "year": 2004,
+  "shelf": "Government on the record",
+  "found": "A full account of the September 11 attacks and of the missed chances and poor information sharing before them.",
+  "changed": "It led to a new Director of National Intelligence and a reshaping of U.S. intelligence.",
+  "debate": "Families and some members said the government was slow to hand over records. Critics say it avoided naming who was at fault.",
+  "source": "https://archive.org/details/911CommissionFinalReport"
+ },
+ {
+  "id": "powell-arid-region",
+  "title": "Report on the Lands of the Arid Region of the United States",
+  "known": "Powell’s arid lands report",
+  "author": "John Wesley Powell",
+  "year": 1878,
+  "shelf": "Land, food and roads",
+  "found": "Warned that most of the West was too dry to farm like the East, and that land and water should be planned together around rivers.",
+  "changed": "Congress mostly ignored it. It is quoted again every time the Colorado River runs short.",
+  "debate": "Boosters and politicians of the day said he was holding back settlement. Others argue that dams later proved him too gloomy.",
+  "lesser": true,
+  "source": "https://archive.org/details/reportonlandsofa00geog",
+  "text": "https://www.gutenberg.org/ebooks/69995",
+  "cover": {
+   "path": "./assets/studies/powell-arid-region.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "marsh-man-nature",
+  "title": "Man and Nature",
+  "known": "Man and Nature",
+  "author": "George Perkins Marsh",
+  "year": 1864,
+  "shelf": "Land, food and roads",
+  "found": "Showed how cutting forests had ruined soil and rivers around the Mediterranean, and warned that America was doing the same.",
+  "changed": "It helped start the conservation movement and the protection of forests in the Adirondacks.",
+  "debate": "Scholars now think he blamed people for some changes that came from climate and natural erosion.",
+  "lesser": true,
+  "source": "https://archive.org/details/mannatureorphysi00mars_0",
+  "text": "https://www.gutenberg.org/ebooks/37957",
+  "cover": {
+   "path": "./assets/studies/marsh-man-nature.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "country-life",
+  "title": "Report of the Commission on Country Life",
+  "known": "The Country Life report",
+  "author": "Commission on Country Life, with Theodore Roosevelt",
+  "year": 1909,
+  "shelf": "Land, food and roads",
+  "found": "Asked farm families what was wrong with rural life. Answers included bad roads, poor schools, tired soil and overworked women.",
+  "changed": "It helped lead to farm extension agents and parcel post.",
+  "debate": "It was written mostly by city reformers, and it largely left out Black farmers.",
+  "lesser": true,
+  "source": "https://archive.org/details/reportofcommissi00unitiala",
+  "cover": {
+   "path": "./assets/studies/country-life.webp",
+   "original": true,
+   "kind": "cover"
+  }
+ },
+ {
+  "id": "bennett-soil-erosion",
+  "title": "Soil Erosion: A National Menace",
+  "known": "Soil Erosion: A National Menace",
+  "author": "Hugh Hammond Bennett and W. R. Chapline",
+  "year": 1928,
+  "shelf": "Land, food and roads",
+  "found": "Warned, before the Dust Bowl, that American farms were losing their topsoil and could not get it back.",
+  "changed": "After the dust storms proved the point, Congress created the Soil Conservation Service in 1935 with Bennett in charge.",
+  "debate": "Some later scientists thought his early loss figures were rough estimates.",
+  "lesser": true,
+  "source": "https://archive.org/details/soilerosionnatio33benn",
+  "cover": {
+   "path": "./assets/studies/bennett-soil-erosion.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "interregional-highways",
+  "title": "Interregional Highways",
+  "known": "The plan for the interstates",
+  "author": "National Interregional Highway Committee",
+  "year": 1944,
+  "shelf": "Land, food and roads",
+  "found": "The blueprint for a national network of limited-access highways linking the main cities.",
+  "changed": "Congress approved the idea in 1944 and paid for it in 1956. It became the Interstate system.",
+  "debate": "Many city routes were later driven through poor and Black neighborhoods, wiping out homes and businesses.",
+  "lesser": true,
+  "source": "https://archive.org/details/interregional-highways",
+  "cover": {
+   "path": "./assets/studies/interregional-highways.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "ketchup-spoilage",
+  "title": "Experiments on the Spoilage of Tomato Ketchup",
+  "known": "The ketchup study",
+  "author": "A. W. Bitting",
+  "year": 1909,
+  "shelf": "Land, food and roads",
+  "found": "A government test of why ketchup went bad, and whether it could be made safely without chemical preservatives.",
+  "changed": "It showed that clean, ripe tomatoes and good cooking could do the job. Makers who dropped preservatives used that as a selling point.",
+  "debate": "Makers who used benzoate said their ketchup was safe too, and a government science board agreed that small amounts were.",
+  "lesser": true,
+  "internal": "./index.html#read/52867/1",
+  "cover": {
+   "path": "./assets/covers/pg52867-historical.webp",
+   "original": true
+  },
+  "source": "https://www.gutenberg.org/ebooks/52867"
+ },
+ {
+  "id": "coleman-report",
+  "title": "Equality of Educational Opportunity",
+  "known": "The Coleman Report",
+  "author": "James S. Coleman and others",
+  "year": 1966,
+  "shelf": "Schools",
+  "found": "A survey of about 600,000 students. It found that family background and classmates were tied to test scores more than school spending was.",
+  "changed": "It was used in court fights over school integration and still drives arguments about school funding.",
+  "debate": "Researchers have challenged its methods, and people on every side of school policy have quoted it.",
+  "source": "https://archive.org/details/ERIC_ED012275"
+ },
+ {
+  "id": "nation-at-risk",
+  "title": "A Nation at Risk",
+  "known": "A Nation at Risk",
+  "author": "National Commission on Excellence in Education",
+  "year": 1983,
+  "shelf": "Schools",
+  "found": "Warned that American schools were slipping and that the country’s future was in danger.",
+  "changed": "It kicked off decades of tougher graduation rules, standards and testing.",
+  "debate": "A later government study found that some of the score drop came from more students taking the tests.",
+  "source": "https://archive.org/details/ERIC_ED226006"
+ },
+ {
+  "id": "kallikak-family",
+  "title": "The Kallikak Family",
+  "known": "The Kallikak Family",
+  "author": "Henry H. Goddard",
+  "year": 1912,
+  "shelf": "Studies that did harm",
+  "found": "Claimed that low intelligence, crime and poverty passed down through one family line by blood. The claim is false.",
+  "changed": "It was used to support locking up and sterilizing people judged unfit.",
+  "debate": "Discredited. The family tree was built on guesses and hearsay, and later research found that much of it was wrong. Goddard himself backed away from some of his views.",
+  "source": "https://archive.org/details/kallikakfamilyst00godd",
+  "text": "https://www.gutenberg.org/ebooks/53958",
+  "cover": {
+   "path": "./assets/studies/kallikak-family.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "army-mental-tests",
+  "title": "Psychological Examining in the United States Army",
+  "known": "The Army intelligence tests",
+  "author": "Robert M. Yerkes (editor)",
+  "year": 1921,
+  "shelf": "Studies that did harm",
+  "found": "Reported test results from about 1.7 million World War I soldiers and ranked groups of people by score.",
+  "changed": "It spread mass testing to schools and was quoted by people who wanted to cut immigration.",
+  "debate": "The rankings do not hold up. Many questions tested schooling, English and knowledge of American life, not intelligence.",
+  "lesser": true,
+  "source": "https://archive.org/details/psychologicalexa00yerk",
+  "cover": {
+   "path": "./assets/studies/army-mental-tests.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ },
+ {
+  "id": "dillingham-commission",
+  "title": "Abstracts of Reports of the Immigration Commission",
+  "known": "The Dillingham Commission",
+  "author": "U.S. Immigration Commission",
+  "year": 1911,
+  "shelf": "Studies that did harm",
+  "found": "A huge study of immigrants that split them into “old” and “new” and treated people from southern and eastern Europe as less desirable.",
+  "changed": "It paved the way for the 1917 literacy test and the national quotas of the 1920s.",
+  "debate": "Historians found that its own figures often did not support its conclusions, and that it leaned on race ideas that have since been rejected.",
+  "lesser": true,
+  "source": "https://archive.org/details/abstractsreport00benngoog",
+  "cover": {
+   "path": "./assets/studies/dillingham-commission.webp",
+   "original": true,
+   "kind": "title page"
+  }
+ }
+]

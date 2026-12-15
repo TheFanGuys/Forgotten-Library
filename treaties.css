@@ -26,3 +26,10 @@
 .plate.has-pic>.yr,.plate.has-pic>b{position:relative;z-index:2}
 .plate.has-pic>.yr{font-size:20px}
 .plate.has-pic>span:not(.yr){display:none}
+/* Ukraine, Russia and NATO shelf, and the studies page */
+.poster .tag.voice{background:rgba(10,10,12,.82);color:#dfeaf8;letter-spacing:.03em;text-transform:none;font-size:10.5px;z-index:3}
+.why.debate{border-left-color:#8fb4e0;background:rgba(143,180,224,.08)}
+.why.debate b{color:#a9c7ea}
+.why.changed{border-left-color:#8fc79a;background:rgba(143,199,154,.08)}
+.why.changed b{color:#a5d6ae}
+.poster:has(.tag.voice) .plate{padding-top:25%}
