@@ -33,3 +33,6 @@
 .why.changed{border-left-color:#8fc79a;background:rgba(143,199,154,.08)}
 .why.changed b{color:#a5d6ae}
 .poster:has(.tag.voice) .plate{padding-top:25%}
+
+/* New jackets carry their own typography; retain labels for the no-image fallback. */
+.plate.has-pic.jacket::before,.plate.has-pic.jacket::after,.plate.has-pic.jacket>span,.plate.has-pic.jacket>b{display:none}

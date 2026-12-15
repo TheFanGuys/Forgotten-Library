@@ -38,7 +38,7 @@ function link(label,href,cls){
 
 // New artwork for treaties: data/treaty-covers.json, files in assets/treaty-covers/.
 let all=[],byId=new Map(),covers={};
-const coverPath=r=>covers[r.id]?'./assets/treaty-covers/'+covers[r.id].file:'';
+const coverPath=r=>covers[r.id]?'./assets/treaty-covers/'+covers[r.id].file+(covers[r.id].jacket===true?'?v=jacket-1':''):'';
 
 // ---- covers and cards
 const SEAL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><circle cx="12" cy="9" r="2.6"/><path d="m8.5 14-1.5 8 5-2.6 5 2.6-1.5-8"/></svg>';
@@ -46,7 +46,7 @@ const BOOK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 function plate(r){
   const p=el('span','plate');p.style.setProperty('--tone',sectionOf(r)?.[2]||'#e2b45c');
   const title=r.title.replace(/\s*\([^)]*\d{4}[^)]*\)$/,''),mark=el('span');mark.innerHTML=isLaw(r)?BOOK:SEAL;
-  if(covers[r.id]){const i=new Image();i.alt='';i.decoding='async';i.loading='lazy';i.className='pic';i.onerror=()=>{i.remove();p.classList.remove('has-pic')};i.src=coverPath(r);p.classList.add('has-pic');p.append(i)}
+  if(covers[r.id]){const i=new Image();i.alt='';i.decoding='async';i.loading='lazy';i.className='pic';i.onerror=()=>{i.remove();p.classList.remove('has-pic','jacket')};i.src=coverPath(r);p.classList.add('has-pic');if(covers[r.id].jacket===true)p.classList.add('jacket');p.append(i)}
   p.append(el('span','yr',year(r)),el('b',title.length>44?'long':'',title),mark);return p;
 }
 function art(r,alt=''){
