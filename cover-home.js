@@ -1,6 +1,6 @@
 
 import {curatedSynopses} from './curated-synopses.js?v=free-1';
-import {bookEditions} from './book-editions.js?v=free-1';
+import {bookEditions} from './book-editions.js?v=intake-1';
 import {bookCover} from './book-covers.js?v=free-1';
 import {historicCovers} from './historic-covers.js?v=free-1';
 import {illustratedCovers} from './illustrated-covers.js?v=free-1';
