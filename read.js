@@ -1,7 +1,7 @@
 // The reading page. Addresses look like read.html#read/<book>/<page>/<note>/<panel>?find=words&m=0
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
-import {lineWidth, isProse, joinLines} from './book-text.js?v=1';
-import {bookUrls} from './book-shelves.js?v=shelves-4';
+import {isProse, joinLines} from './book-text.js?v=1';
+import {loadBook} from './book-load.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -27,23 +27,7 @@ const getExtras = once(async () => {
 let loaded = null; // {id, promise}
 function load(book) {
   if (loaded?.id === book.id) return loaded.promise;
-  const promise = (async () => {
-    const blobs = [];
-    for (const name of book.parts || ['pg' + book.id + '.txt.gz']) {
-      let f;
-      for (const url of bookUrls(book.id, name)) { try { f = await fetch(url); if (f.ok) break; } catch { f = undefined; } }
-      if (!f?.ok) throw Error('This book could not be opened. Check your connection.');
-      blobs.push(await f.blob());
-    }
-    const raw = await new Response(new Blob(blobs).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-    const s = new TextDecoder().decode(raw);
-    const a = s.match(/^\*\*\* START OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$/m), b = s.match(/^[ \t]*\*\*\* END OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$/m);
-    if (!a || !b) throw Error('This book’s text file is damaged.');
-    // Fifty paragraphs to a page. Saved links and notes depend on this, so it must not change.
-    const parts = s.slice(a.index + a[0].length, b.index).trim().split(/\r?\n\s*\r?\n/).filter(x => x.trim()), chunks = [];
-    for (let i = 0; i < parts.length; i += 50) chunks.push(parts.slice(i, i + 50).join('\n\n'));
-    return {chunks, raw, width: lineWidth(parts)};
-  })();
+  const promise = loadBook(book);
   loaded = {id: book.id, promise};
   promise.catch(() => { if (loaded?.promise === promise) loaded = null; });
   return promise;
@@ -210,12 +194,12 @@ $('sheet').addEventListener('click', e => { const a = e.target.closest('a[href^=
 
 // ---- where Back goes: the search results, or the page that sent the reader here
 function setBack(id) {
-  let list = null; try { const r = JSON.parse(sessionStorage.getItem('fl-return') || 'null'); if (r?.book === id && r.list?.startsWith('#shelf')) list = r; } catch {}
+  let list = null; try { const r = JSON.parse(sessionStorage.getItem('fl-return') || 'null'); if (r?.book === id && /^#(?:shelf|search)/.test(r.list)) list = r; } catch {}
   // An old-style link passes through index.html, which notes the page it was on.
   const pageOf = s => { try { const u = new URL(s); return u.origin === location.origin ? u.pathname.split('/').pop() || 'index.html' : ''; } catch { return ''; } };
   let name = pageOf(document.referrer); if (name === 'index.html') try { name = pageOf(sessionStorage.getItem('fl-from')); } catch {}
   const known = {'treaties.html': 'Treaties', 'studies.html': 'Studies', 'censored.html': 'Censored'};
-  $('back').href = list ? './index.html' + list.list : known[name] ? './' + name : './home.html';
+  $('back').href = list ? (list.list.startsWith('#search') ? './home.html' : './index.html') + list.list : known[name] ? './' + name : './home.html';
   $('backLabel').textContent = list ? 'Results' : known[name] || 'Library';
 }
 
@@ -306,7 +290,7 @@ async function route() {
   else if (passage) { passage.focus({preventScroll: true}); (passage.previousElementSibling?.matches('figure') ? passage.previousElementSibling : passage).scrollIntoView({block: 'start'}); }
   else scrollTo(0, 0);
   still = scrollY;
-  if (panel === 'illustrations') openMore('pictures');
+  if (panel === 'illustrations') openMore('pictures'); else if (panel === 'find') openFind(query);
   getExtras().catch(() => {});
 }
 // "Done" keeps the reader's place instead of jumping to the top of the page.

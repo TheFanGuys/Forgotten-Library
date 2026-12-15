@@ -9,6 +9,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
 <link rel="stylesheet" href="./stream.css?v=2">
+<link rel="stylesheet" href="./inside-search.css?v=1">
 </head>
 <body>
 <header class="top" id="top"><div class="bar">
@@ -27,6 +28,7 @@
 <article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Book details"></article>
 <section class="search" id="search" role="dialog" aria-label="Search">
   <div class="s-bar"><input id="q" type="search" placeholder="Titles, authors, subjects" autocomplete="off" enterkeyhint="search"><button class="s-cancel" id="closeSearch">Cancel</button></div>
+  <div class="s-tabs" role="group" aria-label="What to search"><button id="tabTitles" type="button" aria-pressed="true">Titles &amp; authors</button><button id="tabInside" type="button" aria-pressed="false">Inside books</button></div>
   <div class="s-results" id="results"></div>
 </section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
@@ -40,6 +42,7 @@ import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1
 import {pdfButton} from './book-pdf.js?v=1';
 import {bookEditions} from './book-editions.js?v=law-1';
 import {addedBatches} from './just-added.js?v=law-1';
+import {insideSearch} from './inside-search.js?v=1';
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
@@ -204,7 +207,7 @@ function renderRows(){
 // ---- sheets
 const scrim=$('scrim'),sheet=$('sheet');
 let lastFocus=null;
-function closeSheet(){sheet.classList.remove('open');scrim.classList.remove('open');if(!$('search').classList.contains('open'))document.body.classList.remove('locked');if(location.hash.startsWith('#book/'))history.replaceState(null,'',location.pathname+location.search);lastFocus?.focus?.()}
+function closeSheet(){sheet.classList.remove('open');scrim.classList.remove('open');if(!$('search').classList.contains('open'))document.body.classList.remove('locked');if(location.hash.startsWith('#book/'))history.replaceState(null,'',$('search').classList.contains('open')?searchHash():location.pathname+location.search);lastFocus?.focus?.()}
 scrim.onclick=closeSheet;
 addEventListener('keydown',e=>{if(e.key==='Escape'){if(sheet.classList.contains('open'))closeSheet();else if($('search').classList.contains('open'))closeSearch()}});
 function sheetShell(){
@@ -226,7 +229,7 @@ function openBook(b,note){
   m.append(el('span','badge','PUBLIC DOMAIN'));info.append(m);
   head.append(cv,info);sheet.append(head);
   const body=el('div','d-body'),a=el('div','actions');
-  const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>remember(b);
+  const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
   if(b.external){play.target='_blank';play.rel='noopener'}
   a.append(play);
   if(b.download&&!b.external)a.append(pdfButton(b,{className:'btn btn-more',edition:bookEditions[b.id]||'',coverSrc:c?'./'+c.path:cv.querySelector('img')?.src||''}));
@@ -273,13 +276,42 @@ $('surpriseChip').onclick=surprise;$('surpriseNav').onclick=surprise;
 
 // ---- search
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-const idx=catalog.map(b=>({b,t:norm(b.title),a:norm(b.author),s:norm(shelfOf(b))}));
-function openSearch(){$('search').classList.add('open');document.body.classList.add('locked');$('q').focus();runSearch()}
-function closeSearch(){$('search').classList.remove('open');if(!sheet.classList.contains('open'))document.body.classList.remove('locked')}
+const idx=catalog.map(b=>({b,t:norm([b.title,...(b.aliases||[])].join(' ')),a:norm(b.author),s:norm(shelfOf(b))}));
+// The search lives in the address (#search?q=...&in=text&page=2), so Back and reloads return to the same results.
+let mode='title',inPage=0,inShelf='',asked=''; // asked: the words last looked up inside the books
+const quoted=s=>`“${s}”`;
+function searchHash(){const p=new URLSearchParams(),q=mode==='text'?asked:$('q').value.trim();if(q)p.set('q',q);if(mode==='text'){p.set('in','text');if(inShelf)p.set('shelf',inShelf);if(inPage)p.set('page',inPage+1)}const s=p.toString();return '#search'+(s?'?'+s:'')}
+// A book opened from search results gets a way back to them.
+function keepReturn(id){try{if($('search').classList.contains('open'))sessionStorage.setItem('fl-return',JSON.stringify({list:searchHash(),book:id,query:''}));else sessionStorage.removeItem('fl-return')}catch{}}
+const keepSearch=()=>{if($('search').classList.contains('open')&&!sheet.classList.contains('open'))history.replaceState(null,'',searchHash())};
+function showSearch(){$('search').classList.add('open');document.body.classList.add('locked')}
+function openSearch(){showSearch();$('q').focus();setMode(mode)}
+function closeSearch(){inside.stop();$('search').classList.remove('open');if(!sheet.classList.contains('open'))document.body.classList.remove('locked');if(location.hash.startsWith('#search'))history.replaceState(null,'',location.pathname+location.search)}
 $('openSearch').onclick=openSearch;$('closeSearch').onclick=closeSearch;
-let tmr;$('q').oninput=()=>{clearTimeout(tmr);tmr=setTimeout(runSearch,120)};
+let tmr;$('q').oninput=()=>{clearTimeout(tmr);if(mode==='title')tmr=setTimeout(runSearch,120);else if($('q').value.trim()!==asked)insideIntro()};
+$('q').onkeydown=e=>{if(e.key!=='Enter'||e.isComposing)return;e.preventDefault();$('q').blur();if(mode==='text')runInside()};
+const inside=insideSearch({el,byId,catalog,shelfOf,openBook,out:$('results'),cover:b=>poster(b),onPage:n=>{inPage=n;keepSearch();$('results').scrollTop=0},onShelf:s=>{inShelf=s;inPage=0;runInside(true)},
+  saveReturn:(book,query)=>{try{sessionStorage.setItem('fl-return',JSON.stringify({list:searchHash(),book,query}))}catch{}}});
+function setMode(m){
+  mode=m;inside.stop();$('tabTitles').setAttribute('aria-pressed',m==='title');$('tabInside').setAttribute('aria-pressed',m==='text');
+  $('q').placeholder=m==='text'?'A word or phrase':'Titles, authors, subjects';
+  if(m==='title')runSearch();else if(asked&&asked===$('q').value.trim())runInside(true);else insideIntro();
+}
+$('tabTitles').onclick=()=>setMode('title');$('tabInside').onclick=()=>{setMode('text');if(!$('q').value.trim())$('q').focus()};
+// Looking inside books opens some of them, so it waits until it is asked for.
+function insideIntro(){
+  inside.stop();const raw=$('q').value.trim(),out=$('results');out.replaceChildren();
+  const box=el('div','empty',raw?`Look for ${quoted(raw)} inside all ${catalog.length.toLocaleString()} books.`:'Type a word or phrase to find it inside the books.');
+  if(raw){const go=el('button','btn btn-play','Search inside books');go.type='button';go.onclick=()=>{$('q').blur();runInside()};box.append(go)}
+  out.append(box);
+}
+function runInside(same=false,focusBook=''){
+  const raw=$('q').value.trim();if(!raw){insideIntro();return}
+  if(!same&&raw!==asked)inPage=0;
+  asked=raw;keepSearch();inside.run({query:raw,page:inPage,shelf:inShelf,focusBook});
+}
 function runSearch(){
-  const raw=$('q').value.trim(),q=norm(raw),out=$('results');out.innerHTML='';
+  const raw=$('q').value.trim(),q=norm(raw),out=$('results');out.innerHTML='';keepSearch();
   if(!q){
     out.append(el('h3',null,'Browse by purpose'));
     const chips=el('div');chips.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px';
@@ -289,7 +321,7 @@ function runSearch(){
   }
   const words=q.split(/\s+/);
   const hits=idx.map(x=>{let sc=0;for(const w of words){if(x.t.includes(w))sc+=x.t.startsWith(w)?6:4;else if(x.a.includes(w))sc+=3;else if(x.s.includes(w))sc+=1;else return null}return{b:x.b,sc:sc+(isOriginal(x.b)?.5:0)}}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
-  const inside=el('a','s-inside',`Search inside the books for “${raw}” ›`);inside.href='./index.html#shelf?'+new URLSearchParams({q:raw,in:'text'});out.append(inside);
+  const deep=el('button','s-inside',`Search inside the books for “${raw}” ›`);deep.type='button';deep.onclick=()=>{$('q').blur();mode='text';asked='';inPage=0;setMode('text');runInside()};out.append(deep);
   if(!hits.length){out.append(el('div','empty','No titles or authors match. Try searching inside the books.'));return}
   out.append(el('h3',null,`${hits.length} title${hits.length>1?'s':''}`));
   const g=el('div','grid');hits.slice(0,60).forEach(h=>g.append(card(h.b)));out.append(g);
@@ -301,7 +333,21 @@ const onScroll=()=>{top.classList.toggle('solid',scrollY>40)};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 renderHero();renderRows();
-const m=location.hash.match(/^#book\/([\w-]+)/);if(m&&byId.get(m[1]))openBook(byId.get(m[1]));
+function fromHash(){
+  const m=location.hash.match(/^#book\/([\w-]+)/);if(m&&byId.get(m[1])){openBook(byId.get(m[1]));return}
+  const cut=location.hash.indexOf('?'),p=new URLSearchParams(cut<0?'':location.hash.slice(cut+1));
+  if(location.hash.startsWith('#shelf')){ // home.html#shelf?name=Government & Law
+    const books=catalog.filter(b=>shelfOf(b)===p.get('name'));if(books.length)openShelf(p.get('name'),coversFirst(books));return;
+  }
+  if(!location.hash.startsWith('#search'))return;
+  $('q').value=p.get('q')||'';inShelf=p.get('shelf')||'';inPage=Math.max(0,(parseInt(p.get('page'),10)||1)-1);asked='';mode=p.get('in')==='text'?'text':'title';
+  showSearch();setMode(mode);
+  if(mode==='text'&&$('q').value.trim()){
+    let back='';try{const r=JSON.parse(sessionStorage.getItem('fl-return')||'null');if(r?.list===location.hash)back=r.book}catch{}
+    runInside(true,back);
+  }
+}
+fromHash();addEventListener('hashchange',fromHash);
 </script>
 </body>
 </html>
