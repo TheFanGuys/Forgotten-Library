@@ -18,7 +18,14 @@ const sectionOf=r=>SECTIONS.find(s=>s[1]===r.era);
 // Real scans already in the library. Everything else gets a typeset plate.
 const SCANS={
   'treaty-of-paris-1783':{path:'./assets/documents/treaty-of-paris-1783-signed.webp',badge:'ORIGINAL DOCUMENT',alt:'Handwritten first page of the 1783 Treaty of Paris',credit:'First page, U.S. National Archives',source:'https://catalog.archives.gov/id/299805'},
-  'blacks-law-1891':{path:'./assets/covers/blacks-law-1891-front.webp',badge:'ORIGINAL COVER',alt:'Brown cloth binding of the 1891 first edition',credit:'1891 first edition, Georgetown University Law Library',source:'https://archive.org/details/dictionaryof_blac_1891_00_20160211'}
+  'blacks-law-1891':{path:'./assets/covers/blacks-law-1891-front.webp',badge:'ORIGINAL COVER',alt:'Brown cloth binding of the 1891 first edition',credit:'1891 first edition, Georgetown University Law Library',source:'https://archive.org/details/dictionaryof_blac_1891_00_20160211'},
+  'bouvier-law-dictionary':{path:'./assets/law/bouvier-1856.webp',badge:'ORIGINAL TITLE PAGE',alt:'Original title page of Bouvier’s Law Dictionary',credit:'1856 title page, Internet Archive',source:'https://archive.org/details/alawdictionarya01bouvgoog'},
+  'burrill-law-dictionary':{path:'./assets/law/burrill-1850-1.webp',badge:'ORIGINAL TITLE PAGE',alt:'Original title page of A New Law Dictionary and Glossary',credit:'1850 title page, Internet Archive',source:'https://archive.org/details/newlawdictio_burr_1851_01'},
+  'wharton-law-lexicon':{path:'./assets/law/wharton-1883.webp',badge:'ORIGINAL TITLE PAGE',alt:'Original title page of The Law Lexicon, or Dictionary of Jurisprudence',credit:'1883 title page, Internet Archive',source:'https://archive.org/details/cu31924021688555'},
+  'jacob-new-law-dictionary':{path:'./assets/law/jacob-1729.webp',badge:'ORIGINAL TITLE PAGE',alt:'Original title page of A New Law-Dictionary',credit:'1729 title page, Internet Archive',source:'https://archive.org/details/bim_eighteenth-century_a-new-law-dictionary-co_jacob-giles_1729'},
+  'blackstone-commentaries-laws-of-england':{path:'./assets/law/30802.webp',badge:'ORIGINAL TITLE PAGE',alt:'Original title page of Commentaries on the Laws of England, Book 1',credit:'1765 title page, Internet Archive',source:'https://archive.org/details/bim_eighteenth-century_commentaries-on-the-laws_blackstone-william-sir_1765_1'},
+  'kent-commentaries-on-american-law':{path:'./assets/law/kent-1832-1.webp',badge:'ORIGINAL TITLE PAGE',alt:'Original title page of Commentaries on American Law',credit:'1832 title page, Internet Archive',source:'https://archive.org/details/bub_gb_PffEK4zdaVEC'},
+  'story-commentaries-on-the-constitution':{path:'./assets/law/story-1833-1.webp',badge:'ORIGINAL TITLE PAGE',alt:'Original title page of Commentaries on the Constitution of the United States',credit:'1833 title page, Internet Archive',source:'https://archive.org/details/commentariesonco01stor'}
 };
 const US_MAP=['treaty-of-paris-1783','louisiana-purchase-1803','adams-onis-treaty-1819','oregon-treaty-1846','guadalupe-hidalgo-1848','gadsden-purchase-1853','alaska-cession-1867'];
 
@@ -172,7 +179,7 @@ function fromHash(){
   else if(byId.has(id)){if($('search').classList.contains('open'))closeSearch();openEntry(byId.get(id))}
 }
 try{
-  const res=await fetch('./data/treaty-reference.json?v=1');if(!res.ok)throw Error('catalog');
+  const res=await fetch('./data/treaty-reference.json?v=2');if(!res.ok)throw Error('catalog');
   covers=await fetch('./data/treaty-covers.json',{cache:'no-cache'}).then(x=>x.ok?x.json():{}).catch(()=>({}));
   all=await res.json();
   // Current-events documents live in their own file. The page still works without it.
