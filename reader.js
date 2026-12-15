@@ -1,7 +1,7 @@
 import {editionFigures} from './edition-figures.js?v=moths-1';
-import {bookEditions} from './book-editions.js?v=1';
+import {bookEditions} from './book-editions.js?v=free-1';
 import {editionGallery} from './edition-gallery.js?v=plain-words-1';
-import {bookCover, readerJacket} from './book-covers.js?v=scans-1';
+import {bookCover, readerJacket} from './book-covers.js?v=free-1';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';

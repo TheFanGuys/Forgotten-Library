@@ -1,5 +1,5 @@
-import {historicCovers} from './historic-covers.js?v=scans-1';
-import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
+import {historicCovers} from './historic-covers.js?v=free-1';
+import {illustratedCovers} from './illustrated-covers.js?v=free-1';
 
 // Every book has its own designed cover. An original scan is shown in its place when there is one.
 const palettes = {
@@ -50,7 +50,7 @@ function coverTitle(value){
 }
 function scanRecord(id) {
   const record=historicCovers[id];
-  return record && /^assets\/covers\/[\w.-]+\.(?:webp|jpg|png)$/i.test(record.path)
+  return record && /^assets\/(?:censored-)?covers\/[\w.-]+\.(?:webp|jpg|png)$/i.test(record.path)
     && record.width>0 && record.height>0 ? record : null;
 }
 const svgNS='http://www.w3.org/2000/svg';
@@ -118,7 +118,7 @@ export function readerJacket(book){
     if(img.complete)onLoad();else img.addEventListener('load',onLoad,{once:true});
   }
   figure.append(label);
-  if(scan?.backPath && /^assets\/covers\/[\w.-]+\.(?:webp|png|jpg)$/i.test(scan.backPath)){
+  if(scan?.backPath && /^assets\/(?:censored-)?covers\/[\w.-]+\.(?:webp|png|jpg)$/i.test(scan.backPath)){
     const disclosure=document.createElement('details'); disclosure.className='reader-back-cover';
     const summary=document.createElement('summary'); summary.textContent='Back cover';
     disclosure.append(summary);
