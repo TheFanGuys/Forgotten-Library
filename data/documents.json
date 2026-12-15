@@ -439,6 +439,7 @@
   },
   {
    "id": "doc-17",
+   "cover": "assets/document-covers/doc-17.webp",
    "nums": [
     17,
     100
@@ -465,6 +466,7 @@
   },
   {
    "id": "doc-18",
+   "cover": "assets/document-covers/doc-18.webp",
    "nums": [
     18
    ],
@@ -826,6 +828,7 @@
   },
   {
    "id": "doc-39",
+   "cover": "assets/document-covers/doc-39.webp",
    "nums": [
     39,
     139
@@ -1740,6 +1743,7 @@
   },
   {
    "id": "doc-90",
+   "cover": "assets/document-covers/doc-90.webp",
    "nums": [
     90
    ],
@@ -3044,6 +3048,7 @@
   },
   {
    "id": "sept11-commission",
+   "cover": "assets/studies/nine-eleven-commission.webp",
    "title": "The 9/11 Commission Report",
    "year": 2004,
    "shelf": "sept11",
@@ -3065,6 +3070,7 @@
   },
   {
    "id": "sept11-pdb",
+   "cover": "assets/document-covers/sept11-pdb.webp",
    "title": "“Bin Ladin Determined to Strike in US”",
    "year": 2001,
    "shelf": "sept11",
@@ -3108,6 +3114,7 @@
   },
   {
    "id": "sept11-fbi-ig",
+   "cover": "assets/document-covers/sept11-fbi-ig.webp",
    "title": "What the FBI missed",
    "year": 2006,
    "shelf": "sept11",
@@ -3125,6 +3132,7 @@
   },
   {
    "id": "sept11-fbi-files",
+   "cover": "assets/document-covers/sept11-fbi-files.webp",
    "title": "The FBI’s 9/11 files",
    "year": 2021,
    "shelf": "sept11",
@@ -3144,6 +3152,7 @@
   },
   {
    "id": "sept11-money",
+   "cover": "assets/document-covers/sept11-money.webp",
    "title": "Following the 9/11 money",
    "year": 2004,
    "shelf": "sept11",
@@ -3163,6 +3172,7 @@
   },
   {
    "id": "sept11-moussaoui",
+   "cover": "assets/document-covers/sept11-moussaoui.webp",
    "title": "The Moussaoui trial exhibits",
    "year": 2006,
    "shelf": "sept11",
@@ -3266,6 +3276,7 @@
   },
   {
    "id": "sept11-uaf7",
+   "cover": "assets/document-covers/sept11-uaf7.webp",
    "title": "Building 7: the University of Alaska study",
    "year": 2020,
    "shelf": "sept11",
@@ -3286,6 +3297,7 @@
   },
   {
    "id": "sept11-ae911",
+   "cover": "assets/document-covers/sept11-ae911.webp",
    "title": "Architects & Engineers for 9/11 Truth",
    "year": 2006,
    "shelf": "sept11",
@@ -3307,6 +3319,7 @@
   },
   {
    "id": "sept11-pentagon",
+   "cover": "assets/document-covers/sept11-pentagon.webp",
    "title": "The Pentagon building study",
    "year": 2003,
    "shelf": "sept11",
@@ -3325,6 +3338,7 @@
   },
   {
    "id": "sept11-air",
+   "cover": "assets/document-covers/sept11-air.webp",
    "title": "The air at Ground Zero",
    "year": 2003,
    "shelf": "sept11",
@@ -3343,6 +3357,7 @@
   },
   {
    "id": "sept11-families",
+   "cover": "assets/document-covers/sept11-families.webp",
    "title": "The 9/11 families’ questions",
    "year": 2004,
    "shelf": "sept11",
@@ -3362,6 +3377,7 @@
   },
   {
    "id": "sept11-pnac",
+   "cover": "assets/document-covers/sept11-pnac.webp",
    "title": "Rebuilding America’s Defenses",
    "year": 2000,
    "shelf": "sept11",
