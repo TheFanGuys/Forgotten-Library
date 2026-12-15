@@ -2,6 +2,7 @@
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
 import {loadBook} from './book-load.js?v=1';
+import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -75,26 +76,6 @@ function blocks(section, width, ranges = []) {
   const add = end => { out.push(block(section.slice(at, end), width, ranges.map(([a, b], n) => [Math.max(a, at) - at, Math.min(b, end) - at, n]).filter(r => r[0] < r[1]))); };
   for (const m of section.matchAll(/\r?\n\s*\r?\n/g)) { add(m.index); at = m.index + m[0].length; }
   add(section.length); return out;
-}
-
-// ---- research notes and pictures
-const roman = s => [...s].reduce((n, c, i, a) => { const v = {I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000}; return n + (v[c] < (v[a[i + 1]] || 0) ? -v[c] : v[c]); }, 0);
-const chapterTitles = {
-  '5350': ['First Glimpses of Japan', 'Grave Lands of China', 'To Hongkong and Canton', 'Up the Si-Kiang, West River', 'Extent of Canalization and Surface Fitting of Fields', 'Some Customs of the Common People', 'The Fuel Problem, Building and Textile Materials'],
-  '4525': ['What Goes to Make Up Permanent Fertility', 'The Nitrogen Problem and Its Economical Solution', 'Phosphorus: The Master Key to Permanent Agriculture', 'Permanent Soil Fertility: Profits and Future Values'],
-  '20772': ['The Soil', 'The Soil and the Plant', 'The Plant', 'How to Raise a Fruit Tree', 'Horticulture', 'The Diseases of Plants', 'Orchard, Garden, and Field Insects', 'Farm Crops', 'Feed Stuffs', 'Domestic Animals', 'Farm Dairying', 'Miscellaneous']
-};
-const chapterOf = c => c.source.split(' · ')[0];
-const chapterRank = s => s === 'Preface' ? -2 : s === 'Introduction' ? -1 : s === 'Glossary' ? Infinity : /^§\s+\d+$/.test(s) ? Number(s.slice(1)) : /^Chapter [IVXLCDM]+$/.test(s) ? roman(s.slice(8)) : 0;
-const chapterName = (id, s) => { const t = /^Chapter [IVXLCDM]+$/.test(s) && chapterTitles[id]?.[roman(s.slice(8)) - 1]; return t ? s + ': ' + t : s; };
-const noteLink = c => address(c.book, c.section, '/' + c.id);
-const plateOf = (x, c) => x.plates[c.book + '/' + c.id] || (c.book === '20772' ? x.plates[c.id] : null);
-function plateFigure(p) {
-  const figure = el('figure', 'research-plate'), link = el('a'), img = new Image(p.width, p.height), caption = el('figcaption', '', (p.fig == null ? '' : (String(p.fig).includes('–') ? 'Figs. ' : 'Fig. ') + p.fig + ' · ') + p.caption);
-  link.href = img.src = './' + p.path; link.setAttribute('aria-label', 'Open larger image: ' + p.caption); img.alt = p.alt;
-  img.onerror = () => img.replaceWith('Image unavailable');
-  const source = el('a', 'plate-source', (p.credit || '1914 edition') + (p.original ? ' · Source text' : ' · Source scan')); source.href = p.source;
-  link.append(img); caption.append(source); figure.append(link, caption); return figure;
 }
 
 // ---- sheets
@@ -194,13 +175,13 @@ $('sheet').addEventListener('click', e => { const a = e.target.closest('a[href^=
 
 // ---- where Back goes: the search results, or the page that sent the reader here
 function setBack(id) {
-  let list = null; try { const r = JSON.parse(sessionStorage.getItem('fl-return') || 'null'); if (r?.book === id && /^#(?:shelf|search)/.test(r.list)) list = r; } catch {}
+  let list = null; try { const r = JSON.parse(sessionStorage.getItem('fl-return') || 'null'); if (r?.book === id && /^(?:#search|notes\.html)/.test(r.list)) list = r; } catch {}
   // An old-style link passes through index.html, which notes the page it was on.
   const pageOf = s => { try { const u = new URL(s); return u.origin === location.origin ? u.pathname.split('/').pop() || 'index.html' : ''; } catch { return ''; } };
   let name = pageOf(document.referrer); if (name === 'index.html') try { name = pageOf(sessionStorage.getItem('fl-from')); } catch {}
-  const known = {'treaties.html': 'Treaties', 'studies.html': 'Studies', 'censored.html': 'Censored'};
-  $('back').href = list ? (list.list.startsWith('#search') ? './home.html' : './index.html') + list.list : known[name] ? './' + name : './home.html';
-  $('backLabel').textContent = list ? 'Results' : known[name] || 'Library';
+  const fromNotes = list?.list.startsWith('notes.html'), known = {'notes.html': 'Notes', 'treaties.html': 'Treaties', 'studies.html': 'Studies', 'censored.html': 'Censored'};
+  $('back').href = list ? (fromNotes ? './' : './home.html') + list.list : known[name] ? './' + name : './home.html';
+  $('backLabel').textContent = fromNotes ? 'Notes' : list ? 'Results' : known[name] || 'Library';
 }
 
 // ---- matches on this page
@@ -230,7 +211,7 @@ function drawRelated(x, query) {
   const here = notes.filter(c => c.section === page), topical = notes.filter(c => c.section !== page && terms.every(t => forms(t).some(f => flat(c.title + ' ' + c.summary).includes(f))));
   const strip = el('div', 'r-strip');
   for (const c of [...here, ...topical].slice(0, 8)) {
-    const a = el('a'), p = plateOf(x, c); a.href = noteLink(c);
+    const a = el('a'), p = plateOf(x.plates, c); a.href = noteLink(c);
     if (p) { const i = new Image(); i.loading = 'lazy'; i.alt = ''; i.onerror = () => i.remove(); i.src = './' + p.path; a.append(i); }
     a.append(el('strong', '', c.title), el('small', '', c.source)); strip.append(a);
   }
@@ -272,7 +253,7 @@ async function route() {
       const heading = p.split(/\r?\n/).length === 1 && p.trim() === card.anchor;
       const marked = list.slice(card.paragraph, card.paragraph + (heading && parts[card.paragraph + 1] ? 2 : 1));
       marked.forEach(m => m.classList.add('passage')); passage = marked[0]; passage.tabIndex = -1;
-      const plate = plateOf(x, card); if (plate) { const f = plateFigure(plate); list.splice(card.paragraph, 0, f); }
+      const plate = plateOf(x.plates, card); if (plate) { const f = plateFigure(plate); list.splice(card.paragraph, 0, f); }
     }
   }
   body.replaceChildren(...list); $('wait').hidden = true;

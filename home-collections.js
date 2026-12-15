@@ -1,4 +1,4 @@
-// Curated rows for home.html. Reading paths are copied from index.html (with each book's note); the rest are hand-picked.
+// Curated rows for home.html. Reading paths were copied from the first home page (with each book's note); the rest are hand-picked.
 export const readingPaths = [
  {
   "key": "being-a-man",

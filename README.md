@@ -4,7 +4,7 @@ Public reading pilot for historical books first published before 1920. This repo
 
 The private project dashboard, handoff, and internal job records are not published here.
 
-The homepage offers 25 subject shelves, featured reading, authors, historical discoveries, and a six-era timeline. Shelf counts reflect the texts on the site today. The hero and era panels are original illustrations, not photographs or facsimiles.
+`home.html` is the front page, with shelves, a timeline by era, and search. `read.html` opens a book (`read.html#read/<id>/<page>`). `notes.html` lists every research note and picture gallery. `index.html` only forwards: a bare visit goes to the front page, and links saved from the first version of the site go to their new place. Shelf counts reflect the texts on the site today. The era panels are original illustrations, not photographs or facsimiles.
 
 ## Search inside books
 
