@@ -498,6 +498,8 @@ async function route(){
  continueReadingAt=undefined;
  const epoch=++readEpoch;
  const hash=location.hash.slice(1), cut=hash.indexOf('?');
+ // Books open on the new reading page (read.html). Everything below for showing a book is kept only until this page is retired.
+ if(hash.startsWith('read/')){try{sessionStorage.removeItem('fl-from');}catch{}location.replace('./read.html'+location.hash);return;}
  const params=new URLSearchParams(cut<0?'':hash.slice(cut+1));
  const [action,id,num,note,panel]=(cut<0?hash:hash.slice(0,cut)).split('/');
  active=action==='read'?rows.find(r=>r.id===id):null;
