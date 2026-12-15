@@ -1,4 +1,4 @@
-import {bookCover} from './book-covers.js?v=plain-words-1';
+import {bookCover} from './book-covers.js?v=scans-1';
 import {curatedSynopses} from './curated-synopses.js?v=1';
 const make=(tag,text='',className='')=>Object.assign(document.createElement(tag),{textContent:text,className});
 let catalogPromise;
