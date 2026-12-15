@@ -1,4 +1,12 @@
 export const illustratedCovers = {
+  "54899": {
+    "path": "assets/covers/pg54899-illustrated.webp",
+    "width": 600,
+    "height": 900,
+    "alt": "An unmarked evidence box in light from a tall courtroom window.",
+    "source": "https://www.gutenberg.org/ebooks/54899",
+    "interpretation": "Original interpretive cover art; not a scan of the 1949 edition."
+  },
   "4507": {
     "path": "assets/covers/pg4507-illustrated.webp",
     "width": 600,
