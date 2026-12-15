@@ -16,7 +16,9 @@ const onShelf = {
     // studies in full, Dec 15, 2026
     'flexner-report','29414','72894','nightingale-mortality','65090','dix-memorial','hookworm-porto-rico','goldberger-pellagra','wiley-poison-squad','goldmark-nursing','hamilton-lead','johnstown-infants','smoking-health-1964','belmont-report','human-radiation','eastman-work-accidents','factory-commission','industrial-relations','45502','hull-house-maps','weld-slavery','14977','philadelphia-negro','meriam-report','moynihan-report','kerner-report','pujo-money-trust','pecora-report','assassination-plots','smyth-report','challenger-report','nine-eleven-commission','69995','country-life','bennett-soil-erosion','interregional-highways','coleman-report','nation-at-risk','army-mental-tests','dillingham-commission',
     // law books in full, Dec 15, 2026
-    '30802','blackstone-1768-2','blackstone-1768-3','blackstone-1769-4','kent-1832-1','kent-1832-2','kent-1832-3','kent-1832-4','story-1833-1','story-1833-2','story-1833-3','burrill-1850-1','burrill-1851-2','jacob-1729','wharton-1883','bouvier-1856'
+    '30802','blackstone-1768-2','blackstone-1768-3','blackstone-1769-4','kent-1832-1','kent-1832-2','kent-1832-3','kent-1832-4','story-1833-1','story-1833-2','story-1833-3','burrill-1850-1','burrill-1851-2','jacob-1729','wharton-1883','bouvier-1856',
+    // documents in full, Dec 15, 2026
+    'walsh-report-1','walsh-report-2','walsh-report-3','mkultra-hearing','northwoods-1962','church-foreign-intelligence','chile-covert-action','agenda-21','agenda-2030','nssm-200','cia-ig-911','nist-wtc7','nist-towers','fema-wtc','fisa-review-2019','katrina-report','wmd-commission','ferguson-report','fast-and-furious-oig','covid-origins-2021','crimson-contagion','bcci-affair','surveillance-program-2009','kemeny-report','katyn-hearings-1','katyn-hearings-2','hard-lessons-iraq','deepwater-report','guatemala-std','pentagon-papers-air-war','detainee-hearing','55343','54899','54905'
   ],
   3: []
 };

@@ -77,6 +77,12 @@
    "also": [
     "doc-152",
     "doc-153"
+   ],
+   "read": [
+    {
+     "id": "fisa-review-2019",
+     "label": "Read here: the 2019 watchdog review"
+    }
    ]
   }
  ],
@@ -99,7 +105,14 @@
      "label": "Scan at the Internet Archive",
      "url": "https://archive.org/details/UnitedStatesVietnamRelations1945to1967VolI"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "pentagon-papers-air-war",
+     "label": "Read here: One volume: the air war, 1965–66"
+    }
+   ],
+   "cover": "assets/documents/pentagon-papers-air-war.webp"
   },
   {
    "id": "doc-2",
@@ -137,7 +150,14 @@
    "also": [
     "doc-9",
     "doc-21"
-   ]
+   ],
+   "read": [
+    {
+     "id": "mkultra-hearing",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/mkultra-hearing.webp"
   },
   {
    "id": "doc-4",
@@ -154,7 +174,14 @@
      "label": "National Security Archive",
      "url": "https://nsarchive2.gwu.edu/news/20010430/northwoods.pdf"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "northwoods-1962",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/northwoods-1962.webp"
   },
   {
    "id": "doc-5",
@@ -166,10 +193,6 @@
    "shelf": "spy",
    "shows": "The Senate’s big investigation of the CIA, FBI and NSA. It found spying on Americans and plots to kill foreign leaders.",
    "mind": "The assassination plots report is already in the library in full. The other volumes are not yet.",
-   "inside": {
-    "id": "assassination-plots",
-    "label": "Assassination plots report"
-   },
    "links": [
     {
      "label": "Senate Intelligence Committee",
@@ -179,7 +202,18 @@
    "also": [
     "doc-6",
     "doc-10"
-   ]
+   ],
+   "read": [
+    {
+     "id": "church-foreign-intelligence",
+     "label": "Read here: Church Committee Book I"
+    },
+    {
+     "id": "assassination-plots",
+     "label": "Read here: The assassination plots report"
+    }
+   ],
+   "cover": "assets/documents/church-foreign-intelligence.webp"
   },
   {
    "id": "doc-6",
@@ -277,6 +311,10 @@
     {
      "label": "National Security Archive",
      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB222/"
+    },
+    {
+     "label": "Scan at the Internet Archive",
+     "url": "https://archive.org/details/CIA-Family-Jewels"
     }
    ],
    "also": [
@@ -459,6 +497,16 @@
    "also": [
     "doc-99",
     "doc-59"
+   ],
+   "read": [
+    {
+     "id": "54899",
+     "label": "Read here: The Doctors’ Trial, Volume I"
+    },
+    {
+     "id": "54905",
+     "label": "Read here: The Doctors’ Trial, Volume II"
+    }
    ]
   },
   {
@@ -483,7 +531,14 @@
      "label": "Scan at the Internet Archive",
      "url": "https://archive.org/details/ethicallyimpossi00unit"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "guatemala-std",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/guatemala-std.webp"
   },
   {
    "id": "doc-22",
@@ -750,8 +805,13 @@
    "year": 1995,
    "shelf": "body",
    "shows": "The federal report on Cold War radiation tests done on people, many of whom were never told.",
-   "internal": "human-radiation",
-   "links": []
+   "links": [],
+   "read": [
+    {
+     "id": "human-radiation",
+     "label": "Read it here in full"
+    }
+   ]
   },
   {
    "id": "doc-39",
@@ -764,10 +824,6 @@
    "shelf": "sept11",
    "shows": "The long-secret pages on possible Saudi ties to the hijackers, plus the 9/11 Commission’s public hearings.",
    "mind": "The pages list leads, not findings. The Commission later said it found no evidence the Saudi government as an institution funded the attack. The Commission’s report is in the library in full.",
-   "inside": {
-    "id": "nine-eleven-commission",
-    "label": "The 9/11 Commission Report"
-   },
    "links": [
     {
      "label": "The 28 Pages (PDF)",
@@ -784,6 +840,10 @@
     {
      "label": "9/11 Commission archive",
      "url": "https://govinfo.library.unt.edu/911/archive/index.htm"
+    },
+    {
+     "label": "Scan of the 28 Pages",
+     "url": "https://archive.org/details/declasspart4_201904"
     }
    ],
    "by": "Congress and the 9/11 Commission",
@@ -791,6 +851,12 @@
     "sept11-commission",
     "sept11-fbi-files",
     "sept11-families"
+   ],
+   "read": [
+    {
+     "id": "nine-eleven-commission",
+     "label": "Read here: The 9/11 Commission Report"
+    }
    ]
   },
   {
@@ -1038,7 +1104,14 @@
      "label": "Scan at the Internet Archive",
      "url": "https://archive.org/details/needforchangeleg00unitrich"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "kemeny-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/kemeny-report.webp"
   },
   {
    "id": "doc-55",
@@ -1143,7 +1216,14 @@
      "label": "Scan at the Internet Archive",
      "url": "https://archive.org/details/AmbassadorMorgenthausStory"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "55343",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/55343.webp"
   },
   {
    "id": "doc-61",
@@ -1239,7 +1319,18 @@
    ],
    "also": [
     "doc-70"
-   ]
+   ],
+   "read": [
+    {
+     "id": "katyn-hearings-1",
+     "label": "Read here: The Katyn hearings, Parts 1–4"
+    },
+    {
+     "id": "katyn-hearings-2",
+     "label": "Read here: Parts 5–7"
+    }
+   ],
+   "cover": "assets/documents/katyn-hearings-1.webp"
   },
   {
    "id": "doc-67",
@@ -1264,7 +1355,14 @@
    "also": [
     "doc-105",
     "doc-68"
-   ]
+   ],
+   "read": [
+    {
+     "id": "chile-covert-action",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/chile-covert-action.webp"
   },
   {
    "id": "doc-68",
@@ -1633,19 +1731,25 @@
    "shelf": "ufo",
    "shows": "The Air Force looked into 12,618 UFO reports from 1947 to 1969. 701 were never explained.",
    "mind": "The Air Force found no sign of a threat or of visitors from space. A 1956 book by the man who ran it is in the library in full.",
-   "inside": {
-    "id": "17346",
-    "label": "The 1956 book"
-   },
    "links": [
     {
      "label": "National Archives",
      "url": "https://www.archives.gov/research/military/air-force/ufos"
+    },
+    {
+     "label": "Blue Book Special Report 14",
+     "url": "https://archive.org/details/ProjectBlueBookSpecialReport14"
     }
    ],
    "also": [
     "doc-17",
     "doc-18"
+   ],
+   "read": [
+    {
+     "id": "17346",
+     "label": "Read here: The 1956 book"
+    }
    ]
   },
   {
@@ -1707,7 +1811,14 @@
      "label": "Scan at the Internet Archive",
      "url": "https://archive.org/details/HardLessonsTheIraqReconstructionExperience"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "hard-lessons-iraq",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/hard-lessons-iraq.webp"
   },
   {
    "id": "doc-96",
@@ -1778,7 +1889,18 @@
    "also": [
     "doc-20",
     "doc-2"
-   ]
+   ],
+   "read": [
+    {
+     "id": "54905",
+     "label": "Read here: The judgment, with the Nuremberg Code (Volume II)"
+    },
+    {
+     "id": "54899",
+     "label": "Read here: The trial testimony (Volume I)"
+    }
+   ],
+   "cover": "assets/documents/54905.webp"
   },
   {
    "id": "doc-101",
@@ -1818,7 +1940,22 @@
    ],
    "also": [
     "doc-129"
-   ]
+   ],
+   "read": [
+    {
+     "id": "walsh-report-1",
+     "label": "Read here: The Walsh report, Volume I"
+    },
+    {
+     "id": "walsh-report-2",
+     "label": "Read here: Volume II: the court papers"
+    },
+    {
+     "id": "walsh-report-3",
+     "label": "Read here: Volume III: replies from those named"
+    }
+   ],
+   "cover": "assets/documents/walsh-report-1.webp"
   },
   {
    "id": "doc-103",
@@ -2056,10 +2193,6 @@
    "shelf": "rights",
    "shows": "The federal investigation of schools that took Native children from their families, and the graves found at them.",
    "mind": "The 1928 Meriam Report, which warned about the schools, is in the library in full.",
-   "inside": {
-    "id": "meriam-report",
-    "label": "The Meriam Report"
-   },
    "links": [
     {
      "label": "Interior Department",
@@ -2069,6 +2202,12 @@
    "also": [
     "doc-116",
     "doc-110"
+   ],
+   "read": [
+    {
+     "id": "meriam-report",
+     "label": "Read here: The Meriam Report"
+    }
    ]
   },
   {
@@ -2137,7 +2276,14 @@
      "label": "Justice Department",
      "url": "https://www.justice.gov/sites/default/files/opa/press-releases/attachments/2015/03/04/ferguson_police_department_report.pdf"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "ferguson-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/ferguson-report.webp"
   },
   {
    "id": "doc-120",
@@ -2229,11 +2375,16 @@
    "year": 1986,
    "shelf": "safe",
    "shows": "Engineers warned it was too cold to launch. The commission explains why no one stopped it.",
-   "internal": "challenger-report",
    "links": [
     {
      "label": "NASA",
      "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm"
+    }
+   ],
+   "read": [
+    {
+     "id": "challenger-report",
+     "label": "Read it here in full"
     }
    ]
   },
@@ -2271,7 +2422,14 @@
      "label": "Scan at the Internet Archive",
      "url": "https://archive.org/details/deepwatergulfoil0000unit"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "deepwater-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/deepwater-report.webp"
   },
   {
    "id": "doc-128",
@@ -2323,7 +2481,14 @@
      "label": "Read the report",
      "url": "https://irp.fas.org/congress/1992_rpt/bcci/index.html"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "bcci-affair",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/bcci-affair.webp"
   },
   {
    "id": "doc-131",
@@ -2512,7 +2677,14 @@
      "label": "2008 Senate reports",
      "url": "https://www.intelligence.senate.gov/2008/06/05/press-senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence/"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "wmd-commission",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/wmd-commission.webp"
   },
   {
    "id": "doc-141",
@@ -2532,7 +2704,14 @@
    "also": [
     "doc-147",
     "doc-7"
-   ]
+   ],
+   "read": [
+    {
+     "id": "surveillance-program-2009",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/surveillance-program-2009.webp"
   },
   {
    "id": "doc-142",
@@ -2556,7 +2735,14 @@
    "also": [
     "doc-106",
     "doc-107"
-   ]
+   ],
+   "read": [
+    {
+     "id": "detainee-hearing",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/detainee-hearing.webp"
   },
   {
    "id": "doc-143",
@@ -2581,7 +2767,14 @@
      "label": "Senate hearing",
      "url": "https://www.govinfo.gov/app/details/CHRG-109shrg27030"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "katrina-report",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/katrina-report.webp"
   },
   {
    "id": "doc-144",
@@ -2602,7 +2795,14 @@
      "label": "Justice Department watchdog",
      "url": "https://oig.justice.gov/reports/2012/s1209.pdf"
     }
-   ]
+   ],
+   "read": [
+    {
+     "id": "fast-and-furious-oig",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/fast-and-furious-oig.webp"
   },
   {
    "id": "doc-145",
@@ -2773,7 +2973,14 @@
    ],
    "also": [
     "doc-153"
-   ]
+   ],
+   "read": [
+    {
+     "id": "fisa-review-2019",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/fisa-review-2019.webp"
   },
   {
    "id": "doc-153",
@@ -2802,13 +3009,18 @@
    "shelf": "sept11",
    "by": "Government commission, half Republicans and half Democrats",
    "shows": "The main official account: the plot, the missed warnings, and the day itself.",
-   "mind": "The Commission’s own leaders later said they were short on time and money, and that some agencies were slow to hand things over.",
-   "internal": "nine-eleven-commission",
+   "mind": "Its two chairmen later wrote that it was set up to fail, and that the Pentagon and FAA gave it accounts that turned out to be untrue.",
    "links": [],
    "also": [
     "sept11-families",
     "sept11-cia-ig",
     "doc-39"
+   ],
+   "read": [
+    {
+     "id": "nine-eleven-commission",
+     "label": "Read it here in full"
+    }
    ]
   },
   {
@@ -2845,7 +3057,14 @@
    ],
    "also": [
     "sept11-fbi-ig"
-   ]
+   ],
+   "read": [
+    {
+     "id": "cia-ig-911",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/cia-ig-911.webp"
   },
   {
    "id": "sept11-fbi-ig",
@@ -2936,7 +3155,14 @@
    "also": [
     "sept11-nist",
     "sept11-nist7"
-   ]
+   ],
+   "read": [
+    {
+     "id": "fema-wtc",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/fema-wtc.webp"
   },
   {
    "id": "sept11-nist",
@@ -2945,7 +3171,7 @@
    "shelf": "sept11",
    "by": "National Institute of Standards and Technology (government)",
    "shows": "The official study. It says the planes cut columns and knocked off fireproofing, and fire did the rest.",
-   "mind": "Critics say it stopped at the moment the collapse began and did not study the fall itself in detail.",
+   "mind": "NIST’s model runs up to the moment the collapse began. Critics say the fall itself was never fully explained.",
    "links": [
     {
      "label": "The report (PDF)",
@@ -2959,7 +3185,14 @@
    "also": [
     "sept11-nist7",
     "sept11-ae911"
-   ]
+   ],
+   "read": [
+    {
+     "id": "nist-towers",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/nist-towers.webp"
   },
   {
    "id": "sept11-nist7",
@@ -2968,7 +3201,7 @@
    "shelf": "sept11",
    "by": "National Institute of Standards and Technology (government)",
    "shows": "The 47-story tower no plane hit. NIST says fires burned for hours until a key column failed.",
-   "mind": "NIST agreed the building fell at free-fall speed for about two seconds. It has not released all of its computer model data.",
+   "mind": "NIST first denied the building fell at free-fall speed, then agreed that it did for about two seconds. It has withheld some of its computer model data, citing public safety.",
    "links": [
     {
      "label": "The report (PDF)",
@@ -2982,7 +3215,14 @@
    "also": [
     "sept11-uaf7",
     "sept11-ae911"
-   ]
+   ],
+   "read": [
+    {
+     "id": "nist-wtc7",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/nist-wtc7.webp"
   },
   {
    "id": "sept11-uaf7",
@@ -2992,7 +3232,7 @@
    "by": "University of Alaska Fairbanks",
    "shows": "A four-year computer study that disagrees with NIST. It says fire did not bring down Building 7 and that nearly every column failed at once.",
    "independent": true,
-   "mind": "It was paid for by Architects & Engineers for 9/11 Truth, a group that already disputed the official story. Other engineers have challenged its methods. It does not say what made the columns fail.",
+   "mind": "NIST stands by its own study. Each side disputes the other’s computer model. This one was paid for by Architects & Engineers for 9/11 Truth. NIST’s was paid for by the government.",
    "links": [
     {
      "label": "Study and data",
@@ -3010,9 +3250,9 @@
    "year": 2006,
    "shelf": "sept11",
    "by": "Nonprofit that wants a new investigation",
-   "shows": "The best-known group of building professionals who dispute the official account and say the buildings were brought down on purpose.",
+   "shows": "Thousands of building professionals who signed a call for a new investigation. They point to Building 7’s free fall, reports of molten metal and witnesses who heard explosions, and say the buildings were brought down on purpose.",
    "independent": true,
-   "mind": "Official studies and most published engineering papers reject controlled demolition. No physical evidence of explosives was confirmed by the official investigations.",
+   "mind": "NIST rejects this. NIST also says it never tested the debris for explosive residue.",
    "links": [
     {
      "label": "Their website",
@@ -3032,7 +3272,7 @@
    "shelf": "sept11",
    "by": "American Society of Civil Engineers",
    "shows": "Engineers walked the damage at the Pentagon and explained how the building held up and where it failed.",
-   "mind": "It backs up the finding that a jet hit the building.",
+   "mind": "It describes damage from a jet. People who question it want the government to release more of its video.",
    "links": [
     {
      "label": "The report (PDF)",
@@ -3088,7 +3328,7 @@
    "by": "Project for the New American Century, a think tank",
    "shows": "A plan for a bigger military from people who later served under President Bush. It said change would be slow without “a new Pearl Harbor.”",
    "independent": true,
-   "mind": "Some see a motive in that line. The report is about military budgets and does not describe or call for an attack.",
+   "mind": "Many who question the official story point to that line. The authors say the report was about military budgets.",
    "links": [
     {
      "label": "Scan at the Internet Archive",
@@ -3107,7 +3347,7 @@
    "by": "Johns Hopkins, World Economic Forum and Gates Foundation",
    "shows": "A practice run for a made-up coronavirus pandemic, held in New York on October 18, 2019, about two months before COVID was reported.",
    "independent": true,
-   "mind": "Hopkins says it was not a prediction. Planners had run drills like this for years. The timing is why people still ask about it, but the records show no link to the real outbreak.",
+   "mind": "Hopkins says it was not a prediction. Many people find the timing, the sponsors and the topics, including how to control false information, hard to accept as chance. No record released so far shows the planners knew about the real virus.",
    "links": [
     {
      "label": "The exercise and videos",
@@ -3130,12 +3370,19 @@
    "year": 2019,
    "shelf": "covid",
    "by": "U.S. Department of Health and Human Services",
-   "shows": "A government drill for a flu pandemic starting in China. It found the country was badly unprepared, months before COVID.",
-   "mind": "It was based on flu, not a coronavirus.",
+   "shows": "A government drill for a flu pandemic starting in China, run from January to August 2019. It found the country was badly unprepared.",
+   "mind": "The draft report was marked “do not distribute.” The public saw it only after COVID had spread.",
    "links": [],
    "also": [
     "covid-event201"
-   ]
+   ],
+   "read": [
+    {
+     "id": "crimson-contagion",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/crimson-contagion.webp"
   },
   {
    "id": "covid-cladex",
@@ -3145,7 +3392,7 @@
    "by": "Johns Hopkins Center for Health Security",
    "shows": "A drill with former officials, built around a lab-made virus released on purpose.",
    "independent": true,
-   "mind": "The virus and the story were made up.",
+   "mind": "It called for faster vaccine work and stronger global health powers, ideas that returned in 2020.",
    "links": [],
    "also": [
     "covid-event201",
@@ -3160,7 +3407,7 @@
    "by": "Johns Hopkins Center for Health Security",
    "shows": "A made-up story set in 2025 to 2028, about a new coronavirus and how officials would talk to the public about a rushed drug and vaccine.",
    "independent": true,
-   "mind": "It was written to train health officials on communication. It is labeled as fiction.",
+   "mind": "Readers point to how closely parts of it match what came later. Hopkins says it was written as fiction to train health officials.",
    "links": [
     {
      "label": "Read it (PDF)",
@@ -3179,7 +3426,7 @@
    "by": "Rockefeller Foundation and Global Business Network",
    "shows": "One of four made-up futures. In this one a pandemic leads governments to tighten control, and people push back.",
    "independent": true,
-   "mind": "It is one of four “what if” stories, not a plan. The other three go in different directions.",
+   "mind": "Readers point to how much of it came true in 2020. Rockefeller wrote it as one of four different “what if” stories.",
    "links": [
     {
      "label": "Scan at the Internet Archive",
@@ -3199,7 +3446,7 @@
    "by": "Johns Hopkins and partners",
    "shows": "A June 2001 drill on a smallpox attack in the U.S. It showed how fast things could fall apart.",
    "independent": true,
-   "mind": "The attack in the drill was made up.",
+   "mind": "It was held less than three months before 9/11 and the anthrax letters. The attack in the drill was made up.",
    "links": [],
    "also": [
     "covid-cladex"
@@ -3248,7 +3495,14 @@
    "also": [
     "covid-house",
     "covid-who"
-   ]
+   ],
+   "read": [
+    {
+     "id": "covid-origins-2021",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/covid-origins-2021.webp"
   },
   {
    "id": "covid-house",
@@ -3310,7 +3564,7 @@
    "by": "Published by DRASTIC, a group of volunteer researchers",
    "shows": "A 2018 grant request from EcoHealth Alliance and the Wuhan lab to study and alter bat coronaviruses. The Pentagon’s research agency turned it down.",
    "independent": true,
-   "mind": "It was never funded. No one has shown the work was done anyway.",
+   "mind": "EcoHealth says the work was never done. Critics say the plan describes the same unusual feature later found in the COVID virus.",
    "links": [
     {
      "label": "The documents",
@@ -3386,7 +3640,7 @@
    "shelf": "global",
    "by": "United Nations",
    "shows": "A 300-page plan for growth and the environment, adopted by 178 countries at the Rio Earth Summit.",
-   "mind": "It is not a treaty and has no force of law in the U.S. Critics see it as a threat to property rights and local control. The text does not call for ending private property.",
+   "mind": "Critics say it opens the door to outside control of land, farming and where people live. Supporters say it is voluntary. It is not a treaty or a U.S. law.",
    "links": [
     {
      "label": "Read it (PDF)",
@@ -3399,7 +3653,14 @@
    ],
    "also": [
     "global-2030"
-   ]
+   ],
+   "read": [
+    {
+     "id": "agenda-21",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/agenda-21.webp"
   },
   {
    "id": "global-2030",
@@ -3418,7 +3679,14 @@
    "also": [
     "global-21",
     "global-pact"
-   ]
+   ],
+   "read": [
+    {
+     "id": "agenda-2030",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/agenda-2030.webp"
   },
   {
    "id": "global-pact",
@@ -3446,7 +3714,7 @@
    "by": "World Economic Forum",
    "shows": "The World Economic Forum’s call to use the COVID recovery to change how economies work.",
    "independent": true,
-   "mind": "Critics on the right and left say it gives big business and unelected people too much influence. The Forum has no power to make laws.",
+   "mind": "The Forum says it only offers ideas. Critics on the right and left say it gives big business and unelected people too much influence.",
    "links": [
     {
      "label": "Forum page",
@@ -3530,7 +3798,7 @@
    "by": "Transnational Institute, a left-leaning research group",
    "shows": "A critic’s case that the World Economic Forum is quietly replacing elected governments with a club of companies.",
    "independent": true,
-   "mind": "This is an argument, not an investigation.",
+   "mind": "The Forum says it only brings people together to talk.",
    "links": [
     {
      "label": "Read it",
@@ -3549,7 +3817,7 @@
    "shelf": "global",
    "by": "President George H. W. Bush",
    "shows": "The speech to Congress that made the phrase famous, given September 11, 1990, after Iraq invaded Kuwait.",
-   "mind": "He meant countries working together after the Cold War. Others took it as a plan for world government.",
+   "mind": "He described it as countries working together under the rule of law. Others took it as an open statement of a plan for world government.",
    "links": [
     {
      "label": "Read the speech",
@@ -3569,7 +3837,7 @@
    "by": "H. G. Wells, author of The War of the Worlds",
    "shows": "A famous writer openly argues for one world government to end war.",
    "independent": true,
-   "mind": "It is one man’s opinion, written early in World War II.",
+   "mind": "Wells was one of the best-known writers of his day, and his ideas about world rights influenced others.",
    "links": [
     {
      "label": "Scan at the Internet Archive",
@@ -3635,7 +3903,14 @@
    ],
    "also": [
     "global-limits"
-   ]
+   ],
+   "read": [
+    {
+     "id": "nssm-200",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/nssm-200.webp"
   },
   {
    "id": "global-limits",
@@ -3685,6 +3960,10 @@
    "shows": "A treaty on how countries share vaccines, drugs and virus samples in the next pandemic.",
    "mind": "The text says it gives the WHO no power to order lockdowns or mandates. The U.S. is leaving the WHO and rejected its related rule changes.",
    "links": [
+    {
+     "label": "The agreement",
+     "url": "https://archive.org/details/who-pandemic-agreement"
+    },
     {
      "label": "The U.S. rejection",
      "url": "https://www.hhs.gov/press-room/state-department-hhs-rejects-amendments-to-international-health-regulations.html"

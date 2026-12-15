@@ -1,5 +1,5 @@
 // Every research note in one searchable list, and the books that have picture galleries.
-import {bookCover} from './book-covers.js?v=law-1';
+import {bookCover} from './book-covers.js?v=docs-1';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
 
 const $ = id => document.getElementById(id), el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };

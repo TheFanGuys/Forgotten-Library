@@ -20,7 +20,7 @@ const SHELVES=[
   ['mind','Famous studies, tested again','#9cc7bd','Some held up. Some did not.'],
   ['ufo','UFO files','#8fd0c8','What the government has released.']
 ];
-const START=['doc-1','doc-3','doc-2','doc-4','doc-10','doc-101','doc-31','doc-125','sept11-nist7','global-2030','covid-event201'];
+const START=['doc-1','doc-3','doc-2','doc-4','doc-10','doc-101','doc-31','doc-125','sept11-nist7','sept11-uaf7','global-21','global-2030','covid-event201'];
 const shelfOf=d=>SHELVES.find(s=>s[0]===d.shelf),norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
 const count=n=>n+(n===1?' document':' documents'),longDate=s=>new Date(s+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 let docs=[],news=[],byId=new Map();
@@ -29,7 +29,8 @@ const PAGE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 function card(d){
   const c=el('button','card'),p=el('div','poster'),plate=el('span','plate'),mark=el('span'),cap=el('div','cap');c.type='button';c.setAttribute('aria-label',d.title+', '+(d.year||longDate(d.date)));
   plate.style.setProperty('--tone',shelfOf(d)?.[2]||'#e2b45c');mark.innerHTML=PAGE;plate.append(el('span','yr',String(d.year||d.date.slice(0,4))),el('b',d.title.length>30?'long':'',d.title),mark);
-  p.append(plate);if(d.internal)p.append(el('span','tag','Full text'));else if(d.independent)p.append(el('span','tag indie','Independent'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);c.onclick=()=>openDoc(d);return c;
+  p.append(plate);if(d.cover){const i=new Image();i.alt='';i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.remove();i.src='./'+d.cover;p.append(i)}
+  if(d.read)p.append(el('span','tag','Full text'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);c.onclick=()=>openDoc(d);return c;
 }
 function addRow(id,title,list,tagline,opts={}){
   const s=el('section','row'+(opts.big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(opts.big?' big':''));
@@ -60,17 +61,16 @@ function openDoc(d){
   const body=shell(d.title);history.replaceState(null,'','#'+d.id);
   if(d.status)body.append(el('span','status',d.status));
   body.append(el('h2',null,d.title),el('div','by',d.official||[d.year,shelfOf(d)[1]].join(' · ')),el('p',null,d.shows));
-  if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');if(d.independent)w.append(el('span','badge','NOT A GOVERNMENT SOURCE'));body.append(w)}
+  if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');body.append(w)}
   const box=el('div','sources');
-  if(d.internal)box.append(source('Read it here in full','./read.html#read/'+d.internal+'/1',true));
-  if(d.inside)box.append(source('Read here: '+d.inside.label,'./read.html#read/'+d.inside.id+'/1',true));
+  for(const r of d.read||[])box.append(source(r.label,'./read.html#read/'+r.id+'/1',true));
   for(const l of d.links)box.append(source(l.label,l.url));
   if(box.children.length)body.append(box);
   if(d.missing)body.append(el('p','missing',d.missing));else if(!box.children.length)body.append(el('p','missing',/do not host/.test(d.mind||'')?'No link here on purpose.':'We are still looking for a good source for this one.'));
   if(d.points)body.append(el('h3',null,'What’s in it'),Object.assign(el('ul'),{innerHTML:''}));
   if(d.points)body.lastChild.append(...d.points.map(t=>el('li',null,t)));
   if(d.where)body.append(part('Where it stands',d.where));
-  if(d.mind)body.append(part(d.status?'What people disagree about':'Keep in mind',d.mind));
+  if(d.mind)body.append(part(d.status?'What people disagree about':'Also worth knowing',d.mind));
   if(d.checked)body.append(el('span','dated','Last checked '+longDate(d.checked)+'.'));
   const also=(d.also||[]).map(i=>byId.get(i)).filter(Boolean),near=also.length?also:d.shelf?inShelf(d.shelf).filter(x=>x!==d).slice(0,6):[];
   if(near.length){const g=el('div','grid');g.append(...near.map(card));body.append(el('h3',null,also.length?'Goes with this':'More like this'),g)}

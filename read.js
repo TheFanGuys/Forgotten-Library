@@ -1,7 +1,7 @@
 // The reading page. Addresses look like read.html#read/<book>/<page>/<note>/<panel>?find=words&m=0
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
-import {loadBook} from './book-load.js?v=1';
+import {loadBook} from './book-load.js?v=2';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
@@ -21,8 +21,8 @@ const once = f => { let p; return () => p ||= f().catch(e => { p = undefined; th
 const getCatalog = once(async () => { const r = await fetch('./catalog.json', {cache: 'no-cache'}); if (!r.ok) throw Error('The catalog could not load'); return r.json(); });
 const getExtras = once(async () => {
   const [covers, editions, notes, plates, figures, gallery, pdf] = await Promise.all([
-    import('./book-covers.js?v=law-1'), import('./book-editions.js?v=law-1'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
-    import('./edition-figures.js?v=moths-1'), import('./edition-gallery.js?v=plain-words-1'), import('./book-pdf.js?v=1')]);
+    import('./book-covers.js?v=docs-1'), import('./book-editions.js?v=docs-1'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
+    import('./edition-figures.js?v=moths-1'), import('./edition-gallery.js?v=plain-words-1'), import('./book-pdf.js?v=2')]);
   return {bookCover: covers.bookCover, editions: editions.bookEditions, cards: notes.cards, plates: plates.plates, figures: figures.editionFigures, gallery: gallery.editionGallery, pdfButton: pdf.pdfButton};
 });
 let loaded = null; // {id, promise}

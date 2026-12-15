@@ -20,6 +20,6 @@
 .sources .btn::after{content:"↗";font-weight:400;opacity:.6}.sources .btn.in::after{content:"›"}
 .missing{color:var(--muted);font-size:14px}
 .doc-sheet .why{max-width:64ch}
-.tag.indie{background:#2f5d73}
 .doc-sheet .wrote{font-size:14px;color:var(--muted)}.wrote b{color:var(--text)}
-.wrote .badge{display:inline-block;margin-left:8px;border:1px solid #6fa6bf;color:#a7d3e6;border-radius:3px;padding:1px 6px;font-size:10.5px;font-weight:600;letter-spacing:.04em}
+.poster .plate+img{position:absolute;inset:0;object-fit:contain;background:#e9e6df}
+.poster .tag{z-index:3}
