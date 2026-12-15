@@ -371,6 +371,7 @@
   },
   {
    "id": "doc-13",
+   "cover": "assets/document-covers/doc-13.webp",
    "nums": [
     13
    ],
@@ -401,6 +402,7 @@
   },
   {
    "id": "doc-15",
+   "cover": "assets/document-covers/doc-15.webp",
    "nums": [
     15
    ],
@@ -422,6 +424,7 @@
   },
   {
    "id": "doc-16",
+   "cover": "assets/document-covers/doc-16.webp",
    "nums": [
     16
    ],
@@ -635,6 +638,7 @@
   },
   {
    "id": "doc-27",
+   "cover": "assets/document-covers/doc-27.webp",
    "nums": [
     27
    ],
@@ -656,6 +660,7 @@
   },
   {
    "id": "doc-28",
+   "cover": "assets/document-covers/doc-28.webp",
    "nums": [
     28
    ],
@@ -673,6 +678,7 @@
   },
   {
    "id": "doc-29",
+   "cover": "assets/document-covers/doc-29.webp",
    "nums": [
     29
    ],
@@ -779,6 +785,7 @@
   },
   {
    "id": "doc-35",
+   "cover": "assets/document-covers/doc-35.webp",
    "nums": [
     35
    ],
@@ -795,6 +802,7 @@
   },
   {
    "id": "doc-36",
+   "cover": "assets/document-covers/doc-36.webp",
    "nums": [
     36
    ],
@@ -811,6 +819,7 @@
   },
   {
    "id": "doc-37",
+   "cover": "assets/studies/human-radiation.webp",
    "nums": [
     37
    ],
@@ -875,6 +884,7 @@
   },
   {
    "id": "doc-40",
+   "cover": "assets/document-covers/doc-40.webp",
    "nums": [
     40
    ],
@@ -891,6 +901,7 @@
   },
   {
    "id": "doc-41",
+   "cover": "assets/document-covers/doc-41.webp",
    "nums": [
     41
    ],
@@ -1528,6 +1539,7 @@
   },
   {
    "id": "doc-77",
+   "cover": "assets/document-covers/doc-77.webp",
    "nums": [
     77
    ],
@@ -2079,6 +2091,7 @@
   },
   {
    "id": "doc-108",
+   "cover": "assets/document-covers/doc-108.webp",
    "nums": [
     108
    ],
@@ -2134,6 +2147,7 @@
   },
   {
    "id": "doc-111",
+   "cover": "assets/document-covers/doc-111.webp",
    "nums": [
     111
    ],
@@ -2155,6 +2169,7 @@
   },
   {
    "id": "doc-112",
+   "cover": "assets/document-covers/doc-112.webp",
    "nums": [
     112
    ],
@@ -2175,6 +2190,7 @@
   },
   {
    "id": "doc-113",
+   "cover": "assets/document-covers/doc-113.webp",
    "nums": [
     113
    ],
@@ -2346,6 +2362,7 @@
   },
   {
    "id": "doc-122",
+   "cover": "assets/document-covers/doc-122.webp",
    "nums": [
     122
    ],
@@ -2362,6 +2379,7 @@
   },
   {
    "id": "doc-123",
+   "cover": "assets/document-covers/doc-123.webp",
    "nums": [
     123
    ],
