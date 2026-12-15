@@ -459,7 +459,7 @@ export const bookEditions={
   "43477": "LONDON GEORGE BELL & SONS, 1902",
   "19494": "London: George Bell and Sons., 1903",
   "60213": "GEORGE BELL & SONS, 1902",
-  "33589": "New York: Scribner, Welford and Armstrong, 1875",
+  "33589": "T. C. & E. C. Jack, 1914",
   "22880": "London: George Bell and Sons, 1907",
   "19420": "LONDON GEORGE BELL & SONS, 1899",
   "79502": "New York: Charles Scribner's Sons, 1920",

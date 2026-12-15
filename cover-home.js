@@ -1,8 +1,8 @@
 
 import {curatedSynopses} from './curated-synopses.js?v=intake-1';
 import {bookEditions} from './book-editions.js?v=intake-1';
-import {bookCover} from './book-covers.js?v=free-1';
-import {historicCovers} from './historic-covers.js?v=free-1';
+import {bookCover} from './book-covers.js?v=intake-1';
+import {historicCovers} from './historic-covers.js?v=intake-1';
 import {illustratedCovers} from './illustrated-covers.js?v=free-1';
 const get=id=>document.getElementById(id),el=(tag,txt,cl)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cl)e.className=cl;return e;};
 const jump=get('jump'),shelves=get('cover-shelves'),dialog=get('book-dialog'),detail=get('detail'),status=get('cover-status');
