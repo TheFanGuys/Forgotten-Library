@@ -5,7 +5,7 @@ Run from the repository root after books are added or changed:
 
     python3 tools/build-search-index.py
 
-It reads catalog.json and books/*.gz (the same files the reader opens), and
+It reads catalog.json and the book .gz files on the shelf repos (see tools/book_paths.py) (the same files the reader opens), and
 writes search/manifest.json plus search/shards/<xx>.json.gz.
 
 The index only says which books contain each word and how often. The browser
@@ -14,6 +14,9 @@ results page to find the exact passage. Tokenizing here must match
 `words()` in search.js: accents removed, lower case, runs of a-z and 0-9.
 """
 import gzip, hashlib, json, os, re, sys, unicodedata
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from book_paths import book_path
 from collections import Counter, defaultdict
 from multiprocessing import Pool
 
@@ -38,7 +41,7 @@ def fingerprint(data):
 
 
 def read_book(row):
-    data = b''.join(open(os.path.join(ROOT, 'books', f), 'rb').read() for f in book_files(row))
+    data = b''.join(open(book_path(f), 'rb').read() for f in book_files(row))
     text = gzip.decompress(data).decode('utf-8')
     a, b = START.search(text), END.search(text)
     if not a or not b:

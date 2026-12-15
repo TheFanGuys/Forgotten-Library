@@ -12,6 +12,9 @@ Fails (exit 1) and lists the problem books if:
 Fix the last four with: python3 tools/build-search-index.py
 """
 import gzip, hashlib, json, os, sys
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from book_paths import book_path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -31,7 +34,7 @@ def main():
     broken, missing, stale = [], [], []
     for row in rows:
         files = row.get('parts') or ['pg%s.txt.gz' % row['id']]
-        paths = [os.path.join(ROOT, 'books', f) for f in files]
+        paths = [book_path(f) for f in files]
         absent = [f for f, p in zip(files, paths) if not os.path.isfile(p)]
         if absent:
             broken.append('%s %s (no %s)' % (row['id'], row['title'][:50], ', '.join(absent)))
