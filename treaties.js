@@ -33,7 +33,9 @@ function link(label,href,cls){
     const a=el('a',cls,label);a.href=u.href;if(u.origin!==location.origin){a.target='_blank';a.rel='noopener'}return a}catch{return null}
 }
 
-let all=[],byId=new Map();
+// New artwork for treaties: data/treaty-covers.json, files in assets/treaty-covers/.
+let all=[],byId=new Map(),covers={};
+const coverPath=r=>covers[r.id]?'./assets/treaty-covers/'+covers[r.id].file:'';
 
 // ---- covers and cards
 const SEAL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><circle cx="12" cy="9" r="2.6"/><path d="m8.5 14-1.5 8 5-2.6 5 2.6-1.5-8"/></svg>';
@@ -41,6 +43,7 @@ const BOOK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 function plate(r){
   const p=el('span','plate');p.style.setProperty('--tone',sectionOf(r)?.[2]||'#e2b45c');
   const title=r.title.replace(/\s*\([^)]*\d{4}[^)]*\)$/,''),mark=el('span');mark.innerHTML=isLaw(r)?BOOK:SEAL;
+  if(covers[r.id]){const i=new Image();i.alt='';i.decoding='async';i.loading='lazy';i.className='pic';i.onerror=()=>{i.remove();p.classList.remove('has-pic')};i.src=coverPath(r);p.classList.add('has-pic');p.append(i)}
   p.append(el('span','yr',year(r)),el('b',title.length>44?'long':'',title),mark);return p;
 }
 function art(r,alt=''){
@@ -104,7 +107,7 @@ const sourceName=r=>r.access==='scan'?'Open digitized scan':r.access==='record'?
 function openEntry(r){
   shell(r.title);history.replaceState(null,'','#'+r.id);
   const s=SCANS[r.id],head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover'),info=el('div'),m=el('div','meta');
-  if(s)bg.style.backgroundImage=`url("${s.path}")`;else bg.style.background=sectionOf(r)?.[2]||'';
+  if(s)bg.style.backgroundImage=`url("${s.path}")`;else if(covers[r.id])bg.style.backgroundImage=`url("${coverPath(r)}")`;else bg.style.background=sectionOf(r)?.[2]||'';
   cv.append(art(r,true));m.append(el('span',null,year(r)));if(s)m.append(el('span','badge gold',s.badge));if(r.internal)m.append(el('span','badge','READ HERE'));
   info.append(el('h2',null,r.title),el('div','by',who(r)),m);head.append(bg,cv,info);sheet.append(head);
 
@@ -118,7 +121,7 @@ function openEntry(r){
   fact(isLaw(r)?'Author':'Between',who(r));fact('Signed',date(r.signed));fact('In force',date(r.effective));
   fact('Edition',r.edition_note);fact('Publisher',r.publisher);
   const era=el('a',null,r.era),sec=sectionOf(r);if(sec){era.href='#'+sec[0];era.onclick=e=>{e.preventDefault();goSection(sec[0])};fact('Shelf',era)}
-  if(s){const c=el('span',null,s.credit),l=link('See the scan',s.source);if(l)c.append(' · ',l);fact('Image',c)}
+  if(s){const c=el('span',null,s.credit),l=link('See the scan',s.source);if(l)c.append(' · ',l);fact('Image',c)}else if(covers[r.id])fact('Image','New artwork for this library, not a historical document');
   body.append(f);
   const vols=(r.editions||[]).map(v=>link(v.label||v.title||v.volume||'View edition',v.url||v.source,'btn btn-more')).filter(Boolean);
   if(vols.length){const v=el('div','vols');v.append(...vols);body.append(el('h3',null,'Volumes and editions'),v)}
@@ -162,6 +165,7 @@ function fromHash(){
 }
 try{
   const res=await fetch('./data/treaty-reference.json?v=1');if(!res.ok)throw Error('catalog');
+  covers=await fetch('./data/treaty-covers.json',{cache:'no-cache'}).then(x=>x.ok?x.json():{}).catch(()=>({}));
   all=await res.json();byId=new Map(all.map(r=>[r.id,r]));
   for(const r of all){r._t=norm(r.title);r._x=norm([r.author,r.parties,r.year,r.display_year,...(r.aliases||[])].join(' '))}
   renderHero();renderRows();
