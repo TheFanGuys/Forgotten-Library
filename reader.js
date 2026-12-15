@@ -1,11 +1,11 @@
 import {editionFigures} from './edition-figures.js?v=moths-1';
-import {bookEditions} from './book-editions.js?v=free-1';
+import {bookEditions} from './book-editions.js?v=intake-1';
 import {editionGallery} from './edition-gallery.js?v=plain-words-1';
-import {bookCover, readerJacket} from './book-covers.js?v=free-1';
+import {bookCover, readerJacket} from './book-covers.js?v=intake-1';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';
-import {bookUrls} from './book-shelves.js?v=shelves-1';
+import {bookUrls} from './book-shelves.js?v=shelves-2';
 import {lookup,findInBook,findInSection,marked,forms,words} from './search.js?v=legal-reference-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json',{cache:'no-cache'}).then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;

@@ -1,5 +1,5 @@
-import {bookCover} from './book-covers.js?v=free-1';
-import {curatedSynopses} from './curated-synopses.js?v=free-1';
+import {bookCover} from './book-covers.js?v=intake-1';
+import {curatedSynopses} from './curated-synopses.js?v=intake-1';
 const make=(tag,text='',className='')=>Object.assign(document.createElement(tag),{textContent:text,className});
 let catalogPromise;
 const catalog=()=>catalogPromise??=fetch('./catalog.json').then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json();}).then(books=>new Map(books.map(b=>[String(b.id),b]))).catch(()=>new Map());
