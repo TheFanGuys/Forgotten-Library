@@ -2,6 +2,7 @@
 // search.js finds which books contain the words. Only the books on the page of results being looked at are opened.
 import {lookup, findInBook, marked, forms} from './search.js?v=legal-reference-1';
 import {loadBook} from './book-load.js?v=1';
+import {noteLink, plateOf} from './notes-shared.js?v=1';
 
 const SIZE = 8;
 const quoted = s => '“' + s + '”';
@@ -9,7 +10,7 @@ const count = (n, one, many = one + 's') => n.toLocaleString() + ' ' + (n === 1 
 const flat = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 const years = y => Number.isFinite(y) ? (y < 0 ? -y + ' BCE' : String(y)) : '';
 
-export function insideSearch({el, byId, catalog, shelfOf, openBook, out, cover, onPage, onShelf, saveReturn}) {
+export function insideSearch({el, eras, eraOf, byId, catalog, shelfOf, openBook, out, cover, onPage, onFilter, saveReturn}) {
   const sizes = new Map(catalog.map(b => [String(b.id), b.words]));
   const shelves = [...new Set(catalog.map(shelfOf))].sort((a, b) => a.localeCompare(b));
   let turn = 0;
@@ -44,28 +45,29 @@ export function insideSearch({el, byId, catalog, shelfOf, openBook, out, cover, 
     if (!found.length) return;
     const strip = el('div', 'in-strip');
     for (const c of found) {
-      const a = el('a'), p = plates[c.book + '/' + c.id] || (c.book === '20772' ? plates[c.id] : null); a.href = address(c.book, c.section, '/' + c.id); open(a, c.book, query);
+      const a = el('a'), p = plateOf(plates, c); a.href = './read.html' + noteLink(c); open(a, c.book, query);
       if (p) { const i = new Image(); i.alt = ''; i.loading = 'lazy'; i.onerror = () => i.remove(); i.src = './' + p.path; a.append(i); }
       a.append(el('strong', null, c.title), el('small', null, byId.get(c.book).title)); strip.append(a);
     }
     box.append(el('h3', null, 'Research notes about ' + quoted(query)), strip); box.hidden = !first();
   }
 
-  async function run({query, page = 0, shelf = '', focusBook = ''}) {
-    const mine = ++turn, said = el('p', 'in-said', 'Looking for ' + quoted(query) + '…'), pick = el('label', 'in-shelf'), select = el('select'), related = el('div', 'in-notes'), results = el('div', 'in-list'), pager = el('nav', 'in-pager');
+  async function run({query, page = 0, shelf = '', era = '', focusBook = ''}) {
+    const mine = ++turn, said = el('p', 'in-said', 'Looking for ' + quoted(query) + '…'), picks = el('div', 'in-picks'), related = el('div', 'in-notes'), results = el('div', 'in-list'), pager = el('nav', 'in-pager');
     said.setAttribute('role', 'status'); related.hidden = pager.hidden = true; pager.setAttribute('aria-label', 'Pages of results');
-    select.append(new Option('All shelves', ''), ...shelves.map(s => new Option(s, s))); select.value = shelves.includes(shelf) ? shelf : ''; select.onchange = () => onShelf(select.value);
-    pick.append('Shelf', select); out.replaceChildren(pick, said, related, results, pager); out.scrollTop = 0;
-    const eligible = catalog.filter(b => !select.value || shelfOf(b) === select.value);
+    const picker = (name, all, options, value) => { const label = el('label', null, name), s = el('select'); s.append(new Option(all, ''), ...options.map(o => new Option(o[1], o[0]))); s.value = options.some(o => o[0] === value) ? value : ''; s.onchange = () => onFilter(inShelf.value, inEra.value); label.append(s); picks.append(label); return s; };
+    const inShelf = picker('Shelf', 'All shelves', shelves.map(s => [s, s]), shelf), inEra = picker('Era', 'Any time', eras.map(e => [e.id, e.label]), era);
+    out.replaceChildren(picks, said, related, results, pager); out.scrollTop = 0;
+    const eligible = catalog.filter(b => (!inShelf.value || shelfOf(b) === inShelf.value) && (!inEra.value || eraOf(b)?.id === inEra.value));
     let found;
     try { found = await lookup(query, new Set(eligible.map(b => String(b.id))), sizes); }
-    catch { if (mine === turn) { const again = el('button', 'btn btn-play', 'Try again'); again.type = 'button'; again.onclick = () => run({query, page, shelf}); said.textContent = 'The search could not load. Check your connection.'; results.append(again); } return; }
+    catch { if (mine === turn) { const again = el('button', 'btn btn-play', 'Try again'); again.type = 'button'; again.onclick = () => run({query, page, shelf, era}); said.textContent = 'The search could not load. Check your connection.'; results.append(again); } return; }
     if (mine !== turn) return;
     const {terms, books} = found, missing = eligible.filter(b => !found.indexed.has(String(b.id))).length;
     const late = missing ? ' ' + count(missing, 'newer book is', 'newer books are') + ' not searchable yet.' : '';
     if (!terms.length) { said.textContent = 'Type at least one word of two letters or more.'; return; }
     notes(related, terms, query, () => page === 0).catch(() => {});
-    if (!books.length) { said.textContent = 'No books' + (select.value ? ' on this shelf' : '') + ' contain ' + (terms.length > 1 ? 'all of those words.' : quoted(query) + '.') + late; return; }
+    if (!books.length) { said.textContent = 'No books' + (inShelf.value || inEra.value ? ' there' : '') + ' contain ' + (terms.length > 1 ? 'all of those words.' : quoted(query) + '.') + late; return; }
     const pages = Math.ceil(books.length / SIZE);
     const draw = async (n, back = '') => {
       page = Math.max(0, Math.min(pages - 1, n)); const now = ++turn, slice = books.slice(page * SIZE, (page + 1) * SIZE);

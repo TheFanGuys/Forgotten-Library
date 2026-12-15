@@ -1,0 +1,25 @@
+/* Research notes and picture galleries. Colors and layout come from stream.css. */
+.n-main{padding-top:calc(env(safe-area-inset-top) + 80px)}
+@media (max-width:760px){.n-main{padding-top:calc(env(safe-area-inset-top) + 118px)}}
+.n-notes{padding:8px var(--pad) 0;max-width:calc(820px + 2*var(--pad))}
+.n-notes h2{margin:0 0 12px;font:700 clamp(17px,2.2vw,22px)/1.2 var(--sans)}
+.n-tools{display:flex;align-items:center;gap:10px}
+.n-tools input{flex:1;min-width:0;height:44px;border:0;border-radius:7px;background:#2a2a2f;color:#fff;font:16px var(--sans);padding:0 14px}
+.n-tools .chip{height:44px;padding:0 15px;border-radius:7px}
+.n-said{color:var(--muted);font-size:14px;margin:12px 0}
+.n-book{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;background:var(--bg2);scroll-margin-top:130px}
+.n-book>summary{display:flex;align-items:center;gap:14px;padding:10px 14px;cursor:pointer;list-style:none}
+.n-book>summary::-webkit-details-marker{display:none}
+.n-book>summary::after{content:"›";margin-left:auto;font-size:24px;color:var(--gold);transition:transform .2s}
+.n-book[open]>summary::after{transform:rotate(90deg)}
+.n-book .poster{flex:none;width:44px}.n-book .poster .book-jacket{font-size:4px}
+.n-name{min-width:0;font-size:13px;color:var(--muted)}.n-name strong{display:block;font:700 16px/1.25 var(--serif);color:var(--text);overflow-wrap:anywhere}
+.n-in{padding:0 14px 8px}
+.n-in h3{font:700 12px/1.3 var(--sans);letter-spacing:.06em;color:var(--gold);margin:18px 0 4px}
+.n-note{padding:14px 0;border-top:1px solid var(--line);scroll-margin-top:130px}
+.n-note h4{font:700 17px/1.3 var(--serif);margin:0 0 6px}
+.n-note p{margin:0;color:#ddd7cc;max-width:66ch}
+.n-note>a{display:inline-block;padding:10px 0 2px;color:var(--gold);font-weight:600;font-size:14px}
+.n-note .research-plate{margin:12px 0 0}
+.n-note .research-plate img{width:auto;height:auto;max-width:100%;max-height:280px;background:#fff;border-radius:4px}
+.n-note figcaption{font-size:13px;color:var(--muted);margin-top:6px}.plate-source{display:block;color:var(--gold);padding:5px 0}
