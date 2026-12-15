@@ -194,6 +194,7 @@ import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
 import {curatedSynopses} from './curated-synopses.js?v=education-government-1';
 import {bookCover} from './book-covers.js?v=covers-education-1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1';
+import {addedBatches} from './just-added.js?v=1';
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
@@ -263,6 +264,17 @@ const RK='fl-recent';
 const recent=()=>{try{return JSON.parse(localStorage.getItem(RK)||'[]')}catch{return[]}};
 function remember(b){if(b.external)return;try{const r=recent().filter(x=>x!==b.id);r.unshift(b.id);localStorage.setItem(RK,JSON.stringify(r.slice(0,20)))}catch{}}
 
+// ---- just added: newest batches first, original covers leading each batch.
+// Catalog books missing from just-added.js arrived after it was made, so they count as newest.
+function justAdded(min=100){
+  const dated=addedBatches.map(([,ids])=>ids.split(' '));
+  const known=new Set(dated.flat());
+  const batches=[catalog.filter(b=>!known.has(String(b.id))),...dated.map(ids=>ids.map(id=>byId.get(id)).filter(Boolean))];
+  const out=[];
+  batches.forEach((list,i)=>{if(out.length<min)out.push(...coversFirst(shuffle(list,day+20+i)))});
+  return out;
+}
+
 // ---- rows (filled lazily as they scroll into view)
 const rowsEl=$('rows');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);e.target._fill()}}),{rootMargin:'700px 0px'});
@@ -310,6 +322,7 @@ function renderRows(){
   const rec=recent().map(id=>byId.get(id)).filter(Boolean);
   if(rec.length)addRow('Continue where you left off',rec);
   addRow('Top 10 in the Library',['1342','345','1661','11','23','76','1228','3300','2680','514'].map(id=>byId.get(id)).filter(Boolean),{top10:true});
+  addRow('Just added',justAdded(),{seeAll:true,tagline:'The newest books on the shelves.'});
   pathRow('being-a-man',{big:true});
   colRow('adventure');
   addRow('Original covers, straight from the archive',shuffle(catalog.filter(isOriginal),day),{seeAll:true});
@@ -439,7 +452,7 @@ const onScroll=()=>{top.classList.toggle('solid',scrollY>40)};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 renderHero();renderRows();
-const m=location.hash.match(/^#book\/(\d+)/);if(m&&byId.get(m[1]))openBook(byId.get(m[1]));
+const m=location.hash.match(/^#book\/([\w-]+)/);if(m&&byId.get(m[1]))openBook(byId.get(m[1]));
 </script>
 </body>
 </html>
