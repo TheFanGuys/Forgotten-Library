@@ -428,5 +428,21 @@ export const bookEditions={
   "78731": "London: Smith, Elder & Co., 1916",
   "15204": "Roberts Brothers, 1893",
   "12171": "George Routledge & Sons, London, 1914",
-  "4786": "The Century Co., New York, 1913"
+  "4786": "The Century Co., New York, 1913",
+  "39458": "New York: Harper & Brothers, 1901",
+  "39580": "New York: Harper & Brothers, 1901",
+  "20411": "Oxford: Clarendon Press, 1921",
+  "60315": "Garden City: Doubleday, Page & Company, 1923",
+  "74192": "Garden City: Doubleday, Page & Company, 1924",
+  "73144": "Garden City: Nelson Doubleday, 1928",
+  "76966": "New York: Harcourt, Brace and Company, 1925",
+  "73584": "M. Friedländer, London, George Routledge & Sons, 1910",
+  "56880": "London: Theosophical Publishing House, 1897",
+  "61626": "London: Theosophical Publishing House, 1895",
+  "14209": "Yogi Publication Society, 1912",
+  "53958": "New York: Macmillan, 1916",
+  "52090": "Open Court Publishing Company, 1912",
+  "72890": "New York: Harcourt, Brace & Company, 1928",
+  "31604": "Philadelphia: A. J. Holman Company, 1915",
+  "34904": "Philadelphia: A. J. Holman Company, 1916"
 };

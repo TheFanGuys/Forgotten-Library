@@ -1,9 +1,9 @@
 
-import {curatedSynopses} from './curated-synopses.js?v=last-subjects-1';
-import {bookEditions} from './book-editions.js?v=1';
-import {bookCover} from './book-covers.js?v=scans-1';
-import {historicCovers} from './historic-covers.js?v=scans-1';
-import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
+import {curatedSynopses} from './curated-synopses.js?v=free-1';
+import {bookEditions} from './book-editions.js?v=free-1';
+import {bookCover} from './book-covers.js?v=free-1';
+import {historicCovers} from './historic-covers.js?v=free-1';
+import {illustratedCovers} from './illustrated-covers.js?v=free-1';
 const get=id=>document.getElementById(id),el=(tag,txt,cl)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cl)e.className=cl;return e;};
 const jump=get('jump'),shelves=get('cover-shelves'),dialog=get('book-dialog'),detail=get('detail'),status=get('cover-status');
 const slug=(s='')=>s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
