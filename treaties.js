@@ -5,6 +5,7 @@ if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('pr
 
 // id (used in links such as treaties.html#legal-reference), era name in the data, color
 const SECTIONS=[
+  ['ukraine-nato','Ukraine, Russia and NATO','#8fb4e0'],
   ['founding','Founding era','#d0b376'],
   ['expansion','Expansion','#cb9269'],
   ['world-power','Becoming a world power','#b1a3d2'],
@@ -25,7 +26,9 @@ const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
 const isLaw=r=>r.era==='Legal Reference';
 const year=r=>String(r.display_year||r.year);
 const who=r=>r.author||r.parties||'';
-const byYear=(a,b)=>a.year-b.year||a.title.localeCompare(b.title);
+const isCurrent=r=>r.era==='Ukraine, Russia and NATO';
+const when=r=>r.signed||r.dated||'';
+const byYear=(a,b)=>a.year-b.year||(when(a)&&when(b)?when(a).localeCompare(when(b)):0)||a.title.localeCompare(b.title);
 const countOf=l=>`${l.length} ${l.length===1?'entry':'entries'}`;
 function date(s){if(!/^\d{4}-\d{2}-\d{2}$/.test(s||''))return s||'';const [y,m,d]=s.split('-').map(Number);return new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(Date.UTC(y,m-1,d)))}
 function link(label,href,cls){
@@ -53,6 +56,7 @@ function art(r,alt=''){
 function card(r,{note}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.title}, ${year(r)}, ${who(r)}`);
   const p=el('div','poster');p.append(art(r));if(r.internal)p.append(el('span','tag','Read here'));
+  if(r.voice)p.append(el('span','tag voice',r.voice));
   c.append(p,el('div','cap',SCANS[r.id]?r.title:who(r)));
   if(note)c.append(el('div','cap note',note));
   c.onclick=()=>openEntry(r);return c;
@@ -83,9 +87,11 @@ function addRow(title,list,{id,big=false,kick,tagline,notes=false}={}){
 const inSection=label=>all.filter(r=>r.era===label).sort(byYear);
 function renderRows(){
   $('rows').replaceChildren();
+  section(SECTIONS[0]);
   addRow('How the U.S. map was drawn',US_MAP.map(id=>byId.get(id)).filter(Boolean),{big:true,notes:true,kick:'In order',tagline:'Seven agreements that set or moved the nation’s borders.'});
-  for(const [id,label] of SECTIONS){const l=inSection(label);addRow(label,l,{id,tagline:countOf(l)})}
+  for(const s of SECTIONS.slice(1))section(s);
 }
+function section([id,label]){const l=inSection(label);addRow(label,l,id==='ukraine-nato'?{id,big:true,notes:true,kick:'Behind the news',tagline:'How it came to war, in both sides’ own documents and in date order. Each one says what is disputed.'}:{id,tagline:countOf(l)})}
 
 // ---- sheets
 const scrim=$('scrim'),sheet=$('sheet');let lastFocus=null;
@@ -103,7 +109,7 @@ function shell(label){
   const x=el('button','close');x.type='button';x.setAttribute('aria-label','Close');x.innerHTML=X;x.onclick=closeSheet;sheet.append(x);
   sheet.classList.add('open');scrim.classList.add('open');document.body.classList.add('locked');setTimeout(()=>x.focus({preventScroll:true}),50);
 }
-const sourceName=r=>r.access==='scan'?'Open digitized scan':r.access==='record'?'Open source record':'Read source text';
+const sourceName=r=>r.access==='scan'?'Open digitized scan':r.access==='record'?'Open source record':r.access==='news'?'Read the report':'Read source text';
 function openEntry(r){
   shell(r.title);history.replaceState(null,'','#'+r.id);
   const s=SCANS[r.id],head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover'),info=el('div'),m=el('div','meta');
@@ -117,16 +123,17 @@ function openEntry(r){
   if(r.transcript_source&&r.transcript_source!==r.source){const t=link('Open transcription',r.transcript_source,'btn btn-more');if(t)a.append(t)}
   body.append(a);if(!r.internal)body.append(el('p','access-note','This opens the source’s own website. It is not stored in the library.'));
   body.append(el('p','syn',r.synopsis));
+  for(const [label,text,cls] of [['Why it matters',r.why,'why'],['What is disputed',r.debate,'why debate']])if(text){const w=el('div',cls);w.append(el('b',null,label),document.createTextNode(text));body.append(w)}
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
-  fact(isLaw(r)?'Author':'Between',who(r));fact('Signed',date(r.signed));fact('In force',date(r.effective));
+  fact(isLaw(r)?'Author':r.signed||!isCurrent(r)?'Between':'From',who(r));fact('Signed',date(r.signed));fact('Date',date(r.dated));fact('Whose words',r.voice);fact('In force',date(r.effective));
   fact('Edition',r.edition_note);fact('Publisher',r.publisher);
   const era=el('a',null,r.era),sec=sectionOf(r);if(sec){era.href='#'+sec[0];era.onclick=e=>{e.preventDefault();goSection(sec[0])};fact('Shelf',era)}
   if(s){const c=el('span',null,s.credit),l=link('See the scan',s.source);if(l)c.append(' · ',l);fact('Image',c)}else if(covers[r.id])fact('Image','New artwork for this library, not a historical document');
   body.append(f);
   const vols=(r.editions||[]).map(v=>link(v.label||v.title||v.volume||'View edition',v.url||v.source,'btn btn-more')).filter(Boolean);
-  if(vols.length){const v=el('div','vols');v.append(...vols);body.append(el('h3',null,'Volumes and editions'),v)}
-  const near=inSection(r.era).filter(x=>x!==r).sort((p,q)=>Math.abs(p.year-r.year)-Math.abs(q.year-r.year)).slice(0,12).sort(byYear);
-  if(near.length){const g=el('div','grid');g.append(...near.map(x=>card(x)));body.append(el('h3',null,isLaw(r)?'More law books':'From the same era'),g)}
+  if(vols.length){const v=el('div','vols');v.append(...vols);body.append(el('h3',null,isCurrent(r)?'Also worth reading':'Volumes and editions'),v)}
+  const near=inSection(r.era).filter(x=>x!==r).sort((p,q)=>Math.abs(p.year-r.year)-Math.abs(q.year-r.year)).slice(0,isCurrent(r)?20:12).sort(byYear);
+  if(near.length){const g=el('div','grid');g.append(...near.map(x=>card(x)));body.append(el('h3',null,isLaw(r)?'More law books':isCurrent(r)?'The rest of the story':'From the same era'),g)}
   sheet.append(body);
 }
 function goSection(id){
@@ -140,7 +147,8 @@ function eraPills(){
 const go={
   surprise(){openEntry(all[Math.floor(Math.random()*all.length)]);sheet.querySelector('.d-cover')?.classList.add('surprise-spin')},
   eras(){shell('Eras');clearHash();const b=el('div','d-body');b.style.paddingTop='46px';b.append(el('h2','sh-title','Eras'),eraPills());sheet.append(b)},
-  legal(){goSection('legal-reference')}
+  legal(){goSection('legal-reference')},
+  current(){goSection('ukraine-nato')}
 };
 
 // ---- search
@@ -166,8 +174,10 @@ function fromHash(){
 try{
   const res=await fetch('./data/treaty-reference.json?v=1');if(!res.ok)throw Error('catalog');
   covers=await fetch('./data/treaty-covers.json',{cache:'no-cache'}).then(x=>x.ok?x.json():{}).catch(()=>({}));
-  all=await res.json();byId=new Map(all.map(r=>[r.id,r]));
-  for(const r of all){r._t=norm(r.title);r._x=norm([r.author,r.parties,r.year,r.display_year,...(r.aliases||[])].join(' '))}
+  all=await res.json();
+  // Current-events documents live in their own file. The page still works without it.
+  all=all.concat(await fetch('./data/current-events.json',{cache:'no-cache'}).then(x=>x.ok?x.json():[]).catch(()=>[]));byId=new Map(all.map(r=>[r.id,r]));
+  for(const r of all){r._t=norm(r.title);r._x=norm([r.author,r.parties,r.voice,isCurrent(r)?'ukraine russia nato putin war crimea '+r.synopsis:'',r.year,r.display_year,...(r.aliases||[])].join(' '))}
   renderHero();renderRows();
   document.querySelectorAll('[data-go]').forEach(n=>n.onclick=()=>go[n.dataset.go]());
   $('openSearch').onclick=openSearch;$('closeSearch').onclick=closeSearch;$('q').oninput=()=>{clearTimeout(tmr);tmr=setTimeout(runSearch,120)};
