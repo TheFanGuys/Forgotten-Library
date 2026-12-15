@@ -1,5 +1,5 @@
 import {historicCovers} from './historic-covers.js?v=docs-1';
-import {illustratedCovers} from './illustrated-covers.js?v=free-1';
+import {illustratedCovers} from './illustrated-covers.js?v=documents-137';
 
 // Every book has its own designed cover. An original scan is shown in its place when there is one.
 const palettes = {
