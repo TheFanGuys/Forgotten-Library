@@ -3702,6 +3702,7 @@
   },
   {
    "id": "global-pact",
+   "cover": "assets/document-covers/global-pact.webp",
    "title": "The Pact for the Future",
    "year": 2024,
    "shelf": "global",
@@ -3720,6 +3721,7 @@
   },
   {
    "id": "global-reset",
+   "cover": "assets/document-covers/global-reset.webp",
    "title": "The Great Reset",
    "year": 2020,
    "shelf": "global",
@@ -3745,6 +3747,7 @@
   },
   {
    "id": "global-nothing",
+   "cover": "assets/document-covers/global-nothing.webp",
    "title": "“You’ll own nothing”",
    "year": 2016,
    "shelf": "global",
@@ -3764,6 +3767,7 @@
   },
   {
    "id": "global-redesign",
+   "cover": "assets/document-covers/global-redesign.webp",
    "title": "Everybody’s Business",
    "year": 2010,
    "shelf": "global",
@@ -3784,6 +3788,7 @@
   },
   {
    "id": "global-wefun",
+   "cover": "assets/document-covers/global-wefun.webp",
    "title": "The Forum and the UN sign a deal",
    "year": 2019,
    "shelf": "global",
@@ -3804,6 +3809,7 @@
   },
   {
    "id": "global-tni",
+   "cover": "assets/document-covers/global-tni.webp",
    "title": "Davos and its danger to democracy",
    "year": 2016,
    "shelf": "global",
@@ -3824,6 +3830,7 @@
   },
   {
    "id": "global-nwo",
+   "cover": "assets/document-covers/global-nwo.webp",
    "title": "Bush’s “new world order” speech",
    "year": 1990,
    "shelf": "global",
@@ -3843,6 +3850,7 @@
   },
   {
    "id": "global-wells",
+   "cover": "assets/document-covers/global-wells.webp",
    "title": "The New World Order, by H. G. Wells",
    "year": 1940,
    "shelf": "global",
@@ -3862,6 +3870,7 @@
   },
   {
    "id": "global-trilateral",
+   "cover": "assets/document-covers/global-trilateral.webp",
    "title": "The Crisis of Democracy",
    "year": 1975,
    "shelf": "global",
@@ -3882,6 +3891,7 @@
   },
   {
    "id": "global-bilderberg",
+   "cover": "assets/document-covers/global-bilderberg.webp",
    "title": "The Bilderberg meetings",
    "year": 1954,
    "shelf": "global",
@@ -3926,6 +3936,7 @@
   },
   {
    "id": "global-limits",
+   "cover": "assets/document-covers/global-limits.webp",
    "title": "The Limits to Growth",
    "year": 1972,
    "shelf": "global",
@@ -3946,6 +3957,7 @@
   },
   {
    "id": "global-iron",
+   "cover": "assets/document-covers/global-iron.webp",
    "title": "Report from Iron Mountain (a hoax)",
    "year": 1967,
    "shelf": "global",
@@ -3965,6 +3977,7 @@
   },
   {
    "id": "global-who",
+   "cover": "assets/document-covers/global-who.webp",
    "title": "The WHO pandemic agreement",
    "year": 2025,
    "shelf": "global",
