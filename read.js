@@ -179,7 +179,7 @@ function setBack(id) {
   // An old-style link passes through index.html, which notes the page it was on.
   const pageOf = s => { try { const u = new URL(s); return u.origin === location.origin ? u.pathname.split('/').pop() || 'index.html' : ''; } catch { return ''; } };
   let name = pageOf(document.referrer); if (name === 'index.html') try { name = pageOf(sessionStorage.getItem('fl-from')); } catch {}
-  const fromNotes = list?.list.startsWith('notes.html'), known = {'notes.html': 'Notes', 'treaties.html': 'Treaties', 'studies.html': 'Studies', 'censored.html': 'Censored'};
+  const fromNotes = list?.list.startsWith('notes.html'), known = {'notes.html': 'Notes', 'documents.html': 'Documents', 'treaties.html': 'Treaties', 'studies.html': 'Studies', 'censored.html': 'Censored'};
   $('back').href = list ? (fromNotes ? './' : './home.html') + list.list : known[name] ? './' + name : './home.html';
   $('backLabel').textContent = fromNotes ? 'Notes' : list ? 'Results' : known[name] || 'Library';
 }
