@@ -14656,3 +14656,7 @@ Object.assign(historicCovers, {
     "edition": "New York, D. Appleton and company, 1888 cover"
   }
 });
+
+// One book per scan: these shared another book's title page, so they use their own designed cover.
+for(const id of ['1656','1657','1658','1672','25632','43602'])delete historicCovers[id];
+Object.assign(historicCovers['64137'],{"width": 520, "height": 795, "credit": "Internet Archive, historyofearlyst02chit", "source": "https://archive.org/details/historyofearlyst02chit", "edition": "New York : F.P. Harper, 1903, vol. 2 title page"});

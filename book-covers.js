@@ -1,8 +1,7 @@
-import {historicCovers} from './historic-covers.js?v=covers-education-1';
+import {historicCovers} from './historic-covers.js?v=plain-words-1';
 import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
 
-// All books have a local, typeset jacket. Scans, when verified, replace only the
-// matching title's design; the jacket remains available if a scan cannot load.
+// Every book has its own designed cover. An original scan is shown in its place when there is one.
 const palettes = {
   medicine:[172,29,24], 'botanical-medicine':[115,24,22], nutrition:[9,43,30],
   christianity:[272,23,25], philosophy:[188,33,23], psychology:[213,34,28],
@@ -15,6 +14,9 @@ const palettes = {
   exploration:[184,34,23], mythology:[292,28,28], literature:[353,32,27],
   reference:[38,31,22], 'natural-history':[151,28,25]
 };
+// Pages that pass plain catalog rows have a subject name but no subjectTags.
+const subjectPalette={'botanical medicine':'botanical-medicine','personal development':'personal-development','government & law':'government-law','government and law':'government-law',treaties:'government-law','physics and chemistry':'physics-chemistry',science:'physics-chemistry',astronomy:'astronomy-mathematics','astronomy and mathematics':'astronomy-mathematics','world history':'world-history','ancient civilizations':'ancient-civilizations','natural history':'natural-history',botany:'natural-history',zoology:'natural-history','earth science':'natural-history',horticulture:'gardening',religion:'christianity',geography:'exploration',transportation:'engineering',architecture:'strategy',printing:'business','arts and crafts':'homesteading','fine arts':'personal-development',music:'mythology',education:'psychology',schools:'psychology'};
+const paletteFor=book=>palettes[book.subjectTags?.[0]]||palettes[subjectPalette[(book.subject||'').toLowerCase()]||(book.subject||'').toLowerCase()]||palettes.reference;
 const motifs = [
   'M24 4 44 24 24 44 4 24Z M24 13 35 24 24 35 13 24Z M24 20v8m-4-4h8',
   'M24 5v38M5 24h38M11 11l26 26m0-26L11 37M24 12a12 12 0 1 0 0 24 12 12 0 1 0 0-24Z',
@@ -54,7 +56,7 @@ function scanRecord(id) {
 const svgNS='http://www.w3.org/2000/svg';
 export function bookCover(book){
   const designHash=hash(String(book.id)+'|'+book.title+'|'+book.author);
-  const [h,s,l]=palettes[book.subjectTags?.[0]]||palettes.reference;
+  const [h,s,l]=paletteFor(book);
   const cover=document.createElement('span');
   cover.className='book-jacket';
   cover.style.setProperty('--jacket-cloth',`hsl(${h+(designHash%11)-5} ${s}% ${l+((designHash>>>8)%9)-4}%)`);
@@ -70,7 +72,7 @@ export function bookCover(book){
   art.setAttribute('viewBox','0 0 48 48');art.classList.add('book-jacket-device');
   const trace=document.createElementNS(svgNS,'path');
   trace.setAttribute('d',motifs[(designHash>>>4)%motifs.length]);art.append(trace);front.append(art);
-  appendText(front,'book-jacket-author',trim(book.author,35)||'Author not recorded');
+  appendText(front,'book-jacket-author',trim(book.author,35)||'');
   appendText(front,'book-jacket-date',Number.isFinite(book.year)?(book.year<0?Math.abs(book.year)+' BCE':String(book.year)):'');
   const scan=scanRecord(book.id), illustrated=illustratedCovers[book.id];
   function showCover(item, type){
@@ -90,14 +92,11 @@ export function readerJacket(book){
   figure.className='reader-jacket';
   const jacket=bookCover(book);figure.append(jacket);
   const label=document.createElement('figcaption');
-  label.textContent='Library-designed cover';
+  label.textContent='';
   const scan=scanRecord(book.id), img=jacket.querySelector('img');
   const illustrated=illustratedCovers[book.id];
   function illustratedLabel(){
     label.textContent='Illustrated cover';
-    const source=document.createElement('a');
-    source.href=illustrated.source;source.textContent='Text that inspired the cover';
-    label.append(document.createElement('br'),source);
   }
   if(!scan&&illustrated&&img){
     if(img.complete&&img.naturalWidth)illustratedLabel();
@@ -106,13 +105,12 @@ export function readerJacket(book){
   if(scan&&img){
     const onLoad=()=>{
       if(!img.naturalWidth)return;
-      const note=[scan.date,scan.credit].filter(Boolean).join(' · ');
-      label.textContent=note?'Historical cover · '+note:'Historical cover';
+      label.textContent=(/title page|first page/i.test(scan.edition||'')?'Original title page':'Original cover')+(scan.date?' · '+scan.date:'');
       try{
         const url=new URL(scan.source);
         if(url.protocol==='https:'){
           const link=document.createElement('a');
-          link.textContent='Cover source';link.href=url.href;
+          link.textContent='See the scan';link.href=url.href;
           label.append(document.createElement('br'),link);
         }
       }catch{}
@@ -130,7 +128,7 @@ export function readerJacket(book){
     disclosure.addEventListener('toggle',()=>{if(disclosure.open&&!back.hasAttribute('src'))back.src='./'+scan.backPath;});
     disclosure.append(back);
     try{const src=new URL(scan.backSource);if(src.protocol==='https:'){
-      const a=document.createElement('a');a.href=src.href;a.textContent='Back cover source';disclosure.append(a);
+      const a=document.createElement('a');a.href=src.href;a.textContent='See the scan';disclosure.append(a);
     }}catch{}
     figure.append(disclosure);
   }
