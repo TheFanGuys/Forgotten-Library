@@ -116,6 +116,7 @@
   },
   {
    "id": "doc-2",
+   "cover": "assets/document-covers/doc-2.webp",
    "nums": [
     2
    ],
@@ -217,6 +218,7 @@
   },
   {
    "id": "doc-6",
+   "cover": "assets/document-covers/doc-6.webp",
    "nums": [
     6
    ],
@@ -233,6 +235,7 @@
   },
   {
    "id": "doc-7",
+   "cover": "assets/document-covers/doc-7.webp",
    "nums": [
     7
    ],
@@ -275,6 +278,7 @@
   },
   {
    "id": "doc-9",
+   "cover": "assets/document-covers/doc-9.webp",
    "nums": [
     9,
     89
@@ -296,6 +300,7 @@
   },
   {
    "id": "doc-10",
+   "cover": "assets/document-covers/doc-10.webp",
    "nums": [
     10
    ],
@@ -323,6 +328,7 @@
   },
   {
    "id": "doc-11",
+   "cover": "assets/document-covers/doc-11.webp",
    "nums": [
     11,
     19
@@ -542,6 +548,7 @@
   },
   {
    "id": "doc-22",
+   "cover": "assets/document-covers/doc-22.webp",
    "nums": [
     22
    ],
@@ -559,6 +566,7 @@
   },
   {
    "id": "doc-23",
+   "cover": "assets/document-covers/doc-23.webp",
    "nums": [
     23
    ],
@@ -1386,6 +1394,7 @@
   },
   {
    "id": "doc-69",
+   "cover": "assets/document-covers/doc-69.webp",
    "nums": [
     69
    ],
@@ -1566,6 +1575,7 @@
   },
   {
    "id": "doc-80",
+   "cover": "assets/document-covers/doc-80.webp",
    "nums": [
     80
    ],
@@ -1754,6 +1764,7 @@
   },
   {
    "id": "doc-92",
+   "cover": "assets/document-covers/doc-92.webp",
    "nums": [
     92
    ],
@@ -2853,6 +2864,7 @@
   },
   {
    "id": "doc-147",
+   "cover": "assets/document-covers/doc-147.webp",
    "nums": [
     147
    ],
