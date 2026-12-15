@@ -5412,3 +5412,919 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "kind": "Illustrated cover · not an original jacket"
   }
 });
+
+Object.assign(window.ForgottenCensoredOriginals, {
+  "school-index-19607046": {
+    "file": "school-index-19607046-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-19607046",
+    "rights": "Original digital drawing; no existing jacket reproduced.",
+    "interpretation": "An illustrated city transit map crossing two routes, not a depiction of an incident.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22733043": {
+    "file": "school-index-22733043-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-22733043",
+    "rights": "Original digital drawing; no existing jacket reproduced.",
+    "interpretation": "Successive brick-red strata exposed by a severe dark cut evoke a buried social structure.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14653302": {
+    "file": "school-index-14653302-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-14653302",
+    "rights": "Original digital drawing; no existing jacket reproduced.",
+    "interpretation": "A gold moon and an open book in an evergreen forest suggest a descent into a dark fairy tale.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19394014": {
+    "file": "school-index-19394014-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-19394014",
+    "rights": "Original illustration; no publisher art reproduced.",
+    "interpretation": "An empty rink and looping skate traces frame a memoir about competitive figure skating.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23138308": {
+    "file": "school-index-23138308-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-23138308",
+    "rights": "Original illustration; no publisher art reproduced.",
+    "interpretation": "A tidal creek threads through marsh grasses and warm coastal haze.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14223760": {
+    "file": "school-index-14223760-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-14223760",
+    "rights": "Original illustration; no publisher art reproduced.",
+    "interpretation": "An unadorned candle-lit painter’s table evokes close observation and dramatic contrasts of light.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14967881": {
+    "file": "school-index-14967881-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-14967881",
+    "rights": "Original digital artwork; no publisher art reused.",
+    "interpretation": "Rain-washed racing lines and a dog silhouette evoke Enzo’s perspective and the racing setting.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16997009": {
+    "file": "school-index-16997009-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-16997009",
+    "rights": "Original digital artwork; no publisher art reused.",
+    "interpretation": "An improvised film strip and paper-cut frames reference the characters’ homemade movies.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16720553": {
+    "file": "school-index-16720553-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-16720553",
+    "rights": "Original digital artwork; no publisher art reused.",
+    "interpretation": "A many-stroked celestial chalk star and curved flights evoke Alice’s imaginative magic.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21730014": {
+    "file": "school-index-21730014-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21730014",
+    "rights": "Original digital drawing; no existing jacket reproduced.",
+    "interpretation": "A coral rose breaks through an imagined fractured streetscape, echoing the title metaphor.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20946129": {
+    "file": "school-index-20946129-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-20946129",
+    "rights": "Original digital drawing; no existing jacket reproduced.",
+    "interpretation": "Three overlapping paper records suggest a story told through three testimonies.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18760086": {
+    "file": "school-index-18760086-individual.webp",
+    "source": "https://www.simonandschuster.com/books/And-Tango-Makes-Three/Justin-Richardson/9780689878459",
+    "rights": "Original digital drawing; no existing jacket reproduced.",
+    "interpretation": "Three geometric penguin silhouettes in a paper-cut family portrait, not jacket reproduction.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18951790": {
+    "file": "school-index-18951790-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-18951790",
+    "rights": "Original illustration; no publisher art reproduced.",
+    "interpretation": "Cut-paper skunk and moon, reflecting a boy’s bond with the animal he cares for.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21840424": {
+    "file": "school-index-21840424-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21840424",
+    "rights": "Original illustration; no publisher art reproduced.",
+    "interpretation": "A cranberry enamel subway sign, tilted tile wall, and tracks for a romance rooted in the New York subway.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16910815": {
+    "file": "school-index-16910815-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-16910815",
+    "rights": "Original illustration; no publisher art reproduced.",
+    "interpretation": "An imagined monochrome contact-sheet composition with a solitary traveler reflected in a storefront window, no reused photo.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20947109": {
+    "file": "school-index-20947109-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-20947109",
+    "rights": "Original digital artwork; no publisher art reused.",
+    "interpretation": "Two chairs point apart across intersecting shadows, suggesting intimacy and distance.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18768920": {
+    "file": "school-index-18768920-individual.webp",
+    "source": "https://catalog.wake.gov/Record/484893",
+    "rights": "Original digital artwork; no publisher art reused.",
+    "interpretation": "A paper-cut pink cupcake against vivid halftone dots evokes the story’s confectionery excess.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21497987": {
+    "file": "school-index-21497987-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21497987",
+    "rights": "Original digital artwork; no publisher art reused.",
+    "interpretation": "A severe, snow-obscured fortification evokes the North and the approaching winter.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23046773": {
+    "file": "school-index-23046773-individual.webp",
+    "source": "https://catalog.wake.gov/Record/763375",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original illustrated front, not the publisher’s jacket. A rabbit crosses a moonlit fork in a woodland path; original silhouettes suggest the story’s reimagined adventure.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-4994519": {
+    "file": "school-index-4994519-individual.webp",
+    "source": "https://id.loc.gov/resources/works/4994519",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original illustrated front, not the publisher’s jacket. A stick insect hides in hand-drawn leaf shapes; the cover makes the reader look for the animal.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22653981": {
+    "file": "school-index-22653981-individual.webp",
+    "source": "https://id.loc.gov/resources/works/22653981",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original illustrated front, not the publisher’s jacket. A goggled bat-cat floats among bubbles and waves, an original graphic interpretation of the water adventure.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15124010": {
+    "file": "school-index-15124010-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-15124010",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original heraldic illustration: differently colored eyes and a foil blade evoke Katsa’s lethal Grace.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19877239": {
+    "file": "school-index-19877239-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-19877239",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original gothic illustration: two silhouettes in a blood-orange academy window evoke Rose and Lissa’s friendship and the school’s secrets.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20463527": {
+    "file": "school-index-20463527-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-20463527",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original space-opera illustration: a lone ship pierces a luminous orbital arc above a dark planet.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-1443560": {
+    "file": "school-index-1443560-individual.webp",
+    "source": "https://id.loc.gov/resources/works/1443560",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An imagined archival album mount frames a river and wooded ridges; original art, no period photo or jacket copied.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14001950": {
+    "file": "school-index-14001950-individual.webp",
+    "source": "https://americanart.si.edu/books/americas-art",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original salon-hang silhouettes beside museum-catalog typography.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12723073": {
+    "file": "school-index-12723073-individual.webp",
+    "source": "https://cheechmarin.com/books/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original offset-printed hand, registration marks and saturated screenprint layers evoke an exhibition of painting without reproducing collection works.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14144904": {
+    "file": "school-index-14144904-individual.webp",
+    "source": "https://gc.wyldcatalog.org/Record/a1570040",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original Forgotten Library illustration; not an original jacket. A lit window and a long shadow evoke a family home whose interior life remains partly hidden.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20920145": {
+    "file": "school-index-20920145-individual.webp",
+    "source": "https://www.bloomsbury.com/us/tomboy-9781936976553/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original Forgotten Library illustration; not an original jacket. An oversized, untied red canvas sneaker represents refusing the clothes and roles prescribed for a child.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17461547": {
+    "file": "school-index-17461547-individual.webp",
+    "source": "https://drawnandquarterly.com/books/blankets/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original Forgotten Library illustration; not an original jacket. Snow banks resemble draped cloth; a seam crosses the winter landscape like a remembered connection.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19838296": {
+    "file": "school-index-19838296-individual.webp",
+    "source": "https://id.loc.gov/resources/works/19838296",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Independently drawn front artwork; Brushed pigment and raw canvas evoke Artemisia Gentileschi’s artistic defiance.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16774317": {
+    "file": "school-index-16774317-individual.webp",
+    "source": "https://id.loc.gov/resources/works/16774317",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Independently drawn front artwork; Cutaway silhouettes and hand-drawn papyrus-column ornament evoke Egyptian monumental architecture.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17366387": {
+    "file": "school-index-17366387-individual.webp",
+    "source": "https://id.loc.gov/resources/works/17366387",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Independently drawn front artwork; An analog radio tuner and on-air indicator reference Gabe’s radio show.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12580923": {
+    "file": "school-index-12580923-individual.webp",
+    "source": "https://id.loc.gov/resources/works/12580923",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original library illustration, not a publisher jacket. A child’s wool mitten with an unraveling thread inside a snow globe suggests an interrupted childhood and lingering memory.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18554042": {
+    "file": "school-index-18554042-individual.webp",
+    "source": "https://id.loc.gov/resources/works/18554042",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original library illustration, not a publisher jacket. A row of offset apartment windows suggests a Delaware apartment building and its immigrant neighbors.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14820643": {
+    "file": "school-index-14820643-individual.webp",
+    "source": "https://id.loc.gov/resources/works/14820643",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original library illustration, not a publisher jacket. A comet’s path across an inked, halftone map pairs the novel’s Dominican setting and Oscar’s speculative-fiction imagination.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18299046": {
+    "file": "school-index-18299046-individual.webp",
+    "source": "https://id.loc.gov/resources/works/18299046",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original illustrated front, not the publisher’s jacket. An empty dock extends into a childhood summer lake; the blue and coral inks echo memory.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14085922": {
+    "file": "school-index-14085922-individual.webp",
+    "source": "https://id.loc.gov/resources/works/14085922",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original illustrated front, not the publisher’s jacket. A small chair sits between two separated chairs, a quiet visual metaphor for Nick’s divided household.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21901646": {
+    "file": "school-index-21901646-individual.webp",
+    "source": "https://exrpan.com/an-arrow-to-the-moon",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original illustrated front, not the publisher’s jacket. A copper arrow crosses an asymmetric porcelain crescent, inspired by the novel’s celestial folklore.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15427031": {
+    "file": "school-index-15427031-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-15427031",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original jade-scale dragon mask evokes the magical Dragoneye and Eon’s guarded identity.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20610624": {
+    "file": "school-index-20610624-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-20610624",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original stitched pocket with bones, buttons, and pink flowers, drawn around Snap’s encounter with a local witch and her unusual craft.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18582942": {
+    "file": "school-index-18582942-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-18582942",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original crown casting a barred city shadow, inspired by Aelin’s return to the capital and the captives she seeks to free.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16203857": {
+    "file": "school-index-16203857-individual.webp",
+    "source": "https://id.loc.gov/resources/works/16203857",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Split wax seal as visual metaphor for the separation from Britain; original geometric art.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13861744": {
+    "file": "school-index-13861744-individual.webp",
+    "source": "https://id.loc.gov/resources/works/13861744",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Hand-constructed letterpress blocks and schoolroom rules; original illustration.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-1980921": {
+    "file": "school-index-1980921-individual.webp",
+    "source": "https://id.loc.gov/resources/works/1980921",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Opposing fictional diary leaves cross a slanted divide; no images or words copied from period documents.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20740302": {
+    "file": "school-index-20740302-individual.webp",
+    "source": "https://www.counterpointpress.com/books/jesus-land/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original Forgotten Library illustration; not an original jacket. An aerial field divided by a boundary and crossed by two parallel tracks evokes the siblings and their shared passage.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20669877": {
+    "file": "school-index-20669877-individual.webp",
+    "source": "https://www.simonandschuster.com/search/books/_/N-/Ntt-Brave+Face",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original Forgotten Library illustration; not an original jacket. A translucent folded door leaves a seam of light, suggesting the difference between a public exterior and a private life.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23553041": {
+    "file": "school-index-23553041-individual.webp",
+    "source": "https://wp.penguin.co.uk/wp-content/uploads/2024/10/incomplete-Lit-in-Colour-secondary-fourth-edition.pdf#page=47",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original Forgotten Library illustration; not an original jacket. A large abstract cell surrounded by scattered smaller forms evokes illness as an embodied, personal experience rather than a chart.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12010246": {
+    "file": "school-index-12010246-individual.webp",
+    "source": "https://id.loc.gov/resources/works/12010246",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Independently drawn front artwork; An original angular terracotta portrait interprets Modigliani’s elongated forms.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13424524": {
+    "file": "school-index-13424524-individual.webp",
+    "source": "https://id.loc.gov/resources/works/13424524",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Independently drawn front artwork; A schematic with branching vascular traces evokes visual anatomy without reproducing scientific figures.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21792093": {
+    "file": "school-index-21792093-individual.webp",
+    "source": "https://id.loc.gov/resources/works/21792093",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Independently drawn front artwork; An asymmetrical hand-sequined fan and jewelled accents suggest drag’s theatrical costuming and craft.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21875266": {
+    "file": "school-index-21875266-individual.webp",
+    "source": "https://id.loc.gov/resources/works/21875266",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original library illustration, not a publisher jacket. A motel room key on a slash of late afternoon light evokes Billy’s temporary identity and life on the road.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15797003": {
+    "file": "school-index-15797003-individual.webp",
+    "source": "https://id.loc.gov/resources/works/15797003",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original library illustration, not a publisher jacket. A handwritten set of household rules and narrow numbered tabs evoke family routines, compliance, and competing testimonies.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-4963949": {
+    "file": "school-index-4963949-individual.webp",
+    "source": "https://id.loc.gov/resources/works/4963949",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original library illustration, not a publisher jacket. Two satin ribbons cross over and under, then pull apart, suggesting two intertwined lives and the promises they make.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16705992": {
+    "file": "school-index-16705992-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/series/SOO/a-song-of-ice-and-fire/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An immense slanted ice wall and wind-carved snow evoke the danger on Westeros’s northern frontier.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14562628": {
+    "file": "school-index-14562628-individual.webp",
+    "source": "https://www.simonandschuster.com/books/The-Boleyn-Inheritance/Philippa-Gregory/The-Plantagenet-and-Tudor-Novels/9780743272513",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three uneven Tudor jewels represent three women whose precarious lives intersect at Henry VIII’s court.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19168425": {
+    "file": "school-index-19168425-individual.webp",
+    "source": "https://www.bloomsbury.com/us/empire-of-storms-9781619636088/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A fragmented amber storm halo over an ink-dark coast suggests the gathering threats to the kingdom.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23638816": {
+    "file": "school-index-23638816-individual.webp",
+    "source": "https://rupikaur.com/pages/milk-and-honey",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Four cut-paper leaves joined by a visible gold repair suggest the collection’s four parts and its progression toward healing.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21397580": {
+    "file": "school-index-21397580-individual.webp",
+    "source": "https://books.google.com/books/about/Felix_Ever_After.html?id=O7ioDwAAQBAJ",
+    "rights": "Original artwork; no publisher jacket reproduced.",
+    "interpretation": "Layered colored mat board frames a symbolic self-portrait, suggesting a young artist choosing how he is seen.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16067781": {
+    "file": "school-index-16067781-individual.webp",
+    "source": "https://www.candacebushnell.com/books/the-carrie-diaries/",
+    "rights": "Original artwork; no publisher jacket reproduced.",
+    "interpretation": "Notebook pages become an imagined Manhattan skyline as Carrie discovers her writing voice and looks beyond her small town.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14730152": {
+    "file": "school-index-14730152-individual.webp",
+    "source": "https://fulcolibrary.bibliocommons.com/v2/record/S171C746297",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A botanical rose rises above a broken earth-red line, a quiet emblem of Cherokee forced relocation rather than a map or an archival image.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21750681": {
+    "file": "school-index-21750681-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/hamish-steele/deadendia-the-broken-halo/9781454948988/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original graphic panel: a crooked door to another plane cuts through a snapped halo, evoking the paranormal hotel; DeadEndia is the series title.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22034709": {
+    "file": "school-index-22034709-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/652876/both-sides-now-by-peyton-thomas/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Facing lecterns on a tilted stage visualize the national debate tournament and opposing arguments.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20142725": {
+    "file": "school-index-20142725-individual.webp",
+    "source": "https://www.colleenhoover.com/products/all-your-perfects",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An opening keepsake box casts a long shadow, reflecting how memories and past promises weigh on the couple’s marriage.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19901174": {
+    "file": "school-index-19901174-individual.webp",
+    "source": "https://books.google.com/books?id=S9cRtAEACAAJ",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A checklist turns into an opened door, joining the story’s school-improvement list with the title’s image of new possibility.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23386518": {
+    "file": "school-index-23386518-individual.webp",
+    "source": "https://academic.macmillan.com/academictrade/9781250875754/cantocontigo/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An oversized guitar rosette and six strings recall the instrument Raf holds in the novel’s opening and the mariachi music at its center.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18948504": {
+    "file": "school-index-18948504-individual.webp",
+    "source": "https://www.bloomsbury.com/us/court-of-mist-and-fury-9798260203019/",
+    "rights": "Original artwork; no publisher jacket reproduced.",
+    "interpretation": "Curtains of spring green and night violet pull apart, while blossoms drift against a night sky, evoking Feyre’s divided loyalties.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13803094": {
+    "file": "school-index-13803094-individual.webp",
+    "source": "https://catalog.monocolibraries.org/bib/62030",
+    "rights": "Original artwork; no publisher jacket reproduced.",
+    "interpretation": "A single inherited black key interrupts field-like traces, suggesting Oskar’s search through New York and the persistence of memory.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22746561": {
+    "file": "school-index-22746561-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/673021/the-book-of-radical-answers-by-sonya-renee-taylor/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Oversized staggered question marks evoke real questions from young readers",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12040651": {
+    "file": "school-index-12040651-individual.webp",
+    "source": "https://cynthialeitichsmith.com/lit-resources/read/authors/stories-behind/storyflinn1/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An immersed journal leaf evokes Nick’s difficult self-examination, without depicting violence",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-11877400": {
+    "file": "school-index-11877400-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/6122/the-blind-assassin-booker-prize-winner-by-margaret-atwood/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Irregular fragments of imaginary archival pages with obscured lines evoke Iris’s pieced-together account and the secrets threaded through its nested stories.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21392222": {
+    "file": "school-index-21392222-individual.webp",
+    "source": "https://us.macmillan.com/books/9781250252685/blacktopwasteland/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Sweeping road paint, pavement grit, and an open shoulder evoke Beauregard’s life behind the wheel and the pull of the road.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18190934": {
+    "file": "school-index-18190934-individual.webp",
+    "source": "https://www.bloomsbury.com/us/court-of-thorns-and-roses-9781619634459/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A pale wolf across evergreen shadows marks the encounter that takes Feyre beyond the world she knows.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12731743": {
+    "file": "school-index-12731743-individual.webp",
+    "source": "https://www.scholastic.com/content/dam/teachers/lesson-plans/migrated-featured-files/bombay_blues_guide.pdf#page=2",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two overlapping exposures face different directions, representing photographer Dimple Lala working out who she is between expectations.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21127571": {
+    "file": "school-index-21127571-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/jewell-parker-rhodes/black-brother-black-brother/9780316493819/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two empty fencing masks at different heights on a strip suggest brotherhood and the sport through which Donte pushes back against exclusion.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21551376": {
+    "file": "school-index-21551376-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Yolk/Mary-H-K-Choi/9781534446014",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two lit windows and opposed New York fire escapes frame a yolk-colored sun, suggesting sisters who live apart but are pulled back into the same orbit.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19611708": {
+    "file": "school-index-19611708-individual.webp",
+    "source": "https://www.bloomsbury.com/us/court-of-wings-and-ruin-9781635575606/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two torn, opposing ranks of wings close around a fractured shard, symbolizing a divided realm and a dangerous object of power.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21446434": {
+    "file": "school-index-21446434-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/621961/darius-the-great-deserves-better-by-adib-khorram/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A cup of tea sits on a soccer pitch, pairing two of Darius’s pursuits in the sequel.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14459082": {
+    "file": "school-index-14459082-individual.webp",
+    "source": "https://iucat.iu.edu/iub/6730404",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A thin trail pulls away from a layered Nepalese mountain landscape, evoking Lakshmi’s departure without depicting exploitation.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20403471": {
+    "file": "school-index-20403471-individual.webp",
+    "source": "https://www.ala.org/winner/damsel-0",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A coronation crown breaks into displaced shards, suggesting Ama’s challenge to the fairy-tale roles imposed by the court.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16008234": {
+    "file": "school-index-16008234-individual.webp",
+    "source": "https://www.littlebrownlibrary.com/books/the-duff/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two conflicting speech balloons visualize the social labels Bianca is given and her refusal to be defined by them.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21711588": {
+    "file": "school-index-21711588-individual.webp",
+    "source": "https://www.bloomsbury.com/us/court-of-silver-flames-9781681196282/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An impossible stair of cold silver suggests Nesta’s difficult climb toward agency and self-command.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18238433": {
+    "file": "school-index-18238433-individual.webp",
+    "source": "https://openroadmedia.com/ebook/out-of-darkness/9781467776783",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A distant schoolhouse rendered as a weathered print anchors the novel in New London, Texas, without depicting the disaster.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20408332": {
+    "file": "school-index-20408332-individual.webp",
+    "source": "https://galltzacker.com/rights/kacen-callender/this-is-kind-of-an-epic-love-story/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An off-center strip of film and bold opening-credit typography evoke Nathan’s love of movies.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19870557": {
+    "file": "school-index-19870557-individual.webp",
+    "source": "https://www.bloomsbury.com/us/tower-of-dawn-9781639731053/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Morning light enters a circular opening in an ochre stone tower, evoking the search for healing in Antica.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21291683": {
+    "file": "school-index-21291683-individual.webp",
+    "source": "https://www.bloomsbury.com/us/house-of-earth-and-blood-9781635574043/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "City blocks and a rust-colored fault beneath them evoke the secrets under Crescent City.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21700347": {
+    "file": "school-index-21700347-individual.webp",
+    "source": "https://catalog.metrolibrary.org/Record/CARL0000999218",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An audition microphone and outsized shadow contrast Enchanted’s ambition with the danger behind the spotlight.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20702716": {
+    "file": "school-index-20702716-individual.webp",
+    "source": "https://share.libbyapp.com/title/3402285",
+    "rights": "Original illustration; no commercial jacket reproduced.",
+    "interpretation": "A torn school-notebook fragment and missing lines evoke a student’s disappearance and her friend’s search for answers.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21264844": {
+    "file": "school-index-21264844-individual.webp",
+    "source": "https://www.richlandlibrary.com/catalog/detail/1624008",
+    "rights": "Original illustration; no commercial jacket reproduced.",
+    "interpretation": "Three theater-like beams meet above assembled figures, evoking friendship and collective action in late-1980s New York.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22471555": {
+    "file": "school-index-22471555-individual.webp",
+    "source": "https://sohopress.com/books/more-happy-than-not/",
+    "rights": "Original illustration; no commercial jacket reproduced.",
+    "interpretation": "An interrupted chair outline on a neighborhood stoop suggests the holes left when memories are erased.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21031182": {
+    "file": "school-index-21031182-individual.webp",
+    "source": "https://images.penguinrandomhouse.com/teachers_guides/9780670012107.pdf#page=6",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three dark, expanding lines turn a verse stanza into a visual crescendo, reflecting the memoir’s move toward speaking out.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18949477": {
+    "file": "school-index-18949477-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Lady-Midnight/Cassandra-Clare/The-Dark-Artifices/9781442468351",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A crescent above an imagined Los Angeles skyline and trailing reflections evoke the story’s passage from the city to the enchanted sea.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17781237": {
+    "file": "school-index-17781237-individual.webp",
+    "source": "https://www.candlewick.com/9780763670351/beyond-magenta/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Six irregularly spaced, differently colored quotation marks represent the six firsthand voices without depicting or inferring anyone’s likeness.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23517065": {
+    "file": "school-index-23517065-individual.webp",
+    "source": "https://www.penguinteen.com/9780593855829/breathe/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three distinct woven swatches symbolize diverse contributors and shared lived experience without illustrating a binding technique.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "additionalCredit": "Sarah Peitzmeier, PhD (co-author); Maia Kobabe (illustrator). Cover credits both authors; author field preserves shelf card byline."
+  },
+  "school-index-23009150": {
+    "file": "school-index-23009150-individual.webp",
+    "source": "https://elanakarnold.com/book/the-blood-years/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A single closed wooden shutter against an amber field evokes vulnerability and enclosure in Frederieke’s divided city; not an archival depiction.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21537513": {
+    "file": "school-index-21537513-individual.webp",
+    "source": "https://natlib.govt.nz/records/46050449",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A broad ochre road branches at three junctions, evoking fugitives splitting up to find allies. A national-library variant title confirms the shelf’s spelled-out “and.”",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23657800": {
+    "file": "school-index-23657800-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Forever/Judy-Blume/9781665959162",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two separated points on braided, open paths suggest a first love whose future remains unwritten.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20637051": {
+    "file": "school-index-20637051-individual.webp",
+    "source": "https://www.bloomsbury.com/us/kingdom-of-ash-9781619636118/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An eroded seal disperses into a drift of ash, suggesting a kingdom at risk of disappearing and the endurance needed to preserve it.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18046967": {
+    "file": "school-index-18046967-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Nineteen-Minutes/Jodi-Picoult/9780743496735",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Staggered candles suggest a town gathering to grieve; commemorative symbolism, not a depicted scene from the book.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19109547": {
+    "file": "school-index-19109547-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/611429/what-girls-are-made-of-by-elana-k-arnold/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A single red thread pulls free from a stiff stitched square: an original metaphor for disentangling self-worth from other people’s definitions.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14999743": {
+    "file": "school-index-14999743-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Identical/Ellen-Hopkins/9781416950066",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Nearly matching ink fingerprints have different registration colors and broken whorls, suggesting twins whose experiences cannot be read from their resemblance.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15313805": {
+    "file": "school-index-15313805-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Fade/Lisa-McMann/Wake/9781416974482",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A worn sleep mask breaks into pale fibers amid drifting fog, suggesting Janie’s encounters with other people’s dreams.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18145753": {
+    "file": "school-index-18145753-individual.webp",
+    "source": "https://www.abramsbooks.com/product/yolo_9781613125045/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three bursts of pixel fragments chart friends staying in touch from separate campuses.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14291397": {
+    "file": "school-index-14291397-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Impulse/Ellen-Hopkins/9781416903567",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three lamplike points meet where colored paper corridors converge, emphasizing companionship and recovery.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12587771": {
+    "file": "school-index-12587771-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/126184/lullaby-by-chuck-palahniuk/9781400075577/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A broken oscilloscope-like trace on ruled chart paper symbolizes a sinister song and the reporter investigating it.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19015148": {
+    "file": "school-index-19015148-individual.webp",
+    "source": "https://dhjhkxawhe8q4.cloudfront.net/harpercollinscomau-wp/harpercollinscomau-wp/wp-content/uploads/2024/02/01102923/Tiffany-D-Jackson-TN.pdf#page=4",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A broken fingerprint ridge stands for an incomplete account and the gap between evidence and certainty; no claim about a specific clue in the story.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15461972": {
+    "file": "school-index-15461972-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/89991/almost-perfect-by-brian-katcher/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two empty seats on a small-town school terrace evoke Logan and Sage’s fragile friendship.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19168791": {
+    "file": "school-index-19168791-individual.webp",
+    "source": "https://www.simonandschuster.net/books/It-Ends-with-Us/Colleen-Hoover/It-Ends-with-Us/9781501110368",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An unclosed botanical wreath suggests Lily’s floristry and the decision to break a cycle.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17914202": {
+    "file": "school-index-17914202-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Rumble/Ellen-Hopkins/9781442482852",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Broken rows of earthy printing blocks fracture into silence, reflecting the verse novel’s movement from anger and guilt toward forgiveness.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17440572": {
+    "file": "school-index-17440572-individual.webp",
+    "source": "https://play.google.com/store/books/details/Unravel_Me?hl=en_US&id=1yJwzGAGH3oC",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two torn paper edges narrowly fail to meet, a visual metaphor for Juliette’s dangerous touch and the closeness she wants.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14762901": {
+    "file": "school-index-14762901-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/alice-sebold/the-almost-moon/9780316067362/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A solitary chair and its long shadow evoke Helen’s history of caregiving and the family ties examined over one day; no incident is depicted.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15278329": {
+    "file": "school-index-15278329-individual.webp",
+    "source": "https://stepheniemeyer.com/project/breaking-dawn/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A dawn reflected across water evokes Bella’s island honeymoon and the threshold into her altered life.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18008601": {
+    "file": "school-index-18008601-individual.webp",
+    "source": "https://www.simonandschuster.com/books/City-of-Heavenly-Fire/Cassandra-Clare/The-Mortal-Instruments/9781481444422",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A narrow gold beam crosses a shadow city, evoking the title’s celestial fire and the descent into an unfamiliar realm without battle imagery.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19019135": {
+    "file": "school-index-19019135-individual.webp",
+    "source": "https://catalog.wake.gov/Record/714987",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A peach-colored vintage radio points to Jo’s broadcaster father and the tensions around which voices get heard.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  }
+});
