@@ -36,3 +36,6 @@
 
 /* New jackets carry their own typography; retain labels for the no-image fallback. */
 .plate.has-pic.jacket::before,.plate.has-pic.jacket::after,.plate.has-pic.jacket>span,.plate.has-pic.jacket>b{display:none}
+
+/* Long volume names wrap instead of running off the screen. */
+.vols .btn{height:auto;min-height:40px;max-width:100%;padding:8px 14px;white-space:normal;text-align:left;line-height:1.25}

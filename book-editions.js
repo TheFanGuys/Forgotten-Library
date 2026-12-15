@@ -559,5 +559,14 @@ export const bookEditions={
   "nightingale-mortality": "London: Harrison and Sons, 1858",
   "goldmark-nursing": "New York: The Macmillan Company, 1923",
   "hull-house-maps": "New York: Thomas Y. Crowell & Company, 1895",
-  "country-life": "New York: Sturgis & Walton Company, 1911"
+  "country-life": "New York: Sturgis & Walton Company, 1911",
+  "30802": "Oxford: Clarendon Press, 1765",
+  "blackstone-1768-2": "Oxford: Clarendon Press, 1768",
+  "blackstone-1768-3": "Oxford: Clarendon Press, 1768",
+  "blackstone-1769-4": "Oxford: Clarendon Press, 1769",
+  "story-1833-1": "Boston: Hilliard, Gray and Company, 1833",
+  "story-1833-2": "Boston: Hilliard, Gray and Company, 1833",
+  "story-1833-3": "Boston: Hilliard, Gray and Company, 1833",
+  "jacob-1729": "London: E. and R. Nutt and R. Gosling, 1729",
+  "bouvier-1856": "Philadelphia: Childs & Peterson, 1856"
 };

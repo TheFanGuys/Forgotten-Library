@@ -628,6 +628,10 @@
     "transcript_source": "https://constitution.org/1-Constitution/bouv/bouvier.htm",
     "editions": [
       {
+        "label": "Original scan, 1856 (volume II)",
+        "url": "https://archive.org/details/alawdictionarya01bouvgoog"
+      },
+      {
         "label": "1848 edition, volume I",
         "url": "https://archive.org/details/lawdictionar_bouv_1848_01_201602"
       },
@@ -641,7 +645,9 @@
       }
     ],
     "rights": "Historical editions public domain in the United States.",
-    "aliases": []
+    "aliases": [],
+    "internal": "./#read/bouvier-1856/1",
+    "edition_note": "First published 1839. The copy you can read here is the 1856 sixth edition, both volumes together."
   },
   {
     "id": "burrill-law-dictionary",
@@ -655,6 +661,14 @@
     "access": "record",
     "editions": [
       {
+        "label": "Read Volume 1: A to Guidon",
+        "url": "./#read/burrill-1850-1/1"
+      },
+      {
+        "label": "Read Volume 2: Guild to Z",
+        "url": "./#read/burrill-1851-2/1"
+      },
+      {
         "label": "First edition, volume I (1850)",
         "url": "https://archive.org/details/anewlawdictiona00unkngoog"
       },
@@ -664,7 +678,9 @@
       }
     ],
     "rights": "Historical editions public domain in the United States.",
-    "aliases": []
+    "aliases": [],
+    "internal": "./#read/burrill-1850-1/1",
+    "edition_note": "First edition, 1850 and 1851."
   },
   {
     "id": "wharton-law-lexicon",
@@ -678,6 +694,10 @@
     "access": "scan",
     "editions": [
       {
+        "label": "Original scan, 1883",
+        "url": "https://archive.org/details/cu31924021688555"
+      },
+      {
         "label": "First edition (1848)",
         "url": "https://archive.org/details/lawlexiconordic00whargoog"
       },
@@ -687,7 +707,9 @@
       }
     ],
     "rights": "1848 edition public domain in the United States.",
-    "aliases": []
+    "aliases": [],
+    "internal": "./#read/wharton-1883/1",
+    "edition_note": "First published 1848. The copy you can read here is the 1883 seventh edition, because its scan is far cleaner."
   },
   {
     "id": "jacob-new-law-dictionary",
@@ -701,6 +723,10 @@
     "access": "record",
     "editions": [
       {
+        "label": "Original scan, 1729",
+        "url": "https://archive.org/details/bim_eighteenth-century_a-new-law-dictionary-co_jacob-giles_1729"
+      },
+      {
         "label": "Open scan of the 1739 edition",
         "url": "https://archive.org/details/newlawdictionar00jacouoft"
       },
@@ -710,7 +736,9 @@
       }
     ],
     "rights": "Historical editions public domain in the United States.",
-    "aliases": []
+    "aliases": [],
+    "internal": "./#read/jacob-1729/1",
+    "edition_note": "First edition, 1729."
   },
   {
     "id": "blackstone-commentaries-laws-of-england",
@@ -721,30 +749,63 @@
     "synopsis": "Blackstone organizes eighteenth-century English law around the rights of persons, property, civil remedies, and crimes. His exposition helps explain the common-law vocabulary inherited by early American jurists.",
     "source": "https://avalon.law.yale.edu/subject_menus/blackstone.asp",
     "access": "full text",
-    "edition_note": "Oxford: Clarendon Press, first edition in four books, 1765–1769. Chapter transcriptions at Yale Law School.",
+    "edition_note": "First published 1765 to 1769. Book 1 here is the 1765 first edition. Books 2 to 4 were printed at Oxford in 1768 and 1769.",
     "editions": [
       {
-        "label": "Book 1: The Rights of Persons",
+        "label": "Read Book 1: The Rights of Persons",
+        "url": "./#read/30802/1"
+      },
+      {
+        "label": "Read Book 2: The Rights of Things",
+        "url": "./#read/blackstone-1768-2/1"
+      },
+      {
+        "label": "Read Book 3: Private Wrongs",
+        "url": "./#read/blackstone-1768-3/1"
+      },
+      {
+        "label": "Read Book 4: Public Wrongs",
+        "url": "./#read/blackstone-1769-4/1"
+      },
+      {
+        "label": "Scan: vol. 1, 1765",
+        "url": "https://archive.org/details/bim_eighteenth-century_commentaries-on-the-laws_blackstone-william-sir_1765_1"
+      },
+      {
+        "label": "Scan: vol. 2, 1768",
+        "url": "https://archive.org/details/bim_eighteenth-century_commentaries-on-the-laws_blackstone-william_1768_2"
+      },
+      {
+        "label": "Scan: vol. 3, 1768",
+        "url": "https://archive.org/details/bim_eighteenth-century_commentaries-on-the-laws_blackstone-william_1768_3"
+      },
+      {
+        "label": "Scan: vol. 4, 1769",
+        "url": "https://archive.org/details/bim_eighteenth-century_commentaries-on-the-laws_blackstone-william_1768_4"
+      },
+      {
+        "label": "Yale transcription: Book 1: The Rights of Persons",
         "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book1",
         "access": "full text"
       },
       {
-        "label": "Book 2: The Rights of Things",
+        "label": "Yale transcription: Book 2: The Rights of Things",
         "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book2",
         "access": "full text"
       },
       {
-        "label": "Book 3: Of Private Wrongs",
+        "label": "Yale transcription: Book 3: Of Private Wrongs",
         "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book3",
         "access": "full text"
       },
       {
-        "label": "Book 4: Of Public Wrongs",
+        "label": "Yale transcription: Book 4: Of Public Wrongs",
         "url": "https://avalon.law.yale.edu/subject_menus/blackstone.asp#book4",
         "access": "full text"
       }
     ],
-    "aliases": []
+    "aliases": [],
+    "internal": "./#read/30802/1"
   },
   {
     "id": "kent-commentaries-on-american-law",
@@ -755,8 +816,40 @@
     "synopsis": "Drawing on his Columbia lectures, Kent explains early U.S. constitutional law, the law of nations, and the common-law rules governing personal rights, commerce, and property.",
     "source": "https://lonang.com/library/reference/kent-commentaries-american-law/",
     "access": "full text",
-    "edition_note": "First published in New York, 1826–1830. The linked reading edition is based on the first edition, with modernized spelling and relocated notes by the LONANG Institute; link to, do not republish its modernization.",
+    "edition_note": "First published 1826 to 1830. The copies you can read here are the 1832 second edition.",
     "editions": [
+      {
+        "label": "Read Volume 1: Law of Nations and the Constitution",
+        "url": "./#read/kent-1832-1/1"
+      },
+      {
+        "label": "Read Volume 2: Rights of Persons and Personal Property",
+        "url": "./#read/kent-1832-2/1"
+      },
+      {
+        "label": "Read Volume 3: Partnership, Ships, Insurance and Land",
+        "url": "./#read/kent-1832-3/1"
+      },
+      {
+        "label": "Read Volume 4: Real Property",
+        "url": "./#read/kent-1832-4/1"
+      },
+      {
+        "label": "Scan: vol. 1, 1832",
+        "url": "https://archive.org/details/bub_gb_PffEK4zdaVEC"
+      },
+      {
+        "label": "Scan: vol. 2, 1832",
+        "url": "https://archive.org/details/bub_gb_FVoZsc_TY5IC"
+      },
+      {
+        "label": "Scan: vol. 3, 1832",
+        "url": "https://archive.org/details/commentariesona02kentgoog"
+      },
+      {
+        "label": "Scan: vol. 4, 1832",
+        "url": "https://archive.org/details/bub_gb_Kg98Uq1Ry5sC"
+      },
       {
         "label": "Volume 1 (1826) — PDF reading edition",
         "url": "https://lonang.com/wp-content/download/Kent-CommentariesVol-1.pdf",
@@ -778,7 +871,8 @@
         "access": "full text"
       }
     ],
-    "aliases": []
+    "aliases": [],
+    "internal": "./#read/kent-1832-1/1"
   },
   {
     "id": "story-commentaries-on-the-constitution",
@@ -789,8 +883,20 @@
     "synopsis": "Justice Story traces the colonies and the Articles of Confederation before examining the U.S. Constitution clause by clause. He describes the debates, cases, and principles behind its early interpretation.",
     "source": "https://commons.wikimedia.org/wiki/Category:Commentaries_on_the_Constitution_of_the_United_States_by_Joseph_Story",
     "access": "scan",
-    "edition_note": "Boston: Hilliard, Gray and Company; Cambridge: Brown, Shattuck, and Co., 1833. Complete first-edition facsimile in three volumes. The alternate reading transcription omits §§ 1002–1006.",
+    "edition_note": "First edition, 1833.",
     "editions": [
+      {
+        "label": "Read Volume 1: The Colonies to the Constitution",
+        "url": "./#read/story-1833-1/1"
+      },
+      {
+        "label": "Read Volume 2: Congress and Its Powers",
+        "url": "./#read/story-1833-2/1"
+      },
+      {
+        "label": "Read Volume 3: War, the President, the Courts and the Bill of Rights",
+        "url": "./#read/story-1833-3/1"
+      },
       {
         "label": "First edition, Volume I (1833 scan)",
         "url": "https://commons.wikimedia.org/wiki/File:Joseph_Story,_Commentaries_on_the_Constitution_of_the_United_States_(1st_ed,_1833,_vol_I).pdf",
@@ -812,7 +918,8 @@
         "access": "partial text"
       }
     ],
-    "aliases": []
+    "aliases": [],
+    "internal": "./#read/story-1833-1/1"
   },
   {
     "id": "blacks-law-1891",
