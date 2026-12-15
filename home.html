@@ -189,10 +189,10 @@ main{position:relative;z-index:1;padding-bottom:80px}
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 
 <script type="module">
-import {historicCovers} from './historic-covers.js?v=plain-words-1';
+import {historicCovers} from './historic-covers.js?v=scans-1';
 import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
 import {curatedSynopses} from './curated-synopses.js?v=last-subjects-1';
-import {bookCover} from './book-covers.js?v=plain-words-1';
+import {bookCover} from './book-covers.js?v=scans-1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1';
 import {bookEditions} from './book-editions.js?v=1';
 import {addedBatches} from './just-added.js?v=1';
@@ -251,7 +251,7 @@ function renderHero(){
   const k=el('div','kicker');k.append(el('b',null,'F'),document.createTextNode('Today’s pick'));
   const m=el('div','meta');
   m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)),el('span',null,shelfOf(b)));
-  if(isOriginal(b))m.append(el('span','badge gold','ORIGINAL COVER'));
+  if(isOriginal(b))m.append(el('span','badge gold',/title page|first page/i.test(historicCovers[b.id]?.edition||'')?'ORIGINAL TITLE PAGE':'ORIGINAL COVER'));
   const a=el('div','actions');
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+'Read';play.onclick=()=>remember(b);
   const more=el('button','btn btn-more');more.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>More info';more.onclick=()=>openBook(b);
@@ -378,7 +378,7 @@ function openBook(b,note){
   const cv=el('div','d-cover');if(c){const i=new Image();i.src='./'+c.path;i.alt='';cv.append(i)}else cv.append(bookCover(b));
   const info=el('div');info.append(el('h2',null,b.title),el('div','by',b.author||'Author unknown'));
   const m=el('div','meta');m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)));
-  if(isOriginal(b))m.append(el('span','badge gold','ORIGINAL COVER'));else if(illustratedCovers[b.id])m.append(el('span','badge','ILLUSTRATED'));
+  if(isOriginal(b))m.append(el('span','badge gold',/title page|first page/i.test(historicCovers[b.id]?.edition||'')?'ORIGINAL TITLE PAGE':'ORIGINAL COVER'));else if(illustratedCovers[b.id])m.append(el('span','badge','ILLUSTRATED'));
   m.append(el('span','badge','PUBLIC DOMAIN'));info.append(m);
   head.append(cv,info);sheet.append(head);
   const body=el('div','d-body'),a=el('div','actions');

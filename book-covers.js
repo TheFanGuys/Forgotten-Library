@@ -1,4 +1,4 @@
-import {historicCovers} from './historic-covers.js?v=plain-words-1';
+import {historicCovers} from './historic-covers.js?v=scans-1';
 import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
 
 // Every book has its own designed cover. An original scan is shown in its place when there is one.
