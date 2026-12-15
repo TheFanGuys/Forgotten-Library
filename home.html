@@ -57,7 +57,7 @@ const cover=b=>historicCovers[b.id]||illustratedCovers[b.id]||null;
 const isOriginal=b=>!!historicCovers[b.id];
 const yr=y=>Number.isFinite(y)?(y<0?`${-y} BCE`:String(y)):'';
 const readTime=w=>{if(!w)return'';const m=Math.max(1,Math.round(w/250));return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60?m%60+' m':''}`.trim()};
-const readHref=b=>b.external||`./index.html#read/${b.id}/1`;
+const readHref=b=>b.external||`./read.html#read/${b.id}/1`;
 const firstAuthor=a=>(a||'').split(/;| and /)[0].trim();
 const shortTitle=t=>t.split(/[:;]|, or |; or /i)[0].trim();
 
