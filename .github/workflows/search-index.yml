@@ -1,21 +1,25 @@
 # Keeps "Search inside books" in step with the catalog.
 #  - Pull requests: release check only (fails if any book is missing or stale in the index).
-#  - Pushes to main that change catalog.json or books/: rebuild the index if needed,
+#  - Pushes to main that change catalog.json, books/ or book-shelves.js (book texts
+#    live on the Forgotten-Library-Books-N shelf repos, cloned below): rebuild the index if needed,
 #    re-check, and commit the new index back to main. Books whose files are missing
 #    fail the run so someone sees a red X before visitors hit a broken book.
 name: Search index
 
 on:
   pull_request:
-    paths: ['catalog.json', 'books/**', 'search/**', 'tools/*search-index.py', '.github/workflows/search-index.yml']
+    paths: ['catalog.json', 'books/**', 'book-shelves.js', 'search/**', 'tools/*search-index.py', 'tools/book_paths.py', '.github/workflows/search-index.yml']
   push:
     branches: [main]
-    paths: ['catalog.json', 'books/**', 'tools/build-search-index.py']
+    paths: ['catalog.json', 'books/**', 'book-shelves.js', 'tools/build-search-index.py']
   workflow_dispatch:
 
 concurrency:
   group: search-index-${{ github.ref }}
   cancel-in-progress: false
+
+env:
+  BOOK_DIRS: shelves/1/books:shelves/2/books:shelves/3/books
 
 jobs:
   check:
@@ -25,6 +29,11 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+      - name: Get book texts from the shelf repos
+        run: |
+          for n in 1 2 3; do
+            git clone --depth 1 "https://github.com/TheFanGuys/Forgotten-Library-Books-$n" "shelves/$n" || echo "Shelf $n not available"
+          done
       - name: Release check
         run: python3 tools/check-search-index.py
 
@@ -37,6 +46,11 @@ jobs:
       pages: write
     steps:
       - uses: actions/checkout@v4
+      - name: Get book texts from the shelf repos
+        run: |
+          for n in 1 2 3; do
+            git clone --depth 1 "https://github.com/TheFanGuys/Forgotten-Library-Books-$n" "shelves/$n" || echo "Shelf $n not available"
+          done
       - name: Is the index current?
         id: before
         run: |
