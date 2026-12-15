@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
-<link rel="stylesheet" href="./stream.css?v=1">
+<link rel="stylesheet" href="./stream.css?v=2">
 </head>
 <body>
 <header class="top" id="top"><div class="bar">
@@ -37,6 +37,7 @@ import {illustratedCovers} from './illustrated-covers.js?v=free-1';
 import {curatedSynopses} from './curated-synopses.js?v=law-1';
 import {bookCover} from './book-covers.js?v=law-1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1';
+import {pdfButton} from './book-pdf.js?v=1';
 import {bookEditions} from './book-editions.js?v=law-1';
 import {addedBatches} from './just-added.js?v=law-1';
 
@@ -228,7 +229,8 @@ function openBook(b,note){
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>remember(b);
   if(b.external){play.target='_blank';play.rel='noopener'}
   a.append(play);
-  if(b.download){const d=el('a','btn btn-more','Download');d.href=b.download;d.rel='noopener';a.append(d)}
+  if(b.download&&!b.external)a.append(pdfButton(b,{className:'btn btn-more',edition:bookEditions[b.id]||'',coverSrc:c?'./'+c.path:cv.querySelector('img')?.src||''}));
+  if(b.download){const d=el('a','btn btn-more','Text file');d.href=b.download;d.rel='noopener';a.append(d)}
   body.append(a);
   if(note){const w=el('div','why');w.append(el('b',null,b.external?'Suggested passages':'Why it’s on this list'),document.createTextNode(note));body.append(w)}
   const syn=b.synopsis||curatedSynopses[b.id];

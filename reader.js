@@ -5,6 +5,8 @@ import {bookCover, readerJacket} from './book-covers.js?v=law-1';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';
+import {lineWidth,joinLines} from './book-text.js?v=1';
+import {pdfButton} from './book-pdf.js?v=1';
 import {bookUrls} from './book-shelves.js?v=shelves-4';
 import {lookup,findInBook,findInSection,marked,forms,words} from './search.js?v=legal-reference-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json',{cache:'no-cache'}).then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
@@ -28,7 +30,7 @@ function load(r){
   if(!a||!b)throw Error('Missing book markers');
   const parts=s.slice(a.index+a[0].length,b.index).trim().split(/\r?\n\s*\r?\n/).filter(x=>x.trim());
   const chunks=[];for(let i=0;i<parts.length;i+=50)chunks.push(parts.slice(i,i+50).join('\n\n'));
-  return {chunks,raw};
+  return {chunks,raw,width:lineWidth(parts)};
  })().catch(e=>{cache.delete(r.id);throw e}));
  return cache.get(r.id);
 }
@@ -528,7 +530,7 @@ async function route(){
  part=Math.max(1,Math.min(active.sections,Math.floor(Number(num))||1));const r=active;
  $('title').textContent=r.title;$('eyebrow').textContent=r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year);
  $('edition').textContent=[r.author,bookEditions[r.id]].filter(Boolean).join(' · ');
- const section=bookData.chunks[part-1]||'Text not available.';
+ const section=bookData.chunks[part-1]||'Text not available.', shown=joinLines(section,bookData.width);
  const notes=cards.filter(c=>c.book===r.id), guide=$('readerResearch');
  guide.hidden=!notes.length;guide.open=false;
  if(notes.length){
@@ -548,8 +550,9 @@ async function route(){
   if(passage?.replace(/\s+/g,' ').includes(selected.anchor)){
    const isHeading=passage.split(/\r?\n/).length===1&&passage.trim()===selected.anchor;
    const end=selected.paragraph+(isHeading&&parts[selected.paragraph+1]?2:1);
-   sourceParagraph=by('span',parts.slice(selected.paragraph,end).join('\n\n'));sourceParagraph.className='source-passage';sourceParagraph.tabIndex=-1;
-   const before=parts.slice(0,selected.paragraph).join('\n\n'), after=parts.slice(end).join('\n\n');
+   const joined=list=>joinLines(list.join('\n\n'),bookData.width).text;
+   sourceParagraph=by('span',joined(parts.slice(selected.paragraph,end)));sourceParagraph.className='source-passage';sourceParagraph.tabIndex=-1;
+   const before=joined(parts.slice(0,selected.paragraph)), after=joined(parts.slice(end));
    const art=plateFigure(selected);
    if(art){
     art.classList.add('passage-plate');art.style.whiteSpace='normal';
@@ -557,16 +560,20 @@ async function route(){
     passageStart=entry;
    }
    $('body').replaceChildren(before?before+'\n\n':'',passageStart||sourceParagraph,after?'\n\n'+after:'');
-  }else $('body').textContent=section;
+  }else $('body').textContent=shown.text;
  }else if(findQuery){
   const found=findInSection(section,findQuery);
-  $('body').replaceChildren(marked(section,found.ranges,{className:'hit'}));
+  $('body').replaceChildren(marked(shown.text,found.ranges.map(([a,b])=>[shown.at(a),shown.at(b)]),{className:'hit'}));
   showFind(findQuery,found,Math.max(0,Math.min(found.ranges.length-1,parseInt(params.get('m'),10)||0)),back);
   showRelated(r,part,findQuery);
- }else $('body').textContent=section;
+ }else $('body').textContent=shown.text;
  const blob=new Blob([bookData.raw],{type:'text/plain;charset=utf-8'});
  if($('download').href.startsWith('blob:'))URL.revokeObjectURL($('download').href);
  $('download').href=URL.createObjectURL(blob);$('download').download=/^\d+$/.test(r.id)?'pg'+r.id+'.txt':r.id+'.txt';$('source').href=r.edition_source||r.source;
+ if($('readerPdf').dataset.book!==r.id){
+  $('readerPdf').firstElementChild?.release();$('readerPdf').dataset.book=r.id;
+  $('readerPdf').replaceChildren(pdfButton(r,{className:$('download').className,edition:bookEditions[r.id]||'',coverSrc:$('readerCover').querySelector('img')?.src||'',text:async()=>new TextDecoder().decode((await load(r)).raw)}));
+ }
  syncPageNav(r.sections);$('readingPages').hidden=false;
  if(findQuery&&currentHit()){scrollToHit();}else if(sourceParagraph){sourceParagraph.focus({preventScroll:true});(passageStart||sourceParagraph).scrollIntoView({block:'start'});}else if(panel==='illustrations'&&$('readerGallery').firstElementChild){const gallery=$('readerGallery').firstElementChild;gallery.open=true;gallery.scrollIntoView({block:'start'});}else if(continueReading){$('body').focus({preventScroll:true});$('body').scrollIntoView({block:'start'});}else window.scrollTo(0,0);
 }
