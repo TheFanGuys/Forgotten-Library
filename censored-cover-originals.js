@@ -5217,3 +5217,198 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "interpretation": "An angular bird, a well, and a wind-up key."
   }
 });
+
+Object.assign(window.ForgottenCensoredOriginals, {
+  "school-index-19667207": {
+    "file": "school-index-19667207-individual.webp",
+    "source": "https://us.macmillan.com/books/9781250170972/childrenofbloodandbone/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Turquoise earth strata and luminous green currents visualize Zélie returning magic to the soil of Orïsha.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20112422": {
+    "file": "school-index-20112422-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/248859/bright-we-burn-by-kiersten-white/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A paper-cut Wallachian rampart fractured by a vermilion rift portrays the pressures on Lada’s rule.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-400866": {
+    "file": "school-index-400866-individual.webp",
+    "source": "https://ge.nii.ac.jp/ncid/BA55736454",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A copper contour engraving of a scallop on green, a standalone reference to the painter’s Birth of Venus.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-1656102": {
+    "file": "school-index-1656102-individual.webp",
+    "source": "https://www.thamesandhudsonusa.com/books/caribbean-art-softcover",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Angular screen-printed color fragments evoke assemblage and the cultural movement of Caribbean festival arts without borrowing a specific work or jacket.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16281414": {
+    "file": "school-index-16281414-individual.webp",
+    "source": "https://books.google.com/books/about/Cesar_Chavez.html?id=EaaIf21etmEC",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Grape clusters, furrows and a hand-lettered strike placard evoke the farmworker boycotts in the publisher’s description.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-2089023": {
+    "file": "school-index-2089023-individual.webp",
+    "source": "https://openlibrary.org/works/OL2962637W/Caesar_and_Rome",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Individually colored mosaic tesserae form an imagined Roman coin profile; interpretive artwork, not a portrait claim or a facsimile.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18837327": {
+    "file": "school-index-18837327-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/306095/ill-give-you-the-sun-by-jandy-nelson/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A charcoal half-disc and fractured clay half-disc express the two artist twins' incomplete perspectives.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20749425": {
+    "file": "school-index-20749425-individual.webp",
+    "source": "https://images.penguinrandomhouse.com/promo_image/9780142424179_2954.pdf#page=19",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Amsterdam canal facades and two small warm reflections recall Hazel and Augustus's trip and their brief time together.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13042842": {
+    "file": "school-index-13042842-individual.webp",
+    "source": "https://comlib.omeka.net/items/show/319",
+    "rights": "Original illustration; no existing jacket or protected artwork reproduced.",
+    "interpretation": "A luminous skein of color streams across a dark studio; no identifiable existing glass artwork is depicted.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-2115651": {
+    "file": "school-index-2115651-individual.webp",
+    "source": "https://books.google.com/books?id=5BsQmgEACAAJ",
+    "rights": "Original illustration; no existing jacket or protected artwork reproduced.",
+    "interpretation": "An independently composed pear, linen and clay jug study in warm natural light, evoking the everyday objects at the heart of Chardin’s still lifes without tracing a painting.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17683330": {
+    "file": "school-index-17683330-individual.webp",
+    "source": "https://openroadmedia.com/ebook/brewster/9780393240511",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Weathered cinder track lanes vanish between winter trees, reflecting Jon’s running in 1968 Brewster.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18521610": {
+    "file": "school-index-18521610-individual.webp",
+    "source": "https://us.macmillan.com/books/9781627791922/foreverforayear/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two overlapping blank calendar leaves suggest alternating narrators and first love moving through time.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17377932": {
+    "file": "school-index-17377932-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/j-k-rowling/the-casual-vacancy/9780316228589/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A miniature village street grid with one empty lot represents the open council seat in Pagford.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20029127": {
+    "file": "school-index-20029127-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/550937/the-cheerleaders-by-kara-thomas/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A single torn violet cheer ribbon falls across the empty gym court, evoking the absent Sunnybrook squad without depicting violence.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20963628": {
+    "file": "school-index-20963628-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/621079/juliet-takes-a-breath-by-gabby-rivera/9780593108185/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A midnight air route joins a Bronx block to Oregon evergreens, reflecting Juliet’s cross-country internship and room to discover herself.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19076212": {
+    "file": "school-index-19076212-individual.webp",
+    "source": "https://cbcbooks.org/cbc_book/the-upside-of-unrequited/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Twenty-six small impressions and a sealed cream envelope evoke Molly’s long private history of crushes and the risk of expressing one.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19202339": {
+    "file": "school-index-19202339-individual.webp",
+    "source": "https://www.harperreach.com/products/carve-the-mark-carve-the-mark-book-1-veronica-roth-9780008159498/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two offset-printed planets with etched marks flank a diagonal strip of negative space, evoking the Current and a divided galaxy.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21722202": {
+    "file": "school-index-21722202-individual.webp",
+    "source": "https://harlequin.com/products/storm-and-fury",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Faceted stone Warden watches the edge of a ghostly lantern, evoking Trinity’s refuge and gift.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13452114": {
+    "file": "school-index-13452114-individual.webp",
+    "source": "https://www.ala.org/winner/bound",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An extraordinary fish opens a path through a cord, evoking Xing Xing finding the strength to decide her fate.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-2544017": {
+    "file": "school-index-2544017-individual.webp",
+    "source": "https://www.leeandlow.com/books/calling-the-doves-el-canto-de-las-palomas/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two doves above patchwork agricultural fields evoke the poet’s migrant farmworker childhood and his father’s dove calls.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17954639": {
+    "file": "school-index-17954639-individual.webp",
+    "source": "https://us.macmillan.com/books/9781596439108/thetruthaboutalice/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Four outlined speech boxes drift toward fractured titles, alluding to the four classmates whose stories shape the rumors about Alice.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15775176": {
+    "file": "school-index-15775176-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Chasing-Brooklyn/Lisa-Schroeder/9781416998822",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Sparse chalk marks cross on a nocturnal sidewalk, with a warm point at their meeting; the motif suggests running and two lives connecting through grief.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-1682220": {
+    "file": "school-index-1682220-individual.webp",
+    "source": "https://www.finna.fi/Record/vaarakirjastot.11507602",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "One asymmetrical silhouette of angular jewel-toned panes evoke Chagall’s stained glass medium without reproducing any work.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-4298491": {
+    "file": "school-index-4298491-individual.webp",
+    "source": "https://www.thriftbooks.com/w/cerberus-monsters-of-mythology_bernard-evslin/518030/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three geometric canine profiles stand within a dark underworld gate, representing the mythic guardian without gore.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  }
+});
