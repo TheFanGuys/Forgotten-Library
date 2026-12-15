@@ -178,7 +178,7 @@ main{position:relative;z-index:1;padding-bottom:80px}
 
 <section class="hero" id="hero" aria-label="Featured book"></section>
 <main id="rows"></main>
-<footer class="foot"><div class="links"><a href="./censored.html">Censored &amp; Controversial</a><a href="./treaties.html">Treaties</a><a href="https://www.gutenberg.org/">Project Gutenberg</a></div>Texts from Project Gutenberg and credited archives. Original covers are public-domain scans from the Internet Archive.</footer>
+<footer class="foot"><div class="links"><a href="./censored.html">Censored &amp; Controversial</a><a href="./treaties.html">Treaties</a><a href="https://www.gutenberg.org/">Project Gutenberg</a></div>Texts from Project Gutenberg and credited archives. Original covers from the Internet Archive.</footer>
 
 <div class="scrim" id="scrim"></div>
 <article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Book details"></article>
@@ -189,11 +189,12 @@ main{position:relative;z-index:1;padding-bottom:80px}
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 
 <script type="module">
-import {historicCovers} from './historic-covers.js?v=covers-education-1';
+import {historicCovers} from './historic-covers.js?v=plain-words-1';
 import {illustratedCovers} from './illustrated-covers.js?v=pilots-1';
 import {curatedSynopses} from './curated-synopses.js?v=last-subjects-1';
-import {bookCover} from './book-covers.js?v=covers-education-1';
+import {bookCover} from './book-covers.js?v=plain-words-1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1';
+import {bookEditions} from './book-editions.js?v=1';
 import {addedBatches} from './just-added.js?v=1';
 
 const $=id=>document.getElementById(id);
@@ -375,7 +376,7 @@ function openBook(b,note){
   const c=cover(b),head=el('div','d-head');
   const bg=el('div','bgimg');if(c)bg.style.backgroundImage=`url("./${c.path}")`;head.append(bg);
   const cv=el('div','d-cover');if(c){const i=new Image();i.src='./'+c.path;i.alt='';cv.append(i)}else cv.append(bookCover(b));
-  const info=el('div');info.append(el('h2',null,b.title),el('div','by',b.author||'Author not recorded'));
+  const info=el('div');info.append(el('h2',null,b.title),el('div','by',b.author||'Author unknown'));
   const m=el('div','meta');m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)));
   if(isOriginal(b))m.append(el('span','badge gold','ORIGINAL COVER'));else if(illustratedCovers[b.id])m.append(el('span','badge','ILLUSTRATED'));
   m.append(el('span','badge','PUBLIC DOMAIN'));info.append(m);
@@ -387,16 +388,19 @@ function openBook(b,note){
   if(b.download){const d=el('a','btn btn-more','Download');d.href=b.download;d.rel='noopener';a.append(d)}
   body.append(a);
   if(note){const w=el('div','why');w.append(el('b',null,b.external?'Suggested passages':'Why it’s on this list'),document.createTextNode(note));body.append(w)}
-  const syn=b.synopsis||curatedSynopses[b.id]||b.note;
+  const syn=b.synopsis||curatedSynopses[b.id];
   if(syn)body.append(el('p','syn',syn));
   if(b.external){sheet.append(body);return}
   const f=el('dl','facts');
   const fact=(k,v)=>{if(!v)return;f.append(el('dt',null,k));const dd=el('dd');if(v instanceof Node)dd.append(v);else dd.textContent=v;f.append(dd)};
+  fact('Author',b.author||'Unknown');
+  fact(b.year<1450?'Written':'Published',yr(b.year));
   fact('Shelf',shelfOf(b));
   if(b.words)fact('Length',`${b.words.toLocaleString()} words · about ${readTime(b.words)}`);
-  if(b.edition_check)fact('Edition',b.edition_check);
+  fact('Edition',bookEditions[b.id]);
   const h=historicCovers[b.id];
-  if(h?.source){const l=el('a',null,h.edition||'Internet Archive scan');l.href=h.source;l.target='_blank';l.rel='noopener';fact('Cover',l)}
+  if(h?.source){const l=el('a',null,/title page|first page/i.test(h.edition||'')?'Original title page':'Original cover');l.href=h.source;l.target='_blank';l.rel='noopener';fact('Cover',l)}
+  if(b.source){const l=el('a',null,/gutenberg\.org/.test(b.source)?'Project Gutenberg':'Source');l.href=b.source;l.target='_blank';l.rel='noopener';fact('Text from',l)}
   body.append(f);
   const au=firstAuthor(b.author),same=au?catalog.filter(x=>x.id!==b.id&&firstAuthor(x.author)===au):[];
   if(same.length){body.append(el('h3',null,`More by ${au}`));const g=el('div','grid');same.slice(0,12).forEach(x=>g.append(card(x)));body.append(g)}

@@ -1,6 +1,7 @@
 import {editionFigures} from './edition-figures.js?v=moths-1';
-import {editionGallery} from './edition-gallery.js?v=moths-1';
-import {bookCover, readerJacket} from './book-covers.js?v=covers-education-1';
+import {bookEditions} from './book-editions.js?v=1';
+import {editionGallery} from './edition-gallery.js?v=plain-words-1';
+import {bookCover, readerJacket} from './book-covers.js?v=plain-words-1';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';
@@ -157,7 +158,7 @@ for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_r
  const book=rows.find(r=>r.id===id);if(!book)continue;
  const notes=cards.filter(c=>c.book===id); const illustrations=notes.filter(c=>plates[c.book+'/'+c.id]||(id==='20772'&&plates[c.id])).length;
  const group=by('details','');group.className='research-book';group.dataset.book=id;
- const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+(progress.scope||progress.chapters_read+' of '+progress.chapters_total+(id==='34192'?' sections read':' chapters read'))+(illustrations?' · '+illustrations+' illustrations':'')));
+ const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards'+(illustrations?' · '+illustrations+' illustrations':'')));
  const list=by('div','');list.className='research-chapters';
  const entry={group,chapters:[]};researchEntries.push(entry);
  for(const chapter of noteGroups(notes)){
@@ -524,7 +525,7 @@ async function route(){
  if(epoch!==readEpoch)return;
  part=Math.max(1,Math.min(active.sections,Math.floor(Number(num))||1));const r=active;
  $('title').textContent=r.title;$('eyebrow').textContent=r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year);
- $('edition').textContent=r.author+(r.edition_year?' · Edition: '+r.edition_year:'')+(r.note?' · '+r.note:'')+(r.edition_check?' '+r.edition_check:'')+' Reader page numbers differ from printed page numbers.';
+ $('edition').textContent=[r.author,bookEditions[r.id]].filter(Boolean).join(' · ');
  const section=bookData.chunks[part-1]||'Text not available.';
  const notes=cards.filter(c=>c.book===r.id), guide=$('readerResearch');
  guide.hidden=!notes.length;guide.open=false;

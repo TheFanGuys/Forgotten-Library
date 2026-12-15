@@ -21,7 +21,6 @@ export function editionGallery(book){
  const contents=make('div');contents.className='edition-gallery-content';details.append(contents);
  details.addEventListener('toggle',()=>{
   if(!details.open||contents.childNodes.length)return;
-  contents.append(make('p',record.scope));
   const grid=make('div');grid.className='edition-gallery-grid';
   const pages=Math.ceil(rows.length/PAGE_SIZE);
   if(pages===1){contents.append(grid);grid.append(...rows.map(row=>makeFigure(row,record)));return;}
