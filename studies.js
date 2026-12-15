@@ -42,7 +42,7 @@ function art(r,alt=false){
 }
 function card(r,{note}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.known}, ${r.year}, ${r.author}`);
-  const p=el('div','poster');p.append(art(r));if(r.internal)p.append(el('span','tag','Read here'));else if(harm(r))p.append(el('span','tag','Discredited'));
+  const p=el('div','poster');p.append(art(r));if(harm(r))p.append(el('span','tag','Discredited'));
   const cap=el('div','cap');cap.append(r.known+' ',el('span',null,String(r.year)));c.append(p,cap);
   if(note)c.append(el('div','cap note',note));
   c.onclick=()=>openEntry(r);return c;
@@ -74,12 +74,10 @@ function addRow(title,list,{id,big=false,kick,tagline,notes=false}={}){
 }
 const inSection=label=>all.filter(r=>r.shelf===label).sort(byYear);
 const little=()=>all.filter(r=>r.lesser&&!harm(r)).sort(byYear);
-const readHere=()=>all.filter(r=>r.internal).sort(byYear);
 function renderRows(){
   $('rows').replaceChildren();
   addRow('Reports that changed the rules',START.map(id=>byId.get(id)).filter(Boolean),{id:'start',big:true,notes:true,kick:'Start here',tagline:'One study, and what was different afterward.'});
   addRow('Powerful, but not well known',little(),{id:'little-known',tagline:countOf(little())+' most people have never heard of.'});
-  addRow('Read the whole thing here',readHere(),{id:'read-here',tagline:'These open in our own reader.'});
   for(const [id,label] of SECTIONS){const l=inSection(label);addRow(label,l,{id,tagline:id==='harm'?'Influential and wrong. They are here because they shaped real laws.':countOf(l)})}
 }
 
@@ -103,14 +101,13 @@ function openEntry(r){
   shell(r.known);history.replaceState(null,'','#'+r.id);
   const head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover'),info=el('div'),m=el('div','meta');
   if(r.cover)bg.style.backgroundImage=`url("${r.cover.path}")`;else bg.style.background=sectionOf(r)?.[2]||'';
-  cv.append(art(r,true));m.append(el('span',null,String(r.year)));if(badge(r))m.append(el('span','badge gold',badge(r)));if(r.internal)m.append(el('span','badge','READ HERE'));if(harm(r))m.append(el('span','badge','DISCREDITED'));
+  cv.append(art(r,true));m.append(el('span',null,String(r.year)));if(badge(r))m.append(el('span','badge gold',badge(r)));if(r.internal)m.append(el('span','badge','FULL TEXT'));if(harm(r))m.append(el('span','badge','DISCREDITED'));
   info.append(el('h2',null,r.known),el('div','by',r.author),m);head.append(bg,cv,info);sheet.append(head);
   const body=el('div','d-body'),a=el('div','actions');
   const gut=/gutenberg\.org/.test(r.source);
   if(r.internal){const n=link('',r.internal,'btn btn-play');n.innerHTML=PLAY+'Read now';a.append(n)}
-  const src=link(r.internal?'Open at Project Gutenberg':gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
-  if(r.text){const n=link('Plain text',r.text,'btn btn-more');if(n)a.append(n)}
-  body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${gut?'Project Gutenberg':'the Internet Archive'}.`));
+  const src=link(r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
+    body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${gut?'Project Gutenberg':'the Internet Archive'}.`));
   for(const [label,text,cls] of [['What it found',r.found,'why'],['What it changed',r.changed,'why changed'],['What critics say',r.debate,'why debate']]){const w=el('div',cls);w.append(el('b',null,label==='What it found'&&harm(r)?'What it claimed':label),document.createTextNode(text));body.append(w)}
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
   if(r.title!==r.known)fact('Full title',r.title);fact('By',r.author);fact('Year',String(r.year));
@@ -132,7 +129,7 @@ const go={
   surprise(){const pool=all.filter(r=>!harm(r));openEntry(pool[Math.floor(Math.random()*pool.length)]);sheet.querySelector('.d-cover')?.classList.add('surprise-spin')},
   subjects(){shell('Subjects');clearHash();const b=el('div','d-body');b.style.paddingTop='46px';b.append(el('h2','sh-title','Subjects'),subjectPills());sheet.append(b)},
   little(){goSection('little-known')},
-  read(){goSection('read-here')}
+  harm(){goSection('harm')}
 };
 
 // ---- search
@@ -152,7 +149,7 @@ function runSearch(){
 const top=$('top'),onScroll=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
 function fromHash(){
   let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch{}
-  if(SECTIONS.some(s=>s[0]===id)||['start','little-known','read-here'].includes(id))goSection(id);
+  if(SECTIONS.some(s=>s[0]===id)||['start','little-known'].includes(id))goSection(id);
   else if(byId.has(id)){if($('search').classList.contains('open'))closeSearch();openEntry(byId.get(id))}
 }
 try{

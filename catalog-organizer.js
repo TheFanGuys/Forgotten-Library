@@ -39,6 +39,7 @@ reference|Reference Works
     ['enlightenment','Enlightenment', 1700, 1799],
     ['industrial','Industrial Age', 1800, 1899],
     ['early-20th','Early 20th Century', 1900, 1919],
+    ['modern','1920 and later', 1920, Infinity],
     ['undated','Date unknown', null, null]
   ].map(([id,label,min,max])=>({id,label,min,max}));
   const groups = parse(`

@@ -555,5 +555,9 @@ export const bookEditions={
   "48584": "Longmans, Green, and Co., 1894",
   "54923": "London: Hutchinson & Co., 1907",
   "40301": "London: Bellairs & Co., 1897",
-  "73302": "Chemical Publishing Co., 1894"
+  "73302": "Chemical Publishing Co., 1894",
+  "nightingale-mortality": "London: Harrison and Sons, 1858",
+  "goldmark-nursing": "New York: The Macmillan Company, 1923",
+  "hull-house-maps": "New York: Thomas Y. Crowell & Company, 1895",
+  "country-life": "New York: Sturgis & Walton Company, 1911"
 };

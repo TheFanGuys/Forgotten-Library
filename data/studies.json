@@ -14,7 +14,8 @@
    "path": "./assets/studies/flexner-report.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/flexner-report/1"
  },
  {
   "id": "jenner-cowpox",
@@ -32,7 +33,8 @@
    "path": "./assets/studies/jenner-cowpox.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/29414/1"
  },
  {
   "id": "snow-cholera",
@@ -50,7 +52,8 @@
    "path": "./assets/studies/snow-cholera.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/72894/1"
  },
  {
   "id": "nightingale-mortality",
@@ -68,7 +71,8 @@
    "path": "./assets/studies/nightingale-mortality.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/nightingale-mortality/1"
  },
  {
   "id": "chadwick-sanitary",
@@ -86,7 +90,8 @@
    "path": "./assets/studies/chadwick-sanitary.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/65090/1"
  },
  {
   "id": "dix-memorial",
@@ -104,7 +109,8 @@
    "path": "./assets/studies/dix-memorial.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/dix-memorial/1"
  },
  {
   "id": "hookworm-porto-rico",
@@ -122,7 +128,8 @@
    "path": "./assets/studies/hookworm-porto-rico.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/hookworm-porto-rico/1"
  },
  {
   "id": "goldberger-pellagra",
@@ -135,7 +142,13 @@
   "changed": "He was right. The missing vitamin, niacin, was identified in the 1930s, and adding it to flour helped end the disease.",
   "debate": "Many doctors and Southern leaders rejected a finding that pointed to poverty. Goldberger also tested diets on prisoners who were promised pardons.",
   "lesser": true,
-  "source": "https://archive.org/details/jstor-4571457"
+  "source": "https://archive.org/details/jstor-4571457",
+  "cover": {
+   "path": "./assets/studies/goldberger-pellagra.webp",
+   "original": true,
+   "kind": "first page"
+  },
+  "internal": "./index.html#read/goldberger-pellagra/1"
  },
  {
   "id": "wiley-poison-squad",
@@ -153,7 +166,8 @@
    "path": "./assets/studies/wiley-poison-squad.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/wiley-poison-squad/1"
  },
  {
   "id": "goldmark-nursing",
@@ -171,7 +185,8 @@
    "path": "./assets/studies/goldmark-nursing.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/goldmark-nursing/1"
  },
  {
   "id": "hamilton-lead",
@@ -189,7 +204,8 @@
    "path": "./assets/studies/hamilton-lead.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/hamilton-lead/1"
  },
  {
   "id": "johnstown-infants",
@@ -207,7 +223,8 @@
    "path": "./assets/studies/johnstown-infants.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/johnstown-infants/1"
  },
  {
   "id": "smoking-health-1964",
@@ -224,7 +241,8 @@
    "path": "./assets/studies/smoking-health-1964.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/smoking-health-1964/1"
  },
  {
   "id": "belmont-report",
@@ -241,7 +259,8 @@
    "path": "./assets/studies/belmont-report.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/belmont-report/1"
  },
  {
   "id": "human-radiation",
@@ -259,7 +278,8 @@
    "path": "./assets/studies/human-radiation.webp",
    "original": true,
    "kind": "cover"
-  }
+  },
+  "internal": "./index.html#read/human-radiation/1"
  },
  {
   "id": "eastman-work-accidents",
@@ -277,7 +297,8 @@
    "path": "./assets/studies/eastman-work-accidents.webp",
    "original": true,
    "kind": "cover"
-  }
+  },
+  "internal": "./index.html#read/eastman-work-accidents/1"
  },
  {
   "id": "factory-commission",
@@ -294,7 +315,8 @@
    "path": "./assets/studies/factory-commission.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/factory-commission/1"
  },
  {
   "id": "industrial-relations",
@@ -312,7 +334,8 @@
    "path": "./assets/studies/industrial-relations.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/industrial-relations/1"
  },
  {
   "id": "taylor-scientific-management",
@@ -330,7 +353,8 @@
    "path": "./assets/studies/taylor-scientific-management.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/6435/1"
  },
  {
   "id": "women-printing-trades",
@@ -384,7 +408,8 @@
    "path": "./assets/studies/riis-other-half.webp",
    "original": true,
    "kind": "cover"
-  }
+  },
+  "internal": "./index.html#read/45502/1"
  },
  {
   "id": "hull-house-maps",
@@ -402,7 +427,8 @@
    "path": "./assets/studies/hull-house-maps.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/hull-house-maps/1"
  },
  {
   "id": "weld-slavery",
@@ -415,12 +441,13 @@
   "changed": "It was a best seller for the antislavery movement and a source for Uncle Tom’s Cabin.",
   "debate": "Defenders of slavery called it exaggerated. Using the slaveholders’ own papers made that hard to argue.",
   "lesser": true,
-  "source": "https://archive.org/details/americanslaverya00weld",
+  "source": "https://archive.org/details/americanslaverya1839weld",
   "cover": {
    "path": "./assets/studies/weld-slavery.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/weld-slavery/1"
  },
  {
   "id": "wells-red-record",
@@ -432,7 +459,8 @@
   "found": "Wells counted lynchings using white newspapers’ own reports and showed that the usual excuse often was not even claimed in the cases.",
   "changed": "It made lynching a national and overseas issue and set the pattern for later counts.",
   "debate": "She was attacked in the press and had already been driven out of Memphis. Her numbers held up.",
-  "source": "https://www.gutenberg.org/ebooks/14977"
+  "source": "https://www.gutenberg.org/ebooks/14977",
+  "internal": "./index.html#read/14977/1"
  },
  {
   "id": "philadelphia-negro",
@@ -449,7 +477,8 @@
    "path": "./assets/studies/philadelphia-negro.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/philadelphia-negro/1"
  },
  {
   "id": "negro-at-work",
@@ -497,12 +526,13 @@
   "changed": "It led toward the Indian Reorganization Act of 1934, which ended the breakup of tribal land.",
   "debate": "It still assumed Native people should move toward white ways, and few Native people had a say in it.",
   "lesser": true,
-  "source": "https://archive.org/details/ERIC_ED087573",
+  "source": "https://archive.org/details/in.ernet.dli.2015.276054",
   "cover": {
    "path": "./assets/studies/meriam-report.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/meriam-report/1"
  },
  {
   "id": "moynihan-report",
@@ -519,7 +549,8 @@
    "path": "./assets/studies/moynihan-report.webp",
    "original": true,
    "kind": "cover"
-  }
+  },
+  "internal": "./index.html#read/moynihan-report/1"
  },
  {
   "id": "kerner-report",
@@ -531,7 +562,13 @@
   "found": "Looked into the city riots of 1967 and blamed segregation, poor housing, joblessness and police conduct more than outside agitators.",
   "changed": "The paperback sold in huge numbers. Most of its big spending plans were never carried out.",
   "debate": "President Johnson kept his distance. Critics said it excused the rioters.",
-  "source": "https://archive.org/details/reportofnation00unit"
+  "source": "https://archive.org/details/reportofnation00unit",
+  "cover": {
+   "path": "./assets/studies/kerner-report.webp",
+   "original": true,
+   "kind": "title page"
+  },
+  "internal": "./index.html#read/kerner-report/1"
  },
  {
   "id": "standard-oil",
@@ -552,21 +589,22 @@
  },
  {
   "id": "pujo-money-trust",
-  "title": "Money Trust Investigation",
-  "known": "The Pujo Committee",
+  "title": "Money Trust Investigation, Part 15: Testimony of J. P. Morgan",
+  "known": "The Pujo Committee and J. P. Morgan",
   "author": "U.S. House Banking and Currency Subcommittee",
   "year": 1913,
   "shelf": "Money and power",
-  "found": "Testimony, including J. P. Morgan’s own, on how a small group of bankers held seats across the biggest banks, railroads and companies.",
+  "found": "J. P. Morgan answers for himself. Lawyer Samuel Untermyer questions him on how a small group of bankers held seats across the biggest banks, railroads and companies.",
   "changed": "It helped clear the way for the Federal Reserve Act and the Clayton Antitrust Act.",
   "debate": "The bankers denied that any “money trust” existed. Economists still argue over whether their role helped or hurt.",
   "lesser": true,
-  "source": "https://archive.org/details/moneytrustinves00currgoog",
+  "source": "https://archive.org/details/aeu8665.0015.001.umich.edu",
   "cover": {
    "path": "./assets/studies/pujo-money-trust.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/pujo-money-trust/1"
  },
  {
   "id": "brandeis-other-peoples-money",
@@ -601,7 +639,8 @@
    "path": "./assets/studies/pecora-report.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/pecora-report/1"
  },
  {
   "id": "assassination-plots",
@@ -618,7 +657,8 @@
    "path": "./assets/studies/assassination-plots.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/assassination-plots/1"
  },
  {
   "id": "smyth-report",
@@ -630,7 +670,13 @@
   "found": "The government’s own public account of how the atomic bomb was built, released days after Hiroshima and Nagasaki.",
   "changed": "It set the limits on what scientists could talk about and is how most people first learned of the Manhattan Project.",
   "debate": "Some officials thought it gave away too much. Others note that it says little about radiation or the people who were bombed.",
-  "source": "https://archive.org/details/atomicenergyform00smytrich"
+  "source": "https://archive.org/details/atomicenergyform00smytrich",
+  "cover": {
+   "path": "./assets/studies/smyth-report.webp",
+   "original": true,
+   "kind": "title page"
+  },
+  "internal": "./index.html#read/smyth-report/1"
  },
  {
   "id": "challenger-report",
@@ -647,7 +693,8 @@
    "path": "./assets/studies/challenger-report.webp",
    "original": true,
    "kind": "cover"
-  }
+  },
+  "internal": "./index.html#read/challenger-report/1"
  },
  {
   "id": "nine-eleven-commission",
@@ -659,7 +706,13 @@
   "found": "A full account of the September 11 attacks and of the missed chances and poor information sharing before them.",
   "changed": "It led to a new Director of National Intelligence and a reshaping of U.S. intelligence.",
   "debate": "Families and some members said the government was slow to hand over records. Critics say it avoided naming who was at fault.",
-  "source": "https://archive.org/details/911CommissionFinalReport"
+  "source": "https://archive.org/details/911CommissionFinalReport",
+  "cover": {
+   "path": "./assets/studies/nine-eleven-commission.webp",
+   "original": true,
+   "kind": "title page"
+  },
+  "internal": "./index.html#read/nine-eleven-commission/1"
  },
  {
   "id": "powell-arid-region",
@@ -678,7 +731,8 @@
    "path": "./assets/studies/powell-arid-region.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/69995/1"
  },
  {
   "id": "marsh-man-nature",
@@ -697,7 +751,8 @@
    "path": "./assets/studies/marsh-man-nature.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/37957/1"
  },
  {
   "id": "country-life",
@@ -715,7 +770,8 @@
    "path": "./assets/studies/country-life.webp",
    "original": true,
    "kind": "cover"
-  }
+  },
+  "internal": "./index.html#read/country-life/1"
  },
  {
   "id": "bennett-soil-erosion",
@@ -733,7 +789,8 @@
    "path": "./assets/studies/bennett-soil-erosion.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/bennett-soil-erosion/1"
  },
  {
   "id": "interregional-highways",
@@ -751,7 +808,8 @@
    "path": "./assets/studies/interregional-highways.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/interregional-highways/1"
  },
  {
   "id": "ketchup-spoilage",
@@ -781,7 +839,13 @@
   "found": "A survey of about 600,000 students. It found that family background and classmates were tied to test scores more than school spending was.",
   "changed": "It was used in court fights over school integration and still drives arguments about school funding.",
   "debate": "Researchers have challenged its methods, and people on every side of school policy have quoted it.",
-  "source": "https://archive.org/details/ERIC_ED012275"
+  "source": "https://archive.org/details/ERIC_ED012275",
+  "cover": {
+   "path": "./assets/studies/coleman-report.webp",
+   "original": true,
+   "kind": "title page"
+  },
+  "internal": "./index.html#read/coleman-report/1"
  },
  {
   "id": "nation-at-risk",
@@ -793,7 +857,13 @@
   "found": "Warned that American schools were slipping and that the country’s future was in danger.",
   "changed": "It kicked off decades of tougher graduation rules, standards and testing.",
   "debate": "A later government study found that some of the score drop came from more students taking the tests.",
-  "source": "https://archive.org/details/ERIC_ED226006"
+  "source": "https://archive.org/details/a.nation.at.risk",
+  "cover": {
+   "path": "./assets/studies/nation-at-risk.webp",
+   "original": true,
+   "kind": "cover"
+  },
+  "internal": "./index.html#read/nation-at-risk/1"
  },
  {
   "id": "kallikak-family",
@@ -811,7 +881,8 @@
    "path": "./assets/studies/kallikak-family.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/53958/1"
  },
  {
   "id": "army-mental-tests",
@@ -829,7 +900,8 @@
    "path": "./assets/studies/army-mental-tests.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/army-mental-tests/1"
  },
  {
   "id": "dillingham-commission",
@@ -847,6 +919,7 @@
    "path": "./assets/studies/dillingham-commission.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "internal": "./index.html#read/dillingham-commission/1"
  }
 ]
