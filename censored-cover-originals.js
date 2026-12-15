@@ -10292,3 +10292,568 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "kind": "Illustrated cover · not an original jacket"
   }
 });
+
+Object.assign(window.ForgottenCensoredOriginals, {
+  "school-index-13488546": {
+    "file": "school-index-13488546-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/674212/bend-dont-shatter-by-t-cole-rachel/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Flexible ribbon type follows a single unbroken fold for the poetry anthology’s metaphor of resilience.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19363369": {
+    "file": "school-index-19363369-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/nicholas-sparks/a-bend-in-the-road/9781538709788/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A shallow road curve emerges as negative space between two stippled embankments, suggesting change ahead.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16273160": {
+    "file": "school-index-16273160-individual.webp",
+    "source": "https://search.worldcat.org/title/Benito-runs/oclc/639941960",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A blurred track start rendered as a broken chalk trace alludes to Benito’s impulse to run from family pressures.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20889879": {
+    "file": "school-index-20889879-individual.webp",
+    "source": "https://bpl.bibliocommons.com/v2/record/S75C7638554",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An original macro view of a curled fern suggests the Appalachian forest in which Ashley must find her way.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19690300": {
+    "file": "school-index-19690300-individual.webp",
+    "source": "https://imagecomics.com/comics/releases/beowulf-hc",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "The shadow of a mythic dragon stamped on folded manuscript leather marks a graphic retelling, with no depiction of conflict.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12646374": {
+    "file": "school-index-12646374-individual.webp",
+    "source": "https://www.hillaryfrank.com/work/better-than-running-at-night",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An angled studio easel and unfinished gesture refer to Ellie using art to find her footing in a winter term.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16051112": {
+    "file": "school-index-16051112-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/305597/between-shades-of-gray-by-ruta-sepetys/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Smudged graphite and an incomplete landscape on a loose leaf refer to Lina preserving her experience in drawings during deportation.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-4924798": {
+    "file": "school-index-4924798-individual.webp",
+    "source": "https://books.google.com/books?id=IOIGJyJtMEcC",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Six mismatched quilt strips joined edge to edge represent six stories about young people negotiating difficult circumstances.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-19696783": {
+    "file": "school-index-19696783-individual.webp",
+    "source": "https://play.google.com/store/books/details/Rita_Santos_Beyond_Gender_Binaries?id=yOuCDwAAQBAJ",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Monochrome museum catalog labels are linked across an archival board, evoking parallels across distinct communities and periods.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-952586": {
+    "file": "school-index-952586-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/32015/beyond-the-chocolate-war-by-robert-cormier/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A collapsing school fundraiser display, with several chocolate boxes fallen out of place, evokes the novel’s aftermath of institutional bullying.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21332375": {
+    "file": "school-index-21332375-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/611537/beyond-the-gender-binary-by-alok-vaid-menon-illustrated-by-ashley-lukashevsky/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "One vivid free-form swash passes outside a rigid divided frame, visualizing the essay’s argument for expression beyond a fixed binary.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22580785": {
+    "file": "school-index-22580785-individual.webp",
+    "source": "https://catalog.freelibrary.org/Record/2702988",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A miniature flock scatters from a single binocular focus wheel, nodding to Bianca’s birdwatching and the mystery it unexpectedly reveals.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13235365": {
+    "file": "school-index-13235365-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/james-patterson/the-big-bad-wolf/9780316743846/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A narrow block of hidden negative space reads as a wolf’s profile across an investigator’s abstract filing label, alluding to the alias in the Alex Cross novel without illustrating crime.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-3543513": {
+    "file": "school-index-3543513-individual.webp",
+    "source": "https://ci.nii.ac.jp/ncid/BA34390861",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Geometric translucent planes overlap a flat marble disc, a symbolic juxtaposition of competing questions in an ethics reference collection; no procedures or explicit imagery shown.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17692715": {
+    "file": "school-index-17692715-individual.webp",
+    "source": "https://store.gollancz.co.uk/products/the-bitter-kingdom",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Under a frost line, a carved trail of turquoise-blue and tarnished gold steps references Elisa’s journey into a rival kingdom.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13758014": {
+    "file": "school-index-13758014-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/295049/black-and-white-by-paul-volponi/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Painted basketball court lines bifurcate across two very different halves, suggesting the friends’ shared athletic lives and differing experiences of the justice system.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14705827": {
+    "file": "school-index-14705827-individual.webp",
+    "source": "https://www.authorsusanshaw.com/black-eyed-suzie.html",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "One empty gold armchair sits in a close field of darker color, recalling the chair where Suzie retreats.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18956647": {
+    "file": "school-index-18956647-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Black-House/Stephen-King/The-Talisman-Trilogy/9781451694925",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A dark map and its pale misregistered twin evoke Jack’s return to the parallel Territories without depicting the house or any violence.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15027552": {
+    "file": "school-index-15027552-individual.webp",
+    "source": "https://www.penguin.co.uk/books/59355/black-rabbit-summer-by-brooks-kevin/9780141910581",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An empty swing carousel represents the funfair where Pete and his friends reunite.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16503686": {
+    "file": "school-index-16503686-individual.webp",
+    "source": "https://www.candlewick.com/9780763654481/blessed/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A restaurant order spike stacked with blank slips evokes Quincie keeping the family restaurant running amid supernatural complications.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17789340": {
+    "file": "school-index-17789340-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/justina-chen/a-blind-spot-for-boys/9780316364386/?lens=little-brown-books-for-young-readers",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A missing area in the corner-marked Andean viewfinder alludes to photographer Shana’s trip and limited perspective.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16501293": {
+    "file": "school-index-16501293-individual.webp",
+    "source": "https://stephenking.com/works/novella/blockade-billy.html",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An empty inning on a vintage baseball scoreboard alludes to the catcher and the disappearance of his record from baseball history.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16484204": {
+    "file": "school-index-16484204-individual.webp",
+    "source": "https://www.harperreach.com/products/blood-beast-the-demonata-book-5-darren-shan-9780007231409/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A full moon crossed by hard bands of shadow signals the onset of Grubbs’s family curse without depicting the beast or any harm.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13768532": {
+    "file": "school-index-13768532-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/293266/bloodline-by-kate-cary/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Partially faded branches of a family chart evoke the hidden family line John must uncover.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22703386": {
+    "file": "school-index-22703386-individual.webp",
+    "source": "https://www.hachettebookgroup.com/titles/andrzej-sapkowski/blood-of-elves/9780316029193/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A giant shadow cast by a small pawn evokes a young heir pursued by rival powers, with no battle imagery.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15660747": {
+    "file": "school-index-15660747-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/304142/blood-promise-by-richelle-mead/9781101138946/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Heavy frost surrounding an empty woven mitten evokes Rose’s lonely journey into Russia in pursuit of Dimitri.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-11963683": {
+    "file": "school-index-11963683-individual.webp",
+    "source": "https://www.si.edu/object/blood-runs-river-through-my-dreams-memoir-nasdijj%3Asiris_sil_917318",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A reflected line breaks on the surface of water in a metaphor drawn from the title, not from purported life events.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21765793": {
+    "file": "school-index-21765793-individual.webp",
+    "source": "https://www.orcabook.com/Blood-Sport-P4698",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two boxing-ring ropes and a single piece of photographic corner mount evoke the sporting setting and a photograph central to Jason’s search.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17926192": {
+    "file": "school-index-17926192-individual.webp",
+    "source": "https://www.ala.org/winner/blue-warmest-color",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Warm light collects beneath overlapping ultramarine acetate; one fine painted margin line hints at a private recollection.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21343081": {
+    "file": "school-index-21343081-individual.webp",
+    "source": "https://www.saundersbook.ca/assets/pdf/Library%2019-20%20Catalogue.pdf#page=61",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Complementary abstract pieces share one platform, suggesting the book’s treatment of physical and mental health without depicting anatomy or advice.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16613945": {
+    "file": "school-index-16613945-individual.webp",
+    "source": "https://tpl.bibliocommons.com/v2/record/S234C2716152",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A school notebook with three progressively larger chalk rings hints at growing up without anatomical or practical-health content.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16543022": {
+    "file": "school-index-16543022-individual.webp",
+    "source": "https://us.macmillan.com/books/9781427229410/bornatmidnight/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A single campfire glows among dark unusual woods, evoking the summer camp where Kylie encounters a hidden supernatural community.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23595866": {
+    "file": "school-index-23595866-individual.webp",
+    "source": "https://www.pagepowars.com/theborrowaboyfriendclub",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A school-club sign-up sheet with tabs that have been neatly torn away evokes the premise of the Boyfriend Borrowing Club.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13386131": {
+    "file": "school-index-13386131-individual.webp",
+    "source": "https://www.authorsusanshaw.com/boy-from-the-basement.html",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A basement window casts a shard of daylight across the wall, evoking Charlie’s isolation without depicting abuse.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22688377": {
+    "file": "school-index-22688377-individual.webp",
+    "source": "https://www.peachtreebooks.com/book/boys-i-know/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A school yearbook monogram rubbed out in a pale block suggests June defining her identity beyond relationships and other people’s expectations.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16747036": {
+    "file": "school-index-16747036-individual.webp",
+    "source": "https://abdopub.s3.amazonaws.com/ABDO_CommonCoreCatalog.pdf#page=22",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An abstract museum pedestal and plain numbered placard designate archival history, with no equipment or technical imagery.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14065827": {
+    "file": "school-index-14065827-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/57249/a-breath-of-snow-and-ashes-by-diana-gabaldon/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An abstract ash-gray print impression crosses a field of snowgrain, suggesting the ominous newspaper account and the fragile line between prophecy and ordinary life in the sixth Outlander novel.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17035927": {
+    "file": "school-index-17035927-individual.webp",
+    "source": "https://harpercollinschildrensbooks.co.uk/products/brothers-to-the-death-the-saga-of-larten-crepsley-book-4-darren-shan-9780007315963/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two large cut-paper combs interlock and separate at the same seam, suggesting the competing loyalties of the fourth Larten Crepsley novel without showing violence.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-22487864": {
+    "file": "school-index-22487864-individual.webp",
+    "source": "https://books.google.com/books/about/Build_Strong_Communities.html?id=PoDnEAAAQBAJ",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A cheerful freestanding arch is made by differently shaped blocks that support each other, an accessible metaphor for learning empathy and respect.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-12388243": {
+    "file": "school-index-12388243-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/112841/bum-rush-the-page-by-edited-by-tony-medina-and-louis-reyes-rivera/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Letter blocks leap beyond the edge of a speaker grille, bringing the collection’s live spoken-word performance history into the printed page.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18050219": {
+    "file": "school-index-18050219-individual.webp",
+    "source": "https://books.google.com/books?id=lyAuEQAAQBAJ",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An off-register stack of attendance slips fractures at the margins, evoking the collapse of ordinary life at McKinley High in this fictional series.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20675943": {
+    "file": "school-index-20675943-individual.webp",
+    "source": "https://www.eerdmans.com/9780802876881/burying-white-privilege/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An original woodcut-like section of buried roots evokes the author’s argument about uprooting entrenched practices in American Christianity.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14668963": {
+    "file": "school-index-14668963-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Busted/Phil-Bildner/9781481421713",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Four differently patterned locker combinations, arranged as rotating cylinders, suggest four linked school stories and four private secrets.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21394370": {
+    "file": "school-index-21394370-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/564453/butts-are-everywhere-by-jonathan-stutzman-illustrated-by-heather-fox/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A silly parade of mismatched painted tracks playfully evokes the variety of animals in the book, without showing bodies or nudity.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16969899": {
+    "file": "school-index-16969899-individual.webp",
+    "source": "https://www.ala.org/winner/bzrk",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "One gold contour refuses to follow a regular pattern, an abstract reference to agency and free choice.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18043348": {
+    "file": "school-index-18043348-individual.webp",
+    "source": "https://cbcbooks.org/cbc_book/bzrk-apocalypse/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A discontinuous skyline made of cut-paper planes suggests the scale of the finale, without portraying a mechanism or any violence.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23589253": {
+    "file": "school-index-23589253-individual.webp",
+    "source": "https://iucat.iu.edu/ius/19296788",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three original abstract placards represent voices in a public movement, without reproducing a photograph, likeness, or activist artwork.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17280235": {
+    "file": "school-index-17280235-individual.webp",
+    "source": "https://books.google.com/books?id=3xqiALODiEQC",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A skewed script notebook and improvised pen marks refer to the friends’ low-budget movie project without showing the film’s invented action.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21660369": {
+    "file": "school-index-21660369-individual.webp",
+    "source": "https://www.bloomsbury.com/us/cant-take-that-away-9781547606368/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A solitary red theatrical shoe carries the rhythm of Carey’s school musical and the publisher’s description.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-3366168": {
+    "file": "school-index-3366168-individual.webp",
+    "source": "https://ci.nii.ac.jp/ncid/BA44203789",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An archival accession wheel illustrates the act of pairing and indexing case histories; no medical treatment or substance imagery.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-3980560": {
+    "file": "school-index-3980560-individual.webp",
+    "source": "https://www.deweyvilleisd.com/files/user/29/file/HS-Library-Inventory-24-25.pdf#page=11",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A trio of original clay amphora shapes evokes the ancient Mediterranean material culture of Alexander’s era without depicting weapons or conflict.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "hitler-mein-kampf": {
+    "file": "hitler-mein-kampf-individual.webp",
+    "source": "https://encyclopedia.ushmm.org/content/en/article/mein-kampf",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two neutral accession tabs identify the publication years of the two volumes of this historical Nazi propaganda record. No historical jacket, motifs, slogans, or likenesses are reproduced.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20646733": {
+    "file": "school-index-20646733-individual.webp",
+    "source": "https://openroadmedia.com/ebook/castle-of-lies/9781541546813",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A court cloth pulls back from fitted stone, suggesting what castle intrigue hides as danger closes in.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20225792": {
+    "file": "school-index-20225792-individual.webp",
+    "source": "https://www.penguinrandomhouse.com/books/534808/catwoman-soulstealer-by-sarah-j-maas/9780399549724/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two stage-like lights slice across an invented city roofline, a visual contrast between Selina’s high-society cover and Gotham at night.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "invisible-committee-coming-insurrection": {
+    "file": "invisible-committee-coming-insurrection-individual.webp",
+    "source": "https://dhjhkxawhe8q4.cloudfront.net/mit-press/wp-content/uploads/2022/07/08114928/MITPress-Title-Catalog-2021.pdf#page=140",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Plain catalog typography on a muted brick field identifies the work and its collective byline without illustrating its contents.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20981840": {
+    "file": "school-index-20981840-individual.webp",
+    "source": "https://banq.pretnumerique.ca/v1/resources/5f3aa7742357942076155098",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A loosely woven thread finds its way into open sky, representing one survivor’s agency and freedom without depicting the violence or those responsible.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14189591": {
+    "file": "school-index-14189591-individual.webp",
+    "source": "https://stephenking.com/works/novel/cell.html",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A disconnected handset is implied by scattered keypad squares and a dark gap; no violent scene is depicted.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17792416": {
+    "file": "school-index-17792416-individual.webp",
+    "source": "https://online.education.nsw.gov.au/prc/booklist/listBooksByGenre.html?genreId=7&levelId=3",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Small glass-like beads gather into an abstract mosaic with three scales of shape, an editorial metaphor for cells belonging to larger structures; no anatomy, procedure, or functional design.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-16647063": {
+    "file": "school-index-16647063-individual.webp",
+    "source": "https://www.bloomsbury.com/us/chain-reaction-9781619637030/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Two overlapping school-stage ticket stubs exchange colors without fitting together perfectly, a small abstract study in Luis and Nikki’s complicated expectations of each other.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "hitler-second-book": {
+    "file": "hitler-second-book-individual.webp",
+    "source": "https://www.awm.gov.au/collection/LIB19229",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A neutral stack of blank archival leaves distinguishes a historical research entry from a promotional jacket. There are no insignia, passages or depictions of the author.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-21511095": {
+    "file": "school-index-21511095-individual.webp",
+    "source": "https://www.uncw.edu/academics/majors-programs/chssa/creative-writing-mfa/details/books-by-students-alumni",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A hand-drawn decision diagram, with one branching route becoming clearly legible, reflects the practical challenges the Reference Point Press guide addresses.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-23267231": {
+    "file": "school-index-23267231-individual.webp",
+    "source": "https://mississauga.bibliocommons.com/v2/record/S981C12174217",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A stage windscreen and documentary film clapper are arranged as a still life, connecting the biography’s themes of public advocacy, media and performance.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "powell-anarchist-cookbook": {
+    "file": "powell-anarchist-cookbook-individual.webp",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#powell-anarchist-cookbook",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "New archival record art: neutral typographic catalog label with no content depicted.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-13544774": {
+    "file": "school-index-13544774-individual.webp",
+    "source": "https://downloads.chickensoup.com/file/CSS_Catalog-All_Backlist_Books_1993-June_2008.pdf#page=31",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Five differently colored story spines loosely linked by a sweeping line express the many voices and growing choices in the anthology.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-17412082": {
+    "file": "school-index-17412082-individual.webp",
+    "source": "https://www.simonandschuster.com/books/Chicken-Soup-for-the-Teenage-Soul-II/Jack-Canfield/9781623611224",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "An irregular, hand-inked constellation over a campfire symbolizes the connections made through shared stories.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-20798139": {
+    "file": "school-index-20798139-individual.webp",
+    "source": "https://www.viz.com/boruto",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Original cut-paper plant forms at three stages of growth frame a neutral record for a next generation and its legacy. This is series artwork, not an identified volume or reproduced publisher jacket.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-18974196": {
+    "file": "school-index-18974196-individual.webp",
+    "source": "https://kodansha.us/series/ajin-demi-human/",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "A pale figure is left blank in a rough charcoal field, a visual metaphor for otherness. Custom series-level front; no volume or specific edition identified, and no manga artwork reproduced.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-15982967": {
+    "file": "school-index-15982967-individual.webp",
+    "source": "https://www.loc.gov/item/2009501927/?fo=json",
+    "rights": "Original illustration; no publisher jacket reproduced.",
+    "interpretation": "Three designed display cards stagger over a gallery wall, an original composition inspired by an exhibition catalogue rather than Mucha’s signature illustrations or any existing jacket.",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket"
+  },
+  "school-index-14280320": {
+    "row": 202,
+    "file": "atwood-handmaids-tale-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A closed door disappears into narrow ink marks, evoking the novel’s restrictions and isolation.",
+    "sameWorkAs": "atwood-handmaids-tale"
+  },
+  "the-twelfth-planet": {
+    "row": 434,
+    "file": "sitchin-twelfth-planet-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A translucent lilac square interrupts clay-like rubbings, evoking a modern speculative interpretation laid over ancient material.",
+    "sameWorkAs": "sitchin-twelfth-planet"
+  }
+});
