@@ -87,7 +87,11 @@ def from_pdf(data):
         # A sentence that runs over the page edge stays one paragraph.
         if out and re.search(r'[a-z,;-]$', out[-1]) and re.match(r'[a-z]', text): out[-1] += '\n' + text
         else: out.append(text)
-    return re.sub(r'(?<=[a-z])-\n(?=[a-z])', '', '\n\n'.join(out))
+    text = re.sub(r'(?<=[a-z])-\n(?=[a-z])', '', '\n\n'.join(out))
+    # PDFs often have no gap between paragraphs. A short line that ends a sentence closes one.
+    sizes = sorted(len(l) for l in text.split('\n') if l.strip())
+    wide = sizes[int(len(sizes) * .85)] if sizes else 0
+    return '\n'.join(l + '\n' if len(l) < wide * .8 and re.search(r'[.!?]["\'”’)]*$', l) else l for l in text.split('\n'))
 
 
 def decode(data):
