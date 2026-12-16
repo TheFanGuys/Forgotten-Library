@@ -69,6 +69,42 @@ export const readingPaths = [
     "tagline": "Grow it, build it, fix it, save it. The basics have not changed. Codes, safety rules and medical advice have, so check those first.",
     "books": [
       [
+        "usda-home-canning-2015",
+        "Tested canning times for every jar size and altitude."
+      ],
+      [
+        "navy-electrician-basic-1998",
+        "How the Navy teaches wiring, generators and motors."
+      ],
+      [
+        "army-concrete-masonry-1998",
+        "Mixing and pouring concrete, and laying block and brick."
+      ],
+      [
+        "army-welding-theory-1988",
+        "How to read the weld symbols on a shop drawing."
+      ],
+      [
+        "usda-home-repairs-outside-1986",
+        "Roofs, gutters, siding, windows and steps, one step at a time."
+      ],
+      [
+        "usda-home-repairs-inside-1979",
+        "Fix a faucet, a door, a window or a hole in the wall."
+      ],
+      [
+        "usda-plumbing-repairs-1972",
+        "Drips, frozen pipes, toilets and clogged drains."
+      ],
+      [
+        "epa-mold-moisture-home-2012",
+        "Cleaning up mold and stopping the damp behind it."
+      ],
+      [
+        "ftc-identity-theft-2020",
+        "What to do first if someone steals your identity."
+      ],
+      [
         "43531",
         "What to plant, when and how, crop by crop."
       ],

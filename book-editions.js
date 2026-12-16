@@ -572,5 +572,14 @@ export const bookEditions={
   "zionism-future-palestine-1919": "New York: The Macmillan Company, 1919",
   "63538": "Garden City: New York, Doubleday, Page & Company, 1922",
   "67667": "London: George Routledge & Sons, 1922",
-  "35711": "New York: The Macmillan Company, 1921"
+  "35711": "New York: The Macmillan Company, 1921",
+  "usda-home-canning-2015": "U.S. Department of Agriculture, revised 2015",
+  "navy-electrician-basic-1998": "U.S. Navy, NAVEDTRA 14026, 1998",
+  "army-concrete-masonry-1998": "U.S. Army, FM 5-428, 1998",
+  "army-welding-theory-1988": "U.S. Army correspondence course OD1650, edition 8",
+  "usda-home-repairs-outside-1986": "U.S. Department of Agriculture, Program Aid 1193, 1986 printing",
+  "usda-home-repairs-inside-1979": "U.S. Department of Agriculture, Program Aid 1034, 1979",
+  "usda-plumbing-repairs-1972": "U.S. Department of Agriculture, Farmers' Bulletin 2202, 1972",
+  "epa-mold-moisture-home-2012": "EPA 402-K-02-003, 2012 printing",
+  "ftc-identity-theft-2020": "Federal Trade Commission, October 2020"
 };

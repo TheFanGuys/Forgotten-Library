@@ -2966,5 +2966,14 @@ export const curatedSynopses = {
   "63538": "Henry Morgenthau came to New York as an immigrant boy, made money in real estate and became U.S. ambassador to the Ottoman Empire. Chapter XIX explains why he, as a Jew, opposed Zionism.",
   "67667": "Ahad Ha'am was a Zionist who argued with other Zionists. He wanted Palestine to be a center for Jewish culture first, and he doubted that a rush to build a state would save the Jews.",
   "faith-strengthened-1851": "A Jewish scholar in the 1500s answers Christian arguments, verse by verse, and explains why Jews do not accept Jesus as the Messiah. This is the first English translation, printed in 1851.",
-  "35711": "Lucien Wolf, a British Jewish journalist, takes apart the claim of a secret Jewish plot to run the world. He shows that the Protocols of the Elders of Zion were a forgery while they were still new."
+  "35711": "Lucien Wolf, a British Jewish journalist, takes apart the claim of a secret Jewish plot to run the world. He shows that the Protocols of the Elders of Zion were a forgery while they were still new.",
+  "usda-home-canning-2015": "The government's full guide to canning fruit, vegetables, meat, fish, jam and pickles at home. It has tested recipes and the safe time for each jar size and altitude. This is the 2015 edition.",
+  "navy-electrician-basic-1998": "The Navy course that trains construction electricians. It covers tools and safety, power lines, generators, interior wiring, motors and controls. It is a training book, not an electrical code.",
+  "army-concrete-masonry-1998": "The Army manual on mixing, forming, pouring and finishing concrete, and on laying block and brick. It includes mix tables and how to place reinforcing steel.",
+  "army-welding-theory-1988": "A short Army course on welding symbols: how to read the marks on a shop drawing and know which weld to make, how big and where.",
+  "usda-home-repairs-outside-1986": "Step-by-step repairs for roofs, flashing, siding, gutters, screens, windows, steps and sidewalks, plus how to hire a contractor. Some safety advice is out of date, and those spots are marked.",
+  "usda-home-repairs-inside-1979": "Short, plain instructions for leaking faucets, lamp plugs, bathtub cracks, tile, screens, broken windows, wall holes, sticking doors and drawers.",
+  "usda-plumbing-repairs-1972": "How to fix dripping faucets, leaking pipes, frozen pipes, toilets and clogged drains, and what to do in an emergency. Some materials it names, such as lead, are no longer used for drinking water.",
+  "epa-mold-moisture-home-2012": "How to clean up mold at home, when to call someone, and how to stop the moisture that causes it.",
+  "ftc-identity-theft-2020": "What to do, in order, if someone steals your identity: who to call, how to freeze your credit, how to clear your name, and sample letters to copy."
 };
