@@ -3,7 +3,8 @@
 // one belongs to. Paragraphs are counted the way book-load.js cuts a book, so a text must not change without running it again.
 import {shelves} from './book-shelves.js?v=shelves-5';
 
-export const picturedBooks = ('43604 71855 43574 20763 41668 58452 61150 62312 78854 20776 15147 20386 9550 23319 34822 ' +
+export const picturedBooks = ('43867 27257 65618 72062 66702 69019 48173 61123 58391 24855 56776 76260 71669 60765 15460 41851 22107 66616 34701 39033 67166 23991 23666 38321 26598 ' +
+  '43604 71855 43574 20763 41668 58452 61150 62312 78854 20776 15147 20386 9550 23319 34822 ' +
   '20846 70226 42949 53854 38681 44215 39053 22766 23770 22298').split(' ');
 const has = new Set(picturedBooks), SIZE = 50;
 export const isPictured = id => has.has(String(id));
