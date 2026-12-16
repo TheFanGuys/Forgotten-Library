@@ -17,10 +17,12 @@ export function getPictures(book) {
   if (!asked.has(id)) asked.set(id, fetch(folder(id) + 'pictures.json').then(r => r.ok ? r.json() : null).then(d => d && Math.ceil(d.paragraphs / SIZE) === (book.sections || Math.ceil(d.paragraphs / SIZE)) ? d : null).catch(() => { asked.delete(id); return null; }));
   return asked.get(id);
 }
+export const pictureUrl = (id, row) => folder(id) + row.f;
 export const firstPage = d => Math.floor(d.pictures[0].p / SIZE) + 1;
 
 const el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
-const NOTE = /^\s*\[\s*Illustrations?\s*[:.\-—]*\s*((?:[^[\]]|\[[^[\]]*\])*)\]?\s*$/i, INNER = /\[\s*Illustrations?\s*[:.\-—]*\s*[^[\]]*\]/gi;
+export const NOTE = /^\s*\[\s*Illustrations?\s*[:.\-—]*\s*((?:[^[\]]|\[[^[\]]*\])*)\]?\s*$/i;
+export const INNER = /\[\s*Illustrations?\s*[:.\-—]*\s*[^[\]]*\]/gi;
 
 function enlarge(row, src, name) {
   const back = document.activeElement, box = el('div', 'pic-big'), img = new Image(), x = el('button', 'close');
@@ -39,9 +41,10 @@ function enlarge(row, src, name) {
   box.append(img, x); document.body.append(box); document.body.classList.add('locked'); addEventListener('keydown', key, true); x.focus({preventScroll: true});
 }
 
+export const captionOf = row => row.caption || (/^(?:fig|plate|no\b)/i.test(row.alt || '') ? row.alt : '');
 function figure(id, row, marked) {
-  const f = el('figure', 'pic'), b = el('button'), img = new Image(), src = folder(id) + row.f;
-  const says = row.caption || (/^(?:fig|plate|no\b)/i.test(row.alt || '') ? row.alt : ''), name = row.alt || row.caption || 'Picture from the book';
+  const f = el('figure', 'pic'), b = el('button'), img = new Image(), src = pictureUrl(id, row);
+  const says = captionOf(row), name = row.alt || row.caption || 'Picture from the book';
   img.loading = 'lazy'; img.decoding = 'async'; img.alt = name; img.width = row.w; img.height = row.h;
   img.onerror = () => { b.remove(); if (!f.textContent) f.remove(); };
   img.src = src; b.type = 'button'; b.setAttribute('aria-label', 'Enlarge: ' + name); b.onclick = () => enlarge(row, src, name);
