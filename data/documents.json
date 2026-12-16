@@ -5164,6 +5164,116 @@
     "read-world-unrest"
    ],
    "cover": "assets/covers/pg35711-historical.webp"
+  },
+  {
+   "id": "pecora-hearings",
+   "title": "The Pecora hearings: Stock Exchange Practices",
+   "year": 1934,
+   "shelf": "money",
+   "by": "U.S. Senate Committee on Banking and Currency",
+   "shows": "Senators put bankers and stock exchange leaders under oath about practices exposed by the 1929 crash. The archive contains transcripts and the committee report.",
+   "mind": "Start with Part 6 and the National City testimony. Its chairman described selling shares to a family member at a loss to avoid income tax.",
+   "links": [
+    {
+     "label": "Read the hearing volumes and report (FRASER)",
+     "url": "https://fraser.stlouisfed.org/title/stock-exchange-practices-87"
+    },
+    {
+     "label": "Senate history of the inquiry",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/pecora.htm"
+    }
+   ]
+  },
+  {
+   "id": "columbia-accident-inquiry",
+   "title": "Columbia Accident Investigation Board report",
+   "year": 2003,
+   "shelf": "safe",
+   "by": "Columbia Accident Investigation Board",
+   "shows": "The board found that NASA’s organization and decision-making contributed to the loss of Columbia, alongside the damage to the shuttle.",
+   "mind": "Read Chapter 7 on organizational causes, then see how the board explained its findings to Congress.",
+   "links": [
+    {
+     "label": "Read the board report, Volume 1 (NASA PDF)",
+     "url": "https://sma.nasa.gov/SignificantIncidents/assets/columbia-accident-investigation-board-report-volume-1.pdf"
+    },
+    {
+     "label": "Read the House hearing",
+     "url": "https://www.govinfo.gov/app/details/CHRG-108hhrg89216"
+    }
+   ]
+  },
+  {
+   "id": "upper-big-branch-investigation",
+   "title": "Upper Big Branch mine disaster investigation",
+   "year": 2011,
+   "shelf": "safe",
+   "by": "Mine Safety and Health Administration",
+   "shows": "Federal investigators examined the conditions and safety practices behind the West Virginia coal mine explosion.",
+   "mind": "Read the accident findings alongside the agency’s separate review of its own enforcement.",
+   "links": [
+    {
+     "label": "Read the investigation executive summary (PDF)",
+     "url": "https://www.msha.gov/sites/default/files/Data_Reports/Fatals/Coal/Upper%20Big%20Branch/ExecutiveSummary.pdf"
+    },
+    {
+     "label": "Read MSHA’s review of its own actions",
+     "url": "https://arlweb.msha.gov/PerformanceCoal/UBBInternalReview/UBBInternalReview.asp"
+    }
+   ]
+  },
+  {
+   "id": "financial-crisis-inquiry-2011",
+   "title": "The Financial Crisis Inquiry Report",
+   "year": 2011,
+   "shelf": "money",
+   "by": "Financial Crisis Inquiry Commission",
+   "shows": "The commission investigated the causes of the 2008 financial crisis. Its majority called the crisis avoidable.",
+   "mind": "The official volume includes dissenting views, so readers can compare the competing explanations.",
+   "links": [
+    {
+     "label": "Read or download the commission report",
+     "url": "https://www.govinfo.gov/app/details/GPO-FCIC"
+    },
+    {
+     "label": "Read the majority’s conclusions",
+     "url": "https://fcic.law.stanford.edu/report/conclusions"
+    }
+   ]
+  },
+  {
+   "id": "wipp-radiological-release",
+   "title": "Waste Isolation Pilot Plant radiological release investigations",
+   "year": 2015,
+   "shelf": "safe",
+   "by": "U.S. Department of Energy",
+   "shows": "A waste drum breached at an underground repository in New Mexico. Two federal investigations examined the release and how the contaminated waste package reached the site.",
+   "mind": "Phase 1 examines the facility response and safety systems; Phase 2 examines the origin of the release.",
+   "links": [
+    {
+     "label": "Read both Energy Department investigation reports",
+     "url": "https://www.energy.gov/ehss/articles/accident-investigations-february-14-2014-radiological-release-waste-isolation-pilot"
+    }
+   ]
+  },
+  {
+   "id": "nprc-fire-1973",
+   "title": "The 1973 fire at the National Personnel Records Center",
+   "year": 1973,
+   "shelf": "war",
+   "by": "U.S. National Archives and Records Administration",
+   "shows": "A fire destroyed an estimated 16 to 18 million military personnel files. The National Archives explains which groups of Army and Air Force records were hit hardest.",
+   "mind": "The archive also describes how staff use alternate records to reconstruct veterans’ service histories.",
+   "links": [
+    {
+     "label": "Read the National Archives account",
+     "url": "https://www.archives.gov/personnel-records-center/fire-1973"
+    },
+    {
+     "label": "See the Archives’ anniversary fact sheet",
+     "url": "https://www.archives.gov/press/press-kits/2023-nprc-fire-anniversary/nprc-fire-anniversary-factsheet"
+    }
+   ]
   }
  ]
 }
