@@ -581,5 +581,7 @@ export const bookEditions={
   "usda-home-repairs-inside-1979": "U.S. Department of Agriculture, Program Aid 1034, 1979",
   "usda-plumbing-repairs-1972": "U.S. Department of Agriculture, Farmers' Bulletin 2202, 1972",
   "epa-mold-moisture-home-2012": "EPA 402-K-02-003, 2012 printing",
-  "ftc-identity-theft-2020": "Federal Trade Commission, October 2020"
+  "ftc-identity-theft-2020": "Federal Trade Commission, October 2020",
+  "army-carpentry-1995": "U.S. Army, FM 5-426, October 1995",
+  "usda-wood-frame-house-1955": "U.S. Department of Agriculture, Agriculture Handbook No. 73, February 1955"
 };

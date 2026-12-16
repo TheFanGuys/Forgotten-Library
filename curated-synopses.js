@@ -2975,5 +2975,7 @@ export const curatedSynopses = {
   "usda-home-repairs-inside-1979": "Short, plain instructions for leaking faucets, lamp plugs, bathtub cracks, tile, screens, broken windows, wall holes, sticking doors and drawers.",
   "usda-plumbing-repairs-1972": "How to fix dripping faucets, leaking pipes, frozen pipes, toilets and clogged drains, and what to do in an emergency. Some materials it names, such as lead, are no longer used for drinking water.",
   "epa-mold-moisture-home-2012": "How to clean up mold at home, when to call someone, and how to stop the moisture that causes it.",
-  "ftc-identity-theft-2020": "What to do, in order, if someone steals your identity: who to call, how to freeze your credit, how to clear your name, and sample letters to copy."
+  "ftc-identity-theft-2020": "What to do, in order, if someone steals your identity: who to call, how to freeze your credit, how to clear your name, and sample letters to copy.",
+  "army-carpentry-1995": "The Army manual for carpenters. It covers reading drawings, estimating materials, laying out a building, forms for concrete, floors, walls, stairs, roofs, doors, windows and drywall, plus simple timber bridges and wharves.",
+  "usda-wood-frame-house-1955": "How to build a wood-frame house from the footings to the paint, with drawings of nearly every step. It is a 1955 book, so the framing still makes sense but codes, paints and termite treatments have changed."
 };
