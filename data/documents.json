@@ -4819,7 +4819,7 @@
    "shows": "Luther calls for burning synagogues, destroying Jewish homes and forcing Jews out.",
    "mind": "The Nazis displayed it and quoted it. The largest Lutheran church in the U.S. formally rejected it in 1994.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here.",
+   "missing": "The freely available 1948 English edition is abridged. A complete, freely available English edition is not linked here.",
    "also": [
     "read-luther-1538",
     "read-luther-hamphoras"
@@ -4835,7 +4835,7 @@
    "shows": "Twisted quotations from Jewish books, made to show Jews as enemies of Christians. Writers of hate borrowed from it for 200 years.",
    "mind": "Jewish leaders got the first printing locked away in 1700. It was printed again in 1711.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "The historical English adaptation by John Peter Stehelin is abridged, not a complete translation."
   },
   {
    "id": "read-bauer",
@@ -4854,7 +4854,8 @@
    ],
    "also": [
     "read-marx"
-   ]
+   ],
+   "missing": "A 1958 English translation by Helen Lederer is cataloged, but no authorized public download was verified."
   },
   {
    "id": "read-marx",
@@ -4869,6 +4870,10 @@
     {
      "label": "German text",
      "url": "https://de.wikisource.org/wiki/Zur_Judenfrage"
+    },
+    {
+     "label": "Complete English essay (Wikisource; PDF and EPUB options)",
+     "url": "https://en.wikisource.org/wiki/Selected_Essays_by_Karl_Marx/On_The_Jewish_Question"
     }
    ],
    "also": [
@@ -4884,8 +4889,16 @@
    "by": "Richard Wagner",
    "shows": "The composer claims Jews cannot create true German art. He first published it under a false name.",
    "mind": "He put it out again in 1869 under his own name. The Nazis later celebrated him.",
-   "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "links": [
+    {
+     "label": "Complete English essay, translated by William Ashton Ellis (PDF)",
+     "url": "https://jrbooksonline.com/PDF_Books/JudaismInMusic.pdf"
+    },
+    {
+     "label": "1894 English edition scan, printed pages 79–100",
+     "url": "https://books.google.com/books?id=7MmrGB8v9JkC"
+    }
+   ]
   },
   {
    "id": "read-gougenot",
@@ -4897,7 +4910,7 @@
    "shows": "Claims that Jews and Freemasons were plotting against Christian nations. That false idea runs through much of what came after.",
    "mind": "A German translation was made in 1921 by Alfred Rosenberg, a leading Nazi thinker.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "An English translation circulates online. Its completeness and publication permissions were not verified."
   },
   {
    "id": "read-rohling",
@@ -4909,7 +4922,7 @@
    "shows": "A Catholic professor uses false and twisted quotations to claim the Talmud tells Jews to harm Christians.",
    "mind": "Rabbi Joseph Bloch called him a liar in print. Rohling sued, then dropped the case in 1885 just before trial.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "An English edition exists, but a complete authorized public download was not verified."
   },
   {
    "id": "read-marr",
@@ -4921,7 +4934,7 @@
    "shows": "Claims Jews had already beaten the Germans. It turned an old religious hatred into one about race.",
    "mind": "Marr helped make “antisemitism” a common word and started the League of Antisemites the same year.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "An English translation circulates online. Authorization for the public download was not verified."
   },
   {
    "id": "read-drumont-france",
@@ -4933,7 +4946,7 @@
    "shows": "A huge bestseller that blamed Jews for France’s troubles.",
    "mind": "It helped set the mood for the Dreyfus Affair, when a Jewish army officer was wrongly convicted of treason.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "The freely available English Book One is partial and based on an abridged French edition."
   },
   {
    "id": "read-drumont-opinion",
@@ -4945,7 +4958,7 @@
    "shows": "Drumont answers the critics of his bestseller.",
    "mind": "Published the same year as the first book.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "No complete public English edition was verified."
   },
   {
    "id": "read-desportes",
@@ -4957,7 +4970,7 @@
    "shows": "Repeats the blood libel, the lie that Jews kill Christians for their blood.",
    "mind": "It never happened. The lie got Jews tortured and killed for centuries, and popes spoke against it as early as the 1200s.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "An English edition exists, but a complete authorized public download was not verified."
   },
   {
    "id": "read-drumont-testament",
@@ -4969,7 +4982,7 @@
    "shows": "More from the author of La France juive, written after his political movement stumbled.",
    "mind": "He went on to start a daily newspaper, La Libre Parole, in 1892.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "English excerpts are not a complete edition. No complete public English edition was verified."
   },
   {
    "id": "read-chamberlain",
@@ -4984,6 +4997,10 @@
     {
      "label": "Our entry on the Censored page",
      "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#chamberlain-foundations"
+    },
+    {
+     "label": "Complete English edition, John Lees translation, Volumes I and II (Penn Libraries download index)",
+     "url": "https://onlinebooks.library.upenn.edu/webbin/book//lookupid?key=olbp105499"
     }
    ]
   },
@@ -5004,6 +5021,10 @@
     {
      "label": "Our entry on the Censored page",
      "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#protocols-elders-zion"
+    },
+    {
+     "label": "1920 English edition of the forgery (archival PDF)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/The_Protocols_and_World_Revolution.pdf"
     }
    ],
    "also": [
@@ -5020,7 +5041,7 @@
    "shows": "A collection of accusations against Jews, reprinted dozens of times.",
    "mind": "The Nazis honored Fritsch as a teacher.",
    "links": [],
-   "missing": "This is a history entry. The text is not posted here."
+   "missing": "No complete public English edition was verified."
   },
   {
    "id": "read-world-unrest",
@@ -5031,8 +5052,12 @@
    "by": "The Morning Post, London",
    "shows": "Newspaper articles that blamed wars and revolutions on a Jewish plot, leaning on the forged Protocols.",
    "mind": "Lucien Wolf answered it in 1921.",
-   "links": [],
-   "missing": "This is a history entry. The text is not posted here.",
+   "links": [
+    {
+     "label": "Complete 1920 English edition (archival PDF)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/The_cause_of_world_unrest%3B_%28IA_causeofworldunre00newyiala%29.pdf"
+    }
+   ],
    "also": [
     "read-wolf"
    ]
@@ -5054,6 +5079,22 @@
     {
      "label": "Our entry on the Censored page",
      "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#dearborn-international-jew"
+    },
+    {
+     "label": "Volume I: The International Jew (EPUB)",
+     "url": "https://www.gutenberg.org/ebooks/37539.epub.images"
+    },
+    {
+     "label": "Volume II: Jewish Activities in the United States (archival PDF)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_international_Jew_-_the_world%27s_foremost_problem_%28IA_internationaljew22unse%29.pdf"
+    },
+    {
+     "label": "Volume III: Jewish Influences in American Life (EPUB)",
+     "url": "https://www.gutenberg.org/ebooks/76612.epub.images"
+    },
+    {
+     "label": "Volume IV: Aspects of Jewish Power in the United States (EPUB)",
+     "url": "https://www.gutenberg.org/ebooks/76770.epub.images"
     }
    ],
    "also": [
