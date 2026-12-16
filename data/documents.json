@@ -4834,8 +4834,16 @@
    "by": "Johann Andreas Eisenmenger",
    "shows": "Twisted quotations from Jewish books, made to show Jews as enemies of Christians. Writers of hate borrowed from it for 200 years.",
    "mind": "Jewish leaders got the first printing locked away in 1700. It was printed again in 1711.",
-   "links": [],
-   "missing": "The historical English adaptation by John Peter Stehelin is abridged, not a complete translation."
+   "links": [
+    {
+     "label": "2026 English edition, both parts (PDF, 15 MB)",
+     "url": "https://pub-a60ee1ea5e0d4327b454e6ad5afd0294.r2.dev/Entdecktes-Judenthum%20-%20Paperback%20%2802032026%29.pdf"
+    },
+    {
+     "label": "Edition and other download formats",
+     "url": "https://insighttoincite.substack.com/p/get-free-copy-of-endecktes-judenthum"
+    }
+   ]
   },
   {
    "id": "read-bauer",
