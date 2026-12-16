@@ -1,0 +1,63 @@
+# Adds a book from the "Add a book" form. Runs only for forms sent by the owner of this repository.
+# Editing the form runs it again and replaces the same book.
+name: Add a book
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+concurrency:
+  group: add-book
+  cancel-in-progress: false
+
+jobs:
+  add:
+    if: contains(github.event.issue.labels.*.name, 'add-book') && github.event.issue.user.login == github.repository_owner && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+      pages: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
+      - name: Add the book and publish it
+        id: add
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4; do
+            python3 tools/add-book.py "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/reply.md"
+            BOOK_DIRS=books node tools/build-library.mjs
+            git add books catalog.json library.json book-editions.js tools/line-widths.json
+            if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+            git commit -q -m "Add a book from form #$NUMBER"
+            if git push origin HEAD:main; then exit 0; fi
+            # Someone else published first: start again from the newest main.
+            git fetch --depth=1 origin main
+            git reset --hard origin/main
+            sleep 10
+          done
+          echo "The library was busy and the book could not be saved. Edit this form to try again." > "$RUNNER_TEMP/reply.md"
+          exit 1
+      - name: Publish, then update the search inside books
+        run: |
+          gh api -X POST "repos/$REPO/pages/builds" || true
+          gh workflow run search-index.yml --repo "$REPO" --ref main || true
+      - name: Reply on the form
+        if: always()
+        run: |
+          [ -s "$RUNNER_TEMP/reply.md" ] || echo "Something went wrong and the book was not added. Nothing on the site changed." > "$RUNNER_TEMP/reply.md"
+          gh issue comment "$NUMBER" --repo "$REPO" --body-file "$RUNNER_TEMP/reply.md"
+          if [ "${{ job.status }}" = success ]; then gh issue close "$NUMBER" --repo "$REPO"; fi

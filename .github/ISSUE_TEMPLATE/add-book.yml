@@ -1,0 +1,85 @@
+name: Add a book
+description: Add a book to the library. It is put in the right format and published for you.
+title: "Add a book"
+labels: [add-book]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author
+      placeholder: Name, or Unknown
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year first published
+      description: Numbers only. For BC, put a minus sign in front, like -50.
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Agriculture
+        - Ancient civilizations
+        - Architecture
+        - Arts and crafts
+        - Astronomy
+        - Business
+        - Christianity
+        - Construction
+        - Cooking
+        - Economics
+        - Education
+        - Engineering
+        - Exploration
+        - Fine Arts
+        - Gardening
+        - Geography
+        - Government & Law
+        - Homesteading
+        - Literature
+        - Medicine
+        - Music
+        - Mythology
+        - Natural History
+        - Philosophy
+        - Psychology
+        - Reference
+        - Religion
+        - Science
+        - Transportation
+        - World history
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Book text
+      description: "Do ONE of these: attach a file (.txt, .docx or .pdf), paste a direct link to the file, or paste the text itself. Pasting works up to about 60,000 letters. Use a file or link for a whole book."
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Two or three sentences shown on the book's page. Optional.
+  - type: input
+    id: edition
+    attributes:
+      label: Publisher and edition year
+      placeholder: "New York: Macmillan, 1919"
+      description: Optional.
+  - type: input
+    id: source
+    attributes:
+      label: Where the text came from
+      description: A web link. Optional.

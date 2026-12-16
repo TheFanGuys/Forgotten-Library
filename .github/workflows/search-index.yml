@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BOOK_DIRS: shelves/1/books:shelves/2/books:shelves/3/books
+  BOOK_DIRS: books:shelves/1/books:shelves/2/books:shelves/3/books
 
 jobs:
   check:
