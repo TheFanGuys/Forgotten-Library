@@ -10,7 +10,9 @@ export const shelves = {
 // Books on shelf 1 (every book added up to Dec 15, 2026) need no entry here.
 // When a new book's files are put on shelf 2 or 3, add its id to that list.
 const onShelf = {
-  2: [ // government guides, batch 1, Dec 16, 2026
+  2: [ // government guides, batch 2, Dec 16, 2026
+    'army-carpentry-1995','usda-wood-frame-house-1955',
+    // government guides, batch 1, Dec 16, 2026
     'usda-home-canning-2015','navy-electrician-basic-1998','army-concrete-masonry-1998','army-welding-theory-1988','usda-home-repairs-outside-1986','usda-home-repairs-inside-1979','usda-plumbing-repairs-1972','epa-mold-moisture-home-2012','ftc-identity-theft-2020',
     // Chris's reading list, Dec 16, 2026
     'zionism-future-palestine-1919','63538','67667','faith-strengthened-1851','35711',

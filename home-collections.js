@@ -69,6 +69,14 @@ export const readingPaths = [
     "tagline": "Grow it, build it, fix it, save it. The basics have not changed. Codes, safety rules and medical advice have, so check those first.",
     "books": [
       [
+        "army-carpentry-1995",
+        "Framing, stairs, roofs, doors and drywall, the Army way."
+      ],
+      [
+        "usda-wood-frame-house-1955",
+        "Building a house step by step, footings to paint."
+      ],
+      [
         "usda-home-canning-2015",
         "Tested canning times for every jar size and altitude."
       ],
