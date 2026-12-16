@@ -39,11 +39,11 @@
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
-import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1';
-import {pdfButton} from './book-pdf.js?v=5';
+import {readingPaths,collections,scriptureStart} from './home-collections.js?v=2';
+import {pdfButton} from './book-pdf.js?v=6';
 import {bookEditions} from './book-editions.js?v=docs-1';
 import {addedBatches} from './just-added.js?v=law-1';
-import {picturedBooks,isPictured} from './book-pictures.js?v=5';
+import {picturedBooks,isPictured} from './book-pictures.js?v=6';
 import {insideSearch} from './inside-search.js?v=4';
 
 const $=id=>document.getElementById(id);
@@ -192,8 +192,10 @@ function renderRows(){
   if(rec.length)addRow('Continue where you left off',rec);
   addRow('Top 10 in the Library',['1342','345','1661','11','23','76','1228','3300','2680','514'].map(id=>byId.get(id)).filter(Boolean),{top10:true});
   addRow('Just added',justAdded(),{seeAll:true,tagline:'The newest books on the shelves.'});
+  pathRow('today',{big:true,kick:'Still in the news'});
   addRow('Now with the original pictures',picturedBooks.map(id=>byId.get(id)).filter(Boolean),{big:true,kick:'How-to books',tagline:'The drawings are back in their places, right where the book talks about them.'});
   pathRow('being-a-man',{big:true});
+  pathRow('still-useful',{big:true,kick:'Still works'});
   colRow('adventure');
   addRow('Original covers, straight from the archive',shuffle(catalog.filter(isOriginal),day),{seeAll:true});
   colRow('shipwreck');
