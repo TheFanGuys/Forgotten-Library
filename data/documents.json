@@ -3125,7 +3125,42 @@
     "doc-152"
    ]
   },
+
   {
+   "id": "arctic-frost",
+   "title": "Operation Arctic Frost",
+   "year": 2022,
+   "shelf": "wh",
+   "by": "Federal Bureau of Investigation; U.S. Senate Judiciary Committee; Office of Special Counsel",
+   "shows": "The FBI opened Arctic Frost on April 13, 2022, to investigate efforts to obstruct certification of the 2020 presidential election results, including the submission of alternate electoral certificates. The investigation later became part of Special Counsel Jack Smith’s federal election case.",
+   "mind": "The FBI memos describe investigative steps and allegations, not court findings. The Senate materials document congressional oversight, and the special counsel’s report gives the prosecution’s account. This is separate from Crossfire Hurricane, which concerned Russian interference in the 2016 election.",
+   "links": [
+    {
+     "label": "Senate Judiciary Committee: Arctic Frost records and exhibits",
+     "url": "https://www.judiciary.senate.gov/arctic-frost"
+    },
+    {
+     "label": "FBI draft request to open the investigation (PDF)",
+     "url": "https://www.grassley.senate.gov/imo/media/doc/exhibit_5_arctic_frost.pdf"
+    },
+    {
+     "label": "FBI case update, May 2, 2022 (PDF)",
+     "url": "https://www.grassley.senate.gov/imo/media/doc/exhibit_c_arctic_frost_update.pdf"
+    },
+    {
+     "label": "Senate oversight hearing, September 29, 2026",
+     "url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-jack-smiths-abuse-of-authority-and-the-targeting-of-republicans-and-related-matters"
+    },
+    {
+     "label": "Special Counsel’s final report, Volume 1: The Election Case (PDF)",
+     "url": "https://www.justice.gov/storage/Report-of-Special-Counsel-Smith-Volume-1-January-2025.pdf"
+    }
+   ],
+   "also": [
+    "doc-152",
+    "doc-153"
+   ]
+  },  {
    "id": "sept11-commission",
    "cover": "assets/studies/nine-eleven-commission.webp",
    "title": "The 9/11 Commission Report",
