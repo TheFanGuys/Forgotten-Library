@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BOOK_DIRS: shelves/1/books:shelves/2/books:shelves/3/books
+  BOOK_DIRS: books:shelves/1/books:shelves/2/books:shelves/3/books
 
 jobs:
   check:
@@ -46,6 +46,8 @@ jobs:
       pages: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # the newest copy, so two updates in a row do not collide
       - name: Get book texts from the shelf repos
         run: |
           for n in 1 2 3; do
