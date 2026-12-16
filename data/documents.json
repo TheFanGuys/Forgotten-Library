@@ -4818,8 +4818,16 @@
    "by": "Martin Luther",
    "shows": "Luther calls for burning synagogues, destroying Jewish homes and forcing Jews out.",
    "mind": "The Nazis displayed it and quoted it. The largest Lutheran church in the U.S. formally rejected it in 1994.",
-   "links": [],
-   "missing": "The freely available 1948 English edition is abridged. A complete, freely available English edition is not linked here.",
+   "links": [
+    {
+     "label": "Read the complete tract in English (machine translation)",
+     "url": "https://www.lastchristian.com/luther/vol-20/70-51-d-mart-luther-s-writing-about-the-jews-and-their-lies/"
+    },
+    {
+     "label": "Download English Volume 20 (PDF; tract starts on PDF page 1008)",
+     "url": "https://archive.org/download/st-l-20-deep-l-en/StL20%20DeepL%20en-US.pdf#page=1008"
+    }
+   ],
    "also": [
     "read-luther-1538",
     "read-luther-hamphoras"
