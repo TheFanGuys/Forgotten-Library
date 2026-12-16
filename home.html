@@ -43,6 +43,7 @@ import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1
 import {pdfButton} from './book-pdf.js?v=2';
 import {bookEditions} from './book-editions.js?v=docs-1';
 import {addedBatches} from './just-added.js?v=law-1';
+import {picturedBooks,isPictured} from './book-pictures.js?v=1';
 import {insideSearch} from './inside-search.js?v=4';
 
 const $=id=>document.getElementById(id);
@@ -191,6 +192,7 @@ function renderRows(){
   if(rec.length)addRow('Continue where you left off',rec);
   addRow('Top 10 in the Library',['1342','345','1661','11','23','76','1228','3300','2680','514'].map(id=>byId.get(id)).filter(Boolean),{top10:true});
   addRow('Just added',justAdded(),{seeAll:true,tagline:'The newest books on the shelves.'});
+  addRow('Now with the original pictures',picturedBooks.map(id=>byId.get(id)).filter(Boolean),{big:true,kick:'How-to books',tagline:'The drawings are back in their places, right where the book talks about them.'});
   pathRow('being-a-man',{big:true});
   colRow('adventure');
   addRow('Original covers, straight from the archive',shuffle(catalog.filter(isOriginal),day),{seeAll:true});
@@ -247,6 +249,7 @@ function openBook(b,note){
   const info=el('div');info.append(el('h2',null,b.title),el('div','by',b.author||'Author unknown'));
   const m=el('div','meta');m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)));
   if(isOriginal(b))m.append(el('span','badge gold',coverBadge(b)));else if(c)m.append(el('span','badge','ILLUSTRATED'));
+  if(isPictured(b.id))m.append(el('span','badge gold','WITH PICTURES'));
   m.append(el('span','badge','PUBLIC DOMAIN'));info.append(m);
   head.append(cv,info);sheet.append(head);
   const body=el('div','d-body'),a=el('div','actions');

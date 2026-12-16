@@ -3,6 +3,7 @@
 import {isProse, joinLines} from './book-text.js?v=1';
 import {openBook} from './book-load.js?v=3';
 import {findBook} from './library.js?v=1';
+import {getPictures, addPictures, firstPage} from './book-pictures.js?v=1';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
@@ -205,6 +206,7 @@ function drawHead(b) {
     if (head.dataset.book !== b.id) return;
     cover.append(x.bookCover(b)); cover.style.aspectRatio = ''; ed.textContent = x.editions[b.id] || '';
     const pictures = x.figures[b.id]?.figures?.length, notes = x.cards.filter(c => c.book === b.id).length;
+    getPictures(b).then(d => { if (d && head.dataset.book === b.id) pills.prepend(button('chip', count(d.pictures.length, 'picture') + ' inside', () => go(firstPage(d)))); });
     if (pictures) pills.append(button('chip', count(pictures, 'picture'), () => openMore('pictures'))); else if (b.facsimile) pills.append(button('chip', 'See the signed original', () => openMore('pictures')));
     if (notes) pills.append(button('chip', count(notes, 'research note'), () => openMore('notes')));
   }).catch(() => { cover.remove(); });
@@ -241,17 +243,19 @@ async function route() {
   if (mine !== turn) return;
   if (!b) { document.title = 'Book not found · The Forgotten Library'; failed('That book isn’t in the library. ', false); return; }
   $('rName').textContent = b.title; document.title = (preview ? 'PREVIEW · ' : '') + b.title + ' · The Forgotten Library';
-  let total, want;
+  let total, want, pics;
   try {
-    d = load(b); await d.known; total = d.total; want = Math.max(1, Math.min(total, Math.floor(Number(number)) || 1));
+    const coming = getPictures(b); d = load(b); await d.known; total = d.total; want = Math.max(1, Math.min(total, Math.floor(Number(number)) || 1));
     if (book?.id === id && !d.whole) $('pageLabel').textContent = 'Opening page ' + want + '…';
     section = await d.section(want); if (note) x = await getExtras();
+    // The list of pictures is small. Wait for it briefly so the page does not jump, and go on without it if it is slow.
+    pics = await Promise.race([coming, new Promise(r => setTimeout(r, 2500, null))]);
   } catch (e) { if (mine === turn) failed(e.message + ' '); return; }
   if (mine !== turn) return;
   book = b; data = d; page = want; const body = $('body');
   let passage = null, found = null;
   if (query) found = findInSection(section, query);
-  const list = blocks(section, d.width, found?.ranges);
+  const list = blocks(section, d.width, found?.ranges), plain = list.slice();
   const card = note && x.cards.find(c => c.book === id && c.id === note && c.section === page);
   if (card) {
     const parts = section.split(/\r?\n\s*\r?\n/), p = parts[card.paragraph];
@@ -263,6 +267,7 @@ async function route() {
     }
   }
   body.replaceChildren(...list); $('wait').hidden = true;
+  if (pics) addPictures(id, pics, page, plain);
   $('head').hidden = page !== 1; if (page === 1) drawHead(b);
   if ($('part').options.length !== total) $('part').replaceChildren(...Array.from({length: total}, (_, i) => new Option('Page ' + (i + 1) + ' of ' + total, i + 1)));
   $('part').value = page; $('part').disabled = total === 1; $('pageLabel').textContent = 'Page ' + page + ' of ' + total; $('line').style.width = 100 * page / total + '%';

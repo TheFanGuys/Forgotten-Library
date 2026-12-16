@@ -63,6 +63,17 @@ html{scroll-padding:120px 0 110px}
 html[data-theme=light] .btn-play{background:#221c14;color:#fff}
 html[data-theme=light] .btn-more{background:var(--card);color:var(--text)}
 
+/* original pictures inside how-to books */
+.r-text .pic{margin:1.5em 0 1.7em;text-align:center}
+.r-text .pic button{display:inline-block;max-width:100%;cursor:zoom-in}
+.r-text .pic img{display:block;width:auto;height:auto;max-width:100%;max-height:78vh;background:#fff;border-radius:6px;padding:6px}
+.r-text .pic figcaption,.r-text .cap{font:calc(var(--fs)*.76)/1.4 var(--sans);color:var(--muted);margin-top:9px;text-align:center;text-wrap:balance}
+.pic-big{position:fixed;inset:0;z-index:60;background:#000;overflow:auto;display:grid;place-items:center;overscroll-behavior:contain}
+.pic-big img{width:min(100vw,100vh);max-width:100vw;height:auto;max-height:100vh;object-fit:contain;background:#fff;cursor:zoom-in}
+.pic-big.zoomed{display:block}.pic-big.zoomed img{max-width:none;max-height:none;cursor:zoom-out}
+.pic-big .close{position:fixed;top:calc(env(safe-area-inset-top) + 12px);right:12px;width:44px;height:44px;border-radius:50%;background:rgba(20,20,23,.85);color:#fff;display:grid;place-items:center;border:1px solid rgba(255,255,255,.4)}
+.pic-big .close svg{width:22px;height:22px}
+
 /* pictures */
 .research-plate{margin:0 0 1.4em;font-family:var(--sans)}
 .research-plate img{width:auto;height:auto;max-width:100%;max-height:60vh;margin:0 auto;border-radius:4px;background:#fff}
