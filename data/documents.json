@@ -4134,6 +4134,923 @@
     "covid-gpmb",
     "global-pact"
    ]
+  },
+  {
+   "id": "read-jastrow",
+   "list": 1,
+   "title": "Zionism and the Future of Palestine",
+   "year": 1919,
+   "shelf": "zion",
+   "by": "Morris Jastrow Jr., University of Pennsylvania",
+   "shows": "A Jewish scholar argues that Jews are a religious community and not a nation, and that Palestine should not become a Jewish state.",
+   "mind": "Written while the peace conference in Paris was still deciding. Zionists at the conference made the opposite case.",
+   "links": [
+    {
+     "label": "Original scan",
+     "url": "https://archive.org/details/zionismandfutur00jastgoog"
+    }
+   ],
+   "read": [
+    {
+     "id": "zionism-future-palestine-1919",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/covers/zionism-future-palestine-1919.webp"
+  },
+  {
+   "id": "read-morgenthau",
+   "list": 2,
+   "title": "Zionism a Surrender, Not a Solution",
+   "year": 1922,
+   "shelf": "zion",
+   "by": "Henry Morgenthau Sr., with French Strother",
+   "shows": "A former U.S. ambassador, himself Jewish, calls Zionism a mistake and says the future of American Jews is in America. It is chapter XIX of his life story.",
+   "mind": "The book here is the whole memoir. Look for chapter XIX.",
+   "links": [
+    {
+     "label": "Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/63538"
+    }
+   ],
+   "read": [
+    {
+     "id": "63538",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/covers/pg63538-historical.webp"
+  },
+  {
+   "id": "read-holy-land",
+   "list": 3,
+   "title": "The Holy Land: The Moslem-Christian Case",
+   "year": 1921,
+   "shelf": "zion",
+   "by": "Palestine Arab Delegation",
+   "shows": "Arab leaders, Muslim and Christian, set out their case against Zionism for British readers.",
+   "mind": "Dated to the early 1920s. The exact year is not confirmed.",
+   "links": [
+    {
+     "label": "National Library of Israel",
+     "url": "https://www.nli.org.il/en/books/NNL_ALEPH990003988600205171/NLI"
+    }
+   ]
+  },
+  {
+   "id": "read-letters-1922",
+   "list": 4,
+   "title": "Letters with the Arab Delegation and the Zionist Organisation",
+   "year": 1922,
+   "shelf": "zion",
+   "by": "British Colonial Office",
+   "shows": "Britain’s letters to and from both sides about how Palestine would be run. They include the policy known as the Churchill White Paper.",
+   "mind": "Both sides speak for themselves here, which makes it a good place to start.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.gwpda.org/1918p/palestine_zionist_1922.html"
+    }
+   ]
+  },
+  {
+   "id": "read-ahad-haam",
+   "list": 5,
+   "title": "Ten Essays on Zionism and Judaism",
+   "year": 1922,
+   "shelf": "zion",
+   "by": "Ahad Ha’am, translated by Leon Simon",
+   "shows": "A Zionist argues with other Zionists. He wanted a center for Jewish culture first, and doubted that a rush to build a state would save the Jews.",
+   "mind": "The essays are older than this 1922 English book.",
+   "links": [
+    {
+     "label": "Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/67667"
+    }
+   ],
+   "read": [
+    {
+     "id": "67667",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/covers/pg67667-historical.webp"
+  },
+  {
+   "id": "read-montagu",
+   "list": 6,
+   "title": "The Anti-Semitism of the Present Government",
+   "year": 1917,
+   "shelf": "zion",
+   "by": "Edwin Montagu, British cabinet minister",
+   "shows": "The only Jewish member of the cabinet tells the others that a Jewish homeland in Palestine would make Jews foreigners everywhere else.",
+   "mind": "Written in August 1917. The Balfour Declaration came out that November anyway, with changes.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://passia.org/media/filer_public/18/bd/18bd9c6f-c597-47e6-bc27-bad3ab88c960/cd_vol1.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "id": "read-conjoint",
+   "list": 7,
+   "title": "Conjoint Foreign Committee Statement on Palestine",
+   "year": 1917,
+   "shelf": "zion",
+   "by": "David Lindo Alexander and Claude Montefiore",
+   "shows": "Leaders of British Jewish groups publicly object to Zionist aims and ask for equal rights where Jews already live.",
+   "mind": "It split British Jews. Other Jewish leaders rejected the statement within weeks.",
+   "links": [
+    {
+     "label": "Period reprint",
+     "url": "https://tile.loc.gov/storage-services/service/gdc/gdclccn/a2/20/00/91/9/a22000919/a22000919.pdf#page=54"
+    }
+   ]
+  },
+  {
+   "id": "read-kahn",
+   "list": 8,
+   "title": "A Statement to the Peace Conference",
+   "year": 1919,
+   "shelf": "zion",
+   "by": "Congressman Julius Kahn and other American Jews",
+   "shows": "A group of well-known American Jews asks the peace conference not to set up a Jewish state.",
+   "mind": "Zionist groups were larger by then and sent their own delegates.",
+   "links": [
+    {
+     "label": "Newspaper scan",
+     "url": "https://www.loc.gov/resource/sn91052360/1919-03-19/ed-1/?sp=1"
+    }
+   ]
+  },
+  {
+   "id": "read-king-crane",
+   "list": 9,
+   "title": "King–Crane Commission Report",
+   "year": 1919,
+   "shelf": "zion",
+   "by": "Henry King and Charles Crane, for the U.S. government",
+   "shows": "Two Americans sent to ask people in the region what they wanted report strong opposition to Zionism and advise cutting the program back sharply.",
+   "mind": "It was not made public until 1922. Supporters of Zionism called it biased.",
+   "links": [
+    {
+     "label": "Full text",
+     "url": "https://history.state.gov/historicaldocuments/frus1919Parisv12/d380"
+    }
+   ],
+   "also": [
+    "read-syrian-congress"
+   ]
+  },
+  {
+   "id": "read-syrian-congress",
+   "list": 10,
+   "title": "Message of the General Syrian Congress",
+   "year": 1919,
+   "shelf": "zion",
+   "by": "General Syrian Congress",
+   "shows": "Arab delegates tell the King–Crane Commission they want independence for a united Syria, Palestine included, and oppose Zionism.",
+   "mind": "France took control of Syria the next year.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.palquest.org/en/historictext/21718/message-general-syrian-congress-king-crane-commission"
+    }
+   ],
+   "also": [
+    "read-king-crane"
+   ]
+  },
+  {
+   "id": "read-haycraft",
+   "list": 11,
+   "title": "Palestine: Disturbances in May, 1921",
+   "year": 1921,
+   "shelf": "zion",
+   "by": "Haycraft Commission, for the British government",
+   "shows": "The official inquiry into the Jaffa riots. It found that Arabs began the violence, and that fear of Jewish immigration was behind it.",
+   "links": [
+    {
+     "label": "Scan",
+     "url": "https://ecf.org.il/media_items/1523"
+    }
+   ]
+  },
+  {
+   "id": "read-house-hearings",
+   "list": 12,
+   "title": "Establishment of a National Home in Palestine",
+   "year": 1922,
+   "shelf": "zion",
+   "by": "U.S. House Committee on Foreign Affairs",
+   "shows": "Americans testify for and against backing a Jewish homeland, including Arab Americans and Jewish opponents.",
+   "mind": "Congress passed a resolution of support later that year.",
+   "links": [
+    {
+     "label": "Library record",
+     "url": "https://books.google.com/books/about/Establishment_of_a_National_Home_in_Pale.html?id=MKwMAAAAYAAJ"
+    }
+   ],
+   "also": [
+    "read-house-debate"
+   ]
+  },
+  {
+   "id": "read-house-debate",
+   "list": 13,
+   "title": "Palestine National Home Resolution: the House debate",
+   "year": 1922,
+   "shelf": "zion",
+   "by": "U.S. House of Representatives",
+   "shows": "What members of Congress said on the floor before they voted to support a Jewish homeland.",
+   "links": [
+    {
+     "label": "Congressional Record",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1922-pt10-v62/pdf/GPO-CRECB-1922-pt10-v62-1.pdf#page=69"
+    }
+   ],
+   "also": [
+    "read-house-hearings"
+   ]
+  },
+  {
+   "id": "read-lords-1922",
+   "list": 14,
+   "title": "Palestine Mandate: the House of Lords debate",
+   "year": 1922,
+   "shelf": "zion",
+   "by": "UK House of Lords, June 21, 1922",
+   "shows": "The Lords vote against the plan for Palestine as it was written, saying it broke promises made to the Arabs.",
+   "mind": "The vote did not change the policy. The Commons backed the government soon after.",
+   "links": [
+    {
+     "label": "Transcript",
+     "url": "https://hansard.parliament.uk/lords/1922-06-21/debates/4a00f5d1-4cca-41fd-8d0b-2ab961c1e70e/PalestineMandate"
+    }
+   ]
+  },
+  {
+   "id": "read-commons-1923",
+   "list": 15,
+   "title": "Palestine (Mandate) in the House of Commons",
+   "year": 1923,
+   "shelf": "zion",
+   "by": "UK House of Commons, February 26, 1923",
+   "shows": "Parliament takes up how Britain is running Palestine.",
+   "links": [
+    {
+     "label": "Transcript",
+     "url": "https://hansard.parliament.uk/Commons/1923-02-26/debates/2c59f348-5939-4299-8bb8-893474582453/Palestine%28Mandate%29"
+    }
+   ]
+  },
+  {
+   "id": "read-loder",
+   "list": 16,
+   "title": "The Truth about Mesopotamia, Palestine & Syria",
+   "year": 1923,
+   "shelf": "zion",
+   "by": "J. de V. Loder",
+   "shows": "A British writer looks at the promises made during World War I and what became of them in the new Middle East.",
+   "links": [
+    {
+     "label": "Digitized edition",
+     "url": "https://books.google.com/books?id=8ow4AAAAMAAJ"
+    }
+   ]
+  },
+  {
+   "id": "read-pritchett",
+   "list": 17,
+   "title": "Observations in Egypt, Palestine, and Greece",
+   "year": 1926,
+   "shelf": "zion",
+   "by": "Henry S. Pritchett",
+   "shows": "An American educator reports on a trip through the region and doubts that the Zionist plan can work.",
+   "mind": "Zionist leaders disputed it when it came out.",
+   "links": [
+    {
+     "label": "Digitized edition",
+     "url": "https://books.google.com/books?id=swFmL6bwqs8C"
+    }
+   ]
+  },
+  {
+   "id": "read-arab-women",
+   "list": 18,
+   "title": "Resolutions of the First Arab Women’s Congress of Palestine",
+   "year": 1929,
+   "shelf": "zion",
+   "by": "Arab Women’s Congress of Palestine",
+   "shows": "Women meet in Jerusalem and send the British their demands, including an end to the Balfour Declaration.",
+   "mind": "The linked text is in Arabic.",
+   "links": [
+    {
+     "label": "Arabic text",
+     "url": "https://www.palquest.org/en/historictext/41263/resolutions-first-arab-women%E2%80%99s-congress-palestine-arabic"
+    }
+   ]
+  },
+  {
+   "id": "read-shaw",
+   "list": 19,
+   "title": "Report on the Palestine Disturbances of August, 1929",
+   "year": 1930,
+   "shelf": "zion",
+   "by": "Shaw Commission, for the British government",
+   "shows": "The inquiry into the 1929 riots, in which 133 Jews and at least 116 Arabs were killed. It found that Arabs attacked first, and said the deeper cause was Arab fear for their land and future.",
+   "mind": "One member of the commission disagreed with parts of it.",
+   "links": [
+    {
+     "label": "Scan",
+     "url": "https://fada.birzeit.edu/jspui/handle/20.500.11889/6426"
+    }
+   ],
+   "also": [
+    "read-hope-simpson",
+    "read-passfield"
+   ]
+  },
+  {
+   "id": "read-hope-simpson",
+   "list": 20,
+   "title": "Report on Immigration, Land Settlement and Development",
+   "year": 1930,
+   "shelf": "zion",
+   "by": "John Hope Simpson, for the British government",
+   "shows": "Says there was not enough farmland left for many more settlers unless farming methods changed.",
+   "mind": "Zionist groups said his figures were wrong.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.palquest.org/en/historictext/21809/report-immigration-land-settlement-and-development-hope-simpson-report"
+    }
+   ],
+   "also": [
+    "read-shaw",
+    "read-passfield"
+   ]
+  },
+  {
+   "id": "read-passfield",
+   "list": 21,
+   "title": "The Passfield White Paper",
+   "year": 1930,
+   "shelf": "zion",
+   "by": "British government",
+   "shows": "Britain moves to limit Jewish immigration and land buying in Palestine.",
+   "mind": "After an outcry, the prime minister backed away from it in a public letter in 1931.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.palquest.org/en/historictext/6716/passfield-white-paper"
+    }
+   ],
+   "also": [
+    "read-commons-1930"
+   ]
+  },
+  {
+   "id": "read-commons-1930",
+   "list": 22,
+   "title": "Palestine: the House of Commons debate",
+   "year": 1930,
+   "shelf": "zion",
+   "by": "UK House of Commons, November 17, 1930",
+   "shows": "Members argue over the Passfield White Paper, weeks after it came out.",
+   "links": [
+    {
+     "label": "Transcript",
+     "url": "https://hansard.parliament.uk/commons/1930-11-17/debates/964060ab-5228-4f3c-bb09-6add2dd57027/Palestine"
+    }
+   ],
+   "also": [
+    "read-passfield"
+   ]
+  },
+  {
+   "id": "read-pittsburgh",
+   "list": 23,
+   "title": "Declaration of Principles (Pittsburgh Platform)",
+   "year": 1885,
+   "shelf": "zion",
+   "by": "Reform rabbis meeting in Pittsburgh",
+   "shows": "American Reform rabbis say Jews are a religious community, no longer a nation, and do not expect to return to Palestine.",
+   "mind": "The Reform movement changed its position in later statements, starting in 1937.",
+   "links": [
+    {
+     "label": "Read it",
+     "url": "https://www.ccarnet.org/rabbinic-voice/platforms/article-declaration-principles/"
+    }
+   ]
+  },
+  {
+   "id": "read-nassar",
+   "list": 24,
+   "title": "Zionism: Its History, Aims and Importance",
+   "year": 1911,
+   "shelf": "zion",
+   "by": "Najib Nassar",
+   "shows": "A newspaper editor in Haifa wrote one of the first Arabic books about Zionism, as a warning to his readers.",
+   "mind": "No full scan has been found yet. The link is to his biography.",
+   "links": [
+    {
+     "label": "About the author",
+     "url": "https://www.palquest.org/en/biography/6570/najib-nassar"
+    }
+   ]
+  },
+  {
+   "id": "read-khalidi",
+   "list": 25,
+   "title": "Letter to Zadoc Kahn for Theodor Herzl",
+   "year": 1899,
+   "shelf": "zion",
+   "by": "Yusuf Diya al-Khalidi",
+   "shows": "A former mayor of Jerusalem writes that he understands the idea of Zionism, but that Palestine already has a people, and asks that it be left alone.",
+   "mind": "The link is to Herzl’s reply.",
+   "links": [
+    {
+     "label": "Herzl’s reply",
+     "url": "https://www.palquest.org/en/historictext/9700/letter-theodore-herzl-yusuf-diya-uddin-al-khalidi"
+    }
+   ]
+  },
+  {
+   "id": "read-trypho",
+   "list": 26,
+   "title": "Dialogue with Trypho",
+   "year": 155,
+   "shelf": "faiths",
+   "by": "Justin Martyr",
+   "shows": "A Christian teacher and a Jewish man debate whether Jesus is the Messiah. It is one of the oldest records of that argument.",
+   "mind": "Written around 155 to 160, by the Christian side.",
+   "links": [
+    {
+     "label": "Full text",
+     "url": "https://www.newadvent.org/fathers/0128.htm"
+    }
+   ]
+  },
+  {
+   "id": "read-tertullian",
+   "list": 27,
+   "title": "An Answer to the Jews",
+   "year": 200,
+   "shelf": "faiths",
+   "by": "Tertullian",
+   "shows": "An early Christian writer argues that the old law gave way to a new one.",
+   "mind": "Written around 200. Scholars question whether he wrote all of it.",
+   "links": [
+    {
+     "label": "Full text",
+     "url": "https://ccel.org/ccel/tertullian/jews_answer/anf03"
+    }
+   ]
+  },
+  {
+   "id": "read-cyprian",
+   "list": 28,
+   "title": "Three Books of Testimonies Against the Jews",
+   "year": 248,
+   "shelf": "faiths",
+   "by": "Cyprian of Carthage",
+   "shows": "Bible passages gathered by a bishop to teach that Christians had taken the place of the Jews.",
+   "mind": "Written around 248.",
+   "links": [
+    {
+     "label": "Book I",
+     "url": "https://www.newadvent.org/fathers/050712a.htm"
+    }
+   ]
+  },
+  {
+   "id": "read-eusebius",
+   "list": 29,
+   "title": "The Proof of the Gospel",
+   "year": 315,
+   "shelf": "faiths",
+   "by": "Eusebius of Caesarea, translated by W. J. Ferrar",
+   "shows": "The first great church historian uses the Hebrew prophets to argue for Christianity.",
+   "mind": "Written around 315. Only part of it survives. The translation is from 1920.",
+   "links": [
+    {
+     "label": "Book I",
+     "url": "https://ccel.org/ccel/pearse/morefathers/files/eusebius_de_03_book1.htm"
+    }
+   ]
+  },
+  {
+   "id": "read-chrysostom",
+   "list": 30,
+   "title": "Adversus Judaeos (Sermons Against the Jews)",
+   "year": 386,
+   "shelf": "faiths",
+   "by": "John Chrysostom",
+   "shows": "Harsh sermons given in Antioch to stop Christians from joining in Jewish festivals.",
+   "mind": "Later used to justify hatred of Jews, including by the Nazis. The linked text is in Greek.",
+   "links": [
+    {
+     "label": "Greek text",
+     "url": "https://www.documentacatholicaomnia.eu/02g/0345-0407%2C_Iohannes_Chrysostomus%2C_Adversus_Judaeos%2C_MGR.pdf"
+    }
+   ]
+  },
+  {
+   "id": "read-alfonsi",
+   "list": 31,
+   "title": "Dialogus contra Judaeos",
+   "year": 1110,
+   "shelf": "faiths",
+   "by": "Petrus Alfonsi",
+   "shows": "A Jewish man who became a Christian in 1106 writes a debate between his old self and his new one.",
+   "mind": "The linked text is in Latin.",
+   "links": [
+    {
+     "label": "Latin text",
+     "url": "https://ancientlibrary.net/peter-alfonsi-dialogus-contra-judaeos/"
+    }
+   ]
+  },
+  {
+   "id": "read-porchetus",
+   "list": 32,
+   "title": "Victoria Porcheti adversus impios Hebraeos",
+   "year": 1303,
+   "shelf": "faiths",
+   "by": "Porchetus Salvaticus",
+   "shows": "A monk from Genoa argues against Judaism using Jewish writings. Luther read it and used it.",
+   "mind": "The linked edition is from 1520, in Latin.",
+   "links": [
+    {
+     "label": "Latin edition",
+     "url": "https://books.google.com/books?id=XzDWDevEv7wC"
+    }
+   ]
+  },
+  {
+   "id": "read-margaritha",
+   "list": 33,
+   "title": "Der gantz Jüdisch Glaub (The Whole Jewish Belief)",
+   "year": 1530,
+   "shelf": "faiths",
+   "by": "Antonius Margaritha",
+   "shows": "A rabbi’s son who became a Christian describes Jewish customs in order to attack them.",
+   "mind": "He debated the Jewish leader Josel of Rosheim before the emperor’s officials in 1530 and lost. The linked text is in German.",
+   "links": [
+    {
+     "label": "German scan",
+     "url": "https://www.digitale-sammlungen.de/en/details/bsb11215530"
+    }
+   ]
+  },
+  {
+   "id": "read-luther-1538",
+   "list": 34,
+   "title": "Wider die Sabbather (Against the Sabbatarians)",
+   "year": 1538,
+   "shelf": "faiths",
+   "by": "Martin Luther",
+   "shows": "Luther attacks Judaism in an open letter, after hearing that some Christians were keeping the Jewish Sabbath.",
+   "mind": "A step toward his far harsher writings of 1543.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here.",
+   "also": [
+    "read-luther-1543"
+   ]
+  },
+  {
+   "id": "read-luther-hamphoras",
+   "list": 35,
+   "title": "Vom Schem Hamphoras",
+   "year": 1543,
+   "shelf": "faiths",
+   "by": "Martin Luther",
+   "shows": "An attack on Jews built on insults and on an old slander about the life of Jesus.",
+   "mind": "Written the same year as On the Jews and Their Lies. Lutheran churches have since rejected these writings.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here.",
+   "also": [
+    "read-luther-1543"
+   ]
+  },
+  {
+   "id": "read-buxtorf",
+   "list": 36,
+   "title": "Synagoga Judaica",
+   "year": 1603,
+   "shelf": "faiths",
+   "by": "Johann Buxtorf the Elder",
+   "shows": "A Christian professor of Hebrew describes Jewish daily life and worship. It was read for generations.",
+   "mind": "He knew the sources well and wrote to show Judaism was wrong. The linked edition is in Latin.",
+   "links": [
+    {
+     "label": "Latin edition",
+     "url": "https://books.google.com/books?id=ros9yrBTb6QC"
+    }
+   ]
+  },
+  {
+   "id": "read-troki",
+   "list": 37,
+   "title": "Faith Strengthened",
+   "year": 1593,
+   "shelf": "faiths",
+   "by": "Isaac of Troki, translated by Moses Mocatta",
+   "shows": "The Jewish side answers back. He goes through the Christian arguments verse by verse and explains why Jews do not accept them.",
+   "mind": "Written in the 1590s. This is the 1851 English translation.",
+   "links": [
+    {
+     "label": "Original scan",
+     "url": "https://archive.org/details/faithstrengthene00trok"
+    }
+   ],
+   "read": [
+    {
+     "id": "faith-strengthened-1851",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/covers/faith-strengthened-1851.webp"
+  },
+  {
+   "id": "read-luther-1543",
+   "list": 38,
+   "title": "On the Jews and Their Lies",
+   "year": 1543,
+   "shelf": "hatred",
+   "by": "Martin Luther",
+   "shows": "Luther calls for burning synagogues, destroying Jewish homes and forcing Jews out.",
+   "mind": "The Nazis displayed it and quoted it. The largest Lutheran church in the U.S. formally rejected it in 1994.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here.",
+   "also": [
+    "read-luther-1538",
+    "read-luther-hamphoras"
+   ]
+  },
+  {
+   "id": "read-eisenmenger",
+   "list": 39,
+   "title": "Entdecktes Judenthum (Judaism Unmasked)",
+   "year": 1711,
+   "shelf": "hatred",
+   "by": "Johann Andreas Eisenmenger",
+   "shows": "Twisted quotations from Jewish books, made to show Jews as enemies of Christians. Writers of hate borrowed from it for 200 years.",
+   "mind": "Jewish leaders got the first printing locked away in 1700. It was printed again in 1711.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-bauer",
+   "list": 40,
+   "title": "Die Judenfrage (The Jewish Question)",
+   "year": 1843,
+   "shelf": "hatred",
+   "by": "Bruno Bauer",
+   "shows": "A German philosopher argues that Jews should not get equal rights as Jews, and that everyone must give up religion to be free.",
+   "mind": "Marx answered it the next year. The linked text is in German.",
+   "links": [
+    {
+     "label": "German scan",
+     "url": "https://www.digitale-sammlungen.de/en/details/bsb10570949"
+    }
+   ],
+   "also": [
+    "read-marx"
+   ]
+  },
+  {
+   "id": "read-marx",
+   "list": 41,
+   "title": "Zur Judenfrage (On the Jewish Question)",
+   "year": 1844,
+   "shelf": "hatred",
+   "by": "Karl Marx",
+   "shows": "Marx answers Bauer. He says Jews can have equal rights, then uses ugly stereotypes about Jews and money to attack capitalism.",
+   "mind": "Scholars still argue over whether the essay is antisemitic. Marx came from a Jewish family. The linked text is in German.",
+   "links": [
+    {
+     "label": "German text",
+     "url": "https://de.wikisource.org/wiki/Zur_Judenfrage"
+    }
+   ],
+   "also": [
+    "read-bauer"
+   ]
+  },
+  {
+   "id": "read-wagner",
+   "list": 42,
+   "title": "Das Judenthum in der Musik (Jewishness in Music)",
+   "year": 1850,
+   "shelf": "hatred",
+   "by": "Richard Wagner",
+   "shows": "The composer claims Jews cannot create true German art. He first published it under a false name.",
+   "mind": "He put it out again in 1869 under his own name. The Nazis later celebrated him.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-gougenot",
+   "list": 43,
+   "title": "Le Juif, le judaïsme et la judaïsation des peuples chrétiens",
+   "year": 1869,
+   "shelf": "hatred",
+   "by": "Roger Gougenot des Mousseaux",
+   "shows": "Claims that Jews and Freemasons were plotting against Christian nations. That false idea runs through much of what came after.",
+   "mind": "A German translation was made in 1921 by Alfred Rosenberg, a leading Nazi thinker.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-rohling",
+   "list": 44,
+   "title": "Der Talmudjude (The Talmud Jew)",
+   "year": 1871,
+   "shelf": "hatred",
+   "by": "August Rohling",
+   "shows": "A Catholic professor uses false and twisted quotations to claim the Talmud tells Jews to harm Christians.",
+   "mind": "Rabbi Joseph Bloch called him a liar in print. Rohling sued, then dropped the case in 1885 just before trial.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-marr",
+   "list": 45,
+   "title": "Der Sieg des Judenthums über das Germanenthum",
+   "year": 1879,
+   "shelf": "hatred",
+   "by": "Wilhelm Marr",
+   "shows": "Claims Jews had already beaten the Germans. It turned an old religious hatred into one about race.",
+   "mind": "Marr helped make “antisemitism” a common word and started the League of Antisemites the same year.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-drumont-france",
+   "list": 46,
+   "title": "La France juive (Jewish France)",
+   "year": 1886,
+   "shelf": "hatred",
+   "by": "Édouard Drumont",
+   "shows": "A huge bestseller that blamed Jews for France’s troubles.",
+   "mind": "It helped set the mood for the Dreyfus Affair, when a Jewish army officer was wrongly convicted of treason.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-drumont-opinion",
+   "list": 47,
+   "title": "La France juive devant l’opinion",
+   "year": 1886,
+   "shelf": "hatred",
+   "by": "Édouard Drumont",
+   "shows": "Drumont answers the critics of his bestseller.",
+   "mind": "Published the same year as the first book.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-desportes",
+   "list": 48,
+   "title": "Le mystère du sang chez les juifs",
+   "year": 1889,
+   "shelf": "hatred",
+   "by": "Henri Desportes",
+   "shows": "Repeats the blood libel, the lie that Jews kill Christians for their blood.",
+   "mind": "It never happened. The lie got Jews tortured and killed for centuries, and popes spoke against it as early as the 1200s.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-drumont-testament",
+   "list": 49,
+   "title": "Le testament d’un antisémite",
+   "year": 1891,
+   "shelf": "hatred",
+   "by": "Édouard Drumont",
+   "shows": "More from the author of La France juive, written after his political movement stumbled.",
+   "mind": "He went on to start a daily newspaper, La Libre Parole, in 1892.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-chamberlain",
+   "list": 50,
+   "title": "Foundations of the Nineteenth Century",
+   "year": 1899,
+   "shelf": "hatred",
+   "by": "Houston Stewart Chamberlain",
+   "shows": "Rewrites the history of Europe as a struggle between races, with Germans on top.",
+   "mind": "He was Wagner’s son-in-law. Hitler admired him.",
+   "links": [
+    {
+     "label": "Our entry on the Censored page",
+     "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#chamberlain-foundations"
+    }
+   ]
+  },
+  {
+   "id": "read-protocols",
+   "list": 51,
+   "title": "The Protocols of the Elders of Zion",
+   "year": 1903,
+   "shelf": "hatred",
+   "by": "Unknown forger",
+   "shows": "Pretends to be the minutes of a secret Jewish plan to rule the world. It is a fake.",
+   "mind": "The Times of London showed in 1921 that much of it was copied from an 1864 French satire that had nothing to do with Jews.",
+   "links": [
+    {
+     "label": "Holocaust Museum history",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion"
+    },
+    {
+     "label": "Our entry on the Censored page",
+     "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#protocols-elders-zion"
+    }
+   ],
+   "also": [
+    "read-wolf"
+   ]
+  },
+  {
+   "id": "read-fritsch",
+   "list": 52,
+   "title": "Handbuch der Judenfrage (Handbook of the Jewish Question)",
+   "year": 1907,
+   "shelf": "hatred",
+   "by": "Theodor Fritsch",
+   "shows": "A collection of accusations against Jews, reprinted dozens of times.",
+   "mind": "The Nazis honored Fritsch as a teacher.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here."
+  },
+  {
+   "id": "read-world-unrest",
+   "list": 53,
+   "title": "The Cause of World Unrest",
+   "year": 1920,
+   "shelf": "hatred",
+   "by": "The Morning Post, London",
+   "shows": "Newspaper articles that blamed wars and revolutions on a Jewish plot, leaning on the forged Protocols.",
+   "mind": "Lucien Wolf answered it in 1921.",
+   "links": [],
+   "missing": "This is a history entry. The text is not posted here.",
+   "also": [
+    "read-wolf"
+   ]
+  },
+  {
+   "id": "read-international-jew",
+   "list": 54,
+   "title": "The International Jew",
+   "year": 1920,
+   "shelf": "hatred",
+   "by": "The Dearborn Independent, Henry Ford’s newspaper",
+   "shows": "Ford’s paper spread the forged Protocols and other false claims across America.",
+   "mind": "Ford publicly apologized in 1927 and closed the paper. The books kept circulating, including in Nazi Germany.",
+   "links": [
+    {
+     "label": "Holocaust Museum history",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-and-henry-fords-international-jew"
+    },
+    {
+     "label": "Our entry on the Censored page",
+     "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#dearborn-international-jew"
+    }
+   ],
+   "also": [
+    "read-wolf"
+   ]
+  },
+  {
+   "id": "read-wolf",
+   "list": 55,
+   "title": "The Myth of the Jewish Menace in World Affairs",
+   "year": 1921,
+   "shelf": "hatred",
+   "by": "Lucien Wolf",
+   "shows": "A British Jewish journalist takes the Protocols and the Morning Post articles apart, piece by piece, while they were still new.",
+   "mind": "Read this one to see how the forgery was caught.",
+   "links": [
+    {
+     "label": "Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/35711"
+    }
+   ],
+   "read": [
+    {
+     "id": "35711",
+     "label": "Read it here in full"
+    }
+   ],
+   "also": [
+    "read-protocols",
+    "read-world-unrest"
+   ],
+   "cover": "assets/covers/pg35711-historical.webp"
   }
  ]
 }

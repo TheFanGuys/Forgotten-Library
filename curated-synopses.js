@@ -2961,5 +2961,10 @@ export const curatedSynopses = {
   "detainee-hearing": "Senate testimony on how harsh methods used to train U.S. troops to resist torture ended up being used on prisoners.",
   "55343": "The American ambassador in Constantinople describes what he saw and was told as the Ottoman government destroyed its Armenian population.",
   "54899": "The first part of the Doctors’ Trial: testimony and Nazi records on deadly experiments on prisoners.",
-  "54905": "The end of the Doctors’ Trial, with the judgment that gave the world the Nuremberg Code, and the Milch case."
+  "54905": "The end of the Doctors’ Trial, with the judgment that gave the world the Nuremberg Code, and the Milch case.",
+  "zionism-future-palestine-1919": "Morris Jastrow, a Jewish scholar of the ancient Near East, argues against making Palestine a Jewish state. He says Jews are a religious community and not a nation, and that the country belongs to everyone who lives there.",
+  "63538": "Henry Morgenthau came to New York as an immigrant boy, made money in real estate and became U.S. ambassador to the Ottoman Empire. Chapter XIX explains why he, as a Jew, opposed Zionism.",
+  "67667": "Ahad Ha'am was a Zionist who argued with other Zionists. He wanted Palestine to be a center for Jewish culture first, and he doubted that a rush to build a state would save the Jews.",
+  "faith-strengthened-1851": "A Jewish scholar in the 1500s answers Christian arguments, verse by verse, and explains why Jews do not accept Jesus as the Messiah. This is the first English translation, printed in 1851.",
+  "35711": "Lucien Wolf, a British Jewish journalist, takes apart the claim of a secret Jewish plot to run the world. He shows that the Protocols of the Elders of Zion were a forgery while they were still new."
 };
