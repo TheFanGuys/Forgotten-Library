@@ -3,7 +3,8 @@
 // one belongs to. Paragraphs are counted the way book-load.js cuts a book, so a text must not change without running it again.
 import {shelves} from './book-shelves.js?v=shelves-5';
 
-export const picturedBooks = ('34501 34093 34110 55846 45493 51813 67284 55474 78603 26672 68844 34602 76930 63128 36064 68243 72042 65061 6745 13177 70339 64281 24682 26113 75361 ' +
+export const picturedBooks = ('54244 68706 41394 56113 42124 76850 68285 40411 63071 16900 67533 10998 62609 38415 42602 27687 54546 50696 54383 60277 48134 61732 67922 26354 15678 14248 79502 34877 47917 68118 38248 31415 47823 33941 51213 70980 28269 26151 40286 57548 24077 73658 78973 41749 20467 37596 58592 40796 47694 51393 ' +
+  '34501 34093 34110 55846 45493 51813 67284 55474 78603 26672 68844 34602 76930 63128 36064 68243 72042 65061 6745 13177 70339 64281 24682 26113 75361 ' +
   '43867 27257 65618 72062 66702 69019 48173 61123 58391 24855 56776 76260 71669 60765 15460 41851 22107 66616 34701 39033 67166 23991 23666 38321 26598 ' +
   '43604 71855 43574 20763 41668 58452 61150 62312 78854 20776 15147 20386 9550 23319 34822 ' +
   '20846 70226 42949 53854 38681 44215 39053 22766 23770 22298').split(' ');
@@ -43,7 +44,7 @@ function enlarge(row, src, name) {
   box.append(img, x); document.body.append(box); document.body.classList.add('locked'); addEventListener('keydown', key, true); x.focus({preventScroll: true});
 }
 
-export const captionOf = row => row.caption || (/^(?:fig|plate|no\b)/i.test(row.alt || '') ? row.alt : '');
+export const captionOf = row => (row.caption || (/^(?:fig|plate|no\b)/i.test(row.alt || '') ? row.alt : '')).replace(/\+([^+]{2,80})\+/g, '$1');
 function figure(id, row, marked) {
   const f = el('figure', 'pic'), b = el('button'), img = new Image(), src = pictureUrl(id, row);
   const says = captionOf(row), name = row.alt || row.caption || 'Picture from the book';

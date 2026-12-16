@@ -1,5 +1,123 @@
 // Curated rows for home.html. Reading paths were copied from the first home page (with each book's note); the rest are hand-picked.
 export const readingPaths = [
+  {
+    "key": "today",
+    "title": "Same fight, different century",
+    "tagline": "Old books about what people are still arguing over.",
+    "books": [
+      [
+        "6949",
+        "Inflation: what happened when France printed too much money."
+      ],
+      [
+        "59763",
+        "Tariffs: who asked for them, and who paid."
+      ],
+      [
+        "78634",
+        "How a few people shape what everyone thinks, by a man who did it for a living."
+      ],
+      [
+        "75467",
+        "The minimum wage, argued in 1907."
+      ],
+      [
+        "57819",
+        "Too much power in a few banks."
+      ],
+      [
+        "66164",
+        "What was really in the food, by the chemist who fought to clean it up."
+      ],
+      [
+        "33170",
+        "Tipping: somebody was already sick of it in 1916."
+      ],
+      [
+        "78460",
+        "Big Oil, 1911."
+      ],
+      [
+        "34901",
+        "Free speech, and why the unpopular opinion matters."
+      ],
+      [
+        "6456",
+        "Why people can look at the same news and see two different worlds."
+      ],
+      [
+        "43040",
+        "Cheap goods, and who really pays for them."
+      ],
+      [
+        "15776",
+        "How a hard peace can set up the next war."
+      ],
+      [
+        "60315",
+        "She went to Soviet Russia full of hope, and wrote down what she saw."
+      ],
+      [
+        "10855",
+        "Is there life on Mars? The argument in 1907."
+      ]
+    ]
+  },
+  {
+    "key": "still-useful",
+    "title": "Still useful today",
+    "tagline": "Grow it, build it, fix it, save it. The basics have not changed. Codes, safety rules and medical advice have, so check those first.",
+    "books": [
+      [
+        "43531",
+        "What to plant, when and how, crop by crop."
+      ],
+      [
+        "76930",
+        "Two plans for a full garden on one acre."
+      ],
+      [
+        "62530",
+        "Beating high grocery prices."
+      ],
+      [
+        "27257",
+        "Making your own power from a stream or an engine."
+      ],
+      [
+        "54244",
+        "How a septic system works, for a house beyond the sewer."
+      ],
+      [
+        "56113",
+        "Moving water to where it is needed."
+      ],
+      [
+        "71669",
+        "A house from first drawing to finished walls."
+      ],
+      [
+        "26598",
+        "How to dry lumber so it does not warp or crack."
+      ],
+      [
+        "62231",
+        "A thousand ways to make a living, from food stands to repair work."
+      ],
+      [
+        "8581",
+        "P. T. Barnum on money: stay out of debt and keep your word."
+      ],
+      [
+        "8554",
+        "A doctor talks you out of worrying."
+      ],
+      [
+        "64488",
+        "The Stoics, for keeping your head when things go wrong."
+      ]
+    ]
+  },
  {
   "key": "being-a-man",
   "title": "Being a Man",
