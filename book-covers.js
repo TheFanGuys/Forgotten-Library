@@ -1,4 +1,4 @@
-import {historicCovers} from './historic-covers.js?v=docs-1';
+import {historicCovers} from './historic-covers.js?v=list-1';
 import {illustratedCovers} from './illustrated-covers.js?v=documents-137';
 
 import {jacket} from './jacket.js?v=1';

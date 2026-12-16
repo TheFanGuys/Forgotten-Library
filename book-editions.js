@@ -568,5 +568,9 @@ export const bookEditions={
   "story-1833-2": "Boston: Hilliard, Gray and Company, 1833",
   "story-1833-3": "Boston: Hilliard, Gray and Company, 1833",
   "jacob-1729": "London: E. and R. Nutt and R. Gosling, 1729",
-  "bouvier-1856": "Philadelphia: Childs & Peterson, 1856"
+  "bouvier-1856": "Philadelphia: Childs & Peterson, 1856",
+  "zionism-future-palestine-1919": "New York: The Macmillan Company, 1919",
+  "63538": "Garden City: New York, Doubleday, Page & Company, 1922",
+  "67667": "London: George Routledge & Sons, 1922",
+  "35711": "New York: The Macmillan Company, 1921"
 };
