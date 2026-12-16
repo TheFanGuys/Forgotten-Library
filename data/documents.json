@@ -4969,8 +4969,13 @@
    "by": "Édouard Drumont",
    "shows": "A huge bestseller that blamed Jews for France’s troubles.",
    "mind": "It helped set the mood for the Dreyfus Affair, when a Jewish army officer was wrongly convicted of treason.",
-   "links": [],
-   "missing": "The freely available English Book One is partial and based on an abridged French edition."
+   "links": [
+    {
+     "label": "English Book One PDF from the translator (abridged 1890 edition)",
+     "url": "https://yewdanrouse.substack.com/p/pdf-jewish-france-book-one"
+    }
+   ],
+   "missing": "No complete English translation of the original 1886 edition was verified. The translator’s PDF covers Book One only, from the abridged 1890 popular edition."
   },
   {
    "id": "read-drumont-opinion",
