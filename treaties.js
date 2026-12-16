@@ -60,13 +60,13 @@ function art(r,alt=''){
   const s=SCANS[r.id];if(!s)return plate(r);
   const i=new Image();i.alt=alt&&s.alt;i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.replaceWith(plate(r));i.src=s.path;return i;
 }
-function card(r,{note}={}){
+function card(r,{note,why}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.title}, ${year(r)}, ${who(r)}`);
   const p=el('div','poster');p.append(art(r));if(r.internal)p.append(el('span','tag','Read here'));
   if(r.voice)p.append(el('span','tag voice',r.voice));
   c.append(p,el('div','cap',SCANS[r.id]?r.title:who(r)));
   if(note)c.append(el('div','cap note',note));
-  c.onclick=()=>openEntry(r);return c;
+  c.onclick=()=>openEntry(r,why);return c;
 }
 const PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
 const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
@@ -84,19 +84,19 @@ function renderHero(){
 }
 
 // ---- rows
-function addRow(title,list,{id,big=false,kick,tagline,notes=false}={}){
+function addRow(title,list,{id,big=false,kick,tagline,notes=false,why}={}){
   if(!list.length)return;
   const s=el('section','row'+(big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(big?' big':''));
   if(id){s.id=id;h.id=id+'-heading';s.setAttribute('aria-labelledby',h.id)}
   if(kick)tt.append(el('span','kick',kick));tt.append(h);if(tagline)tt.append(el('span','tagline',tagline));hd.append(tt);
-  rail.append(...list.map(r=>card(r,{note:notes?r.synopsis:''})));s.append(hd,rail);$('rows').append(s);
+  rail.append(...list.map(r=>card(r,{note:notes?r.synopsis:big&&why?why.get(r.id):'',why:why?.get(r.id)})));s.append(hd,rail);$('rows').append(s);
 }
 const inSection=label=>all.filter(r=>r.era===label).sort(byYear);
 function renderRows(){
   $('rows').replaceChildren();
   section(SECTIONS[0]);
   addRow('How the U.S. map was drawn',US_MAP.map(id=>byId.get(id)).filter(Boolean),{big:true,notes:true,kick:'In order',tagline:'Seven agreements that set or moved the nation’s borders.'});
-  for(const s of SECTIONS.slice(1))section(s);
+  mixForgottenRows('treaties',1,SECTIONS.slice(1).map(s=>()=>section(s)),pickedRow);
 }
 function section([id,label]){const l=inSection(label);addRow(label,l,id==='ukraine-nato'?{id,big:true,notes:true,kick:'Behind the news',tagline:'How it came to war, in both sides’ own documents and in date order. Each one says what is disputed.'}:{id,tagline:countOf(l)})}
 
@@ -117,7 +117,9 @@ function shell(label){
   sheet.classList.add('open');scrim.classList.add('open');document.body.classList.add('locked');setTimeout(()=>x.focus({preventScroll:true}),50);
 }
 const sourceName=r=>r.access==='scan'?'Open digitized scan':r.access==='record'?'Open source record':r.access==='news'?'Read the report':'Read source text';
-function openEntry(r){
+// Hand-picked rows, from section-rows.js. Each card carries the reason it was picked.
+function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
+function openEntry(r,why){
   shell(r.title);history.replaceState(null,'','#'+r.id);
   const s=SCANS[r.id],head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover'),info=el('div'),m=el('div','meta');
   if(s)bg.style.backgroundImage=`url("${s.path}")`;else if(covers[r.id])bg.style.backgroundImage=`url("${coverPath(r)}")`;else bg.style.background=sectionOf(r)?.[2]||'';
@@ -129,6 +131,7 @@ function openEntry(r){
   const src=link(read?'Open archival source':sourceName(r),r.source,read?'btn btn-more':'btn btn-play');if(src)a.append(src);
   if(r.transcript_source&&r.transcript_source!==r.source){const t=link('Open transcription',r.transcript_source,'btn btn-more');if(t)a.append(t)}
   body.append(a);if(!r.internal)body.append(el('p','access-note','This opens the source’s own website. It is not stored in the library.'));
+  if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   body.append(el('p','syn',r.synopsis));
   for(const [label,text,cls] of [['Why it matters',r.why,'why'],['What is disputed',r.debate,'why debate']])if(text){const w=el('div',cls);w.append(el('b',null,label),document.createTextNode(text));body.append(w)}
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};

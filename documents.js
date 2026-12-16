@@ -27,15 +27,15 @@ const count=n=>n+(n===1?' document':' documents'),longDate=s=>new Date(s+'T12:00
 let docs=[],news=[],byId=new Map();
 
 const PAGE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 15.500h7M9 8.500h3"/></svg>';
-function card(d){
+function card(d,{note,big}={}){
   const c=el('button','card'),p=el('div','poster'),plate=el('span','plate'),mark=el('span'),cap=el('div','cap');c.type='button';c.setAttribute('aria-label',d.title+', '+(d.year||longDate(d.date)));
   plate.style.setProperty('--tone',shelfOf(d)?.[2]||'#e2b45c');mark.innerHTML=PAGE;plate.append(el('span','yr',String(d.year||d.date.slice(0,4))),el('b',d.title.length>30?'long':'',d.title),mark);
   p.append(plate);if(d.cover){const i=new Image();i.alt='';i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>{i.onerror=()=>i.remove();i.src='./'+d.cover};i.src=thumb(d.cover);p.append(i)}
-  if(d.read)p.append(el('span','tag','Full text'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);c.onclick=()=>openDoc(d);return c;
+  if(d.read)p.append(el('span','tag','Full text'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);if(note&&big)c.append(el('div','cap note',note));c.onclick=()=>openDoc(d,note);return c;
 }
 function addRow(id,title,list,tagline,opts={}){
   const s=el('section','row'+(opts.big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(opts.big?' big':''));
-  s.id=id;h.id=id+'-heading';s.setAttribute('aria-labelledby',h.id);if(opts.kick)tt.append(el('span','kick',opts.kick));tt.append(h,el('span','tagline',tagline));hd.append(tt);fillRail(rail,list.map(d=>()=>card(d)));s.append(hd,rail);$('rows').append(s);
+  s.id=id;h.id=id+'-heading';s.setAttribute('aria-labelledby',h.id);if(opts.kick)tt.append(el('span','kick',opts.kick));tt.append(h,el('span','tagline',tagline));hd.append(tt);fillRail(rail,list.map(x=>()=>Array.isArray(x)?card(x[0],{note:x[1],big:opts.big}):card(x)));s.append(hd,rail);$('rows').append(s);
 }
 function addNews(){
   const s=el('section','row'),hd=el('div','row-head'),tt=el('div','ttl'),grid=el('div','news');s.id='news';
@@ -58,10 +58,11 @@ function shell(label){
 }
 function source(label,href,inside){const a=el('a','btn '+(inside?'btn-play in':'btn-more'),label);a.href=href;if(!inside){a.target='_blank';a.rel='noopener'}return a}
 const part=(title,text)=>{const w=el('div','why');w.append(el('b',null,title),document.createTextNode(text));return w};
-function openDoc(d){
+function openDoc(d,note){
   const body=shell(d.title);history.replaceState(null,'','#'+d.id);
   if(d.status)body.append(el('span','status',d.status));
   body.append(el('h2',null,d.title),el('div','by',d.official||[d.year,shelfOf(d)[1]].join(' · ')),el('p',null,d.shows));
+  if(note)body.append(part('Why it’s on this list',note));
   if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');body.append(w)}
   const box=el('div','sources');
   for(const r of d.read||[])box.append(source(r.label,'./read.html#read/'+r.id+'/1',true));
@@ -74,7 +75,7 @@ function openDoc(d){
   if(d.mind)body.append(part(d.status?'What people disagree about':'Also worth knowing',d.mind));
   if(d.checked)body.append(el('span','dated','Last checked '+longDate(d.checked)+'.'));
   const also=(d.also||[]).map(i=>byId.get(i)).filter(Boolean),near=also.length?also:d.shelf?inShelf(d.shelf).filter(x=>x!==d).slice(0,6):[];
-  if(near.length){const g=el('div','grid');g.append(...near.map(card));body.append(el('h3',null,also.length?'Goes with this':'More like this'),g)}
+  if(near.length){const g=el('div','grid');g.append(...near.map(x=>card(x)));body.append(el('h3',null,also.length?'Goes with this':'More like this'),g)}
 }
 function goTo(id){if($('search').classList.contains('open'))closeSearch();if(sheet.classList.contains('open'))closeSheet();const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);s.scrollIntoView({block:'start'})}
 function pills(){const w=el('div','pills eras');for(const [id,name] of SHELVES){const c=el('button','chip',name+' ('+inShelf(id).length+')');c.type='button';c.onclick=()=>goTo(id);w.append(c)}return w}
@@ -87,7 +88,7 @@ function runSearch(){
   const raw=$('q').value.trim(),terms=norm(raw).split(' ').filter(Boolean),out=$('results');out.replaceChildren();
   if(!terms.length){out.append(el('h3',null,'Browse by subject'),pills());return}
   const hits=[...news,...docs].map(d=>{let n=0;for(const t of terms){if(d._t.includes(t))n+=4;else if(d._x.includes(t))n+=1;else return null}return{d,n}}).filter(Boolean).sort((a,b)=>b.n-a.n).map(h=>h.d),lib=el('a','s-inside',`Search the whole library for “${raw}” ›`);lib.href='./home.html#search?'+new URLSearchParams({q:raw});
-  const h=hits.length?el('h3',null,count(hits.length)):el('div','empty','No matches. Try a name, an agency or a year.');h.setAttribute('role','status');const g=el('div','grid');g.style.marginBottom='22px';g.append(...hits.map(card));out.append(h,g,lib);
+  const h=hits.length?el('h3',null,count(hits.length)):el('div','empty','No matches. Try a name, an agency or a year.');h.setAttribute('role','status');const g=el('div','grid');g.style.marginBottom='22px';g.append(...hits.map(x=>card(x)));out.append(h,g,lib);
 }
 let wait;$('q').oninput=()=>{clearTimeout(wait);wait=setTimeout(runSearch,120)};$('q').onkeydown=e=>{if(e.key==='Enter')$('q').blur()};$('openSearch').onclick=openSearch;$('closeSearch').onclick=closeSearch;
 const top_=$('top'),onScroll=()=>top_.classList.toggle('solid',scrollY>20);addEventListener('scroll',onScroll,{passive:true});onScroll();
@@ -96,6 +97,6 @@ try{
   const res=await fetch('./data/documents.json',{cache:'no-cache'});if(!res.ok)throw Error('documents');({news,documents:docs}=await res.json());
   byId=new Map([...news,...docs].map(d=>[d.id,d]));for(const d of byId.values()){d._t=norm(d.title+' '+(d.official||''));d._x=norm([d.year||d.date,d.by,d.independent?'independent':'',d.shows,d.mind,d.where,shelfOf(d)?.[1],...(d.points||[])].join(' '))}
   $('rows').replaceChildren();addNews();addRow('start','Start with these',START.map(i=>byId.get(i)).filter(Boolean),'Some of the most asked about.',{big:true,kick:'The collection'});
-  for(const [id,name,,line] of SHELVES)addRow(id,name,inShelf(id),line);
+  mixForgottenRows('documents',2,SHELVES.map(([id,name,,line])=>()=>addRow(id,name,inShelf(id),line)),r=>addRow('picked-'+norm(r.title).replace(/ /g,'-'),r.title,r.picks.map(([id,note])=>[byId.get(id),note]).filter(([d])=>d),r.tagline,{big:r.big,kick:r.big?'Hand-picked':undefined}));
   document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go[b.dataset.go]());fromHash();addEventListener('hashchange',fromHash);
 }catch(e){console.error(e);$('rows').replaceChildren(el('p','empty','The documents could not load. Check your connection and reload.'))}

@@ -40,12 +40,12 @@ function art(r,alt=false){
   if(!r.cover)return plate(r);
   const i=new Image();i.alt=alt?`Original ${r.cover.kind||'cover'} of ${r.title}`:'';i.decoding='async';i.loading='lazy';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.replaceWith(plate(r));i.src=r.cover.path;return i;
 }
-function card(r,{note}={}){
+function card(r,{note,why}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.known}, ${r.year}, ${r.author}`);
   const p=el('div','poster');p.append(art(r));if(harm(r))p.append(el('span','tag','Discredited'));
   const cap=el('div','cap');cap.append(r.known+' ',el('span',null,String(r.year)));c.append(p,cap);
   if(note)c.append(el('div','cap note',note));
-  c.onclick=()=>openEntry(r);return c;
+  c.onclick=()=>openEntry(r,why);return c;
 }
 const PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
 const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
@@ -65,12 +65,12 @@ function renderHero(){
 }
 
 // ---- rows
-function addRow(title,list,{id,big=false,kick,tagline,notes=false}={}){
+function addRow(title,list,{id,big=false,kick,tagline,notes=false,why}={}){
   if(!list.length)return;
   const s=el('section','row'+(big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(big?' big':''));
   if(id){s.id=id;h.id=id+'-heading';s.setAttribute('aria-labelledby',h.id)}
   if(kick)tt.append(el('span','kick',kick));tt.append(h);if(tagline)tt.append(el('span','tagline',tagline));hd.append(tt);
-  rail.append(...list.map(r=>card(r,{note:notes?r.changed:''})));s.append(hd,rail);$('rows').append(s);
+  rail.append(...list.map(r=>card(r,{note:notes?r.changed:big&&why?why.get(r.id):'',why:why?.get(r.id)})));s.append(hd,rail);$('rows').append(s);
 }
 const inSection=label=>all.filter(r=>r.shelf===label).sort(byYear);
 const little=()=>all.filter(r=>r.lesser&&!harm(r)).sort(byYear);
@@ -78,7 +78,7 @@ function renderRows(){
   $('rows').replaceChildren();
   addRow('Reports that changed the rules',START.map(id=>byId.get(id)).filter(Boolean),{id:'start',big:true,notes:true,kick:'Start here',tagline:'One study, and what was different afterward.'});
   addRow('Powerful, but not well known',little(),{id:'little-known',tagline:countOf(little())+' most people have never heard of.'});
-  for(const [id,label] of SECTIONS){const l=inSection(label);addRow(label,l,{id,tagline:id==='harm'?'Influential and wrong. They are here because they shaped real laws.':countOf(l)})}
+  mixForgottenRows('studies',2,SECTIONS.map(([id,label])=>()=>{const l=inSection(label);addRow(label,l,{id,tagline:id==='harm'?'Influential and wrong. They are here because they shaped real laws.':countOf(l)})}),pickedRow);
 }
 
 // ---- sheets
@@ -97,7 +97,9 @@ function shell(label){
   const x=el('button','close');x.type='button';x.setAttribute('aria-label','Close');x.innerHTML=X;x.onclick=closeSheet;sheet.append(x);
   sheet.classList.add('open');scrim.classList.add('open');document.body.classList.add('locked');setTimeout(()=>x.focus({preventScroll:true}),50);
 }
-function openEntry(r){
+// Hand-picked rows, from section-rows.js. Each card carries the reason it was picked.
+function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
+function openEntry(r,why){
   shell(r.known);history.replaceState(null,'','#'+r.id);
   const head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover'),info=el('div'),m=el('div','meta');
   if(r.cover)bg.style.backgroundImage=`url("${r.cover.path}")`;else bg.style.background=sectionOf(r)?.[2]||'';
@@ -108,6 +110,7 @@ function openEntry(r){
   if(r.internal){const n=link('',r.internal,'btn btn-play');n.innerHTML=PLAY+'Read now';a.append(n)}
   const src=link(r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
     body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${gut?'Project Gutenberg':'the Internet Archive'}.`));
+  if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   for(const [label,text,cls] of [['What it found',r.found,'why'],['What it changed',r.changed,'why changed'],['What critics say',r.debate,'why debate']]){const w=el('div',cls);w.append(el('b',null,label==='What it found'&&harm(r)?'What it claimed':label),document.createTextNode(text));body.append(w)}
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
   if(r.title!==r.known)fact('Full title',r.title);fact('By',r.author);fact('Year',String(r.year));
