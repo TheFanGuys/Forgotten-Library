@@ -8,8 +8,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
-<link rel="stylesheet" href="./stream.css?v=2">
+<link rel="stylesheet" href="./stream.css?v=3">
 <link rel="stylesheet" href="./inside-search.css?v=2">
+<link rel="preload" as="fetch" href="./library.json" crossorigin>
+<link rel="modulepreload" href="./library.js?v=1">
+<link rel="modulepreload" href="./jacket.js?v=1">
 </head>
 <body>
 <header class="top" id="top"><div class="bar">
@@ -34,30 +37,31 @@
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 
 <script type="module">
-import {historicCovers} from './historic-covers.js?v=docs-1';
-import {illustratedCovers} from './illustrated-covers.js?v=free-1';
-import {curatedSynopses} from './curated-synopses.js?v=docs-1';
-import {bookCover} from './book-covers.js?v=docs-1';
+import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
+import {jacket} from './jacket.js?v=1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=1';
 import {pdfButton} from './book-pdf.js?v=2';
 import {bookEditions} from './book-editions.js?v=docs-1';
 import {addedBatches} from './just-added.js?v=law-1';
-import {insideSearch} from './inside-search.js?v=3';
+import {insideSearch} from './inside-search.js?v=4';
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
 if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title;}
 
-const catalog=await (await fetch('./catalog.json')).json();
-const byId=new Map(catalog.map(b=>[String(b.id),b]));
+const {books:catalog,covers,byId}=await getLibrary();
+// The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
+let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=docs-1').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
+function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
 
 // Shelf names: fold spelling variants together for display only (catalog unchanged).
 const fold={'fine arts':'Fine Arts','world history':'World History','ancient civilizations':'Ancient Civilizations','government & law':'Government & Law','government and law':'Government & Law','astronomy':'Astronomy & Mathematics','astronomy and mathematics':'Astronomy & Mathematics','botany':'Botany & Gardening','gardening':'Botany & Gardening','horticulture':'Botany & Gardening','botanical medicine':'Medicine','earth science':'Natural History','zoology':'Natural History','schools':'Education','physics and chemistry':'Science','religion':'Christianity & Religion','christianity':'Christianity & Religion','strategy':'Strategy & War','printing':'Arts and crafts','treaties':'Government & Law'};
 const shelfOf=b=>fold[(b.subject||'').toLowerCase()]||b.subject||'Other';
 
 const BIBLE={id:'bible',title:'The Holy Bible',author:'King James Version',external:'https://www.gutenberg.org/ebooks/10',synopsis:'The Old Testament traces creation, the history of Israel, and its law, poetry, and prophets. The New Testament recounts the life and teachings of Jesus, follows the early church, and includes letters to Christian communities.'};
-const cover=b=>historicCovers[b.id]||illustratedCovers[b.id]||null;
-const isOriginal=b=>!!historicCovers[b.id];
+const cover=b=>covers.get(b.id)||null;
+const isOriginal=b=>!!covers.get(b.id)?.original;
+const coverBadge=b=>covers.get(b.id).titlePage?'ORIGINAL TITLE PAGE':'ORIGINAL COVER';
 // The timeline. Each era runs from its first year up to the next one's.
 const ERAS=[['ancient','Ancient world',-Infinity,'Before 500'],['medieval','Medieval',500,'500–1499'],['early-modern','Early modern',1500,'1500–1699'],['enlightenment','Enlightenment',1700,'1700–1799'],['industrial','Industrial age',1800,'1800–1899'],['early-20th','Early 20th century',1900,'1900–1919'],['modern','1920 and later',1920,'Newer reports and studies']].map(([id,label,from,years],i)=>({id,label,from,years,art:i<6?`./assets/era-${i}.webp`:''}));
 const eraOf=b=>Number.isFinite(b.year)?ERAS.findLast(e=>b.year>=e.from):null;
@@ -82,12 +86,11 @@ const shortTitle=t=>t.split(/[:;]|, or |; or /i)[0].trim();
 const day=Math.floor(Date.now()/864e5);
 function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
 function shuffle(a,seed){const r=rng(seed),x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
-const coversFirst=list=>[...list.filter(isOriginal),...list.filter(b=>!isOriginal(b)&&illustratedCovers[b.id]),...list.filter(b=>!cover(b))];
+const coversFirst=list=>[...list.filter(isOriginal),...list.filter(b=>!isOriginal(b)&&cover(b)),...list.filter(b=>!cover(b))];
 
 function poster(b,{tag}={}){
   const p=el('div','poster');const c=cover(b);
-  if(c){const img=new Image();img.alt='';img.loading='lazy';img.decoding='async';img.onload=()=>img.classList.add('ok');img.onerror=()=>{img.replaceWith(bookCover(b))};img.src='./'+c.path;p.append(img)}
-  else p.append(bookCover(b));
+  p.append(c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
   if(tag)p.append(el('span','tag',tag));
   return p;
 }
@@ -103,22 +106,23 @@ const playIcon='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13
 // ---- hero
 function renderHero(){
   const short=b=>shortTitle(b.title).length<=34;
-  const pool=catalog.filter(b=>isOriginal(b)&&curatedSynopses[b.id]&&short(b));
+  const pool=catalog.filter(b=>isOriginal(b)&&short(b));
   const b=pool[day%pool.length]||catalog[0];const c=cover(b);
   const h=$('hero');h.innerHTML='';
-  const bg=el('div','hero-bg');if(c)bg.style.backgroundImage=`url("./${c.path}")`;h.append(bg);
+  const bg=el('div','hero-bg');if(c)bg.style.backgroundImage=`url("${thumb(c.path)}")`;h.append(bg);
   const inner=el('div','hero-inner'),cv=el('div','hero-cover');
-  if(c){const i=new Image();i.src='./'+c.path;i.alt='';cv.append(i)}else cv.append(bookCover(b));
+  if(c){const i=new Image();i.src='./'+c.path;i.alt='';i.fetchPriority='high';cv.append(i)}else cv.append(jacket(b));
   const t=el('div','hero-text');
   const k=el('div','kicker');k.append(el('b',null,'F'),document.createTextNode('Today’s pick'));
   const m=el('div','meta');
   m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)),el('span',null,shelfOf(b)));
-  if(isOriginal(b))m.append(el('span','badge gold',/title page|first page/i.test(historicCovers[b.id]?.edition||'')?'ORIGINAL TITLE PAGE':'ORIGINAL COVER'));
+  if(isOriginal(b))m.append(el('span','badge gold',coverBadge(b)));
   const a=el('div','actions');
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+'Read';play.onclick=()=>remember(b);
   const more=el('button','btn btn-more');more.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>More info';more.onclick=()=>openBook(b);
   a.append(play,more);
-  t.append(k,el('h1',null,shortTitle(b.title)),m,el('p',null,curatedSynopses[b.id]),a);
+  const syn=el('p');syn.style.minHeight='4.35em';putSynopsis(syn,b);
+  t.append(k,el('h1',null,shortTitle(b.title)),m,syn,a);
   inner.append(cv,t);h.append(inner);
 }
 
@@ -152,13 +156,14 @@ function addRow(title,items,{top10=false,big=false,tag,seeAll,limit=24,tagline,k
   if(seeAll&&list.length>limit){const a=el('button','see',`See all ${list.length} ›`);a.onclick=()=>openShelf(title,books);hd.append(a)}
   const r=el('div','rail'+(top10?' top10':'')+(big?' big':''));
   r._fill=()=>{
-    list.slice(0,limit).forEach(([b,note],i)=>{
-      if(top10){const c=card(b);c.prepend(el('span','rank',String(i+1)));r.append(c)}
-      else r.append(card(b,{tag:typeof tag==='function'?tag(b):tag,note,big}));
+    const makers=list.slice(0,limit).map(([b,note],i)=>()=>{
+      if(top10){const c=card(b);c.prepend(el('span','rank',String(i+1)));return c}
+      return card(b,{tag:typeof tag==='function'?tag(b):tag,note,big});
     });
-    if(seeAll&&list.length>limit){const m=el('button','more-tile',`See all\n${list.length} books ›`);m.style.whiteSpace='pre-line';m.onclick=()=>openShelf(title,books);r.append(m)}
+    if(seeAll&&list.length>limit)makers.push(()=>{const m=el('button','more-tile',`See all\n${list.length} books ›`);m.style.whiteSpace='pre-line';m.onclick=()=>openShelf(title,books);return m});
+    fillRail(r,makers);
   };
-  s.append(hd,r);rowsEl.append(s);io.observe(r);
+  s._fill=r._fill;s.append(hd,r);rowsEl.append(s);io.observe(s);
 }
 function pathItems(p){
   const items=p.books.map(([id,note])=>[byId.get(id),note]).filter(([b])=>b);
@@ -167,7 +172,7 @@ function pathItems(p){
 }
 function addBillboard(kick,title,text,books,{button='Explore the collection',onOpen}={}){
   const shown=books.filter(cover).slice(0,3);if(!shown.length)return;
-  const s=el('section','billboard');const bg=el('div','bb-bg');bg.style.backgroundImage=`url("./${cover(shown[0]).path}")`;
+  const s=el('section','billboard');const bg=el('div','bb-bg');bg.style.backgroundImage=`url("${thumb(cover(shown[0]).path)}")`;
   const cs=el('div','bb-covers');shown.slice(0,2).forEach(b=>cs.append(poster(b)));
   const t=el('div');t.append(el('span','kick',kick),el('h2',null,title),el('p',null,text));
   const go=el('button','btn btn-play',button);go.onclick=onOpen||(()=>openShelf(title,books));t.append(go);
@@ -237,11 +242,11 @@ function sheetShell(){
 function openBook(b,note){
   sheetShell();if(!b.external)history.replaceState(null,'','#book/'+b.id);
   const c=cover(b),head=el('div','d-head');
-  const bg=el('div','bgimg');if(c)bg.style.backgroundImage=`url("./${c.path}")`;head.append(bg);
-  const cv=el('div','d-cover');if(c){const i=new Image();i.src='./'+c.path;i.alt='';cv.append(i)}else cv.append(bookCover(b));
+  const bg=el('div','bgimg');if(c)bg.style.backgroundImage=`url("${thumb(c.path)}")`;head.append(bg);
+  const cv=el('div','d-cover');if(c){const i=new Image();i.alt='';cv.style.background=`center/cover url("${thumb(c.path)}")`;i.src='./'+c.path;cv.append(i)}else cv.append(jacket(b));
   const info=el('div');info.append(el('h2',null,b.title),el('div','by',b.author||'Author unknown'));
   const m=el('div','meta');m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)));
-  if(isOriginal(b))m.append(el('span','badge gold',/title page|first page/i.test(historicCovers[b.id]?.edition||'')?'ORIGINAL TITLE PAGE':'ORIGINAL COVER'));else if(illustratedCovers[b.id])m.append(el('span','badge','ILLUSTRATED'));
+  if(isOriginal(b))m.append(el('span','badge gold',coverBadge(b)));else if(c)m.append(el('span','badge','ILLUSTRATED'));
   m.append(el('span','badge','PUBLIC DOMAIN'));info.append(m);
   head.append(cv,info);sheet.append(head);
   const body=el('div','d-body'),a=el('div','actions');
@@ -252,8 +257,7 @@ function openBook(b,note){
   if(b.download){const d=el('a','btn btn-more','Text file');d.href=b.download;d.rel='noopener';a.append(d)}
   body.append(a);
   if(note){const w=el('div','why');w.append(el('b',null,b.external?'Suggested passages':'Why it’s on this list'),document.createTextNode(note));body.append(w)}
-  const syn=b.synopsis||curatedSynopses[b.id];
-  if(syn)body.append(el('p','syn',syn));
+  const syn=el('p','syn');body.append(syn);putSynopsis(syn,b);
   if(b.external){sheet.append(body);return}
   const f=el('dl','facts');
   const fact=(k,v)=>{if(!v)return;f.append(el('dt',null,k));const dd=el('dd');if(v instanceof Node)dd.append(v);else dd.textContent=v;f.append(dd)};
@@ -262,8 +266,7 @@ function openBook(b,note){
   fact('Shelf',shelfOf(b));
   if(b.words)fact('Length',`${b.words.toLocaleString()} words · about ${readTime(b.words)}`);
   fact('Edition',bookEditions[b.id]);
-  const h=historicCovers[b.id];
-  if(h?.source){const l=el('a',null,/title page|first page/i.test(h.edition||'')?'Original title page':'Original cover');l.href=h.source;l.target='_blank';l.rel='noopener';fact('Cover',l)}
+  if(isOriginal(b)&&c.source){const h=c,l=el('a',null,c.titlePage?'Original title page':'Original cover');l.href=h.source;l.target='_blank';l.rel='noopener';fact('Cover',l)}
   if(b.source){const l=el('a',null,/gutenberg\.org/.test(b.source)?'Project Gutenberg':'Source');l.href=b.source;l.target='_blank';l.rel='noopener';fact('Text from',l)}
   body.append(f);
   const au=firstAuthor(b.author),same=au?catalog.filter(x=>x.id!==b.id&&firstAuthor(x.author)===au):[];
@@ -348,7 +351,7 @@ const top=$('top');
 const onScroll=()=>{top.classList.toggle('solid',scrollY>40)};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-renderHero();renderRows();
+renderHero();renderRows();getSynopses();
 function fromHash(){
   const m=location.hash.match(/^#book\/([\w-]+)/);if(m&&byId.get(m[1])){openBook(byId.get(m[1]));return}
   const cut=location.hash.indexOf('?'),p=new URLSearchParams(cut<0?'':location.hash.slice(cut+1));

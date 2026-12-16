@@ -17,7 +17,7 @@ img{display:block}
 /* header */
 .top{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top);transition:background .25s;background:linear-gradient(rgba(0,0,0,.55),transparent)}
 .bar{display:flex;align-items:center;gap:14px;padding:10px var(--pad)}
-.top.solid{background:rgba(11,11,13,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top.solid{background:rgba(11,11,13,.97)}
 .logo{font:700 19px/1 var(--serif);letter-spacing:.06em;color:var(--red);text-transform:uppercase;white-space:nowrap}
 .logo small{display:block;font:600 9px/1 var(--sans);letter-spacing:.32em;color:var(--gold);margin-top:4px}
 .nav{display:flex;gap:18px;margin-left:18px;font-size:14px;color:#ddd}
@@ -52,7 +52,7 @@ img{display:block}
 .btn svg{width:20px;height:20px}
 .btn-play{background:#fff;color:#000}
 .btn-play:active{background:#ddd}
-.btn-more{background:rgba(109,109,110,.55);color:#fff;backdrop-filter:blur(6px)}
+.btn-more{background:rgba(109,109,110,.55);color:#fff}
 .btn-more:active{background:rgba(109,109,110,.35)}
 @media (max-width:760px){
   .hero{min-height:auto}
@@ -64,7 +64,8 @@ img{display:block}
 
 /* rows */
 main{position:relative;z-index:1;padding-bottom:80px}
-.row{margin:6px 0 26px}
+/* Shelves far off screen are not drawn until they come near. */
+.row{margin:6px 0 26px;content-visibility:auto;contain-intrinsic-size:auto 250px}
 .row-head{display:flex;align-items:baseline;gap:12px;padding:0 var(--pad);margin-bottom:10px}
 .row h2{margin:0;font:700 clamp(17px,2.2vw,22px)/1.2 var(--sans)}
 .row-head .see{font-size:13px;color:var(--gold);font-weight:600;margin-left:auto;white-space:nowrap}
@@ -89,7 +90,7 @@ main{position:relative;z-index:1;padding-bottom:80px}
 .row-head .ttl{min-width:0}
 .kick{display:block;font:700 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
 /* big spotlight rows */
-.row.big{margin:18px 0 34px;padding:22px 0 8px;background:linear-gradient(180deg,rgba(200,38,47,.13),transparent 70%)}
+.row.big{contain-intrinsic-size:auto 460px;margin:18px 0 34px;padding:22px 0 8px;background:linear-gradient(180deg,rgba(200,38,47,.13),transparent 70%)}
 .row.big h2{font:700 clamp(24px,4.6vw,34px)/1.1 var(--serif)}
 .rail.big .card{width:calc(var(--poster)*1.62)}
 .rail.big .poster{border-radius:7px}

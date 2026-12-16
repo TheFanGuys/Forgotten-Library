@@ -1,7 +1,8 @@
 // The reading page. Addresses look like read.html#read/<book>/<page>/<note>/<panel>?find=words&m=0
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
-import {loadBook} from './book-load.js?v=2';
+import {openBook} from './book-load.js?v=3';
+import {findBook} from './library.js?v=1';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
@@ -18,20 +19,19 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 // ---- what the book needs. Covers, notes and picture lists are large, so the text never waits for them.
 const once = f => { let p; return () => p ||= f().catch(e => { p = undefined; throw e; }); };
-const getCatalog = once(async () => { const r = await fetch('./catalog.json', {cache: 'no-cache'}); if (!r.ok) throw Error('The catalog could not load'); return r.json(); });
 const getExtras = once(async () => {
   const [covers, editions, notes, plates, figures, gallery, pdf] = await Promise.all([
-    import('./book-covers.js?v=docs-137'), import('./book-editions.js?v=docs-1'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
+    import('./book-covers.js?v=fast-1'), import('./book-editions.js?v=docs-1'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
     import('./edition-figures.js?v=moths-1'), import('./edition-gallery.js?v=plain-words-1'), import('./book-pdf.js?v=2')]);
   return {bookCover: covers.bookCover, editions: editions.bookEditions, cards: notes.cards, plates: plates.plates, figures: figures.editionFigures, gallery: gallery.editionGallery, pdfButton: pdf.pdfButton};
 });
-let loaded = null; // {id, promise}
+let loaded = null; // {id, data}
 function load(book) {
-  if (loaded?.id === book.id) return loaded.promise;
-  const promise = loadBook(book);
-  loaded = {id: book.id, promise};
-  promise.catch(() => { if (loaded?.promise === promise) loaded = null; });
-  return promise;
+  if (loaded?.id === book.id) return loaded.data;
+  const data = openBook(book);
+  loaded = {id: book.id, data};
+  data.full.catch(() => { if (loaded?.data === data) loaded = null; });
+  return data;
 }
 
 // ---- drawing the text
@@ -101,14 +101,14 @@ async function openMore(part) {
   const b = book, body = openSheet('Book details and downloads');
   body.append(el('h2', '', b.title), el('div', 'by', [b.author, years(b.year)].filter(Boolean).join(' · ')));
   const wait = el('p', 'r-said', 'Loading…'); body.append(wait);
-  let x; try { x = await getExtras(); } catch { wait.textContent = 'The details could not load. Close this and try again.'; return; }
+  let x, whole; try { [x, whole] = await Promise.all([getExtras(), data.full]); } catch { wait.textContent = 'The details could not load. Close this and try again.'; return; }
   if (!body.isConnected || book !== b) return;
   wait.remove();
   if (pdf?.id !== b.id) {
     pdf?.button.release(); if (textUrl) URL.revokeObjectURL(textUrl);
     const scan = x.bookCover(b).querySelector('img')?.getAttribute('src') || '';
-    pdf = {id: b.id, button: x.pdfButton(b, {className: 'btn btn-play', edition: x.editions[b.id] || '', coverSrc: scan, text: async () => new TextDecoder().decode((await load(b)).raw)})};
-    textUrl = URL.createObjectURL(new Blob([data.raw], {type: 'text/plain;charset=utf-8'}));
+    pdf = {id: b.id, button: x.pdfButton(b, {className: 'btn btn-play', edition: x.editions[b.id] || '', coverSrc: scan, text: () => whole.raw.text()})};
+    textUrl = URL.createObjectURL(new Blob([whole.raw], {type: 'text/plain;charset=utf-8'}));
   }
   const actions = el('div', 'actions'), text = el('a', 'btn btn-more', 'Text file'), source = el('a', 'btn btn-more', 'Source');
   text.href = textUrl; text.download = (/^\d+$/.test(b.id) ? 'pg' : '') + b.id + '.txt';
@@ -159,9 +159,12 @@ function openFind(query = '') {
   const body = openSheet('Find in this book'), form = el('form', 'r-ask'), input = el('input'), said = el('p', 'r-said'), list = el('ol', 'r-hits');
   input.type = 'search'; input.value = query; input.placeholder = 'A word or phrase'; input.enterKeyHint = 'search'; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Word or phrase'); said.setAttribute('role', 'status');
   const go = el('button', 'btn btn-play', 'Find'); form.append(input, go); body.append(el('h2', '', 'Find in this book'), form, said, list);
-  const run = () => {
+  const from = data;
+  const run = async () => {
     const q = input.value.trim(); list.replaceChildren(); if (!q) { said.textContent = ''; return; }
-    const found = findInBook(data.chunks, q, 100);
+    // A very large book may still be arriving.
+    if (!from.whole) { said.textContent = 'Getting the rest of the book…'; try { await from.full; } catch (e) { said.textContent = e.message; return; } if (!form.isConnected || input.value.trim() !== q) return; }
+    const found = findInBook(from.whole.chunks, q, 100);
     said.textContent = !found.hits.length ? 'Not found in this book.' : (found.kind === 'phrase' ? count(found.total, 'match', 'matches') : count(found.total, 'place') + ' with these words close together') + (found.total > found.hits.length ? '. Showing ' + found.hits.length + '.' : '.');
     list.append(...found.hits.map(h => { const li = el('li'), a = el('a'); a.href = address(book.id, h.section, '?' + new URLSearchParams({find: q, m: h.match})); a.append(el('small', '', 'Page ' + h.section), h.before ? '…' : '', marked(h.text, h.marks, {collapse: true}), h.after ? '…' : ''); li.append(a); return li; }));
   };
@@ -233,16 +236,19 @@ async function route() {
   const query = !note && params.get('find')?.trim() || '';
   if (book?.id !== id) { $('body').replaceChildren(); $('head').hidden = $('rBar').hidden = $('end').hidden = true; $('wait').hidden = false; $('wait').textContent = 'Opening book…'; $('openFind').disabled = $('openMore').disabled = true; $('rName').textContent = ''; book = data = null; }
   $('related').hidden = true; $('findBar').hidden = !query; root.classList.toggle('finding', !!query); setBack(id);
-  let b, d, x;
-  try { b = (await getCatalog()).find(r => String(r.id) === id); } catch (e) { if (mine === turn) failed(e.message + '. '); return; }
+  let b, d, x, section;
+  try { b = await findBook(id); } catch (e) { if (mine === turn) failed(e.message + '. '); return; }
   if (mine !== turn) return;
   if (!b) { document.title = 'Book not found · The Forgotten Library'; failed('That book isn’t in the library. ', false); return; }
   $('rName').textContent = b.title; document.title = (preview ? 'PREVIEW · ' : '') + b.title + ' · The Forgotten Library';
-  try { d = await load(b); if (note) x = await getExtras(); } catch (e) { if (mine === turn) failed(e.message + ' '); return; }
+  let total, want;
+  try {
+    d = load(b); await d.known; total = d.total; want = Math.max(1, Math.min(total, Math.floor(Number(number)) || 1));
+    if (book?.id === id && !d.whole) $('pageLabel').textContent = 'Opening page ' + want + '…';
+    section = await d.section(want); if (note) x = await getExtras();
+  } catch (e) { if (mine === turn) failed(e.message + ' '); return; }
   if (mine !== turn) return;
-  book = b; data = d; const total = d.chunks.length;
-  page = Math.max(1, Math.min(total, Math.floor(Number(number)) || 1));
-  const section = d.chunks[page - 1], body = $('body');
+  book = b; data = d; page = want; const body = $('body');
   let passage = null, found = null;
   if (query) found = findInSection(section, query);
   const list = blocks(section, d.width, found?.ranges);
@@ -282,7 +288,7 @@ $('findDone').onclick = e => {
 };
 
 // ---- turning pages
-const go = n => { if (book && n >= 1 && n <= data.chunks.length && n !== page) { document.activeElement?.blur?.(); location.hash = address(book.id, n); } };
+const go = n => { if (book && n >= 1 && n <= data.total && n !== page) { document.activeElement?.blur?.(); location.hash = address(book.id, n); } };
 $('prev').onclick = () => go(page - 1); $('next').onclick = $('endNext').onclick = () => go(page + 1); $('part').onchange = () => go(Number($('part').value));
 addEventListener('keydown', e => {
   if (e.key === 'Escape') { closeSheet(); return; }
