@@ -935,12 +935,24 @@
    "title": "The Epstein records",
    "year": 2024,
    "shelf": "rights",
-   "shows": "Court and government records released by the Justice Department.",
-   "mind": "A name in an address book or flight log is not proof of anything. We link only to official releases and keep no list of names.",
+   "shows": "Court and government records released by the Justice Department. Start with its 2020 review of the federal non-prosecution agreement and how prosecutors handled victim notification.",
+   "mind": "A name in an address book or flight log is not proof of anything. The PDF hosted here is the public executive summary, not the full internal report. We do not publish lists of names from raw files.",
    "links": [
     {
-     "label": "Justice Department",
+     "label": "Read or download here: DOJ review of the 2007 non-prosecution agreement (public executive summary, PDF)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-opr-executive-summary-2020.pdf"
+    },
+    {
+     "label": "Original DOJ copy of the executive summary (PDF)",
+     "url": "https://www.justice.gov/d9/press-releases/attachments/2020/11/12/epstein._executive_summary.pdf"
+    },
+    {
+     "label": "Justice Department’s Epstein Library",
      "url": "https://www.justice.gov/epstein"
+    },
+    {
+     "label": "DOJ’s 2019 federal court records index",
+     "url": "https://www.justice.gov/epstein/doj-disclosures/court-records-united-states-v-epstein-no-119-cr-00490-sdny-2019"
     }
    ],
    "also": [
