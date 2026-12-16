@@ -1,4 +1,5 @@
 // The Documents page, built from data/documents.json. "news" is current documents; "documents" is the collection by subject.
+import {thumb,fillRail} from './library.js?v=1';
 const $=id=>document.getElementById(id);
 const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
 if(/preview/i.test(location.pathname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title}
@@ -29,12 +30,12 @@ const PAGE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 function card(d){
   const c=el('button','card'),p=el('div','poster'),plate=el('span','plate'),mark=el('span'),cap=el('div','cap');c.type='button';c.setAttribute('aria-label',d.title+', '+(d.year||longDate(d.date)));
   plate.style.setProperty('--tone',shelfOf(d)?.[2]||'#e2b45c');mark.innerHTML=PAGE;plate.append(el('span','yr',String(d.year||d.date.slice(0,4))),el('b',d.title.length>30?'long':'',d.title),mark);
-  p.append(plate);if(d.cover){const i=new Image();i.alt='';i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.remove();i.src='./'+d.cover;p.append(i)}
+  p.append(plate);if(d.cover){const i=new Image();i.alt='';i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>{i.onerror=()=>i.remove();i.src='./'+d.cover};i.src=thumb(d.cover);p.append(i)}
   if(d.read)p.append(el('span','tag','Full text'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);c.onclick=()=>openDoc(d);return c;
 }
 function addRow(id,title,list,tagline,opts={}){
   const s=el('section','row'+(opts.big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(opts.big?' big':''));
-  s.id=id;h.id=id+'-heading';s.setAttribute('aria-labelledby',h.id);if(opts.kick)tt.append(el('span','kick',opts.kick));tt.append(h,el('span','tagline',tagline));hd.append(tt);rail.append(...list.map(card));s.append(hd,rail);$('rows').append(s);
+  s.id=id;h.id=id+'-heading';s.setAttribute('aria-labelledby',h.id);if(opts.kick)tt.append(el('span','kick',opts.kick));tt.append(h,el('span','tagline',tagline));hd.append(tt);fillRail(rail,list.map(d=>()=>card(d)));s.append(hd,rail);$('rows').append(s);
 }
 function addNews(){
   const s=el('section','row'),hd=el('div','row-head'),tt=el('div','ttl'),grid=el('div','news');s.id='news';

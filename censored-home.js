@@ -31,6 +31,8 @@ const recordOnly=b=>!b.buy.length&&b.access==='record';
 const coversFirst=l=>[...l.filter(b=>b.original&&!recordOnly(b)),...l.filter(b=>!b.original&&!recordOnly(b)),...l.filter(recordOnly)];
 const mix=(l,n)=>coversFirst(shuffle(l,day+n));
 const artPath=b=>b.art?'./assets/censored-covers/'+b.art.file:'';
+// Shelves show the small copies; an opened book shows the full cover.
+const thumb=b=>artPath(b).replace('./assets/','./assets/thumbs/').replace(/\.(?:png|jpe?g)$/i,'.webp');
 
 // ---- my list (same saved stars as before, on this device)
 const FK='forgotten-library-special-favorites-v1';
@@ -42,7 +44,7 @@ const myList=()=>saved().map(id=>byId.get(id)).filter(Boolean).reverse();
 function plain(b){const p=el('span','poster plain');p.style.cssText=`position:absolute;inset:0;--j:${Array.from(b.title).reduce((v,c)=>v+c.charCodeAt(0),0)%360}`;p.append(el('small',null,b.room),el('b',null,b.title),el('small',null,b.author));return p}
 function poster(b,lazy=true){
   const p=el('div','poster');if(!b.art){p.append(plain(b));return p}
-  const i=new Image();i.alt='';if(lazy)i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.replaceWith(plain(b));i.src=artPath(b);p.append(i);return p;
+  const i=new Image();i.alt='';if(lazy)i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>{i.onerror=()=>i.replaceWith(plain(b));i.src=artPath(b)};i.src=thumb(b);p.append(i);return p;
 }
 function card(b,{note}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',b.title+', '+b.byline);c.append(poster(b));
@@ -60,7 +62,7 @@ function link(a,cls,text){const n=el('a',cls,text||a.textContent.trim());n.href=
 function renderHero(){
   const pool=['ulysses','darwin','flaubert-madame-bovary','twain-huckleberry-finn','stowe-uncle-toms-cabin','paine-age-of-reason','sinclair-jungle','zamyatin-we','remarque-all-quiet-western-front','thoreau-civil-disobedience','machiavelli-prince','bly-ten-days-mad-house','joyce-dubliners','tarbell-standard-oil','baudelaire-fleurs','walker-appeal','well-of-loneliness','wilde-dorian-gray','erasmus-praise-folly','whitman-leaves'].map(id=>byId.get(id)).filter(b=>b&&b.read.length&&b.art);
   const b=pool[day%pool.length]||all[0],h=$('hero');h.innerHTML='';
-  const bg=el('div','hero-bg');bg.style.backgroundImage=`url("${artPath(b)}")`;
+  const bg=el('div','hero-bg');bg.style.backgroundImage=`url("${thumb(b)}")`;
   const inner=el('div','hero-inner'),cv=el('div','hero-cover'),i=new Image();i.src=artPath(b);i.alt='';cv.append(i);
   const t=el('div','hero-text'),k=el('div','kicker');k.append(el('b',null,'F'),document.createTextNode('Censored · Today’s pick'));
   const m=el('div','meta');m.append(el('span',null,b.author),el('span',null,b.year));if(b.original)m.append(el('span','badge gold',coverBadge(b)));
@@ -83,11 +85,11 @@ function addRow(title,list,{top10=false,big=false,notes=false,limit=24,tagline,k
     list.slice(0,limit).forEach((b,i)=>{const c=card(b,{note:notes?b.history:''});if(top10)c.prepend(el('span','rank',String(i+1)));r.append(c)});
     if(list.length>limit){const m=el('button','more-tile',`See all\n${list.length} books ›`);m.style.whiteSpace='pre-line';m.onclick=()=>openShelf(title,list);r.append(m)}
   };
-  s.append(hd,r);rowsEl.append(s);if(io)io.observe(r);else r._fill();
+  s.append(hd,r);rowsEl.append(s);s._fill=r._fill;if(io)io.observe(s);else r._fill();
 }
 function addBillboard(kick,title,text,list){
   const shown=list.filter(b=>b.art).slice(0,2);if(!shown.length)return;
-  const s=el('section','billboard'),bg=el('div','bb-bg'),cs=el('div','bb-covers'),t=el('div');bg.style.backgroundImage=`url("${artPath(shown[0])}")`;
+  const s=el('section','billboard'),bg=el('div','bb-bg'),cs=el('div','bb-covers'),t=el('div');bg.style.backgroundImage=`url("${thumb(shown[0])}")`;
   shown.forEach(b=>cs.append(poster(b)));t.append(el('span','kick',kick),el('h2',null,title),el('p',null,text));
   const go=el('button','btn btn-play','See the books');go.onclick=()=>openShelf(title,list);t.append(go);s.append(bg,cs,t);rowsEl.append(s);
 }
@@ -128,7 +130,7 @@ function shell(label){
 function openBook(b){
   if(onShelf){back={nodes:[...sheet.childNodes],y:sheet.scrollTop,label:sheet.getAttribute('aria-label'),focus:document.activeElement};onShelf=false}
   shell(b.title);history.replaceState(null,'','#'+b.id);
-  const head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover');if(b.art)bg.style.backgroundImage=`url("${artPath(b)}")`;
+  const head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover');if(b.art)bg.style.backgroundImage=`url("${thumb(b)}")`;
   if(b.art){const i=new Image();i.src=artPath(b);i.alt='Cover of '+b.title;i.onerror=()=>i.replaceWith(plain(b));cv.append(i)}else cv.append(plain(b));
   const info=el('div'),m=el('div','meta');if(b.year)m.append(el('span',null,b.year));
   if(b.original)m.append(el('span','badge gold',coverBadge(b)));if(place[b.access])m.append(el('span','badge',place[b.access]));

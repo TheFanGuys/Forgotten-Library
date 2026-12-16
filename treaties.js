@@ -53,7 +53,7 @@ const BOOK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 function plate(r){
   const p=el('span','plate');p.style.setProperty('--tone',sectionOf(r)?.[2]||'#e2b45c');
   const title=r.title.replace(/\s*\([^)]*\d{4}[^)]*\)$/,''),mark=el('span');mark.innerHTML=isLaw(r)?BOOK:SEAL;
-  if(covers[r.id]){const i=new Image();i.alt='';i.decoding='async';i.loading='lazy';i.className='pic';i.onerror=()=>{i.remove();p.classList.remove('has-pic','jacket')};i.src=coverPath(r);p.classList.add('has-pic');if(covers[r.id].jacket===true)p.classList.add('jacket');p.append(i)}
+  if(covers[r.id]){const i=new Image();i.alt='';i.decoding='async';i.loading='lazy';i.className='pic';i.onerror=()=>{i.onerror=()=>{i.remove();p.classList.remove('has-pic','jacket')};i.src=coverPath(r)};i.src=coverPath(r).replace('./assets/','./assets/thumbs/');p.classList.add('has-pic');if(covers[r.id].jacket===true)p.classList.add('jacket');p.append(i)}
   p.append(el('span','yr',year(r)),el('b',title.length>44?'long':'',title),mark);return p;
 }
 function art(r,alt=''){

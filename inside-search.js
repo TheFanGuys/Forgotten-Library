@@ -1,7 +1,7 @@
 // Search inside books, shown in the home page's search panel.
 // search.js finds which books contain the words. Only the books on the page of results being looked at are opened.
 import {lookup, findInBook, marked, forms} from './search.js?v=legal-reference-1';
-import {loadBook} from './book-load.js?v=2';
+import {loadBook} from './book-load.js?v=3';
 import {noteLink, plateOf} from './notes-shared.js?v=1';
 
 const SIZE = 8;

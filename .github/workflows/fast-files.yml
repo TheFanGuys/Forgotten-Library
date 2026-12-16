@@ -1,0 +1,55 @@
+# Keeps the small files the pages load in step with the library:
+#   library.json      the short list of books (from catalog.json and the cover lists)
+#   assets/thumbs/    small copies of covers for the shelves (originals are never changed)
+# Runs after a merge to main. Nobody has to run anything by hand.
+name: Fast files
+
+on:
+  push:
+    branches: [main]
+    paths: ['catalog.json', 'historic-covers.js', 'illustrated-covers.js', 'book-shelves.js', 'book-text.js', 'tools/build-library.mjs', 'tools/build-thumbs.py',
+            'assets/covers/**', 'assets/censored-covers/**', 'assets/document-covers/**', 'assets/treaty-covers/**', 'assets/studies/**', 'assets/documents/**', 'assets/law/**']
+  workflow_dispatch:
+
+concurrency:
+  group: fast-files
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install pillow
+      - name: Build, then save what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            node tools/build-library.mjs
+            python3 tools/build-thumbs.py
+            git add library.json assets/thumbs tools/line-widths.json tools/thumbs.json
+            if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+            git commit -q -m "Update book list and small covers (automatic)"
+            if git push origin HEAD:main; then
+              gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will pick this up on its next build."
+              exit 0
+            fi
+            # Someone else pushed first: start again from the newest main.
+            git fetch --depth=1 origin main
+            git reset --hard origin/main
+            sleep 10
+          done
+          echo "Could not save the new files after 3 tries." >&2
+          exit 1

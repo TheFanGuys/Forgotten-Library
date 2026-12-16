@@ -1,10 +1,11 @@
 // Every research note in one searchable list, and the books that have picture galleries.
-import {bookCover} from './book-covers.js?v=docs-1';
+import {getLibrary, thumbImage} from './library.js?v=1';
+import {jacket} from './jacket.js?v=1';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
 
 const $ = id => document.getElementById(id), el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
 const count = (n, one) => n.toLocaleString() + ' ' + one + (n === 1 ? '' : 's'), flat = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-const poster = b => { const p = el('div', 'poster'); p.append(bookCover(b)); return p; };
+let covers; const poster = b => { const p = el('div', 'poster'), c = covers.get(b.id); p.append(c ? thumbImage(c.path, i => i.replaceWith(jacket(b))) : jacket(b)); return p; };
 if (/preview/i.test(location.pathname)) { $('previewTag').hidden = false; document.title = 'PREVIEW · ' + document.title; }
 
 let groups = [], only = false;
@@ -42,8 +43,8 @@ function restore() {
   if (g) { g.box.open = true; draw(g); g.inside.querySelector('[data-note="' + CSS.escape(note) + '"]')?.scrollIntoView({block: 'start'}); }
 }
 try {
-  const [res, {cards}, {plates}, {editionFigures}] = await Promise.all([fetch('./catalog.json'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'), import('./edition-figures.js?v=moths-1')]);
-  if (!res.ok) throw Error('catalog'); const byId = new Map((await res.json()).map(b => [String(b.id), b]));
+  const [library, {cards}, {plates}, {editionFigures}] = await Promise.all([getLibrary(), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'), import('./edition-figures.js?v=moths-1')]);
+  const {byId} = library; covers = library.covers;
   for (const [id, record] of Object.entries(editionFigures)) {
     const b = byId.get(id); if (!b || !record.figures?.length) continue;
     const a = el('a', 'card'), cap = el('div', 'cap', b.title.split(/[:;]/)[0] + ' '); cap.append(el('span', null, count(record.figures.length, 'picture'))); a.href = './read.html#read/' + id + '/1//illustrations'; a.onclick = () => leave(id); a.append(poster(b), cap); $('galleries').append(a);

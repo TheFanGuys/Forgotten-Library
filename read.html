@@ -13,8 +13,10 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');if(s.theme==='li
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
-<link rel="stylesheet" href="./stream.css?v=2">
+<link rel="stylesheet" href="./stream.css?v=3">
 <link rel="stylesheet" href="./read.css?v=1">
+<link rel="preload" as="fetch" href="./library.json" crossorigin>
+<link rel="modulepreload" href="./library.js?v=1">
 </head>
 <body class="reading">
 <header class="r-top" id="rTop"><div class="r-row">
@@ -45,6 +47,6 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');if(s.theme==='li
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" inert></section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <noscript><p class="r-wait">This page needs JavaScript to open a book.</p></noscript>
-<script type="module" src="./read.js?v=6"></script>
+<script type="module" src="./read.js?v=7"></script>
 </body>
 </html>
