@@ -20,7 +20,7 @@ export function getPictures(book) {
 export const firstPage = d => Math.floor(d.pictures[0].p / SIZE) + 1;
 
 const el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
-const NOTE = /^\s*\[\s*Illustrations?\s*[:.\-—]*\s*([\s\S]*?)\]?\s*$/i;
+const NOTE = /^\s*\[\s*Illustrations?\s*[:.\-—]*\s*((?:[^[\]]|\[[^[\]]*\])*)\]?\s*$/i, INNER = /\[\s*Illustrations?\s*[:.\-—]*\s*[^[\]]*\]/gi;
 
 function enlarge(row, src, name) {
   const back = document.activeElement, box = el('div', 'pic-big'), img = new Image(), x = el('button', 'close');
@@ -50,18 +50,35 @@ function figure(id, row, marked) {
   return f;
 }
 
+// Takes a note out of a paragraph that also holds the book's own words.
+function cutNotes(p) {
+  for (const m of [...p.textContent.matchAll(INNER)].reverse()) {
+    const range = document.createRange(), walk = document.createTreeWalker(p, NodeFilter.SHOW_TEXT); let at = 0, n, open = false;
+    while ((n = walk.nextNode())) {
+      const end = at + n.length;
+      if (!open && m.index < end) { range.setStart(n, m.index - at); open = true; }
+      if (open && m.index + m[0].length <= end) { range.setEnd(n, m.index + m[0].length - at); range.deleteContents(); break; }
+      at = end;
+    }
+  }
+  if (!p.textContent.replace(/[\s*]/g, '')) p.remove();
+}
+
 // Puts this page's pictures in. `list` is the page's paragraphs in order, already in the document.
 export function addPictures(id, data, page, list) {
-  const start = (page - 1) * SIZE, end = start + list.length, after = new Map(), gone = new Set();
+  const start = (page - 1) * SIZE, end = start + list.length, after = new Map(), gone = new Set(), mixed = new Map();
   for (const row of data.pictures) {
     const last = row.p + (row.hide || 1) - 1;
     if (last < start || row.p >= end) continue;
     for (let i = row.p; row.hide && i <= last; i++) if (list[i - start]) gone.add(list[i - start]);
+    if (row.mixed && list[row.p - start]) mixed.set(list[row.p - start], (mixed.get(list[row.p - start]) || 0) + 1);
     if (row.p < start) continue; // the picture itself is on the page before
     const p = list[row.p - start], hit = row.hide && !after.has(p) && p.querySelector('mark') ? p : null;
     const f = figure(id, row, hit); (after.get(p) || p).after(f); after.set(p, f);
   }
   for (const p of gone) p.remove();
+  // Only when every note in the paragraph has its picture, so no caption is lost.
+  for (const [p, n] of mixed) if (!p.querySelector('mark') && [...p.textContent.matchAll(INNER)].length <= n) cutNotes(p);
   // Captions left over where one picture covers several figures.
   for (const p of list) if (p.isConnected && !gone.has(p) && !p.querySelector('mark')) {
     const m = p.textContent.match(NOTE); if (!m) continue;

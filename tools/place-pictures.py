@@ -218,7 +218,7 @@ def decide(parts, pics, runs, sizes):
     for i, p in enumerate(keep):
         if i in pair:
             ri, k, a, b, cap, num, _ = pair[i]; used[ri] += 1
-            entries.append({'p': a, 'to': b, 'note': runs[ri][3], 'ri': ri, 'cap': cap, 'num': num, 'pic': p, 'how': 'note'})
+            entries.append({'p': a, 'to': b, 'k': k, 'note': runs[ri][3], 'ri': ri, 'cap': cap, 'num': num, 'pic': p, 'how': 'note'})
         elif p['hi'] - p['lo'] <= 8 or p['gap'][0] <= 12:
             entries.append({'p': p['lo'], 'to': p['lo'], 'note': False, 'cap': '', 'num': None, 'pic': p, 'how': 'words'})
         elif p['gap'][1] <= 12 and p['hi'] > 0:
@@ -256,7 +256,10 @@ def main():
             row['hide'] = e['to'] - e['p'] + 1
             if e['cap']: row['caption'] = e['cap']
         elif e['how'] == 'note' and not e['note']:
+            # The note shares its paragraph with the book's own words, so only the note itself comes out.
             row['mixed'] = 1
+            inner = re.findall(r'\[\s*Illustrations?\s*[:.\-—]*\s*([^\[\]]*)\]', '\n\n'.join(parts[e['p']:e['to'] + 1]), re.I)
+            if e['k'] < len(inner) and inner[e['k']].strip(): row['caption'] = re.sub(r'\s+', ' ', inner[e['k']]).replace('_', '').strip()
         alt = re.sub(r'^\[\s*Illustrations?\s*[:.]?\s*|\]\s*$', '', re.sub(r'\s+', ' ', p['alt']), flags=re.I).strip()
         if alt and alt.lower() not in ('', 'illustration', 'see caption', 'image') and words(alt) != words(row.get('caption', '')): row['alt'] = alt[:300]
         if not o.dry:
