@@ -233,7 +233,7 @@ def decide(parts, pics, runs, sizes):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('zip'); ap.add_argument('texts', nargs='+'); ap.add_argument('--id', required=True); ap.add_argument('--out', required=True); ap.add_argument('--dry', action='store_true')
+    ap.add_argument('zip'); ap.add_argument('texts', nargs='+'); ap.add_argument('--id', required=True); ap.add_argument('--out', required=True); ap.add_argument('--big', type=int, default=1200, help='widest a larger copy may be'); ap.add_argument('--dry', action='store_true')
     o = ap.parse_args()
     z = zipfile.ZipFile(o.zip)
     page = next(n for n in z.namelist() if re.search(r'\.html?$', n))
@@ -266,7 +266,11 @@ def main():
             big = posixpath.normpath(posixpath.join(posixpath.dirname(page), p['link'])) if re.search(r'\.(?:jpe?g|png|gif)$', p['link'], re.I) else ''
             if big not in names:  # or the larger one sits beside it, such as plate1.png and plate1lg.png
                 big = next((x for x in (re.sub(r'(\.\w+)$', tail + r'\1', p['file']) for tail in ('lg', '-lg', '_lg', '-large', '_large')) if x in names), '')
-            if big: p['file'] = big
+            if big:
+                # Some small drawings link to a whole plate. Only take the larger file when it is the same picture, by shape.
+                (w, h), (bw, bh) = sizes[p['src']], Image.open(io.BytesIO(z.read(big))).size
+                if bw > w and abs((bw / bh) / (w / h) - 1) < .04: p['file'] = big
+                else: big = ''
             name = made.get(p['file'])
             if not name:
                 out.mkdir(parents=True, exist_ok=True)
@@ -274,7 +278,7 @@ def main():
                 if im.mode in ('RGBA', 'LA', 'P'):
                     im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, 'white'); im = Image.alpha_composite(bg, im)
                 im = im.convert('RGB')
-                most = 1200 if big else WIDE
+                most = o.big if big else WIDE
                 if im.width > most: im = im.resize((most, round(im.height * most / im.width)), Image.LANCZOS)
                 name = re.sub(r'[^\w-]+', '-', pathlib.PurePosixPath(p['file']).stem) + '.webp'
                 if name in [m[0] for m in made.values()]: name = hashlib.sha1(p['file'].encode()).hexdigest()[:8] + '.webp'
