@@ -4869,17 +4869,21 @@
    "shelf": "hatred",
    "by": "Bruno Bauer",
    "shows": "A German philosopher argues that Jews should not get equal rights as Jews, and that everyone must give up religion to be free.",
-   "mind": "Marx answered it the next year. The linked text is in German.",
+   "mind": "Marx answered it the next year. Helen Lederer’s English translation was published as The Jewish Problem in 1958.",
    "links": [
     {
-     "label": "German scan",
-     "url": "https://www.digitale-sammlungen.de/en/details/bsb10570949"
+     "label": "Read the original 1843 German edition (LMU Munich Library scan)",
+     "url": "https://epub.ub.uni-muenchen.de/10852/"
+    },
+    {
+     "label": "The Jewish Problem, 1958 English translation (library catalog; not a download)",
+     "url": "https://www.nli.org.il/en/books/NNL_ALEPH990019174360205171/NLI"
     }
    ],
    "also": [
     "read-marx"
    ],
-   "missing": "A 1958 English translation by Helen Lederer is cataloged, but no authorized public download was verified."
+   "missing": "A complete copy of Helen Lederer’s 1958 English translation has been identified. No authorized public download or republication permission was verified."
   },
   {
    "id": "read-marx",
