@@ -95,7 +95,7 @@ def page_stream(html):
                         box = box.parent
                     around = len(words(box.get_text(' '))) if box.name in ('p', 'li', 'td', 'h1', 'h2', 'h3', 'h4') else 0
                     pics.append({'src': c.get('src', ''), 'alt': (c.get('alt') or '').strip(), 'at': len(ws), 'around': around, 'cell': bool(c.find_parent('table')),
-                                 'w': c.get('width'), 'h': c.get('height'), 'raw': len(texts)}); texts.append('\x00')
+                                 'w': c.get('width'), 'h': c.get('height'), 'raw': len(texts), 'link': (c.find_parent('a') or {}).get('href', '')}); texts.append('\x00')
                 else:
                     walk(c)
     walk(soup.body)
@@ -263,6 +263,10 @@ def main():
         alt = re.sub(r'^\[\s*Illustrations?\s*[:.]?\s*|\]\s*$', '', re.sub(r'\s+', ' ', p['alt']), flags=re.I).strip()
         if alt and alt.lower() not in ('', 'illustration', 'see caption', 'image') and words(alt) != words(row.get('caption', '')): row['alt'] = alt[:300]
         if not o.dry:
+            big = posixpath.normpath(posixpath.join(posixpath.dirname(page), p['link'])) if re.search(r'\.(?:jpe?g|png|gif)$', p['link'], re.I) else ''
+            if big not in names:  # or the larger one sits beside it, such as plate1.png and plate1lg.png
+                big = next((x for x in (re.sub(r'(\.\w+)$', tail + r'\1', p['file']) for tail in ('lg', '-lg', '_lg', '-large', '_large')) if x in names), '')
+            if big: p['file'] = big
             name = made.get(p['file'])
             if not name:
                 out.mkdir(parents=True, exist_ok=True)
@@ -270,7 +274,8 @@ def main():
                 if im.mode in ('RGBA', 'LA', 'P'):
                     im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, 'white'); im = Image.alpha_composite(bg, im)
                 im = im.convert('RGB')
-                if im.width > WIDE: im = im.resize((WIDE, round(im.height * WIDE / im.width)), Image.LANCZOS)
+                most = 1200 if big else WIDE
+                if im.width > most: im = im.resize((most, round(im.height * most / im.width)), Image.LANCZOS)
                 name = re.sub(r'[^\w-]+', '-', pathlib.PurePosixPath(p['file']).stem) + '.webp'
                 if name in [m[0] for m in made.values()]: name = hashlib.sha1(p['file'].encode()).hexdigest()[:8] + '.webp'
                 im.save(out / name, 'WEBP', quality=56, method=6)
