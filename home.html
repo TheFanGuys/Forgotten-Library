@@ -39,12 +39,12 @@
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
-import {readingPaths,collections,scriptureStart} from './home-collections.js?v=2';
-import {pdfButton} from './book-pdf.js?v=7';
-import {bookEditions} from './book-editions.js?v=list-1';
+import {readingPaths,collections,scriptureStart} from './home-collections.js?v=3';
+import {pdfButton} from './book-pdf.js?v=8';
+import {bookEditions} from './book-editions.js?v=guides-1';
 import {addedBatches} from './just-added.js?v=law-1';
-import {picturedBooks,isPictured} from './book-pictures.js?v=7';
-import {insideSearch} from './inside-search.js?v=5';
+import {picturedBooks,isPictured} from './book-pictures.js?v=8';
+import {insideSearch} from './inside-search.js?v=6';
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
@@ -52,7 +52,7 @@ if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('pr
 
 const {books:catalog,covers,byId}=await getLibrary();
 // The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
-let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=list-1').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
+let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=guides-1').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
 
 // Shelf names: fold spelling variants together for display only (catalog unchanged).
