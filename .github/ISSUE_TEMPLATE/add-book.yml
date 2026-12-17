@@ -73,7 +73,7 @@ body:
       label: Special page
       description: "Also show it on Censored, Documents, Treaties or Studies. Optional. The book stays in its regular section too."
       options:
-        - "None"
+        - "No special page"
         - "Censored: Censorship records"
         - "Censored: Cults & coercion"
         - "Censored: Financial corruption"
