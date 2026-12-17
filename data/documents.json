@@ -6720,6 +6720,7 @@
   },
   {
    "id": "read-luther-hamphoras",
+   "read": [{"id": "luther-schem-hamphoras-1543", "label": "Read original text"}],
    "cover": "assets/document-covers/read-luther-hamphoras.webp",
    "list": 35,
    "title": "Vom Schem Hamphoras",
@@ -6776,6 +6777,7 @@
   },
   {
    "id": "read-luther-1543",
+   "read": [{"id": "luther-jueden-luegen-1543", "label": "Read original text"}],
    "cover": "assets/document-covers/read-luther-1543.webp",
    "list": 38,
    "title": "On the Jews and Their Lies",
@@ -6945,6 +6947,7 @@
   },
   {
    "id": "read-drumont-france",
+   "read": [{"id": "drumont-france-1886-1", "label": "Lire le tome I"}, {"id": "drumont-france-1886-2", "label": "Lire le tome II"}],
    "cover": "assets/document-covers/read-drumont-france.webp",
    "list": 46,
    "title": "La France juive (Jewish France)",
@@ -6989,6 +6992,7 @@
   },
   {
    "id": "read-drumont-testament",
+   "read": [{"id": "drumont-testament-1891", "label": "Read original text"}],
    "cover": "assets/document-covers/read-drumont-testament.webp",
    "list": 49,
    "title": "Le testament d’un antisémite",
@@ -7053,6 +7057,7 @@
   },
   {
    "id": "read-fritsch",
+   "read": [{"id": "fritsch-handbuch-1907", "label": "Read original text"}],
    "cover": "assets/document-covers/read-fritsch.webp",
    "list": 52,
    "title": "Handbuch der Judenfrage (Handbook of the Jewish Question)",

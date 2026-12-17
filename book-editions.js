@@ -1,5 +1,13 @@
 // Made by tools/build-book-editions.py from catalog.json.
 export const bookEditions={
+  "drumont-france-1886-2": "French. Tome II, 13th printing. Scan OCR; check the facsimile for exact wording.",
+  "drumont-france-1886-1": "French. Tome I. Scan OCR; check the facsimile for the printing and exact wording.",
+  "fritsch-handbuch-1907": "German. Hamburg: Hanseatische Druck- und Verlags-Anstalt, 1907, 26th edition. Universitätsbibliothek Frankfurt, Freimann Collection. Scan OCR; check the facsimile for exact wording.",
+  "drumont-testament-1891": "French. Paris: Dentu, 1891. Scan OCR; check the facsimile for exact wording.",
+  "gobineau-essai-1884-2": "French. Paris: Firmin-Didot, second edition, 1884, tome II. Scan OCR; check the facsimile for exact wording.",
+  "gobineau-essai-1884-1": "French. Paris: Firmin-Didot, second edition, 1884, tome I. Scan OCR; check the facsimile for exact wording.",
+  "luther-schem-hamphoras-1543": "German. 1543. Universitätsbibliothek Basel, UBH FN XI 19:3. Scan OCR; check the facsimile for exact wording.",
+  "luther-jueden-luegen-1543": "German. Wittenberg: Hans Lufft, 1543. Universitätsbibliothek Basel, UBH FN XI 19:2. Scan OCR; check the facsimile for exact wording.",
   "grant-passing-great-race": "Fourth revised edition, 1923 printing. Original book first published in 1916. Includes the documentary supplement. View the source’s illustrated HTML for maps and plates.",
   "stoddard-rising-tide": "Scribner’s 1921 printing of the 1920 book. Includes the introduction and appendices. See the source’s illustrated HTML for maps.",
   "protocols-1920-forgery": "Boston: Small, Maynard & Company, 1920. Full historical edition, including all 24 protocols and accompanying material. Scan-derived OCR; consult the original for exact wording.",
