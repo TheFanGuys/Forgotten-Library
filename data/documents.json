@@ -6855,6 +6855,7 @@
   },
   {
    "id": "read-marx",
+   "read": [{"id": "marx-on-the-jewish-question", "label": "Read in Forgotten Library"}],
    "cover": "assets/document-covers/read-marx.webp",
    "list": 41,
    "title": "Zur Judenfrage (On the Jewish Question)",
@@ -6879,6 +6880,7 @@
   },
   {
    "id": "read-wagner",
+   "read": [{"id": "wagner-judaism-in-music", "label": "Read in Forgotten Library"}],
    "cover": "assets/document-covers/read-wagner.webp",
    "list": 42,
    "title": "Das Judenthum in der Musik (Jewishness in Music)",
@@ -7000,6 +7002,7 @@
   },
   {
    "id": "read-chamberlain",
+   "read": [{"id": "chamberlain-foundations-1", "label": "Read Volume I in full"}, {"id": "chamberlain-foundations-2", "label": "Read Volume II in full"}],
    "cover": "assets/document-covers/read-chamberlain.webp",
    "list": 50,
    "title": "Foundations of the Nineteenth Century",
@@ -7021,6 +7024,7 @@
   },
   {
    "id": "read-protocols",
+   "read": [{"id": "protocols-1920-forgery", "label": "Read in Forgotten Library"}],
    "cover": "assets/document-covers/read-protocols.webp",
    "list": 51,
    "title": "The Protocols of the Elders of Zion",

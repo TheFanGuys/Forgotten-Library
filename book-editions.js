@@ -1,5 +1,12 @@
 // Made by tools/build-book-editions.py from catalog.json.
 export const bookEditions={
+  "grant-passing-great-race": "Fourth revised edition, 1923 printing. Original book first published in 1916. Includes the documentary supplement. View the source’s illustrated HTML for maps and plates.",
+  "stoddard-rising-tide": "Scribner’s 1921 printing of the 1920 book. Includes the introduction and appendices. See the source’s illustrated HTML for maps.",
+  "protocols-1920-forgery": "Boston: Small, Maynard & Company, 1920. Full historical edition, including all 24 protocols and accompanying material. Scan-derived OCR; consult the original for exact wording.",
+  "chamberlain-foundations-1": "John Lees’s English translation, fourth impression, 1913, Volume I. Scan-derived OCR; consult the original for exact wording.",
+  "chamberlain-foundations-2": "John Lees’s English translation, fourth impression, 1913, Volume II. Scan-derived OCR; consult the original for exact wording.",
+  "marx-on-the-jewish-question": "English translation from Selected Essays (1926), both parts of Marx’s reply to Bruno Bauer. Transcription from Wikisource.",
+  "wagner-judaism-in-music": "Edwin Evans’s 1910 English translation, including the original essay, the 1869 supplement, and Evans’s notes. Scan-derived OCR; consult the original for exact wording.",
   "cause-of-world-unrest-1920": "G. P. Putnam’s Sons, New York and London, 1920. OCR from the complete 1920 American edition, including the front matter and appendices. It has not been proofread page by page; use the scan for exact wording.",
   "dearborn-international-jew-1": "Dearborn Publishing Company, 1920, Volume I. Project Gutenberg transcription with the original preface and articles.",
   "dearborn-international-jew-2": "Dearborn Publishing Company, 1921, Volume II. OCR of the 1921 scan, front matter and all numbered pages 3–255. It may contain transcription errors; compare the linked scan for exact wording.",
