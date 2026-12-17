@@ -8085,6 +8085,7 @@
   },
   {
    "id": "palestine-papers-2011",
+   "cover": "assets/document-covers/palestine-papers-2011.webp",
    "title": "The Palestine Papers",
    "year": 2011,
    "shelf": "war",
@@ -8108,6 +8109,7 @@
   },
   {
    "id": "swiss-leaks-2015",
+   "cover": "assets/document-covers/swiss-leaks-2015.webp",
    "title": "Swiss Leaks: the HSBC accounts",
    "year": 2015,
    "shelf": "money",
