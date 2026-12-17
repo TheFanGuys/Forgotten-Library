@@ -94,9 +94,8 @@ function addRow(title,list,{id,big=false,kick,tagline,notes=false,why}={}){
 const inSection=label=>all.filter(r=>r.era===label).sort(byYear);
 function renderRows(){
   $('rows').replaceChildren();
-  section(SECTIONS[0]);
-  addRow('How the U.S. map was drawn',US_MAP.map(id=>byId.get(id)).filter(Boolean),{big:true,notes:true,kick:'In order',tagline:'Seven agreements that set or moved the nation’s borders.'});
-  mixForgottenRows('treaties',1,SECTIONS.slice(1).map(s=>()=>section(s)),pickedRow);
+  const map=()=>addRow('How the U.S. map was drawn',US_MAP.map(id=>byId.get(id)).filter(Boolean),{big:true,notes:true,kick:'In order',tagline:'Seven agreements that set or moved the nation’s borders.'});
+  mixForgottenRows('treaties',SECTIONS.map(s=>()=>section(s)),pickedRow,[map]);
 }
 function section([id,label]){const l=inSection(label);addRow(label,l,id==='ukraine-nato'?{id,big:true,notes:true,kick:'Behind the news',tagline:'How it came to war, in both sides’ own documents and in date order. Each one says what is disputed.'}:{id,tagline:countOf(l)})}
 
@@ -148,7 +147,7 @@ function openEntry(r,why){
 }
 function goSection(id){
   if($('search').classList.contains('open'))closeSearch();if(sheet.classList.contains('open'))closeSheet();
-  const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);s.scrollIntoView({block:'start'});
+  const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);shelfOrder.goTo(s);
 }
 function eraPills(){
   const w=el('div','pills eras');

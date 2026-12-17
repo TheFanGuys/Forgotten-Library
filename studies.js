@@ -76,9 +76,9 @@ const inSection=label=>all.filter(r=>r.shelf===label).sort(byYear);
 const little=()=>all.filter(r=>r.lesser&&!harm(r)).sort(byYear);
 function renderRows(){
   $('rows').replaceChildren();
-  addRow('Reports that changed the rules',START.map(id=>byId.get(id)).filter(Boolean),{id:'start',big:true,notes:true,kick:'Start here',tagline:'One study, and what was different afterward.'});
-  addRow('Powerful, but not well known',little(),{id:'little-known',tagline:countOf(little())+' most people have never heard of.'});
-  mixForgottenRows('studies',2,SECTIONS.map(([id,label])=>()=>{const l=inSection(label);addRow(label,l,{id,tagline:id==='harm'?'Influential and wrong. They are here because they shaped real laws.':countOf(l)})}),pickedRow);
+  const start=()=>addRow('Reports that changed the rules',START.map(id=>byId.get(id)).filter(Boolean),{id:'start',big:true,notes:true,kick:'Start here',tagline:'One study, and what was different afterward.'});
+  const few=()=>addRow('Powerful, but not well known',little(),{id:'little-known',tagline:countOf(little())+' most people have never heard of.'});
+  mixForgottenRows('studies',SECTIONS.map(([id,label])=>()=>{const l=inSection(label);addRow(label,l,{id,tagline:id==='harm'?'Influential and wrong. They are here because they shaped real laws.':countOf(l)})}),pickedRow,[start,few]);
 }
 
 // ---- sheets
@@ -122,7 +122,7 @@ function openEntry(r,why){
 }
 function goSection(id){
   if($('search').classList.contains('open'))closeSearch();if(sheet.classList.contains('open'))closeSheet();
-  const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);s.scrollIntoView({block:'start'});
+  const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);shelfOrder.goTo(s);
 }
 function subjectPills(){
   const w=el('div','pills eras');

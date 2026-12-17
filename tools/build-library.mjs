@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Also makes data/censored-list.json from censored.html.
 // Makes library.json, the small list of books the pages load instead of catalog.json and the cover lists.
 //   node tools/build-library.mjs          write it
 //   node tools/build-library.mjs --check  fail if it is out of date (changes nothing)
@@ -54,12 +55,18 @@ const rows = catalog.map(b => {
   if (c) r.c = [c.path.replace(/^assets\//, ''), h?.source || '', h ? (/title page|first page/i.test(h.edition || '') ? 2 : 1) : 0];
   return r;
 });
+// data/censored-list.json: the Censored page's titles, so Home search can find them without loading that whole page.
+const text = s => s.replace(/<[^>]+>/g, '').replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (_, e) => ({amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' '})[e]).replace(/&#(x?)([0-9a-f]+);/gi, (_, x, n) => String.fromCodePoint(parseInt(n, x ? 16 : 10))).trim();
+const censored = [...fs.readFileSync(at('censored.html'), 'utf8').matchAll(/<article id="([^"]+)"[^>]*? data-room="([^"]*)" data-sub="([^"]*)"[\s\S]*?<\/article>/g)].map(m => [m[1], text(m[0].match(/<h2>([\s\S]*?)<\/h2>/)[1]), text(m[0].match(/<p class="byline">([\s\S]*?)<\/p>/)?.[1] || ''), text(m[2] + ' ' + m[3])]);
+const listOut = '[\n' + censored.map(r => JSON.stringify(r)).join(',\n') + '\n]\n', listFile = at('data/censored-list.json');
+
 const out = '[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]\n', file = at('library.json');
 if (check) {
-  const same = fs.existsSync(file) && fs.readFileSync(file, 'utf8') === out;
-  console.log(same ? `library.json is current (${rows.length} books).` : 'library.json is out of date. Run: node tools/build-library.mjs');
+  const same = fs.existsSync(file) && fs.readFileSync(file, 'utf8') === out && fs.existsSync(listFile) && fs.readFileSync(listFile, 'utf8') === listOut;
+  console.log(same ? `library.json is current (${rows.length} books).` : 'library.json or data/censored-list.json is out of date. Run: node tools/build-library.mjs');
   process.exit(same ? 0 : 1);
 }
 fs.writeFileSync(file, out);
+fs.writeFileSync(listFile, listOut);
 fs.writeFileSync(keep, '{\n' + Object.entries(widths).map(([k, v]) => JSON.stringify(k) + ':' + JSON.stringify(v)).join(',\n') + '\n}\n');
 console.log(`library.json: ${rows.length} books, ${Math.round(out.length / 1024)} KB, ${unread} texts not read.`);

@@ -254,10 +254,9 @@ studies: [
 ]
 };
 
-// Puts hand-picked rows between a page's own shelves: three first, then one after every other shelf.
-window.mixForgottenRows = (page, lead, shelves, draw) => {
-  const picked = [...(window.ForgottenRows[page] || [])];
-  picked.splice(0, lead).forEach(draw);
-  shelves.forEach((shelf, i) => { shelf(); if (i % 2) { const r = picked.shift(); if (r) draw(r); } });
-  picked.forEach(draw);
+// Draws a page's own shelves and the hand-picked rows in turns, in a fresh order each visit (see shelf-order.js).
+// `shelves` and `more` are lists of functions that each draw one row; `more` takes its turns with the hand-picked rows.
+window.mixForgottenRows = (page, shelves, draw, more = []) => {
+  const picked = (window.ForgottenRows[page] || []).map(r => () => draw(r)).concat(more);
+  window.shelfOrder.takeTurns(picked, shelves).forEach(row => row());
 };
