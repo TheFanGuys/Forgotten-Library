@@ -1,7 +1,7 @@
 // Original pictures shown in their places inside how-to books.
 // tools/place-pictures.py makes a folder for each book: the pictures, and pictures.json, which says which paragraph each
 // one belongs to. Paragraphs are counted the way book-load.js cuts a book, so a text must not change without running it again.
-import {shelves} from './book-shelves.js?v=shelves-9';
+import {shelves} from './book-shelves.js?v=shelves-10';
 
 export const picturedBooks = ('army-carpentry-1995 usda-wood-frame-house-1955 usda-home-canning-2015 navy-electrician-basic-1998 army-concrete-masonry-1998 army-welding-theory-1988 usda-home-repairs-outside-1986 usda-home-repairs-inside-1979 usda-plumbing-repairs-1972 epa-mold-moisture-home-2012 ' +
   '54244 68706 41394 56113 42124 76850 68285 40411 63071 16900 67533 10998 62609 38415 42602 27687 54546 50696 54383 60277 48134 61732 67922 26354 15678 14248 79502 34877 47917 68118 38248 31415 47823 33941 51213 70980 28269 26151 40286 57548 24077 73658 78973 41749 20467 37596 58592 40796 47694 51393 ' +

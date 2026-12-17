@@ -10,7 +10,9 @@ export const shelves = {
 // Books on shelf 1 (every book added up to Dec 15, 2026) need no entry here.
 // When a new book's files are put on shelf 2 or 3, add its id to that list.
 const onShelf = {
-  2: [ // Hunter Biden records, Dec 16, 2026
+  2: [ // Foundations shelf, Dec 16, 2026
+    'reece-report-1954','rockefeller-commission-cia-1975','population-american-future-1972','17090',
+    // Hunter Biden records, Dec 16, 2026
     'weiss-report-2025','hunter-biden-tax-indictment-2023','hunter-biden-deposition-2024','senate-burisma-report-2020',
     // government guides, batch 2, Dec 16, 2026
     'army-carpentry-1995','usda-wood-frame-house-1955',

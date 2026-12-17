@@ -587,5 +587,9 @@ export const bookEditions={
   "weiss-report-2025": "U.S. Department of Justice, Special Counsel’s Office, January 2025",
   "hunter-biden-tax-indictment-2023": "U.S. District Court, Central District of California, filed December 7, 2023",
   "hunter-biden-deposition-2024": "U.S. House of Representatives, transcript of February 28, 2024, as released by the committees",
-  "senate-burisma-report-2020": "U.S. Senate, majority staff report, September 23, 2020"
+  "senate-burisma-report-2020": "U.S. Senate, majority staff report, September 23, 2020",
+  "reece-report-1954": "House Report No. 2681, 83d Congress, 2d Session, December 16, 1954",
+  "rockefeller-commission-cia-1975": "U.S. Government Printing Office, June 1975",
+  "population-american-future-1972": "Advance copy of the report, March 1972",
+  "17090": "New York: Doubleday, Page & Company, 1909"
 };
