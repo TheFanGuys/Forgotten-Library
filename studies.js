@@ -112,6 +112,7 @@ function openEntry(r,why){
     body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${gut?'Project Gutenberg':'the Internet Archive'}.`));
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   for(const [label,text,cls] of [['What it found',r.found,'why'],['What it changed',r.changed,'why changed'],['What critics say',r.debate,'why debate']])if(text){const w=el('div',cls);w.append(el('b',null,label==='What it found'&&harm(r)?'What it claimed':label),document.createTextNode(text));body.append(w)}
+  body.append(opinionsOn('studies:'+r.id));
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
   if(r.title!==r.known)fact('Full title',r.title);fact('By',r.author);fact('Year',String(r.year));
   const sec=sectionOf(r);if(sec){const s=el('a',null,r.shelf);s.href='#'+sec[0];s.onclick=e=>{e.preventDefault();goSection(sec[0])};fact('Shelf',s)}

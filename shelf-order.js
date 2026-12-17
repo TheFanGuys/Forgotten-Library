@@ -32,3 +32,22 @@ window.readHere = poster => {
   s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 3 4v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></svg>Read here';
   poster.append(s);
 };
+
+// Opinion pieces from the "Add an opinion" form (data/opinions.json), shown in full where the returned spot is placed.
+let opinions = null;
+window.opinionsOn = key => {
+  const spot = document.createElement('div');
+  const add = (into, tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; into.append(e); return e; };
+  opinions ||= fetch('./data/opinions.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => { opinions = null; return []; });
+  opinions.then(all => { for (const o of all.filter(o => o.on.includes(key))) {
+    const box = add(spot, 'section', 'opinion'); add(box, 'b', 'kind', 'Opinion'); if (o.headline) add(box, 'h3', '', o.headline);
+    for (const part of o.text.split(/\n\s*\n/)) {
+      const head = /^#{1,6}\s+(.+)$/.exec(part.trim()), p = add(box, head ? 'h4' : 'p', '');
+      // Pasted **bold** shows as bold. Everything else is plain text.
+      (head ? head[1] : part.trim().replace(/^[*-] /gm, '• ')).split(/\*\*([^*\n]+)\*\*/).forEach((s, i) => i % 2 ? add(p, 'strong', '', s) : p.append(s));
+    }
+    const day = new Date(o.date + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'});
+    add(box, 'p', 'signed', (o.by ? o.by + ', ' : '') + day);
+  } });
+  return spot;
+};

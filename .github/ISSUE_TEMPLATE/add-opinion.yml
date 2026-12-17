@@ -1,0 +1,41 @@
+name: Add an opinion
+description: Add your opinion piece or editorial to any title in the library. It shows in full on that title's page.
+title: "Add an opinion"
+labels: [add-opinion]
+body:
+  - type: input
+    id: book
+    attributes:
+      label: Which title
+      description: "Type the title the way it shows on the site, or paste the link to its page. If two things share a name, add the author, like: The Dog by William Youatt."
+      placeholder: Ten Days That Shook the World
+    validations:
+      required: true
+  - type: input
+    id: headline
+    attributes:
+      label: Headline
+      description: Shown above your piece. Optional.
+  - type: textarea
+    id: opinion
+    attributes:
+      label: Your opinion
+      description: Paste or type it here. Leave a blank line between paragraphs. Up to about 60,000 letters.
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Signed by
+      description: The name shown under it. Optional.
+  - type: dropdown
+    id: show
+    attributes:
+      label: Show it or take it down
+      description: To take a piece down later, edit this form and pick the second choice.
+      options:
+        - Show it on the site
+        - Take it down
+      default: 0
+    validations:
+      required: true

@@ -131,7 +131,7 @@ function openEntry(r,why){
   if(r.transcript_source&&r.transcript_source!==r.source){const t=link('Open transcription',r.transcript_source,'btn btn-more');if(t)a.append(t)}
   body.append(a);if(!r.internal)body.append(el('p','access-note','This opens the source’s own website. It is not stored in the library.'));
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
-  body.append(el('p','syn',r.synopsis));
+  body.append(el('p','syn',r.synopsis),opinionsOn('treaties:'+r.id));
   for(const [label,text,cls] of [['Why it matters',r.why,'why'],['What is disputed',r.debate,'why debate']])if(text){const w=el('div',cls);w.append(el('b',null,label),document.createTextNode(text));body.append(w)}
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
   fact(isLaw(r)||/^my-/.test(r.id)?'Author':r.signed||!isCurrent(r)?'Between':'From',who(r));fact('Signed',date(r.signed));fact('Date',date(r.dated));fact('Whose words',r.voice);fact('In force',date(r.effective));
