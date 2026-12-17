@@ -7114,9 +7114,26 @@
     {
      "label": "Volume IV: Aspects of Jewish Power in the United States (EPUB)",
      "url": "https://www.gutenberg.org/ebooks/76770.epub.images"
+    },
+    {
+     "label": "Volume I, page scans (Internet Archive)",
+     "url": "https://archive.org/details/internationaljew01dear"
+    },
+    {
+     "label": "Volume II, page scans (Internet Archive)",
+     "url": "https://archive.org/details/jewishactivities0002unse"
+    },
+    {
+     "label": "Volume III, page scans (Internet Archive)",
+     "url": "https://archive.org/details/jewishinfluences03dearuoft"
+    },
+    {
+     "label": "Volume IV, page scans (Internet Archive)",
+     "url": "https://archive.org/details/aspectsofjewishp04dearuoft"
     }
    ],
    "also": [
+    "dearborn-independent",
     "read-wolf"
    ]
   },
@@ -8127,6 +8144,37 @@
     "wl-collateral-murder"
    ],
    "cover": "assets/document-covers/abu-ghraib-2004.webp"
+  },
+  {
+   "id": "dearborn-independent",
+   "cover": "assets/document-covers/dearborn-independent.webp",
+   "title": "The Dearborn Independent: Henry Ford’s magazine",
+   "year": 1919,
+   "shelf": "found",
+   "by": "The Dearborn Publishing Company, owned by Henry Ford",
+   "shows": "Henry Ford bought a small-town weekly and turned it into his own national magazine, published under him from 1919 to 1927. It ran news, stories, business advice and a page of Ford’s opinions. It also ran the series of articles collected as The International Jew.",
+   "mind": "It closed at the end of 1927, after a libel suit over its articles about Jewish farm organizer Aaron Sapiro. Ford apologized in public that year.",
+   "links": [
+    {
+     "label": "Read the issues free (Library of Congress)",
+     "url": "https://www.loc.gov/item/2013218776/"
+    },
+    {
+     "label": "April 17, 1926 issue, the one on this cover (Internet Archive)",
+     "url": "https://archive.org/details/1926-04-17-the-dearborn-independent-vol-26-no-26"
+    },
+    {
+     "label": "February 13, 1926 issue (Internet Archive)",
+     "url": "https://archive.org/details/1926-02-13-the-dearborn-independent-vol-26-no-17"
+    },
+    {
+     "label": "Ford Ideals: Ford’s own page from the magazine, as a 1922 book (Internet Archive)",
+     "url": "https://archive.org/details/fordidealsbeings00fordiala"
+    }
+   ],
+   "also": [
+    "read-international-jew"
+   ]
   }
  ]
 }
