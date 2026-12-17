@@ -997,6 +997,7 @@
   },
   {
    "id": "epstein-wild-2021",
+   "cover": "assets/document-covers/epstein-wild-2021.webp",
    "title": "The victims who sued over the Epstein deal: In re Wild",
    "year": 2021,
    "shelf": "epstein",
@@ -1020,6 +1021,7 @@
   },
   {
    "id": "epstein-custody-2023",
+   "cover": "assets/document-covers/epstein-custody-2023.webp",
    "title": "How Epstein died in jail: the inspector general’s report",
    "year": 2023,
    "shelf": "epstein",
@@ -1044,6 +1046,7 @@
   },
   {
    "id": "epstein-memo-2025",
+   "cover": "assets/document-covers/epstein-memo-2025.webp",
    "title": "The “no client list” memo",
    "year": 2025,
    "shelf": "epstein",
@@ -1068,6 +1071,7 @@
   },
   {
    "id": "epstein-barr-2025",
+   "cover": "assets/document-covers/epstein-barr-2025.webp",
    "title": "William Barr’s testimony on Epstein",
    "year": 2025,
    "shelf": "epstein",
@@ -1092,6 +1096,7 @@
   },
   {
    "id": "epstein-act-2025",
+   "cover": "assets/document-covers/epstein-act-2025.webp",
    "title": "The Epstein Files Transparency Act",
    "year": 2025,
    "shelf": "epstein",
@@ -1116,6 +1121,7 @@
   },
   {
    "id": "epstein-section3-2026",
+   "cover": "assets/document-covers/epstein-section3-2026.webp",
    "title": "What was released and what was held back",
    "year": 2026,
    "shelf": "epstein",
@@ -1144,6 +1150,7 @@
   },
   {
    "id": "epstein-maxwell-2026",
+   "cover": "assets/document-covers/epstein-maxwell-2026.webp",
    "title": "Ghislaine Maxwell takes the Fifth",
    "year": 2026,
    "shelf": "epstein",
@@ -1168,6 +1175,7 @@
   },
   {
    "id": "epstein-bondi-2026",
+   "cover": "assets/document-covers/epstein-bondi-2026.webp",
    "title": "Pam Bondi’s interview on the Epstein files",
    "year": 2026,
    "shelf": "epstein",
@@ -1192,6 +1200,7 @@
   },
   {
    "id": "epstein-black-2026",
+   "cover": "assets/document-covers/epstein-black-2026.webp",
    "title": "Leon Black does not show up",
    "year": 2026,
    "shelf": "epstein",
@@ -3442,6 +3451,7 @@
   },
   {
    "id": "arctic-frost",
+   "cover": "assets/document-covers/arctic-frost.webp",
    "title": "Operation Arctic Frost",
    "year": 2022,
    "shelf": "wh",
@@ -3512,6 +3522,7 @@
   },
   {
    "id": "laptop-report-2022",
+   "cover": "assets/document-covers/laptop-report-2022.webp",
    "title": "Report on the Biden Laptop",
    "year": 2022,
    "shelf": "hunter",
@@ -3537,6 +3548,7 @@
   },
   {
    "id": "hunter-irs",
+   "cover": "assets/document-covers/hunter-irs.webp",
    "title": "The IRS whistleblowers in the Hunter Biden case",
    "year": 2023,
    "shelf": "hunter",
@@ -3651,6 +3663,7 @@
   },
   {
    "id": "hunter-impeachment",
+   "cover": "assets/document-covers/hunter-impeachment.webp",
    "title": "The Biden impeachment inquiry",
    "year": 2024,
    "shelf": "hunter",
@@ -3714,6 +3727,7 @@
   },
   {
    "id": "hunter-archives",
+   "cover": "assets/document-covers/hunter-archives.webp",
    "title": "National Archives files on the Biden family’s foreign business",
    "year": 2026,
    "shelf": "hunter",
@@ -5738,6 +5752,7 @@
   },
   {
    "id": "pecora-hearings",
+   "cover": "assets/document-covers/pecora-hearings.webp",
    "title": "The Pecora hearings: Stock Exchange Practices",
    "year": 1934,
    "shelf": "money",
@@ -5757,6 +5772,7 @@
   },
   {
    "id": "columbia-accident-inquiry",
+   "cover": "assets/document-covers/columbia-accident-inquiry.webp",
    "title": "Columbia Accident Investigation Board report",
    "year": 2003,
    "shelf": "safe",
@@ -5776,6 +5792,7 @@
   },
   {
    "id": "upper-big-branch-investigation",
+   "cover": "assets/document-covers/upper-big-branch-investigation.webp",
    "title": "Upper Big Branch mine disaster investigation",
    "year": 2011,
    "shelf": "safe",
@@ -5795,6 +5812,7 @@
   },
   {
    "id": "financial-crisis-inquiry-2011",
+   "cover": "assets/document-covers/financial-crisis-inquiry-2011.webp",
    "title": "The Financial Crisis Inquiry Report",
    "year": 2011,
    "shelf": "money",
@@ -5814,6 +5832,7 @@
   },
   {
    "id": "wipp-radiological-release",
+   "cover": "assets/document-covers/wipp-radiological-release.webp",
    "title": "Waste Isolation Pilot Plant radiological release investigations",
    "year": 2015,
    "shelf": "safe",
@@ -5829,6 +5848,7 @@
   },
   {
    "id": "nprc-fire-1973",
+   "cover": "assets/document-covers/nprc-fire-1973.webp",
    "title": "The 1973 fire at the National Personnel Records Center",
    "year": 1973,
    "shelf": "safe",
