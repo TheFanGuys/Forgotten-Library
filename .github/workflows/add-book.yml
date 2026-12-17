@@ -40,7 +40,7 @@ jobs:
           for attempt in 1 2 3 4; do
             python3 tools/add-book.py "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/reply.md"
             BOOK_DIRS=books node tools/build-library.mjs
-            git add books catalog.json library.json book-editions.js tools/line-widths.json
+            git add books catalog.json library.json book-editions.js tools/line-widths.json censored.html data/documents.json data/studies.json data/treaty-reference.json data/current-events.json
             if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
             git commit -q -m "Add a book from form #$NUMBER"
             if git push origin HEAD:main; then exit 0; fi

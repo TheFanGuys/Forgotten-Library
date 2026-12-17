@@ -108,10 +108,10 @@ function openEntry(r,why){
   const body=el('div','d-body'),a=el('div','actions');
   const gut=/gutenberg\.org/.test(r.source);
   if(r.internal){const n=link('',r.internal,'btn btn-play');n.innerHTML=PLAY+'Read now';a.append(n)}
-  const src=link(r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
+  const src=r.source&&link(r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
     body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${gut?'Project Gutenberg':'the Internet Archive'}.`));
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
-  for(const [label,text,cls] of [['What it found',r.found,'why'],['What it changed',r.changed,'why changed'],['What critics say',r.debate,'why debate']]){const w=el('div',cls);w.append(el('b',null,label==='What it found'&&harm(r)?'What it claimed':label),document.createTextNode(text));body.append(w)}
+  for(const [label,text,cls] of [['What it found',r.found,'why'],['What it changed',r.changed,'why changed'],['What critics say',r.debate,'why debate']])if(text){const w=el('div',cls);w.append(el('b',null,label==='What it found'&&harm(r)?'What it claimed':label),document.createTextNode(text));body.append(w)}
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
   if(r.title!==r.known)fact('Full title',r.title);fact('By',r.author);fact('Year',String(r.year));
   const sec=sectionOf(r);if(sec){const s=el('a',null,r.shelf);s.href='#'+sec[0];s.onclick=e=>{e.preventDefault();goSection(sec[0])};fact('Shelf',s)}
