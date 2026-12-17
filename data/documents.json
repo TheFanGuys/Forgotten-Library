@@ -6150,6 +6150,7 @@
   },
   {
    "id": "read-holy-land",
+   "cover": "assets/document-covers/read-holy-land.webp",
    "list": 3,
    "title": "The Holy Land: The Moslem-Christian Case",
    "year": 1921,
@@ -6166,6 +6167,7 @@
   },
   {
    "id": "read-letters-1922",
+   "cover": "assets/document-covers/read-letters-1922.webp",
    "list": 4,
    "title": "Letters with the Arab Delegation and the Zionist Organisation",
    "year": 1922,
@@ -6205,6 +6207,7 @@
   },
   {
    "id": "read-montagu",
+   "cover": "assets/document-covers/read-montagu.webp",
    "list": 6,
    "title": "The Anti-Semitism of the Present Government",
    "year": 1917,
@@ -6221,6 +6224,7 @@
   },
   {
    "id": "read-conjoint",
+   "cover": "assets/document-covers/read-conjoint.webp",
    "list": 7,
    "title": "Conjoint Foreign Committee Statement on Palestine",
    "year": 1917,
@@ -6237,6 +6241,7 @@
   },
   {
    "id": "read-kahn",
+   "cover": "assets/document-covers/read-kahn.webp",
    "list": 8,
    "title": "A Statement to the Peace Conference",
    "year": 1919,
@@ -6253,6 +6258,7 @@
   },
   {
    "id": "read-king-crane",
+   "cover": "assets/document-covers/read-king-crane.webp",
    "list": 9,
    "title": "King–Crane Commission Report",
    "year": 1919,
@@ -6272,6 +6278,7 @@
   },
   {
    "id": "read-syrian-congress",
+   "cover": "assets/document-covers/read-syrian-congress.webp",
    "list": 10,
    "title": "Message of the General Syrian Congress",
    "year": 1919,
@@ -6291,6 +6298,7 @@
   },
   {
    "id": "read-haycraft",
+   "cover": "assets/document-covers/read-haycraft.webp",
    "list": 11,
    "title": "Palestine: Disturbances in May, 1921",
    "year": 1921,
@@ -6306,6 +6314,7 @@
   },
   {
    "id": "read-house-hearings",
+   "cover": "assets/document-covers/read-house-hearings.webp",
    "list": 12,
    "title": "Establishment of a National Home in Palestine",
    "year": 1922,
@@ -6325,6 +6334,7 @@
   },
   {
    "id": "read-house-debate",
+   "cover": "assets/document-covers/read-house-debate.webp",
    "list": 13,
    "title": "Palestine National Home Resolution: the House debate",
    "year": 1922,
@@ -6343,6 +6353,7 @@
   },
   {
    "id": "read-lords-1922",
+   "cover": "assets/document-covers/read-lords-1922.webp",
    "list": 14,
    "title": "Palestine Mandate: the House of Lords debate",
    "year": 1922,
@@ -6359,6 +6370,7 @@
   },
   {
    "id": "read-commons-1923",
+   "cover": "assets/document-covers/read-commons-1923.webp",
    "list": 15,
    "title": "Palestine (Mandate) in the House of Commons",
    "year": 1923,
@@ -6374,6 +6386,7 @@
   },
   {
    "id": "read-loder",
+   "cover": "assets/document-covers/read-loder.webp",
    "list": 16,
    "title": "The Truth about Mesopotamia, Palestine & Syria",
    "year": 1923,
@@ -6389,6 +6402,7 @@
   },
   {
    "id": "read-pritchett",
+   "cover": "assets/document-covers/read-pritchett.webp",
    "list": 17,
    "title": "Observations in Egypt, Palestine, and Greece",
    "year": 1926,
@@ -6405,6 +6419,7 @@
   },
   {
    "id": "read-arab-women",
+   "cover": "assets/document-covers/read-arab-women.webp",
    "list": 18,
    "title": "Resolutions of the First Arab Women’s Congress of Palestine",
    "year": 1929,
@@ -6421,6 +6436,7 @@
   },
   {
    "id": "read-shaw",
+   "cover": "assets/document-covers/read-shaw.webp",
    "list": 19,
    "title": "Report on the Palestine Disturbances of August, 1929",
    "year": 1930,
@@ -6441,6 +6457,7 @@
   },
   {
    "id": "read-hope-simpson",
+   "cover": "assets/document-covers/read-hope-simpson.webp",
    "list": 20,
    "title": "Report on Immigration, Land Settlement and Development",
    "year": 1930,
@@ -6461,6 +6478,7 @@
   },
   {
    "id": "read-passfield",
+   "cover": "assets/document-covers/read-passfield.webp",
    "list": 21,
    "title": "The Passfield White Paper",
    "year": 1930,
@@ -6480,6 +6498,7 @@
   },
   {
    "id": "read-commons-1930",
+   "cover": "assets/document-covers/read-commons-1930.webp",
    "list": 22,
    "title": "Palestine: the House of Commons debate",
    "year": 1930,
@@ -6498,6 +6517,7 @@
   },
   {
    "id": "read-pittsburgh",
+   "cover": "assets/document-covers/read-pittsburgh.webp",
    "list": 23,
    "title": "Declaration of Principles (Pittsburgh Platform)",
    "year": 1885,
@@ -6514,6 +6534,7 @@
   },
   {
    "id": "read-nassar",
+   "cover": "assets/document-covers/read-nassar.webp",
    "list": 24,
    "title": "Zionism: Its History, Aims and Importance",
    "year": 1911,
@@ -6530,6 +6551,7 @@
   },
   {
    "id": "read-khalidi",
+   "cover": "assets/document-covers/read-khalidi.webp",
    "list": 25,
    "title": "Letter to Zadoc Kahn for Theodor Herzl",
    "year": 1899,
@@ -6546,6 +6568,7 @@
   },
   {
    "id": "read-trypho",
+   "cover": "assets/document-covers/read-trypho.webp",
    "list": 26,
    "title": "Dialogue with Trypho",
    "year": 155,
@@ -6562,6 +6585,7 @@
   },
   {
    "id": "read-tertullian",
+   "cover": "assets/document-covers/read-tertullian.webp",
    "list": 27,
    "title": "An Answer to the Jews",
    "year": 200,
@@ -6578,6 +6602,7 @@
   },
   {
    "id": "read-cyprian",
+   "cover": "assets/document-covers/read-cyprian.webp",
    "list": 28,
    "title": "Three Books of Testimonies Against the Jews",
    "year": 248,
@@ -6594,6 +6619,7 @@
   },
   {
    "id": "read-eusebius",
+   "cover": "assets/document-covers/read-eusebius.webp",
    "list": 29,
    "title": "The Proof of the Gospel",
    "year": 315,
@@ -6610,6 +6636,7 @@
   },
   {
    "id": "read-chrysostom",
+   "cover": "assets/document-covers/read-chrysostom.webp",
    "list": 30,
    "title": "Adversus Judaeos (Sermons Against the Jews)",
    "year": 386,
@@ -6626,6 +6653,7 @@
   },
   {
    "id": "read-alfonsi",
+   "cover": "assets/document-covers/read-alfonsi.webp",
    "list": 31,
    "title": "Dialogus contra Judaeos",
    "year": 1110,
@@ -6642,6 +6670,7 @@
   },
   {
    "id": "read-porchetus",
+   "cover": "assets/document-covers/read-porchetus.webp",
    "list": 32,
    "title": "Victoria Porcheti adversus impios Hebraeos",
    "year": 1303,
@@ -6658,6 +6687,7 @@
   },
   {
    "id": "read-margaritha",
+   "cover": "assets/document-covers/read-margaritha.webp",
    "list": 33,
    "title": "Der gantz Jüdisch Glaub (The Whole Jewish Belief)",
    "year": 1530,
@@ -6674,6 +6704,7 @@
   },
   {
    "id": "read-luther-1538",
+   "cover": "assets/document-covers/read-luther-1538.webp",
    "list": 34,
    "title": "Wider die Sabbather (Against the Sabbatarians)",
    "year": 1538,
@@ -6689,6 +6720,7 @@
   },
   {
    "id": "read-luther-hamphoras",
+   "cover": "assets/document-covers/read-luther-hamphoras.webp",
    "list": 35,
    "title": "Vom Schem Hamphoras",
    "year": 1543,
@@ -6704,6 +6736,7 @@
   },
   {
    "id": "read-buxtorf",
+   "cover": "assets/document-covers/read-buxtorf.webp",
    "list": 36,
    "title": "Synagoga Judaica",
    "year": 1603,
@@ -6743,6 +6776,7 @@
   },
   {
    "id": "read-luther-1543",
+   "cover": "assets/document-covers/read-luther-1543.webp",
    "list": 38,
    "title": "On the Jews and Their Lies",
    "year": 1543,
@@ -6775,6 +6809,7 @@
   },
   {
    "id": "read-eisenmenger",
+   "cover": "assets/document-covers/read-eisenmenger.webp",
    "list": 39,
    "title": "Entdecktes Judenthum (Judaism Unmasked)",
    "year": 1711,
@@ -6795,6 +6830,7 @@
   },
   {
    "id": "read-bauer",
+   "cover": "assets/document-covers/read-bauer.webp",
    "list": 40,
    "title": "Die Judenfrage (The Jewish Question)",
    "year": 1843,
@@ -6819,6 +6855,7 @@
   },
   {
    "id": "read-marx",
+   "cover": "assets/document-covers/read-marx.webp",
    "list": 41,
    "title": "Zur Judenfrage (On the Jewish Question)",
    "year": 1844,
@@ -6842,6 +6879,7 @@
   },
   {
    "id": "read-wagner",
+   "cover": "assets/document-covers/read-wagner.webp",
    "list": 42,
    "title": "Das Judenthum in der Musik (Jewishness in Music)",
    "year": 1850,
@@ -6866,6 +6904,7 @@
   },
   {
    "id": "read-gougenot",
+   "cover": "assets/document-covers/read-gougenot.webp",
    "list": 43,
    "title": "Le Juif, le judaïsme et la judaïsation des peuples chrétiens",
    "year": 1869,
@@ -6878,6 +6917,7 @@
   },
   {
    "id": "read-rohling",
+   "cover": "assets/document-covers/read-rohling.webp",
    "list": 44,
    "title": "Der Talmudjude (The Talmud Jew)",
    "year": 1871,
@@ -6890,6 +6930,7 @@
   },
   {
    "id": "read-marr",
+   "cover": "assets/document-covers/read-marr.webp",
    "list": 45,
    "title": "Der Sieg des Judenthums über das Germanenthum",
    "year": 1879,
@@ -6902,6 +6943,7 @@
   },
   {
    "id": "read-drumont-france",
+   "cover": "assets/document-covers/read-drumont-france.webp",
    "list": 46,
    "title": "La France juive (Jewish France)",
    "year": 1886,
@@ -6919,6 +6961,7 @@
   },
   {
    "id": "read-drumont-opinion",
+   "cover": "assets/document-covers/read-drumont-opinion.webp",
    "list": 47,
    "title": "La France juive devant l’opinion",
    "year": 1886,
@@ -6931,6 +6974,7 @@
   },
   {
    "id": "read-desportes",
+   "cover": "assets/document-covers/read-desportes.webp",
    "list": 48,
    "title": "Le mystère du sang chez les juifs",
    "year": 1889,
@@ -6943,6 +6987,7 @@
   },
   {
    "id": "read-drumont-testament",
+   "cover": "assets/document-covers/read-drumont-testament.webp",
    "list": 49,
    "title": "Le testament d’un antisémite",
    "year": 1891,
@@ -6955,6 +7000,7 @@
   },
   {
    "id": "read-chamberlain",
+   "cover": "assets/document-covers/read-chamberlain.webp",
    "list": 50,
    "title": "Foundations of the Nineteenth Century",
    "year": 1899,
@@ -6975,6 +7021,7 @@
   },
   {
    "id": "read-protocols",
+   "cover": "assets/document-covers/read-protocols.webp",
    "list": 51,
    "title": "The Protocols of the Elders of Zion",
    "year": 1903,
@@ -7002,6 +7049,7 @@
   },
   {
    "id": "read-fritsch",
+   "cover": "assets/document-covers/read-fritsch.webp",
    "list": 52,
    "title": "Handbuch der Judenfrage (Handbook of the Jewish Question)",
    "year": 1907,
@@ -7014,6 +7062,7 @@
   },
   {
    "id": "read-world-unrest",
+   "cover": "assets/document-covers/read-world-unrest.webp",
    "list": 53,
    "title": "The Cause of World Unrest",
    "year": 1920,
@@ -7033,6 +7082,7 @@
   },
   {
    "id": "read-international-jew",
+   "cover": "assets/document-covers/read-international-jew.webp",
    "list": 54,
    "title": "The International Jew",
    "year": 1920,
