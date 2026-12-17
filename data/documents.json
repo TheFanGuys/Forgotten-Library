@@ -395,10 +395,21 @@
    ],
    "title": "Guantánamo detainee files",
    "year": 2011,
-   "shelf": "war",
-   "shows": "Leaked military write-ups on the men held at Guantánamo.",
-   "mind": "We do not host or link the leaked files. What they say about each man was never proved in court.",
-   "links": []
+   "shelf": "wikileaks",
+   "shows": "Write-ups on nearly all of the 779 men and boys held at Guantánamo, written from 2002 to 2008. They show that many were held on weak evidence, and that some were children.",
+   "mind": "What the files say about each man was never proved in court. Some of it came from prisoners who were tortured or who informed on many others.",
+   "links": [
+    {
+     "label": "WikiLeaks: the files, by name and country",
+     "url": "https://wikileaks.org/gitmo"
+    }
+   ],
+   "by": "U.S. military, Joint Task Force Guantánamo",
+   "also": [
+    "wl-camp-delta-manual",
+    "doc-106",
+    "wl-assange-case"
+   ]
   },
   {
    "id": "doc-15",
@@ -3312,6 +3323,888 @@
    "also": [
     "doc-141",
     "doc-7"
+   ]
+  },
+  {
+   "id": "wl-index",
+   "cover": "assets/document-covers/wl-index.webp",
+   "title": "Everything WikiLeaks published",
+   "year": 2006,
+   "shelf": "wikileaks",
+   "by": "WikiLeaks",
+   "shows": "WikiLeaks’ own list of its releases, from 2007 to 2018. Start here if you want something that does not have its own card on this shelf.",
+   "mind": "The site is still up, but it has not posted original documents in years, and some older pages stopped working after November 2022.",
+   "links": [
+    {
+     "label": "WikiLeaks: list of releases",
+     "url": "https://wikileaks.org/-Leaks-.html"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    },
+    {
+     "label": "NPR: a timeline of WikiLeaks",
+     "url": "https://www.npr.org/2019/04/11/712306713/12-years-of-disruption-a-wikileaks-timeline"
+    }
+   ],
+   "also": [
+    "wl-assange-case",
+    "wl-cablegate",
+    "wl-iraq-logs"
+   ]
+  },
+  {
+   "id": "wl-camp-delta-manual",
+   "cover": "assets/document-covers/wl-camp-delta-manual.webp",
+   "title": "The Guantánamo rule book",
+   "year": 2007,
+   "shelf": "wikileaks",
+   "by": "U.S. military, Joint Task Force Guantánamo",
+   "shows": "The manual for running Camp Delta, dated March 2003. It covers using dogs to intimidate prisoners, handling hunger strikes, and keeping some prisoners away from the Red Cross.",
+   "mind": "An Army official said the manual was out of date. WikiLeaks put up more than 100 other prison policies in 2012, including ones for Camp Bucca in Iraq.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/wiki/Camp_Delta_Standard_Operating_Procedure"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220127013421/https://wikileaks.org/wiki/Camp_Delta_Standard_Operating_Procedure"
+    },
+    {
+     "label": "WikiLeaks: more prison policies (2012)",
+     "url": "https://wikileaks.org/detaineepolicies"
+    }
+   ],
+   "also": [
+    "doc-14",
+    "doc-106"
+   ]
+  },
+  {
+   "id": "wl-julius-baer",
+   "cover": "assets/document-covers/wl-julius-baer.webp",
+   "title": "The bank that shut down WikiLeaks",
+   "year": 2008,
+   "shelf": "wikileaks",
+   "by": "Internal papers from Bank Julius Baer",
+   "shows": "Papers said to show the Swiss bank helping rich clients hide money in the Cayman Islands. The bank sued, and a U.S. judge had WikiLeaks’ web address switched off.",
+   "mind": "The judge reversed himself about two weeks later over free speech, and the bank dropped the case. The bank said some of the papers were false and were taken by a former employee.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/wiki/Bank_Julius_Baer"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227001424/https://wikileaks.org//wiki/Bank_Julius_Baer"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-trafigura",
+    "wl-index"
+   ]
+  },
+  {
+   "id": "wl-crs-reports",
+   "cover": "assets/document-covers/wl-crs-reports.webp",
+   "title": "Reports Congress kept to itself",
+   "year": 2009,
+   "shelf": "wikileaks",
+   "by": "Congressional Research Service",
+   "shows": "6,780 reports that Congress’s own researchers wrote for members. Taxpayers paid for them, but the public could not easily get them.",
+   "mind": "These were not classified. In 2018 Congress ordered the reports put online for everyone, and that is now the best place to read them.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/wiki/Congressional_Research_Service"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227002007/https://wikileaks.org//wiki/Congressional_Research_Service"
+    },
+    {
+     "label": "Congress: the official report library",
+     "url": "https://www.congress.gov/crs-products"
+    }
+   ],
+   "also": [
+    "wl-index"
+   ]
+  },
+  {
+   "id": "wl-trafigura",
+   "cover": "assets/document-covers/wl-trafigura.webp",
+   "title": "The Trafigura toxic waste report",
+   "year": 2009,
+   "shelf": "wikileaks",
+   "by": "A consultant’s report for the oil trader Trafigura",
+   "shows": "An internal study of the waste a ship dumped around Abidjan, Ivory Coast, in 2006. It warned the waste could cause serious harm. A British court order had stopped The Guardian from reporting on it.",
+   "mind": "The order was dropped in October 2009 after a member of Parliament raised it. Trafigura said the report was an early draft and that the waste did not cause serious illness.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/wiki/Minton_report:_Trafigura_toxic_dumping_along_the_Ivory_Coast_broke_EU_regulations,_14_Sep_2006"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220308150529/https://wikileaks.org/wiki/Minton_report:_Trafigura_toxic_dumping_along_the_Ivory_Coast_broke_EU_regulations,_14_Sep_2006"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-julius-baer",
+    "wl-australia-gag"
+   ]
+  },
+  {
+   "id": "wl-911-pagers",
+   "cover": "assets/document-covers/wl-911-pagers.webp",
+   "title": "The September 11 pager messages",
+   "year": 2009,
+   "shelf": "wikileaks",
+   "by": "Unknown",
+   "shows": "About 570,000 pager messages sent in the U.S. around September 11, 2001, minute by minute: Pentagon and police alerts, news flashes, and people trying to reach family.",
+   "mind": "WikiLeaks never said who collected them. Many are private messages from ordinary people on the worst day of their lives.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://911.wikileaks.org"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211205133353/https://911.wikileaks.org/"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "sept11-commission",
+    "wl-index"
+   ]
+  },
+  {
+   "id": "wl-collateral-murder",
+   "cover": "assets/document-covers/wl-collateral-murder.webp",
+   "title": "Collateral Murder",
+   "year": 2010,
+   "shelf": "wikileaks",
+   "by": "U.S. Army gun-camera video",
+   "shows": "Video from an Apache helicopter over Baghdad on July 12, 2007. The crew kills more than a dozen people, including two Reuters employees, then fires on a van that stopped to help. Two children in the van were badly hurt.",
+   "mind": "The video is graphic. The Army found the crew followed the rules and said some of the men had weapons. Critics say that does not explain firing on the van. Chelsea Manning, an Army intelligence analyst, was convicted of leaking it, sentenced to 35 years, and freed in 2017 when President Obama shortened the sentence.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://collateralmurder.wikileaks.org"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220104163136/https://collateralmurder.wikileaks.org/"
+    }
+   ],
+   "also": [
+    "wl-iraq-logs",
+    "wl-assange-case"
+   ]
+  },
+  {
+   "id": "wl-afghan-diary",
+   "cover": "assets/document-covers/wl-afghan-diary.webp",
+   "title": "Afghan War Diary",
+   "year": 2010,
+   "shelf": "wikileaks",
+   "by": "U.S. military field reports",
+   "shows": "91,731 reports from 2004 to 2009. They show civilian deaths that were not made public, a secret unit called Task Force 373 that hunted Taliban leaders, and signs of help to the Taliban from Pakistan’s spy agency.",
+   "mind": "WikiLeaks held back about 15,000 reports, but Afghans who had helped U.S. troops were still named in what it posted. The military says that put them in danger.",
+   "links": [
+    {
+     "label": "WikiLeaks: search the war logs",
+     "url": "https://wardiaries.wikileaks.org"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220104033526/https://wardiaries.wikileaks.org/"
+    }
+   ],
+   "also": [
+    "wl-iraq-logs",
+    "wl-assange-case"
+   ]
+  },
+  {
+   "id": "wl-iraq-logs",
+   "cover": "assets/document-covers/wl-iraq-logs.webp",
+   "title": "Iraq War Logs",
+   "year": 2010,
+   "shelf": "wikileaks",
+   "by": "U.S. military field reports",
+   "shows": "391,832 reports from 2004 to 2009. They record 109,032 deaths, about 66,000 of them civilians, after officials had said they kept no such count. They also show U.S. troops reporting torture by Iraqi police and being told not to investigate.",
+   "mind": "The Pentagon called it the largest leak of classified papers in its history. The reports are what soldiers wrote at the time, so some are wrong or incomplete.",
+   "links": [
+    {
+     "label": "WikiLeaks: search the war logs",
+     "url": "https://wardiaries.wikileaks.org"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220104033526/https://wardiaries.wikileaks.org/"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220102054317/https://wikileaks.org/irq/"
+    }
+   ],
+   "also": [
+    "wl-afghan-diary",
+    "wl-collateral-murder",
+    "wl-cablegate"
+   ]
+  },
+  {
+   "id": "wl-cablegate",
+   "cover": "assets/document-covers/wl-cablegate.webp",
+   "title": "Cablegate: the U.S. embassy cables",
+   "year": 2010,
+   "shelf": "wikileaks",
+   "by": "U.S. State Department",
+   "shows": "251,287 messages between Washington and American embassies, most from 2003 to 2010. It is the country’s private view of nearly every leader and crisis of the time.",
+   "mind": "Newspapers first printed a few with names removed. In September 2011 the whole set went up with nothing removed, and the papers that had worked with WikiLeaks condemned that. Cables are one diplomat’s view, and some repeat rumors.",
+   "links": [
+    {
+     "label": "WikiLeaks: search the cables",
+     "url": "https://wikileaks.org/plusd"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20150907091639/https://wikileaks.org/cablegate.html"
+    },
+    {
+     "label": "Wikipedia: the cables leak",
+     "url": "https://en.wikipedia.org/wiki/United_States_diplomatic_cables_leak"
+    }
+   ],
+   "also": [
+    "wl-kissinger-cables",
+    "wl-saudi-cables",
+    "wl-assange-case"
+   ],
+   "points": [
+    "Saudi Arabia: a 2009 cable signed by Hillary Clinton said donors there were the most significant source of money for Sunni terrorist groups worldwide.",
+    "Yemen: the president offered to keep saying U.S. airstrikes were his own.",
+    "Russia: diplomats called Vladimir Putin the “alpha dog.”",
+    "Germany: they wrote that Angela Merkel avoids risk and is “rarely creative.”",
+    "Italy: they called Silvio Berlusconi “feckless, vain, and ineffective.”",
+    "Libya: they described Muammar Qaddafi’s habits and the Ukrainian nurse he relied on.",
+    "Iceland: the first cable posted was about the country’s bank collapse."
+   ]
+  },
+  {
+   "id": "wl-spy-files",
+   "cover": "assets/document-covers/wl-spy-files.webp",
+   "title": "The Spy Files: spyware for sale",
+   "year": 2011,
+   "shelf": "wikileaks",
+   "by": "Surveillance companies’ own sales papers",
+   "shows": "Brochures, manuals and price lists from more than 160 companies that sell phone tapping, spyware and internet tracking to governments. In 2015 WikiLeaks added over a million emails from one of them, Italy’s Hacking Team.",
+   "mind": "The companies say they sell only to governments for lawful police work. The emails show customers with poor human rights records. They were stolen by a hacker.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/spyfiles"
+    },
+    {
+     "label": "WikiLeaks: the Hacking Team emails",
+     "url": "https://wikileaks.org/hackingteam/emails"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227001322/https://wikileaks.org//hackingteam/emails/"
+    }
+   ],
+   "also": [
+    "wl-vault7",
+    "wl-nsa-leaders"
+   ]
+  },
+  {
+   "id": "wl-stratfor",
+   "cover": "assets/document-covers/wl-stratfor.webp",
+   "title": "The Stratfor emails",
+   "year": 2012,
+   "shelf": "wikileaks",
+   "by": "Stratfor, a private intelligence company in Texas",
+   "shows": "More than five million emails from a company that sells intelligence to corporations and government agencies. They show how it paid sources and watched activists for clients.",
+   "mind": "The hacker, Jeremy Hammond, got 10 years in prison. Stratfor said some of the emails might be forged. Many are gossip between analysts, not proof. Some attachments carried computer viruses, so read online and do not download.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/the-gifiles.html"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227094444/https://wikileaks.org/the-gifiles.html"
+    },
+    {
+     "label": "WikiLeaks: search the emails",
+     "url": "https://search.wikileaks.org/gifiles"
+    }
+   ],
+   "also": [
+    "wl-syria-files",
+    "wl-spy-files"
+   ]
+  },
+  {
+   "id": "wl-syria-files",
+   "cover": "assets/document-covers/wl-syria-files.webp",
+   "title": "The Syria Files",
+   "year": 2012,
+   "shelf": "wikileaks",
+   "by": "Syrian ministries, officials and companies",
+   "shows": "More than two million emails from 2006 to March 2012, the years leading into the civil war. They show Western companies doing business with the government as it cracked down.",
+   "mind": "A 2016 report in the Daily Dot said WikiLeaks left out a record of a €2 billion transfer from Syria’s central bank to a Russian bank. WikiLeaks denied holding anything back.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/syria-files"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220117213857/https://wikileaks.org/syria-files/"
+    }
+   ],
+   "also": [
+    "wl-stratfor",
+    "wl-opcw-douma"
+   ]
+  },
+  {
+   "id": "wl-kissinger-cables",
+   "cover": "assets/document-covers/wl-kissinger-cables.webp",
+   "title": "The Kissinger Cables",
+   "year": 2013,
+   "shelf": "wikileaks",
+   "by": "U.S. State Department",
+   "shows": "1.7 million diplomatic records from 1973 to 1976, when Henry Kissinger ran foreign policy. Later additions run through 1979 and the Iran hostage crisis.",
+   "mind": "This was not a leak. The National Archives had already released the records. WikiLeaks made them easier to search.",
+   "links": [
+    {
+     "label": "WikiLeaks: search the cables",
+     "url": "https://wikileaks.org/plusd"
+    },
+    {
+     "label": "National Archives: the same records",
+     "url": "https://aad.archives.gov/aad/"
+    }
+   ],
+   "also": [
+    "wl-cablegate"
+   ]
+  },
+  {
+   "id": "wl-trade-deals",
+   "cover": "assets/document-covers/wl-trade-deals.webp",
+   "title": "The secret trade deals: TPP, TISA and TTIP",
+   "year": 2013,
+   "shelf": "wikileaks",
+   "by": "Trade negotiators",
+   "shows": "Draft chapters of three huge trade deals that were being worked out in secret. They covered drug patents, copyright, banking rules, and letting companies sue governments.",
+   "mind": "Negotiators said privacy is normal in trade talks. Critics said companies got to see drafts the public could not. The U.S. quit the TPP in 2017. The other two stalled. The TTIP papers came from Greenpeace.",
+   "links": [
+    {
+     "label": "WikiLeaks: the TPP",
+     "url": "https://wikileaks.org/tpp-final"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227003228/https://wikileaks.org/tpp-final/"
+    },
+    {
+     "label": "WikiLeaks: the services deal, TISA",
+     "url": "https://wikileaks.org/tisa"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227002431/https://wikileaks.org/tisa/"
+    },
+    {
+     "label": "WikiLeaks: the Europe deal, TTIP",
+     "url": "https://wikileaks.org/ttip"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220117233021/https://wikileaks.org/ttip/"
+    }
+   ],
+   "also": [
+    "wl-imf-greece",
+    "wl-cablegate"
+   ]
+  },
+  {
+   "id": "wl-australia-gag",
+   "cover": "assets/document-covers/wl-australia-gag.webp",
+   "title": "Australia’s secret gag order",
+   "year": 2014,
+   "shelf": "wikileaks",
+   "by": "Supreme Court of Victoria, Australia",
+   "shows": "A court order banning the press from reporting a bribery case tied to Australia’s central bank, and from saying the order existed. It named leaders of Indonesia, Malaysia and Vietnam who were not to be mentioned.",
+   "mind": "The government said the order protected national security and foreign leaders who were not accused of anything. A judge lifted it in 2015.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/aus-suppression-order"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220122032014/https://wikileaks.org/aus-suppression-order/"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-trafigura"
+   ]
+  },
+  {
+   "id": "wl-cia-travel",
+   "cover": "assets/document-covers/wl-cia-travel.webp",
+   "title": "How CIA officers get through airports",
+   "year": 2014,
+   "shelf": "wikileaks",
+   "by": "CIA",
+   "shows": "Two CIA guides from 2011 and 2012 on how undercover officers should handle airport screening: what gets people pulled aside, and how to keep a cover story straight.",
+   "mind": "They are short and easy to read. They are travel advice, not evidence of wrongdoing.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/cia-travel"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220115235823/https://wikileaks.org/cia-travel/"
+    }
+   ],
+   "also": [
+    "wl-vault7"
+   ]
+  },
+  {
+   "id": "wl-sony",
+   "cover": "assets/document-covers/wl-sony.webp",
+   "title": "The Sony Archives",
+   "year": 2015,
+   "shelf": "wikileaks",
+   "by": "Sony Pictures",
+   "shows": "30,287 documents and 173,132 emails stolen from the movie studio in 2014. They show pay gaps, insults about stars, and the studio’s work with politicians and the State Department.",
+   "mind": "The U.S. blamed North Korea, which was angry over a comedy about its leader. Sony objected to the posting. Many people in the files were ordinary employees.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/sony/emails"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-dnc-emails"
+   ]
+  },
+  {
+   "id": "wl-saudi-cables",
+   "cover": "assets/document-covers/wl-saudi-cables.webp",
+   "title": "The Saudi Cables",
+   "year": 2015,
+   "shelf": "wikileaks",
+   "by": "Saudi Foreign Ministry",
+   "shows": "More than 60,000 papers from the Saudi Foreign Ministry. They show money used to win friendly news coverage abroad and the kingdom’s fight with Iran for influence.",
+   "mind": "The Associated Press found at least 124 medical files in the set. Two named teenage rape victims, and one paper named a man arrested for being gay. Saudi Arabia warned that some papers could be faked.",
+   "links": [
+    {
+     "label": "CBS and AP: what was in the files",
+     "url": "https://www.cbsnews.com/news/wikileaks-documents-private-lives-become-collateral-damage"
+    },
+    {
+     "label": "Global Voices: what the files showed and the harm done",
+     "url": "https://globalvoices.org/2016/08/25/wikileaks-from-collateral-murder-to-collateral-recklessness/"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-cablegate",
+    "wl-akp-emails"
+   ]
+  },
+  {
+   "id": "wl-nsa-leaders",
+   "cover": "assets/document-covers/wl-nsa-leaders.webp",
+   "title": "The NSA and the phones of world leaders",
+   "year": 2015,
+   "shelf": "wikileaks",
+   "by": "National Security Agency",
+   "shows": "Lists of phone numbers the NSA targeted, with summaries of calls. They name three French presidents, Angela Merkel and her ministers, Brazil’s president, and Japan’s cabinet.",
+   "mind": "The White House told France it was not targeting its president and would not in the future. It did not deny the past. Many countries spy on their friends, including France and Germany.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/nsa-201602"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211208045733/https://wikileaks.org/nsa-201602/"
+    },
+    {
+     "label": "Saved copy: the France files",
+     "url": "https://web.archive.org/web/20220116003602/https://wikileaks.org/nsa-france/"
+    },
+    {
+     "label": "Saved copy: the Germany files",
+     "url": "https://web.archive.org/web/20220120000944/http://wikileaks.org/nsa-germany/"
+    },
+    {
+     "label": "Saved copy: the Japan files",
+     "url": "https://web.archive.org/web/20211227003354/https://wikileaks.org/nsa-japan/"
+    }
+   ],
+   "also": [
+    "wl-bnd-inquiry",
+    "doc-7"
+   ]
+  },
+  {
+   "id": "wl-clinton-emails",
+   "cover": "assets/document-covers/wl-clinton-emails.webp",
+   "title": "Hillary Clinton’s emails, made searchable",
+   "year": 2016,
+   "shelf": "wikileaks",
+   "by": "U.S. State Department",
+   "shows": "More than 30,000 emails from Clinton’s private server, from her years as secretary of state. WikiLeaks put them in one place you can search.",
+   "mind": "This was not a leak. The State Department released them under public records law. They are not the DNC or Podesta emails, which were hacked.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/clinton-emails"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220105114555/https://wikileaks.org/clinton-emails/"
+    },
+    {
+     "label": "State Department: public records library",
+     "url": "https://foia.state.gov/"
+    }
+   ],
+   "also": [
+    "wl-podesta-emails",
+    "wl-dnc-emails"
+   ]
+  },
+  {
+   "id": "wl-imf-greece",
+   "cover": "assets/document-covers/wl-imf-greece.webp",
+   "title": "The IMF call about Greece",
+   "year": 2016,
+   "shelf": "wikileaks",
+   "by": "International Monetary Fund staff",
+   "shows": "A written record of a March 2016 phone call. Two senior IMF officials talk about Greece’s bailout and say it may take a crisis “event” to force Europe and Greece to agree.",
+   "mind": "Greece demanded an explanation. The IMF’s head said it was nonsense that the fund would use a default as a bargaining tool.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/imf-internal-20160319"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220117233028/https://wikileaks.org/imf-internal-20160319/"
+    }
+   ],
+   "also": [
+    "wl-trade-deals"
+   ]
+  },
+  {
+   "id": "wl-akp-emails",
+   "cover": "assets/document-covers/wl-akp-emails.webp",
+   "title": "The AKP emails",
+   "year": 2016,
+   "shelf": "wikileaks",
+   "by": "Turkey’s ruling party, the AKP",
+   "shows": "294,548 emails from the party of President Erdoğan, posted days after a failed coup. Turkey blocked WikiLeaks the next day.",
+   "mind": "Most were mass mailings and letters from the public, so they showed less than promised. They did include private citizens’ details and thousands of files with computer viruses. The links here go to reports, not the emails, for that reason.",
+   "links": [
+    {
+     "label": "Global Voices: what was in it",
+     "url": "https://globalvoices.org/2016/08/25/wikileaks-from-collateral-murder-to-collateral-recklessness/"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-saudi-cables"
+   ]
+  },
+  {
+   "id": "wl-dnc-emails",
+   "cover": "assets/document-covers/wl-dnc-emails.webp",
+   "title": "The DNC emails",
+   "year": 2016,
+   "shelf": "wikileaks",
+   "by": "Democratic National Committee staff",
+   "shows": "Nearly 20,000 emails posted three days before the party’s 2016 convention. Staff who were supposed to be neutral mocked Bernie Sanders and talked about ways to hurt his campaign. The party’s chairwoman resigned.",
+   "mind": "The U.S. charged 12 Russian intelligence officers with stealing the emails. WikiLeaks says Russia was not its source. Some emails included donors’ Social Security and credit card numbers.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/dnc-emails"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220101131250/https://wikileaks.org/dnc-emails/"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-podesta-emails",
+    "wl-clinton-emails"
+   ]
+  },
+  {
+   "id": "wl-podesta-emails",
+   "cover": "assets/document-covers/wl-podesta-emails.webp",
+   "title": "The Podesta emails",
+   "year": 2016,
+   "shelf": "wikileaks",
+   "by": "John Podesta, chairman of Hillary Clinton’s campaign",
+   "shows": "Tens of thousands of emails released in the last month of the 2016 race. They include parts of Clinton’s paid speeches to banks and show a TV commentator passing the campaign a question before a town hall.",
+   "mind": "The U.S. blamed Russian intelligence for the hack. WikiLeaks denied Russia was its source. The emails also set off “Pizzagate,” a claim about child abuse at a pizza shop that police and reporters found to be false.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/podesta-emails"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227080454/https://www.wikileaks.org/podesta-emails/"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-dnc-emails",
+    "wl-clinton-emails"
+   ]
+  },
+  {
+   "id": "wl-yemen-files",
+   "cover": "assets/document-covers/wl-yemen-files.webp",
+   "title": "The Yemen Files",
+   "year": 2016,
+   "shelf": "wikileaks",
+   "by": "U.S. embassy in Yemen",
+   "shows": "Emails and papers from 2009 to March 2015. They show the U.S. arming, training and paying for Yemen’s forces in the years before the war there.",
+   "mind": "They cover the run-up to the war, not the war itself. U.S. aid to Yemen was public, but the details were not.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/yemen-files"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20210929160507/https://wikileaks.org/yemen-files/"
+    }
+   ],
+   "also": [
+    "wl-cablegate",
+    "doc-150"
+   ]
+  },
+  {
+   "id": "wl-bnd-inquiry",
+   "cover": "assets/document-covers/wl-bnd-inquiry.webp",
+   "title": "Germany’s NSA inquiry",
+   "year": 2016,
+   "shelf": "wikileaks",
+   "by": "German Parliament and the spy agency BND",
+   "shows": "2,420 papers from Germany’s investigation of how its own spy agency worked with the NSA. They show the two agencies sharing data and tools.",
+   "mind": "German officials first suspected hackers, then someone inside parliament.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/bnd-inquiry"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227003426/https://wikileaks.org/bnd-inquiry/"
+    }
+   ],
+   "also": [
+    "wl-nsa-leaders",
+    "doc-7"
+   ]
+  },
+  {
+   "id": "wl-vault7",
+   "cover": "assets/document-covers/wl-vault7.webp",
+   "title": "Vault 7: the CIA’s hacking tools",
+   "year": 2017,
+   "shelf": "wikileaks",
+   "by": "CIA",
+   "shows": "8,761 files on how the CIA breaks into iPhones, Android phones, Windows computers and Samsung TVs. One tool, Weeping Angel, made a TV look off while it listened. Later parts covered about two dozen tools by name.",
+   "mind": "A former CIA engineer, Joshua Schulte, was convicted of the leak and sentenced to 40 years, which also covered child abuse images. The files describe what the tools could do, not who they were used on. WikiLeaks held back working weapons at first, then posted source code for one tool in a set called Vault 8.",
+   "links": [
+    {
+     "label": "WikiLeaks: the first release",
+     "url": "https://wikileaks.org/ciav7p1"
+    },
+    {
+     "label": "WikiLeaks: all the parts",
+     "url": "https://wikileaks.org/vault7"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20220103193214/https://wikileaks.org/vault7/"
+    }
+   ],
+   "also": [
+    "wl-cia-travel",
+    "wl-spy-files"
+   ],
+   "points": [
+    "Weeping Angel: turns a Samsung TV into a microphone.",
+    "Cherry Blossom: takes over home and office Wi-Fi routers.",
+    "Marble: hides who wrote a piece of hacking software.",
+    "Grasshopper, Athena and AfterMidnight: break into Windows computers.",
+    "Pandemic: spreads through shared office files.",
+    "Elsa: finds a laptop’s location from nearby Wi-Fi.",
+    "Dumbo: turns off webcams and microphones during a break-in.",
+    "Dark Matter: gets into Mac computers and early iPhones.",
+    "Highrise: passes text messages through an Android phone."
+   ]
+  },
+  {
+   "id": "wl-macron-emails",
+   "cover": "assets/document-covers/wl-macron-emails.webp",
+   "title": "The Macron campaign emails",
+   "year": 2017,
+   "shelf": "wikileaks",
+   "by": "Emmanuel Macron’s campaign for president of France",
+   "shows": "Emails dumped online two days before France voted. WikiLeaks later checked 21,075 of them and made the set searchable.",
+   "mind": "The campaign said fake papers were mixed in. In 2017 France’s cyber chief said he had no proof of who did it. The U.S. later charged Russian military officers.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/macron-emails"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227002358/https://wikileaks.org//macron-emails/"
+    },
+    {
+     "label": "More on this release (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/List_of_material_published_by_WikiLeaks"
+    }
+   ],
+   "also": [
+    "wl-dnc-emails"
+   ]
+  },
+  {
+   "id": "wl-fishrot",
+   "cover": "assets/document-covers/wl-fishrot.webp",
+   "title": "The Fishrot Files",
+   "year": 2019,
+   "shelf": "wikileaks",
+   "by": "Samherji, an Icelandic fishing company",
+   "shows": "More than 30,000 company papers from a former manager. They describe about $10 million in payments to powerful people in Namibia for the right to fish there. Two government ministers resigned within days.",
+   "mind": "Samherji denied bribery and blamed the manager who leaked the files. The case in Namibia has dragged on for years. We have not checked where it stands today.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/fishrot"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211227003109/https://wikileaks.org/fishrot/"
+    },
+    {
+     "label": "Al Jazeera: two ministers resign",
+     "url": "https://www.aljazeera.com/news/2019/11/14/two-namibian-ministers-resign-following-al-jazeera-investigation"
+    }
+   ],
+   "also": [
+    "wl-julius-baer"
+   ]
+  },
+  {
+   "id": "wl-opcw-douma",
+   "cover": "assets/document-covers/wl-opcw-douma.webp",
+   "title": "The Douma chemical attack dispute",
+   "year": 2019,
+   "shelf": "wikileaks",
+   "by": "Staff at the world chemical weapons watchdog, the OPCW",
+   "shows": "Internal emails and notes in which some inspectors say their doubts about a 2018 attack in Douma, Syria, were left out of the final report.",
+   "mind": "The agency stands by its finding and called the complaints personal views. Its investigators later concluded that Syrian government forces dropped the chlorine. Syria and Russia deny it.",
+   "links": [
+    {
+     "label": "WikiLeaks: the release",
+     "url": "https://wikileaks.org/opcw-douma"
+    },
+    {
+     "label": "Saved copy, in case the page is down",
+     "url": "https://web.archive.org/web/20211231031449/https://wikileaks.org/opcw-douma/"
+    }
+   ],
+   "also": [
+    "wl-syria-files"
+   ]
+  },
+  {
+   "id": "wl-assange-case",
+   "cover": "assets/document-covers/wl-assange-case.webp",
+   "title": "The case against Julian Assange",
+   "year": 2024,
+   "shelf": "wikileaks",
+   "by": "U.S. Justice Department; U.S. District Court",
+   "shows": "Assange, who founded WikiLeaks, pleaded guilty in June 2024 to one count of conspiring to get and publish U.S. defense secrets. He was sentenced to the 62 months he had already served in Britain and went home to Australia.",
+   "mind": "The Justice Department says the 2010 releases put people who had helped the U.S. in danger. Press groups say the case could be used against any reporter who prints secrets.",
+   "links": [
+    {
+     "label": "NBC News: the guilty plea",
+     "url": "https://nbcnews.com/news/us-news/wikileaks-julian-assange-guilty-conspiracy-rcna158894"
+    },
+    {
+     "label": "Knight First Amendment Institute: what it means for the press",
+     "url": "https://knightcolumbia.org/news/the-assange-plea-and-press-freedom"
+    }
+   ],
+   "also": [
+    "wl-collateral-murder",
+    "wl-cablegate",
+    "wl-index"
    ]
   },
   {

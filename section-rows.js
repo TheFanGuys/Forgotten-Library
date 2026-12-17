@@ -18,6 +18,15 @@ documents: [
   ['hunter-impeachment', 'House Republicans make their case, and Democrats answer.'],
   ['hunter-cases', 'The charges, the verdict, the plea and the pardon.'],
   ['hunter-weiss', 'The special counsel explains what he did and why.']]},
+ {title: 'WikiLeaks: start here', big: true, tagline: 'The releases people still talk about.', picks: [
+  ['wl-collateral-murder', 'The video that made WikiLeaks famous.'],
+  ['wl-iraq-logs', 'A death count officials had said did not exist.'],
+  ['wl-cablegate', 'What American diplomats really thought.'],
+  ['doc-14', 'A file on nearly every man held at Guantánamo.'],
+  ['wl-nsa-leaders', 'Friends, with their phones tapped.'],
+  ['wl-dnc-emails', 'The emails that cost a party chairwoman her job.'],
+  ['wl-vault7', 'How the CIA gets into phones and TVs.'],
+  ['wl-assange-case', 'What it cost the man who ran it.']]},
  {title: 'The story changed', big: true, tagline: 'What people were told first, and what the records showed later.', picks: [
   ['doc-65', 'Moscow blamed Germany for nearly 50 years. In 1990 it admitted its own police did it.'],
   ['doc-12', 'The second attack that helped start the Vietnam War did not happen, by the NSA’s own history.'],

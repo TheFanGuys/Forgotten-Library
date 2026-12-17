@@ -9,6 +9,7 @@ const SHELVES=[
   ['covid','COVID and the pandemic drills','#9fc3a6','The practice runs before 2020, and the fight over what happened.'],
   ['global','Global plans and big meetings','#a5b4d8','The UN, the World Economic Forum and others, in their own words.'],
   ['spy','Spying and secret programs','#b1a3d2','What agencies did when no one was looking.'],
+  ['wikileaks','WikiLeaks','#c9a56b','What the site published, what it showed, and what people dispute.'],
   ['war','War and foreign policy','#cb9269','How the decisions were really made.'],
   ['zion','Zionism and Palestine','#8fc1bd','The arguments from 1885 to 1930, from Jews, Arabs, Britain and Congress.'],
   ['faiths','Christians and Jews: the old debate','#c4b08a','Both sides, from the 100s to the 1600s.'],
