@@ -15,7 +15,7 @@ const SHELVES=[
   ['russia','The Russian Revolution','#c98a6b','From every side: the Tsar’s family, the Bolsheviks, the generals, the spies and the prisoners.'],
   ['zion','Zionism and Palestine','#8fc1bd','The arguments from 1885 to 1930, from Jews, Arabs, Britain and Congress.'],
   ['faiths','Christians and Jews: the old debate','#c4b08a','Both sides, from the 100s to the 1600s.'],
-  ['hatred','Attacks on Jews, and the answers','#a98f8f','The books that spread the hatred, what they led to, and who answered them.'],
+  ['jewish-writings','Writings about Jews, 1543 to 1921','#a98f8f','In the order they came out: what each one says, and what happened after.'],
   ['epstein','The Epstein case','#b59ac0','The deal, the jail, the files, and what each side says about them.'],
   ['hunter','Hunter Biden','#89b0a8','The reports, the court cases and the testimony, from both parties.'],
   ['wh','Presidents and Congress','#8fb4e0','Scandals and investigations, with how each one ended.'],
@@ -39,7 +39,7 @@ function card(d,{note,big}={}){
   const c=el('button','card'),p=el('div','poster'),plate=el('span','plate'),mark=el('span'),cap=el('div','cap');c.type='button';c.setAttribute('aria-label',d.title+', '+(d.year||longDate(d.date)));
   plate.style.setProperty('--tone',shelfOf(d)?.[2]||'#e2b45c');mark.innerHTML=PAGE;plate.append(el('span','yr',String(d.year||d.date.slice(0,4))),el('b',d.title.length>30?'long':'',d.title),mark);
   p.append(plate);if(d.cover){const i=new Image();i.alt='';i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>{i.onerror=()=>i.remove();i.src='./'+d.cover};i.src=thumb(d.cover);p.append(i)}
-  if(d.read)p.append(el('span','tag','Full text'));cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);if(note&&big)c.append(el('div','cap note',note));c.onclick=()=>openDoc(d,note);return c;
+  if(d.read)readHere(p);cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);if(note&&big)c.append(el('div','cap note',note));c.onclick=()=>openDoc(d,note);return c;
 }
 function addRow(id,title,list,tagline,opts={}){
   const s=el('section','row'+(opts.big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(opts.big?' big':''));
@@ -100,7 +100,7 @@ function runSearch(){
 }
 let wait;$('q').oninput=()=>{clearTimeout(wait);wait=setTimeout(runSearch,120)};$('q').onkeydown=e=>{if(e.key==='Enter')$('q').blur()};$('openSearch').onclick=openSearch;$('closeSearch').onclick=closeSearch;
 const top_=$('top'),onScroll=()=>top_.classList.toggle('solid',scrollY>20);addEventListener('scroll',onScroll,{passive:true});onScroll();
-function fromHash(){const id=location.hash.slice(1);if(!id)return;if(byId.has(id))openDoc(byId.get(id));else if($(id)?.matches('.row'))goTo(id)}
+function fromHash(){const h=location.hash.slice(1),id=h==='hatred'?'jewish-writings':h;if(!id)return;if(byId.has(id))openDoc(byId.get(id));else if($(id)?.matches('.row'))goTo(id)}
 try{
   const res=await fetch('./data/documents.json',{cache:'no-cache'});if(!res.ok)throw Error('documents');({news,documents:docs}=await res.json());
   byId=new Map([...news,...docs].map(d=>[d.id,d]));for(const d of byId.values()){d._t=norm(d.title+' '+(d.official||''));d._x=norm([d.year||d.date,d.by,d.independent?'independent':'',d.shows,d.mind,d.where,shelfOf(d)?.[1],...(d.points||[])].join(' '))}

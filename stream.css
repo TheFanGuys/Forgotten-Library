@@ -79,6 +79,9 @@ main{position:relative;z-index:1;padding-bottom:80px}
 .poster>img.ok{opacity:1}
 .poster .book-jacket{position:absolute;inset:0;width:100%;height:100%;font-size:10px}
 .poster .tag{position:absolute;left:0;top:8px;background:var(--red);color:#fff;font:700 9px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:4px 6px;border-radius:0 3px 3px 0}
+.poster .reads{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:center;justify-content:center;gap:5px;height:21px;background:rgba(10,10,12,.88);color:var(--gold);font:700 11px/1 var(--sans);text-shadow:none}
+.poster .reads svg{width:13px;height:13px;flex:none}
+.poster:has(>.reads) .plate,.poster:has(>.reads) .poster.plain{padding-bottom:30px}
 .card .cap{margin-top:6px;font-size:12px;line-height:1.25;color:#d7d2c9;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .cap span{color:var(--dim)}
 /* top 10 */

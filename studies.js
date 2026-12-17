@@ -42,7 +42,7 @@ function art(r,alt=false){
 }
 function card(r,{note,why}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.known}, ${r.year}, ${r.author}`);
-  const p=el('div','poster');p.append(art(r));if(harm(r))p.append(el('span','tag','Discredited'));
+  const p=el('div','poster');p.append(art(r));if(harm(r))p.append(el('span','tag','Discredited'));if(r.internal)readHere(p);
   const cap=el('div','cap');cap.append(r.known+' ',el('span',null,String(r.year)));c.append(p,cap);
   if(note)c.append(el('div','cap note',note));
   c.onclick=()=>openEntry(r,why);return c;
