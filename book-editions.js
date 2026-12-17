@@ -583,5 +583,9 @@ export const bookEditions={
   "epa-mold-moisture-home-2012": "EPA 402-K-02-003, 2012 printing",
   "ftc-identity-theft-2020": "Federal Trade Commission, October 2020",
   "army-carpentry-1995": "U.S. Army, FM 5-426, October 1995",
-  "usda-wood-frame-house-1955": "U.S. Department of Agriculture, Agriculture Handbook No. 73, February 1955"
+  "usda-wood-frame-house-1955": "U.S. Department of Agriculture, Agriculture Handbook No. 73, February 1955",
+  "weiss-report-2025": "U.S. Department of Justice, Special Counsel’s Office, January 2025",
+  "hunter-biden-tax-indictment-2023": "U.S. District Court, Central District of California, filed December 7, 2023",
+  "hunter-biden-deposition-2024": "U.S. House of Representatives, transcript of February 28, 2024, as released by the committees",
+  "senate-burisma-report-2020": "U.S. Senate, majority staff report, September 23, 2020"
 };

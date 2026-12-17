@@ -3217,7 +3217,6 @@
     "doc-152"
    ]
   },
-
   {
    "id": "arctic-frost",
    "title": "Operation Arctic Frost",
@@ -3252,7 +3251,264 @@
     "doc-152",
     "doc-153"
    ]
-  },  {
+  },
+  {
+   "id": "hunter-senate-2020",
+   "title": "Hunter Biden and Burisma: the two Senate reports",
+   "year": 2020,
+   "shelf": "wh",
+   "by": "Senate Homeland Security and Finance committees: Republican staff, and Democratic staff",
+   "read": [
+    {
+     "id": "senate-burisma-report-2020",
+     "label": "Read here in full: the Republican report"
+    }
+   ],
+   "cover": "assets/documents/senate-burisma-report-2020.webp",
+   "shows": "The Republican report says Hunter Biden’s seat on Burisma’s board was an awkward conflict of interest that U.S. officials raised and the White House did not act on. It also lists payments to the family from foreign nationals. The Democratic report, out the same day, says there was no corruption or wrongdoing by Joe Biden and that the probe helped spread Russian disinformation.",
+   "mind": "The Republican report itself says it is “not clear” how far the board seat affected U.S. policy. Republicans added a supplement in November 2020. The Democratic report is linked because we could not get a file of it to host.",
+   "links": [
+    {
+     "label": "Republican report (PDF)",
+     "url": "https://www.finance.senate.gov/imo/media/doc/HSGAC%20-%20Finance%20Joint%20Report%202020.09.23.pdf"
+    },
+    {
+     "label": "Democratic report (PDF)",
+     "url": "https://www.hsgac.senate.gov/imo/media/doc/200923_FullReport_PetersHSGACWydenFinance.pdf"
+    },
+    {
+     "label": "Senate Finance Committee: the report and its November supplement",
+     "url": "https://www.finance.senate.gov/chairmans-news/johnson-grassley-release-report-on-conflicts-of-interest-investigation"
+    }
+   ],
+   "also": [
+    "hunter-impeachment",
+    "hunter-testimony",
+    "hunter-weiss"
+   ]
+  },
+  {
+   "id": "laptop-report-2022",
+   "title": "Report on the Biden Laptop",
+   "year": 2022,
+   "shelf": "wh",
+   "by": "Marco Polo, a private research group run by Garrett Ziegler, a former Trump White House aide",
+   "independent": true,
+   "shows": "A 644-page private report, not a government one. It goes through files from a laptop Hunter Biden left at a Delaware repair shop in 2019, and says they show hundreds of crimes and conflicts of interest involving business, sex and drugs, and that they implicate his father.",
+   "mind": "We do not host this report or link to it. It prints people’s phone numbers and birth dates, and it has intimate material shared without consent. It is also under copyright. What held up: an FBI agent testified in June 2024 that the laptop was genuine, and prosecutors used its data at the gun trial. Hunter Biden was convicted of gun crimes and pleaded guilty to tax crimes. The special counsel brought no other charges against him, and said the pardon meant he could not discuss whether more were warranted. Hunter Biden sued Marco Polo in 2023 over how it got and used the files. In 2025 he dropped the case, and the judge ruled he cannot bring it again.",
+   "links": [
+    {
+     "label": "NBC News: the FBI agent’s testimony about the laptop, June 2024",
+     "url": "https://www.nbcnews.com/news/amp/live-blog/rcna155305?page=2"
+    },
+    {
+     "label": "Just the News: how the lawsuit ended, March 2025",
+     "url": "https://justthenews.com/government/courts-law/hunter-biden-wins-bid-drop-laptop-lawsuit-wont-be-allowed-bring-case-forward"
+    }
+   ],
+   "also": [
+    "hunter-weiss",
+    "hunter-cases",
+    "hunter-irs"
+   ]
+  },
+  {
+   "id": "hunter-irs",
+   "title": "The IRS whistleblowers in the Hunter Biden case",
+   "year": 2023,
+   "shelf": "wh",
+   "by": "IRS agents Gary Shapley and Joseph Ziegler; House Ways and Means Committee",
+   "shows": "Two IRS agents told Congress that the Justice Department slowed and limited their tax investigation of Hunter Biden. The committee released their testimony in June 2023 and hundreds of pages of emails and memos later that year.",
+   "mind": "David Weiss, who ran the case, told the House that he had the authority he needed. House Democrats’ staff report says there was no political interference. The committee’s votes to release the papers split along party lines.",
+   "links": [
+    {
+     "label": "Whistleblower 1: testimony transcript (PDF)",
+     "url": "https://waysandmeans.house.gov/wp-content/uploads/2023/06/Whistleblower-1-Transcript_Redacted.pdf"
+    },
+    {
+     "label": "Whistleblower 2: testimony transcript (PDF)",
+     "url": "https://waysandmeans.house.gov/wp-content/uploads/2023/06/Whistleblower-2-Transcript_Redacted.pdf"
+    },
+    {
+     "label": "Ways and Means: all the releases, with links",
+     "url": "https://waysandmeans.house.gov/chairman-smith-the-whistleblowers-were-right-all-along-congress-must-follow-their-leads-to-joe-biden"
+    },
+    {
+     "label": "David Weiss’s House interview (PDF)",
+     "url": "https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/david-weiss-transcript-day-1-2_redacted.pdf"
+    },
+    {
+     "label": "House Democrats’ staff report on the Weiss investigation (PDF)",
+     "url": "https://democrats-judiciary.house.gov/UploadedFiles/Weiss_Report_CMC_1.2.25.pdf"
+    },
+    {
+     "label": "House Republicans’ report on the Justice Department’s handling (PDF)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2023/12/Joint-Report.pdf"
+    }
+   ],
+   "also": [
+    "hunter-weiss",
+    "hunter-cases",
+    "hunter-impeachment"
+   ]
+  },
+  {
+   "id": "hunter-cases",
+   "title": "The Hunter Biden court cases and pardon",
+   "year": 2024,
+   "shelf": "wh",
+   "by": "U.S. District Courts in Delaware and California; the White House",
+   "read": [
+    {
+     "id": "hunter-biden-tax-indictment-2023",
+     "label": "Read here in full: the tax indictment"
+    }
+   ],
+   "cover": "assets/documents/hunter-biden-tax-indictment-2023.webp",
+   "shows": "The court papers in order. A Delaware jury found Hunter Biden guilty on three gun counts in June 2024. He pleaded guilty to nine tax counts in California that September. President Biden pardoned him on December 1, 2024, before he was sentenced in either case.",
+   "mind": "The pardon covers any federal offense from January 1, 2014, through December 1, 2024, not only the two cases. President Biden said his son was singled out for being his son. The judge in the tax case rejected that in a written order, which is here too.",
+   "links": [
+    {
+     "label": "Read or download here: gun indictment, September 2023 (PDF)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/hunter-biden/gun-indictment-2023.pdf"
+    },
+    {
+     "label": "Read or download here: jury verdict, June 2024 (PDF)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/hunter-biden/jury-verdict-2024.pdf"
+    },
+    {
+     "label": "Read or download here: guilty plea on the tax charges, September 2024 (PDF)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/hunter-biden/tax-guilty-plea-2024.pdf"
+    },
+    {
+     "label": "Read or download here: the pardon, December 2024 (PDF)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/hunter-biden/pardon-2024.pdf"
+    },
+    {
+     "label": "Read or download here: the tax judge’s order on the pardon (PDF)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/hunter-biden/judge-order-on-pardon-2024.pdf"
+    },
+    {
+     "label": "Justice Department: special counsel’s page",
+     "url": "https://www.justice.gov/archives/sco-weiss"
+    }
+   ],
+   "also": [
+    "hunter-weiss",
+    "hunter-irs",
+    "laptop-report-2022"
+   ]
+  },
+  {
+   "id": "hunter-testimony",
+   "title": "Hunter Biden’s testimony to the House",
+   "year": 2024,
+   "shelf": "wh",
+   "by": "Robert Hunter Biden, questioned under oath by House committees",
+   "read": [
+    {
+     "id": "hunter-biden-deposition-2024",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/hunter-biden-deposition-2024.webp",
+   "shows": "His own side, under oath, on February 28, 2024. Members of both parties ask about Burisma, China, his partners, his addiction and whether his father had any part in his business.",
+   "mind": "He said his father was never involved in his business. House Republicans said bank records and other witnesses told a different story.",
+   "links": [
+    {
+     "label": "Internet Archive: the transcript and related court records",
+     "url": "https://archive.org/details/hunter-biden-house-oversight-deposition-2024-02-28"
+    }
+   ],
+   "also": [
+    "hunter-impeachment",
+    "hunter-senate-2020",
+    "hunter-cases"
+   ]
+  },
+  {
+   "id": "hunter-impeachment",
+   "title": "The Biden impeachment inquiry",
+   "year": 2024,
+   "shelf": "wh",
+   "by": "House Oversight, Judiciary, and Ways and Means committees: Republican staff, with a Democratic answer",
+   "shows": "House Republicans spent about a year investigating whether Joe Biden gained from his family’s business deals. Their report, in August 2024, said he had engaged in impeachable conduct. House Democrats answered that the inquiry had cleared him.",
+   "mind": "The House did not vote to impeach. An FBI source, Alexander Smirnov, had claimed that Burisma paid the Bidens $5 million each. He pleaded guilty in December 2024 to making that up and got six years. In 2026 the Justice Department backed his request to take back the plea, and an appeals court heard it in September. We have not found a ruling.",
+   "links": [
+    {
+     "label": "House Republicans’ impeachment report (PDF)",
+     "url": "https://waysandmeans.house.gov/wp-content/uploads/2024/08/Report-of-the-Impeachment-Inquiry-of-Joseph-R.-Biden-Jr.-President-of-the-United-States.pdf"
+    },
+    {
+     "label": "House Democrats’ answer (PDF)",
+     "url": "https://oversightdemocrats.house.gov/sites/evo-subsites/democrats-oversight.house.gov/files/evo-media-document/2024-08-19.DEM%20Memo%20re%20Impeachment%20Inquiry%20Exonerates%20President%20Biden.pdf"
+    },
+    {
+     "label": "Mother Jones on the Smirnov appeal, September 2026",
+     "url": "https://www.motherjones.com/politics/2026/09/trump-doj-alexander-smirnov-liar-russia-biden-ukraine-update/"
+    }
+   ],
+   "also": [
+    "hunter-testimony",
+    "hunter-weiss",
+    "hunter-senate-2020"
+   ]
+  },
+  {
+   "id": "hunter-weiss",
+   "title": "The special counsel’s report on Hunter Biden",
+   "year": 2025,
+   "shelf": "wh",
+   "by": "David Weiss, the U.S. attorney for Delaware appointed by President Trump and made special counsel by Attorney General Garland",
+   "read": [
+    {
+     "id": "weiss-report-2025",
+     "label": "Read it here in full"
+    }
+   ],
+   "cover": "assets/documents/weiss-report-2025.webp",
+   "shows": "Why Weiss charged Hunter Biden with gun and tax crimes, how the 2023 plea deal fell apart in court, and how he found that an FBI source’s bribery story was made up.",
+   "mind": "Weiss says politics played no part and calls President Biden’s criticism wrong. House Republicans called the report incomplete, because the pardon kept him from discussing any other charges.",
+   "links": [
+    {
+     "label": "Justice Department: the report with its court papers (PDF)",
+     "url": "https://www.justice.gov/storage/Report-of-Special-Counsel-Weiss-January-2025.pdf"
+    },
+    {
+     "label": "Letter from Hunter Biden’s lawyer about the report (PDF)",
+     "url": "https://www.justice.gov/storage/Letter-from-Abbe-David-Lowell-to-Attorney-General-Garland-January-13-2025.pdf"
+    },
+    {
+     "label": "House Oversight chairman’s statement on the report",
+     "url": "https://oversight.house.gov/release/comer-statement-on-special-counsel-david-weiss-report-on-hunter-biden"
+    }
+   ],
+   "also": [
+    "hunter-cases",
+    "hunter-irs",
+    "hunter-impeachment"
+   ]
+  },
+  {
+   "id": "hunter-archives",
+   "title": "National Archives files on the Biden family’s foreign business",
+   "year": 2026,
+   "shelf": "wh",
+   "by": "National Archives and Records Administration",
+   "shows": "Records from Joe Biden’s years as vice president, found by searching for Hunter Biden, James Biden and their business partners. This set is small: three files and one email. One of the files is a copy of a newspaper article.",
+   "mind": "This is the Archives’ guide to the set, which says how to ask for the records. Other requests about the Bidens are handled separately.",
+   "links": [
+    {
+     "label": "National Archives guide to the records (PDF)",
+     "url": "https://www.archives.gov/files/presidential-records/vice-presidential-records/pdfs/2022-0121-f-25-finding-aid.pdf"
+    }
+   ],
+   "also": [
+    "hunter-senate-2020",
+    "hunter-impeachment"
+   ]
+  },
+  {
    "id": "sept11-commission",
    "cover": "assets/studies/nine-eleven-commission.webp",
    "title": "The 9/11 Commission Report",
