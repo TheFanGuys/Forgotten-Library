@@ -7062,6 +7062,7 @@
   },
   {
    "id": "read-world-unrest",
+      "read": [{"id": "cause-of-world-unrest-1920", "label": "Read the full 1920 edition here"}],
    "cover": "assets/document-covers/read-world-unrest.webp",
    "list": 53,
    "title": "The Cause of World Unrest",
@@ -8176,6 +8177,8 @@
    "also": [
     "read-international-jew"
    ]
-  }
+  },
+    {"id": "la-libre-parole", "title": "La Libre Parole", "year": 1892, "shelf": "jewish-writings", "cover": "assets/document-covers/la-libre-parole.webp", "by": "Édouard Drumont and the editors of La Libre Parole", "official": "French daily newspaper · 1892–1924", "shows": "Édouard Drumont founded this Paris daily in 1892. It became a platform for antisemitic campaigns and opposed Alfred Dreyfus during the Dreyfus Affair.", "mind": "RetroNews lists 11,499 issues, from August 27, 1892 to May 22, 1924. That is the archive’s stated coverage, not a verified complete run. The issues are in French.", "links": [{"label": "Browse 11,499 French issues (RetroNews / BnF)", "url": "https://www.retronews.fr/journaux/libre-parole"}, {"label": "Original French issue (Gallica / BnF)", "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1657075w"}, {"label": "Bibliographic record (BnF)", "url": "https://catalogue.bnf.fr/ark:/12148/cb328070581"}], "also": ["read-drumont-france", "read-world-unrest"]},
+    {"id": "der-sturmer", "title": "Der Stürmer", "year": 1923, "shelf": "jewish-writings", "cover": "assets/document-covers/der-sturmer.webp", "by": "Julius Streicher and the editors of Der Stürmer", "official": "German weekly newspaper · 1923–1945", "shows": "Julius Streicher founded this Nürnberg weekly in 1923. It used articles and cartoons to spread antisemitic propaganda. The paper ended in 1945.", "mind": "The online source below is one German issue, not the whole run. The University of Michigan lists microfilm holdings spanning 1923–1945. A complete online run or English translation is not verified.", "links": [{"label": "Digitized German issue (Kenyon College)", "url": "https://digital.kenyon.edu/bulmash/1210/"}, {"label": "1923–1945 microfilm holdings (University of Michigan)", "url": "https://guides.lib.umich.edu/c.php?g=282822&p=1884517"}, {"label": "History of the paper (German Historical Museum)", "url": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/die-zeitung-der-stuermer"}, {"label": "Julius Streicher biography (U.S. Holocaust Memorial Museum)", "url": "https://encyclopedia.ushmm.org/content/en/article/julius-streicher-biography"}], "also": ["read-world-unrest", "la-libre-parole", "read-international-jew"]}
  ]
 }
