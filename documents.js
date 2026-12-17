@@ -15,7 +15,7 @@ const SHELVES=[
   ['russia','The Russian Revolution','#c98a6b','From every side: the Tsar’s family, the Bolsheviks, the generals, the spies and the prisoners.'],
   ['zion','Zionism and Palestine','#8fc1bd','The arguments from 1885 to 1930, from Jews, Arabs, Britain and Congress.'],
   ['faiths','Christians and Jews: the old debate','#c4b08a','Both sides, from the 100s to the 1600s.'],
-  ['jewish-writings','Writings about Jews, 1543 to 1921','#a98f8f','In the order they came out: what each one says, and what happened after.'],
+  ['jewish-writings','Writings about Jews, 1543 to 1945','#a98f8f','In the order they came out: what each one says, and what happened after.'],
   ['epstein','The Epstein case','#b59ac0','The deal, the jail, the files, and what each side says about them.'],
   ['hunter','Hunter Biden','#89b0a8','The reports, the court cases and the testimony, from both parties.'],
   ['wh','Presidents and Congress','#8fb4e0','Scandals and investigations, with how each one ended.'],

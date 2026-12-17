@@ -1,5 +1,6 @@
 // Made by tools/build-book-editions.py from catalog.json.
 export const bookEditions={
+  "cause-of-world-unrest-1920": "G. P. Putnam’s Sons, New York and London, 1920. OCR from the complete 1920 American edition, including the front matter and appendices. It has not been proofread page by page; use the scan for exact wording.",
   "dearborn-international-jew-1": "Dearborn Publishing Company, 1920, Volume I. Project Gutenberg transcription with the original preface and articles.",
   "dearborn-international-jew-2": "Dearborn Publishing Company, 1921, Volume II. OCR of the 1921 scan, front matter and all numbered pages 3–255. It may contain transcription errors; compare the linked scan for exact wording.",
   "dearborn-international-jew-3": "Dearborn Publishing Company, 1921, Volume III. Project Gutenberg transcription with the original preface and articles.",

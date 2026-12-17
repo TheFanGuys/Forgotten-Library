@@ -22,7 +22,7 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const once = f => { let p; return () => p ||= f().catch(e => { p = undefined; throw e; }); };
 const getExtras = once(async () => {
   const [covers, editions, notes, plates, figures, gallery, pdf] = await Promise.all([
-    import('./book-covers.js?v=russia-1'), import('./book-editions.js?v=russia-1-210'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
+    import('./book-covers.js?v=russia-1'), import('./book-editions.js?v=russia-1-press'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
     import('./edition-figures.js?v=moths-1'), import('./edition-gallery.js?v=plain-words-1'), import('./book-pdf.js?v=13')]);
   return {bookCover: covers.bookCover, editions: editions.bookEditions, cards: notes.cards, plates: plates.plates, figures: figures.editionFigures, gallery: gallery.editionGallery, pdfButton: pdf.pdfButton};
 });
