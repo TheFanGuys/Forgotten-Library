@@ -22,16 +22,18 @@ class Problem(Exception):
 
 def fields(body):
     # Only the form's own headings count, so a "### " line inside a pasted book stays in the book.
-    names = ['Title', 'Author', 'Year first published', 'Section', 'Book text', 'Summary', 'Publisher and edition year', 'Where the text came from']
+    names = ['Title', 'Author', 'Year first published', 'Section', 'Special page', 'Book text', 'Summary', 'Note for the special page', 'Publisher and edition year', 'Where the text came from']
+    newer = ('Special page', 'Note for the special page')  # forms sent before these boxes existed do not have them
     body = body.replace('\r\n', '\n')
     at, spots = 0, []
     for n in names:
         found = list(re.finditer(r'^### ' + re.escape(n) + r'[ \t]*$', body[at:], re.M))
+        if not found and n in newer: continue
         if not found:
             raise Problem(f'The "{n}" part of the form is missing. Please fill in a new "Add a book" form.')
-        m = found[-1] if n in ('Summary', 'Publisher and edition year', 'Where the text came from') else found[0]
+        m = found[-1] if n in ('Summary', 'Note for the special page', 'Publisher and edition year', 'Where the text came from') else found[0]
         spots.append((n, at + m.start(), at + m.end())); at += m.end()
-    out = {}
+    out = {n: '' for n in newer}
     for i, (n, _, end) in enumerate(spots):
         v = body[end:spots[i + 1][1] if i + 1 < len(spots) else len(body)].strip('\n')
         out[n] = '' if v.strip() == '_No response_' else v
@@ -141,6 +143,71 @@ def clean(t):
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines)).strip('\n')
 
 
+def put_on_page(choice, book, about, src, site):
+    """Show the book on one of the special pages too. Each page has its own list. Any earlier entry for this
+    book is taken out first, so editing a form can move it or take it off. Returns a link, or ''."""
+    bid, title, author, year = book['id'], book['title'], book['author'], book['year']
+    summary, read = book.get('synopsis', ''), f'./read.html#read/{bid}/1'
+    page, _, shelf = choice.partition(': ')
+    at = lambda name: os.path.join(ROOT, *name.split('/'))
+    load = lambda name: open(at(name), encoding='utf-8').read()
+
+    def save(name, text, old):
+        if text != old: open(at(name), 'w', encoding='utf-8').write(text)
+
+    def names(js, i):  # the shelf names a page knows, read from the page's own script
+        return {m[i]: m[1] for m in re.finditer(r"^  \['([\w-]+)','([^']+)','#", load(js), re.M)}
+
+    def listing(name, new, key=None):
+        old = load(name); data = json.loads(old); rows = data[key] if key else data
+        keep = [r for r in rows if r['id'] != bid] + ([new] if new else [])
+        if keep == rows: return
+        if key: data[key] = keep
+        else: data = keep
+        indent = len(re.match(r'[\[{]\n( *)', old)[1]) if re.match(r'[\[{]\n', old) else None
+        tail = '\n' if old.endswith('\n') else ''
+        save(name, json.dumps(data, ensure_ascii=False, indent=indent) + tail, old)
+
+    doc = study = treaty = now = None; hook = ''
+    if page == 'Documents':
+        code = names('documents.js', 2).get(shelf)
+        if not code: raise Problem('That Documents shelf is not on the page any more. Please pick another one.')
+        doc = dict(id=bid, title=title, year=year, shelf=code, by=author, shows=summary or f'{title}, by {author}.', read=[dict(id=bid, label='Read it here in full')], links=[])
+        if about: doc['mind'] = about
+        hook = f'documents.html#{bid}'
+    elif page == 'Studies':
+        if shelf not in names('studies.js', 2): raise Problem('That Studies shelf is not on the page any more. Please pick another one.')
+        study = dict(id=bid, title=title, known=title, author=author, year=year, shelf=shelf, found=summary, changed=about, debate='', source=src, internal=read)
+        hook = f'studies.html#{bid}'
+    elif page == 'Treaties':
+        if shelf not in names('treaties.js', 2): raise Problem('That Treaties shelf is not on the page any more. Please pick another one.')
+        row = dict(id=bid, title=title, year=year, era=shelf, parties=author, author=author, synopsis=summary, source=src, access='full text', internal=read)
+        if about: row['why'] = about
+        if shelf == 'Ukraine, Russia and NATO': now = row
+        else: treaty = row
+        hook = f'treaties.html#{bid}'
+    listing('data/documents.json', doc, 'documents'); listing('data/studies.json', study)
+    listing('data/treaty-reference.json', treaty); listing('data/current-events.json', now)
+
+    old = page_html = load('censored.html')
+    page_html = re.sub(r'<article id="' + re.escape(bid) + r'" .*?</article>', '', page_html, flags=re.S)
+    if page == 'Censored':
+        e = lambda s: html.escape(s, quote=True)
+        mark = re.search(r'data-room="' + re.escape(html.escape(shelf)) + r'"[^>]*><div class="tag"><span class="category-chip-mark".*?</span>', page_html, re.S)
+        if not mark: raise Problem('That Censored shelf is not on the page any more. Please pick another one.')
+        mark = mark[0][mark[0].index('<span'):]
+        when = f'{-year} BC' if year < 0 else str(year)
+        card = (f'<article id="{bid}" data-access="onsite" data-room="{e(shelf)}" data-sub="Library additions"><div class="tag">{mark}{e(shelf)} · Library additions</div>'
+                f'<div class="title-line"><h2>{e(title)}</h2><button type="button" class="favorite-star" data-favorite="{bid}" aria-pressed="false" aria-label="Favorite: {e(title)}"><span aria-hidden="true">☆</span></button></div>'
+                f'<p class="byline">{e(author)} · {when}</p><p>{e(summary or title + ", by " + author + ".")}</p>' + (f'<p class="history">{e(about)}</p>' if about else '')
+                + f'<div class="links"><a href="{read}">Read in Forgotten Library</a></div></article>')
+        end = page_html.rindex('</article></section>') + len('</article>')
+        page_html = page_html[:end] + card + page_html[end:]
+        hook = f'censored.html#{bid}'
+    save('censored.html', page_html, old)
+    return site + hook if hook else ''
+
+
 def main(event, reply):
     issue = json.load(open(event, encoding='utf-8'))['issue']
     repo = os.environ['REPO']; number = int(issue['number'])
@@ -187,11 +254,14 @@ def main(event, reply):
         js = js.replace('export const bookEditions={\n', 'export const bookEditions={\n  ' + json.dumps(bid) + ': ' + json.dumps(row['edition_check'], ensure_ascii=False) + ',\n', 1)
     with open(path, 'w', encoding='utf-8') as out: out.write(js)
 
+    shown = put_on_page(one('Special page'), row, one('Note for the special page'), src, site)
+
     first, last = ' '.join(text.split()[:12]), ' '.join(text.split()[-12:])
     esc = lambda s: s.replace('`', "'")
     open(reply, 'w', encoding='utf-8').write(
         f'**{"Updated" if old else "Added"}: {title}**\n\n{words:,} words, {pages:,} reader page{"" if pages == 1 else "s"}.\n\n'
         f'Read it here in about 5 to 10 minutes: {site}read.html#read/{urllib.parse.quote(bid)}/1\n\n'
+        + (f'It is also on this page: {shown}\n\n' if shown else '') +
         f'It starts: `{esc(first)}`\n\nIt ends: `{esc(last)}`\n\nSearch inside the book takes a little longer, up to half an hour. '
         f'To fix anything, edit this form and it will be done again.{note}\n')
     print(bid, words, pages)

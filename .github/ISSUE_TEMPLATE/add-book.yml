@@ -33,6 +33,8 @@ body:
         - Architecture
         - Arts and crafts
         - Astronomy
+        - Astronomy and mathematics
+        - Botany
         - Business
         - Christianity
         - Construction
@@ -51,15 +53,76 @@ body:
         - Music
         - Mythology
         - Natural History
+        - Nutrition
+        - Personal development
         - Philosophy
+        - Physics and chemistry
+        - Printing
         - Psychology
         - Reference
         - Religion
         - Science
+        - Strategy
         - Transportation
         - World history
     validations:
       required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: Special page
+      description: "Also show it on Censored, Documents, Treaties or Studies. Optional. The book stays in its regular section too."
+      options:
+        - "None"
+        - "Censored: Censorship records"
+        - "Censored: Cults & coercion"
+        - "Censored: Financial corruption"
+        - "Censored: Institutional abuse"
+        - "Censored: Medical scandals"
+        - "Censored: Political assassinations"
+        - "Censored: Religion & dissent"
+        - "Censored: Revolution & power"
+        - "Censored: Satanism, possession & exorcism"
+        - "Censored: Science & dissent"
+        - "Censored: Surveillance & technology"
+        - "Censored: True crime"
+        - "Censored: Unexplained phenomena"
+        - "Documents: 9/11"
+        - "Documents: COVID and the pandemic drills"
+        - "Documents: Global plans and big meetings"
+        - "Documents: Spying and secret programs"
+        - "Documents: War and foreign policy"
+        - "Documents: Zionism and Palestine"
+        - "Documents: Christians and Jews: the old debate"
+        - "Documents: Attacks on Jews, and the answers"
+        - "Documents: Presidents and Congress"
+        - "Documents: Experiments on people"
+        - "Documents: Medicine and drugs"
+        - "Documents: Companies and what they knew"
+        - "Documents: Money and banks"
+        - "Documents: Disasters and safety"
+        - "Documents: Rights, police and justice"
+        - "Documents: Atrocities on the record"
+        - "Documents: Famous studies, tested again"
+        - "Documents: UFO files"
+        - "Treaties: Ukraine, Russia and NATO"
+        - "Treaties: Founding era"
+        - "Treaties: Expansion"
+        - "Treaties: Becoming a world power"
+        - "Treaties: World War II and the Cold War"
+        - "Treaties: Modern era"
+        - "Treaties: Beyond the United States"
+        - "Treaties: Legal Reference"
+        - "Studies: Health and medicine"
+        - "Studies: Work and safety"
+        - "Studies: Race and civil rights"
+        - "Studies: Money and power"
+        - "Studies: Government on the record"
+        - "Studies: Land, food and roads"
+        - "Studies: Cities and poverty"
+        - "Studies: Schools"
+        - "Studies: Studies that did harm"
+      default: 0
   - type: textarea
     id: text
     attributes:
@@ -72,6 +135,11 @@ body:
     attributes:
       label: Summary
       description: Two or three sentences shown on the book's page. Optional.
+  - type: textarea
+    id: about
+    attributes:
+      label: Note for the special page
+      description: "Only if you picked a special page. Say why it is there, like who banned it, what it changed, or what people disagree about. Optional."
   - type: input
     id: edition
     attributes:
