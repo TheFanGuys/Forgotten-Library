@@ -69,7 +69,7 @@ const part=(title,text)=>{const w=el('div','why');w.append(el('b',null,title),do
 function openDoc(d,note){
   const body=shell(d.title);history.replaceState(null,'','#'+d.id);
   if(d.status)body.append(el('span','status',d.status));
-  body.append(el('h2',null,d.title),el('div','by',d.official||[d.year,shelfOf(d)[1]].join(' · ')),el('p',null,d.shows));
+  body.append(el('h2',null,d.title),el('div','by',d.official||[d.year,shelfOf(d)[1]].join(' · ')),el('p',null,d.shows),opinionsOn('documents:'+d.id));
   if(note)body.append(part('Why it’s on this list',note));
   if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');body.append(w)}
   const box=el('div','sources');

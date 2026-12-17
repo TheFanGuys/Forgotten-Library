@@ -149,7 +149,7 @@ function openBook(b,why){
   if(b.read.length>1){const v=el('div','vols');b.read.forEach(n=>v.append(play(n,n.textContent.trim().replace(/^Read /i,'').replace(/^./,c=>c.toUpperCase()))));body.append(v)}
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   if(b.history){const w=el('div','why');w.append(el('b',null,'What happened'),document.createTextNode(b.history));body.append(w)}
-  b.desc.forEach(d=>body.append(el('p','syn',d)));
+  b.desc.forEach(d=>body.append(el('p','syn',d)));body.append(opinionsOn('censored:'+b.id));
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;f.append(el('dt',null,k));const d=el('dd');d.append(v);f.append(d)};
   fact('Author',b.author);fact('Year',b.year);
   const shelf=el('a',null,b.room);shelf.href='#';shelf.onclick=e=>{e.preventDefault();back=null;openShelf(b.room,mix(rooms.get(b.room),10))};fact('Category',shelf);fact('Topic',b.sub);
