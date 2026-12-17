@@ -8,6 +8,7 @@ const SHELVES=[
   ['sept11','9/11','#c9a0a0','The official reports, and the independent groups that question them.'],
   ['covid','COVID and the pandemic drills','#9fc3a6','The practice runs before 2020, and the fight over what happened.'],
   ['global','Global plans and big meetings','#a5b4d8','The UN, the World Economic Forum and others, in their own words.'],
+  ['found','Foundations and private power','#c2a878','Rockefeller, Carnegie, Ford, Gates, Soros: what they paid for, and who pushed back.'],
   ['spy','Spying and secret programs','#b1a3d2','What agencies did when no one was looking.'],
   ['wikileaks','WikiLeaks','#c9a56b','What the site published, what it showed, and what people dispute.'],
   ['war','War and foreign policy','#cb9269','How the decisions were really made.'],

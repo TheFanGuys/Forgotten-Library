@@ -27,6 +27,16 @@ documents: [
   ['wl-dnc-emails', 'The emails that cost a party chairwoman her job.'],
   ['wl-vault7', 'How the CIA gets into phones and TVs.'],
   ['wl-assange-case', 'What it cost the man who ran it.']]},
+ {title: 'Follow the Rockefellers', big: true, tagline: 'Ninety years of one family’s money and ideas, in order.', picks: [
+  ['fd-reminiscences', 'He tells his own story.'],
+  ['fd-ludlow', 'The first warning about his foundation, in 1916.'],
+  ['fd-eugenics', 'The grants the foundation would rather forget.'],
+  ['fd-cfr', 'Private experts plan the peace, on Rockefeller money.'],
+  ['fd-reece', 'Congress looks into it, and the committee tears itself apart.'],
+  ['fd-population', 'A Rockefeller says the country has enough people.'],
+  ['fd-cia', 'Another Rockefeller looks into the CIA.'],
+  ['covid-lockstep', 'Four futures. One had a pandemic.'],
+  ['fd-testing', 'Then a real one came.']]},
  {title: 'The story changed', big: true, tagline: 'What people were told first, and what the records showed later.', picks: [
   ['doc-65', 'Moscow blamed Germany for nearly 50 years. In 1990 it admitted its own police did it.'],
   ['doc-12', 'The second attack that helped start the Vietnam War did not happen, by the NSA’s own history.'],

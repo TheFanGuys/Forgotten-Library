@@ -2981,5 +2981,9 @@ export const curatedSynopses = {
   "weiss-report-2025": "The special counsel’s own account of why he charged Hunter Biden with gun and tax crimes, why the plea deal fell apart, and why he called President Biden’s criticism of the case wrong.",
   "hunter-biden-tax-indictment-2023": "The nine tax charges against Hunter Biden, with what he earned, what he spent and what he owed. An indictment is the government’s accusation. He pleaded guilty to all nine counts in September 2024 and was pardoned that December.",
   "hunter-biden-deposition-2024": "Hunter Biden’s sworn answers to House Republicans and Democrats about Burisma, China, his business partners and his father.",
-  "senate-burisma-report-2020": "The Senate Republicans’ report on Hunter Biden’s work for the Ukrainian gas company Burisma and his family’s foreign payments. Senate Democrats answered it with their own report the same day."
+  "senate-burisma-report-2020": "The Senate Republicans’ report on Hunter Biden’s work for the Ukrainian gas company Burisma and his family’s foreign payments. Senate Democrats answered it with their own report the same day.",
+  "reece-report-1954": "The House committee that investigated Rockefeller, Carnegie, Ford and other foundations says they had gained too much power over schools, research and foreign policy. Two Democrats on the committee answer that the investigation was unfair. Both sides are here.",
+  "rockefeller-commission-cia-1975": "Vice President Nelson Rockefeller’s commission looks at what the CIA did inside the United States: opening mail, watching war protesters, testing drugs on people who did not know, and whether it had any part in the Kennedy assassination.",
+  "population-american-future-1972": "A federal commission led by John D. Rockefeller III says the country would be better off if its population stopped growing. Members who disagreed, mostly over abortion, wrote their own statements, which are included.",
+  "17090": "Rockefeller tells his own story: building Standard Oil, why he thinks big companies are good for the public, and how he decided to give his money away. It is his answer to critics like Ida Tarbell."
 };

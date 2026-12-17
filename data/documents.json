@@ -5072,11 +5072,11 @@
   {
    "id": "covid-lockstep",
    "cover": "assets/document-covers/covid-lockstep.webp",
-   "title": "Rockefeller’s “Lock Step”",
+   "title": "Rockefeller’s four futures, with “Lock Step”",
    "year": 2010,
    "shelf": "covid",
    "by": "Rockefeller Foundation and Global Business Network",
-   "shows": "One of four made-up futures. In this one a pandemic leads governments to tighten control, and people push back.",
+   "shows": "Four made-up futures in one report. In “Lock Step,” a pandemic leads governments to tighten control, and people push back. The other three are here too.",
    "independent": true,
    "mind": "Readers point to how much of it came true in 2020. Rockefeller wrote it as one of four different “what if” stories.",
    "links": [
@@ -5087,7 +5087,14 @@
    ],
    "also": [
     "covid-event201",
-    "global-2030"
+    "global-2030",
+    "fd-testing"
+   ],
+   "points": [
+    "Lock Step (page 18): tighter government control and stronger leaders, with growing pushback from the public.",
+    "Clever Together (page 26): countries cooperate and solve big problems.",
+    "Hack Attack (page 34): a shaky world of weak governments, crime and dangerous inventions.",
+    "Smart Scramble (page 42): hard times, with local people making do on their own."
    ]
   },
   {
@@ -5646,6 +5653,451 @@
    "also": [
     "covid-gpmb",
     "global-pact"
+   ]
+  },
+  {
+   "id": "fd-carnegie",
+   "cover": "assets/document-covers/fd-carnegie.webp",
+   "title": "The Gospel of Wealth",
+   "year": 1889,
+   "shelf": "found",
+   "by": "Andrew Carnegie",
+   "shows": "The steel king’s famous essay. He says the rich should give their money away while they are alive, and that they know better than the poor how it should be spent. It set the pattern for the big foundations.",
+   "mind": "Critics point out that his workers were on 12-hour shifts while he gave away libraries.",
+   "links": [
+    {
+     "label": "Read the book at the Internet Archive (1901)",
+     "url": "https://archive.org/details/gospelofwealthot00carnuoft"
+    },
+    {
+     "label": "Carnegie’s peace foundation: 1924 yearbook",
+     "url": "https://archive.org/details/carnegieendowmen027774mbp"
+    }
+   ],
+   "also": [
+    "fd-reminiscences",
+    "fd-ludlow",
+    "fd-reece"
+   ]
+  },
+  {
+   "id": "fd-reminiscences",
+   "cover": "assets/document-covers/fd-reminiscences.webp",
+   "title": "Rockefeller in his own words",
+   "year": 1909,
+   "shelf": "found",
+   "by": "John D. Rockefeller",
+   "read": [
+    {
+     "id": "17090",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Rockefeller explains how he built Standard Oil, why he thinks big companies are good for the public, and how he decided to give money away.",
+   "mind": "This is his side. Ida Tarbell’s history of Standard Oil, also in the library, is the other.",
+   "links": [
+    {
+     "label": "Ida Tarbell’s side: The History of the Standard Oil Company",
+     "url": "https://thefanguys.github.io/Forgotten-Library/read.html#read/60692/1"
+    },
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/randomreminiscen00rock"
+    }
+   ],
+   "also": [
+    "fd-annual",
+    "fd-ludlow",
+    "fd-carnegie"
+   ]
+  },
+  {
+   "id": "fd-annual",
+   "cover": "assets/document-covers/fd-annual.webp",
+   "title": "Where Rockefeller’s money went: the annual reports",
+   "year": 1913,
+   "shelf": "found",
+   "by": "Rockefeller Foundation",
+   "shows": "The foundation’s own yearly books, starting in 1913. They list who got money and for what: hookworm and yellow fever work, medical schools, Chinese hospitals, universities and research institutes.",
+   "mind": "They tell you what the foundation chose to say. Later years are at the Internet Archive too. Search there for “Rockefeller Foundation annual report.”",
+   "links": [
+    {
+     "label": "1913 to 1914 report (PDF)",
+     "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1913-1914-1.pdf"
+    },
+    {
+     "label": "1934 report",
+     "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1934"
+    },
+    {
+     "label": "1941 report",
+     "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1941"
+    },
+    {
+     "label": "1961 report",
+     "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1961"
+    },
+    {
+     "label": "Rockefeller Archive Center: the foundation’s history",
+     "url": "https://resource.rockarch.org/story/rockefeller-foundation-history-origins-to-2013/"
+    }
+   ],
+   "also": [
+    "fd-eugenics",
+    "fd-geb",
+    "fd-reece"
+   ]
+  },
+  {
+   "id": "fd-geb",
+   "cover": "assets/document-covers/fd-geb.webp",
+   "title": "The General Education Board: the first 12 years",
+   "year": 1915,
+   "shelf": "found",
+   "by": "General Education Board",
+   "shows": "Rockefeller’s school fund tells what it did from 1902 to 1914: building up Southern schools and farm teaching, and deciding which colleges got money.",
+   "mind": "Supporters credit it with thousands of schools, many for Black children. Critics say it steered poor and Black students toward farm and shop work, and gave a few rich men too much say over education.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/generaleducation00newy"
+    }
+   ],
+   "also": [
+    "fd-annual",
+    "fd-reece"
+   ]
+  },
+  {
+   "id": "fd-ludlow",
+   "cover": "assets/document-covers/fd-ludlow.webp",
+   "title": "Ludlow, and the first warning about foundations",
+   "year": 1916,
+   "shelf": "found",
+   "by": "U.S. Commission on Industrial Relations",
+   "read": [
+    {
+     "id": "industrial-relations",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "In 1914 striking miners and their families were killed at Ludlow, Colorado, in a strike against a company the Rockefellers controlled. A federal commission looked into it. Its final report calls the Rockefeller Foundation’s move into labor questions a “menace” and asks Congress to rein in big foundations.",
+   "mind": "The commission split. This is the staff report, backed by the labor members. Others on the commission wrote their own.",
+   "links": [],
+   "also": [
+    "fd-reece",
+    "fd-annual",
+    "fd-reminiscences"
+   ]
+  },
+  {
+   "id": "fd-eugenics",
+   "cover": "assets/document-covers/fd-eugenics.webp",
+   "title": "Rockefeller money and German eugenics",
+   "year": 1926,
+   "shelf": "found",
+   "by": "Historians and reporters, working from foundation records",
+   "shows": "Starting in the 1920s the foundation paid for German institutes that studied heredity and eugenics, the idea of breeding “better” people. Some support went on after the Nazis took power in 1933.",
+   "mind": "The foundation says its money went to basic genetics and that it cut off projects that turned to social eugenics. Over the same years it helped scholars, many of them Jewish, escape the Nazis.",
+   "links": [
+    {
+     "label": "Yahoo News: the foundation’s record at 100 years",
+     "url": "https://news.yahoo.com/100-years-rockefeller-foundation-still-161115829.html"
+    },
+    {
+     "label": "Transatlantic Perspectives: the German grants",
+     "url": "https://www.transatlanticperspectives.org/?p=354"
+    },
+    {
+     "label": "Cambridge: Rockefeller and German science after the war",
+     "url": "https://www.cambridge.org/core/journals/central-european-history/article/what-research-to-what-end-the-rockefeller-foundation-and-the-max-planck-gesellschaft-in-the-early-cold-war/15E21161C0153F3985221D8C8D407D29"
+    },
+    {
+     "label": "Rockefeller Archive Center: the refugee scholars",
+     "url": "https://resource.rockarch.org/story/the-rockefeller-foundations-refugee-scholar-program-world-war-ii-nazi-europe/"
+    }
+   ],
+   "also": [
+    "fd-annual",
+    "fd-population"
+   ]
+  },
+  {
+   "id": "fd-cfr",
+   "cover": "assets/document-covers/fd-cfr.webp",
+   "title": "Planning the postwar world: the War and Peace Studies",
+   "year": 1946,
+   "shelf": "found",
+   "by": "Council on Foreign Relations",
+   "shows": "The Council’s own account of a project it ran for the State Department from 1939 to 1945. Private experts wrote 682 memos on how the U.S. should run the war and shape the peace. The Rockefeller Foundation paid for it.",
+   "mind": "The Council says it gave advice and the government decided. Critics say a private club was writing foreign policy. The memos were kept private at the time.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/CouncilOnForeignRelations1946TheWarAndPeaceStudies"
+    },
+    {
+     "label": "The critics: Imperial Brain Trust (1977, free to borrow)",
+     "url": "https://archive.org/details/imperialbraintru0000shou"
+    },
+    {
+     "label": "The Council’s own timeline",
+     "url": "https://www.cfr.org/celebrating-a-century/timeline"
+    }
+   ],
+   "also": [
+    "global-trilateral",
+    "global-bilderberg",
+    "fd-prospect"
+   ]
+  },
+  {
+   "id": "fd-ford",
+   "cover": "assets/document-covers/fd-ford.webp",
+   "title": "The plan for the Ford Foundation",
+   "year": 1949,
+   "shelf": "found",
+   "by": "Study committee led by H. Rowan Gaither",
+   "shows": "The blueprint for what became the richest foundation in the country. It picks five goals: world peace, democracy, the economy, education, and the study of human behavior.",
+   "mind": "Congress’s Reece Committee used the Ford Foundation as a main example five years later.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive (free to borrow)",
+     "url": "https://archive.org/details/reportofstudyfor0000vari"
+    }
+   ],
+   "also": [
+    "fd-reece",
+    "fd-cfr"
+   ]
+  },
+  {
+   "id": "fd-reece",
+   "cover": "assets/document-covers/fd-reece.webp",
+   "title": "The Reece Report: Congress investigates the foundations",
+   "year": 1954,
+   "shelf": "found",
+   "by": "U.S. House Special Committee to Investigate Tax-Exempt Foundations",
+   "read": [
+    {
+     "id": "reece-report-1954",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "The majority says a few big foundations, led by Rockefeller, Carnegie and Ford, work together, steer schools and research, and push the country toward collectivism and world government, all tax free.",
+   "mind": "The two Democrats on the committee said the report should never be published. They said the hearings were stacked, and the foundations were cut off before they could testify. Their reply is at the end of the text here.",
+   "links": [
+    {
+     "label": "All the hearings and the report, in scans",
+     "url": "https://archive.org/details/full-reece-committee-investigation"
+    },
+    {
+     "label": "The Dodd Report: the research director’s opening statement",
+     "url": "https://archive.org/details/norman-dodd-the-dodd-report"
+    }
+   ],
+   "also": [
+    "fd-ford",
+    "fd-ludlow",
+    "fd-cfr"
+   ]
+  },
+  {
+   "id": "fd-prospect",
+   "cover": "assets/document-covers/fd-prospect.webp",
+   "title": "Prospect for America",
+   "year": 1961,
+   "shelf": "found",
+   "by": "Rockefeller Brothers Fund",
+   "shows": "Panels of business, military and university leaders lay out what U.S. policy should be on defense, trade, schools and democracy. A young Henry Kissinger ran the project.",
+   "mind": "Supporters call it a serious public study. Critics see a family fund setting the agenda for both parties: several panel members went on to high office.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/prospect-for-america-the-rockefeller-panel-reports-rockefeller-brothers-fund-1961"
+    }
+   ],
+   "also": [
+    "fd-cfr",
+    "global-trilateral"
+   ]
+  },
+  {
+   "id": "fd-population",
+   "cover": "assets/document-covers/fd-population.webp",
+   "title": "Population and the American Future",
+   "year": 1972,
+   "shelf": "found",
+   "by": "Commission on Population Growth, led by John D. Rockefeller III",
+   "read": [
+    {
+     "id": "population-american-future-1972",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "A federal commission says the country would gain nothing from more population growth. It calls for legal abortion, sex education, and birth control for teenagers who ask.",
+   "mind": "President Nixon rejected the parts on abortion and birth control for minors. Several members disagreed too, and their statements are in the text.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/populationameric00unit"
+    }
+   ],
+   "also": [
+    "global-nssm",
+    "fd-eugenics",
+    "global-limits"
+   ]
+  },
+  {
+   "id": "fd-cia",
+   "cover": "assets/document-covers/fd-cia.webp",
+   "title": "The Rockefeller Commission on the CIA",
+   "year": 1975,
+   "shelf": "found",
+   "by": "Commission led by Vice President Nelson Rockefeller",
+   "read": [
+    {
+     "id": "rockefeller-commission-cia-1975",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "What the CIA did inside the United States. It opened mail, kept files on 7,200 Americans, and gave LSD to people who did not know it. It also looks at claims that the CIA helped kill President Kennedy and finds no credible evidence.",
+   "mind": "Critics called it too gentle, and White House records show aides edited it and left out a section on plots to kill foreign leaders. A Senate committee dug deeper the next year.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/reporttopresiden01unit"
+    },
+    {
+     "label": "White House papers on the edits (National Security Archive)",
+     "url": "https://archive.org/details/5746910-National-Security-Archive-Doc-04-White-House"
+    }
+   ],
+   "also": [
+    "doc-10",
+    "fd-population"
+   ]
+  },
+  {
+   "id": "fd-rome",
+   "cover": "assets/document-covers/fd-rome.webp",
+   "title": "The First Global Revolution",
+   "year": 1991,
+   "shelf": "found",
+   "by": "Club of Rome",
+   "shows": "The group behind The Limits to Growth says the world needs a common enemy to unite against, and names pollution, global warming, water shortages and famine. It ends: “The real enemy then is humanity itself.”",
+   "mind": "Critics read that as proof that climate change was picked as an excuse for world control. Others say the passage is about people causing these problems, and needs to be read whole.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive (free to borrow)",
+     "url": "https://archive.org/details/firstglobalrevol0000king"
+    }
+   ],
+   "also": [
+    "global-limits",
+    "global-21"
+   ]
+  },
+  {
+   "id": "fd-soros",
+   "cover": "assets/document-covers/fd-soros.webp",
+   "title": "The Open Society Foundations",
+   "year": 2025,
+   "shelf": "found",
+   "by": "Open Society Foundations",
+   "shows": "George Soros’s foundations, in their own fact sheet. He has given them more than $32 billion since 1984 for human rights, elections, migration and criminal justice work around the world.",
+   "mind": "Conservatives say the money pushes left-wing politics and interferes in other countries. Supporters say it backs democracy, and that some attacks on Soros repeat old lies about Jews.",
+   "links": [
+    {
+     "label": "The foundations’ fact sheet (November 2025, PDF)",
+     "url": "https://www.opensocietyfoundations.org/uploads/7f9bc3e3-d20f-4bef-a64e-162c6cc844bd/factsheet-osf_and_george_soros-english-20251110.pdf"
+    },
+    {
+     "label": "The critics: InfluenceWatch profile",
+     "url": "https://www.influencewatch.org/non-profit/open-society-foundations/"
+    }
+   ],
+   "also": [
+    "fd-gates",
+    "fd-ford"
+   ]
+  },
+  {
+   "id": "fd-gates",
+   "cover": "assets/document-covers/fd-gates.webp",
+   "title": "The Gates Foundation’s yearly report",
+   "year": 2025,
+   "shelf": "found",
+   "by": "Gates Foundation",
+   "shows": "Where $8.47 billion went in 2025, including $749 million for polio and $474 million for vaccines. The foundation plans to spend $200 billion more and close in 2045.",
+   "mind": "Supporters point to the lives saved by vaccines. Critics say one family has too much say over world health, farming and American schools.",
+   "links": [
+    {
+     "label": "2025 report",
+     "url": "https://www.gatesfoundation.org/about/financials/annual-reports/annual-report-2025"
+    },
+    {
+     "label": "2024 report (PDF)",
+     "url": "https://docs.gatesfoundation.org/documents/2024_annual_report.pdf"
+    }
+   ],
+   "also": [
+    "fd-testing",
+    "covid-event201",
+    "fd-soros"
+   ]
+  },
+  {
+   "id": "fd-testing",
+   "cover": "assets/document-covers/fd-testing.webp",
+   "title": "Rockefeller’s COVID testing plans",
+   "year": 2020,
+   "shelf": "found",
+   "by": "Rockefeller Foundation",
+   "shows": "Three plans from April, July and December 2020. The first called for 30 million tests a week and an army of contact tracers. The last called for 300 million tests a month to open the schools.",
+   "mind": "The foundation says testing was the way out of lockdowns. Critics set these next to its 2010 “Lock Step” story and ask how much say a private fund should have.",
+   "links": [
+    {
+     "label": "First plan, April 2020",
+     "url": "https://www.rockefellerfoundation.org/national-covid-19-testing-action-plan/"
+    },
+    {
+     "label": "Second plan, July 2020 (PDF)",
+     "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2020/07/TheRockefellerFoundation_ExecutiveSummary_7_20.pdf"
+    },
+    {
+     "label": "Third plan, December 2020 (PDF)",
+     "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2020/12/Taking-Back-Control-a-Resetting-of-Americas-Response-to-Covid-19.pdf"
+    }
+   ],
+   "also": [
+    "covid-lockstep",
+    "fd-reset-table"
+   ]
+  },
+  {
+   "id": "fd-reset-table",
+   "cover": "assets/document-covers/fd-reset-table.webp",
+   "title": "Reset the Table",
+   "year": 2020,
+   "shelf": "found",
+   "by": "Rockefeller Foundation",
+   "shows": "A July 2020 paper that says COVID showed the U.S. food system needs to be rebuilt. It wants food treated as part of health care, more local supply, and better pay for farm and food workers.",
+   "mind": "Critics tie it to the World Economic Forum’s “Great Reset” and fear control over what people eat. The foundation says it is about hunger and diet-related disease.",
+   "links": [
+    {
+     "label": "The full paper (PDF)",
+     "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2020/07/RF-FoodPolicyPaper_Final2.pdf"
+    },
+    {
+     "label": "Follow-up: True Cost of Food (2021)",
+     "url": "https://www.rockefellerfoundation.org/reports/true-cost-of-food-measuring-what-matters-to-transform-the-u-s-food-system/"
+    }
+   ],
+   "also": [
+    "global-reset",
+    "fd-testing"
    ]
   },
   {
