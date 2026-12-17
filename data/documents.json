@@ -7082,6 +7082,7 @@
   },
   {
    "id": "read-international-jew",
+      "read": [{"id": "dearborn-international-jew-1", "label": "Read Volume I in full"}, {"id": "dearborn-international-jew-2", "label": "Read Volume II in full"}, {"id": "dearborn-international-jew-3", "label": "Read Volume III in full"}, {"id": "dearborn-international-jew-4", "label": "Read Volume IV in full"}],
    "cover": "assets/document-covers/read-international-jew.webp",
    "list": 54,
    "title": "The International Jew",
