@@ -103,7 +103,7 @@ function fromHash(){const id=location.hash.slice(1);if(!id)return;if(byId.has(id
 try{
   const res=await fetch('./data/documents.json',{cache:'no-cache'});if(!res.ok)throw Error('documents');({news,documents:docs}=await res.json());
   byId=new Map([...news,...docs].map(d=>[d.id,d]));for(const d of byId.values()){d._t=norm(d.title+' '+(d.official||''));d._x=norm([d.year||d.date,d.by,d.independent?'independent':'',d.shows,d.mind,d.where,shelfOf(d)?.[1],...(d.points||[])].join(' '))}
-  $('rows').replaceChildren();addNews();addRow('start','Start with these',START.map(i=>byId.get(i)).filter(Boolean),'Some of the most asked about.',{big:true,kick:'The collection'});
-  mixForgottenRows('documents',2,SHELVES.map(([id,name,,line])=>()=>addRow(id,name,inShelf(id),line)),r=>addRow('picked-'+norm(r.title).replace(/ /g,'-'),r.title,r.picks.map(([id,note])=>[byId.get(id),note]).filter(([d])=>d),r.tagline,{big:r.big,kick:r.big?'Hand-picked':undefined}));
+  $('rows').replaceChildren();addNews();const start=()=>addRow('start','Start with these',START.map(i=>byId.get(i)).filter(Boolean),'Some of the most asked about.',{big:true,kick:'The collection'});
+  mixForgottenRows('documents',SHELVES.map(([id,name,,line])=>()=>addRow(id,name,inShelf(id),line)),r=>addRow('picked-'+norm(r.title).replace(/ /g,'-'),r.title,r.picks.map(([id,note])=>[byId.get(id),note]).filter(([d])=>d),r.tagline,{big:r.big,kick:r.big?'Hand-picked':undefined}),[start]);
   document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go[b.dataset.go]());fromHash();addEventListener('hashchange',fromHash);
 }catch(e){console.error(e);$('rows').replaceChildren(el('p','empty','The documents could not load. Check your connection and reload.'))}

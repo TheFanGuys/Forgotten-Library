@@ -1,5 +1,6 @@
 # Keeps the small files the pages load in step with the library:
 #   library.json      the short list of books (from catalog.json and the cover lists)
+#   data/censored-list.json  titles on the Censored page, for Home search
 #   assets/thumbs/    small copies of covers for the shelves (originals are never changed)
 # Runs after a merge to main. Nobody has to run anything by hand.
 name: Fast files
@@ -7,7 +8,7 @@ name: Fast files
 on:
   push:
     branches: [main]
-    paths: ['catalog.json', 'historic-covers.js', 'illustrated-covers.js', 'book-shelves.js', 'book-text.js', 'tools/build-library.mjs', 'tools/build-thumbs.py',
+    paths: ['catalog.json', 'censored.html', 'historic-covers.js', 'illustrated-covers.js', 'book-shelves.js', 'book-text.js', 'tools/build-library.mjs', 'tools/build-thumbs.py',
             'assets/covers/**', 'assets/censored-covers/**', 'assets/document-covers/**', 'assets/treaty-covers/**', 'assets/studies/**', 'assets/documents/**', 'assets/law/**']
   workflow_dispatch:
 
@@ -39,7 +40,7 @@ jobs:
           for attempt in 1 2 3; do
             node tools/build-library.mjs
             python3 tools/build-thumbs.py
-            git add library.json assets/thumbs tools/line-widths.json tools/thumbs.json
+            git add library.json data/censored-list.json assets/thumbs tools/line-widths.json tools/thumbs.json
             if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
             git commit -q -m "Update book list and small covers (automatic)"
             if git push origin HEAD:main; then

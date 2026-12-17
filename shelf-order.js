@@ -1,0 +1,19 @@
+// Puts the shelves of a page in a fresh order on each visit, taking turns between hand-picked rows and regular shelves.
+// Going Back to a page keeps the order it had, so nobody loses their place.
+(() => {
+  const key = 'fl-order:' + location.pathname;
+  let seed = 0;
+  try { if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') seed = Number(sessionStorage.getItem(key)) || 0; } catch {}
+  if (!seed) seed = 1 + Math.floor(Math.random() * 4294967290);
+  try { sessionStorage.setItem(key, String(seed)); } catch {}
+  let s = seed >>> 0;
+  const next = () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(next() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // Mixes two lists of rows, then spreads the shorter one evenly through the longer one, starting with the first list.
+  const takeTurns = (a, b) => {
+    a = shuffle(a); b = shuffle(b);
+    const all = a.map((row, i) => [i / a.length, 0, row]).concat(b.map((row, i) => [(i + .5) / b.length, 1, row]));
+    return all.sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(x => x[2]);
+  };
+  window.shelfOrder = {shuffle, takeTurns};
+})();

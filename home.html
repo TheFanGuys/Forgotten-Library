@@ -36,6 +36,7 @@
 </section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 
+<script src="./shelf-order.js?v=1"></script>
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
@@ -192,41 +193,43 @@ function renderRows(){
   if(rec.length)addRow('Continue where you left off',rec);
   addRow('Top 10 in the Library',['1342','345','1661','11','23','76','1228','3300','2680','514'].map(id=>byId.get(id)).filter(Boolean),{top10:true});
   addRow('Just added',justAdded(),{seeAll:true,tagline:'The newest books on the shelves.'});
-  pathRow('today',{big:true,kick:'Still in the news'});
-  addRow('Now with the original pictures',picturedBooks.map(id=>byId.get(id)).filter(Boolean),{big:true,kick:'How-to books',tagline:'The drawings are back in their places, right where the book talks about them.'});
-  pathRow('being-a-man',{big:true});
-  pathRow('still-useful',{big:true,kick:'Still works'});
-  colRow('adventure');
-  addRow('Original covers, straight from the archive',shuffle(catalog.filter(isOriginal),day),{seeAll:true});
-  colRow('shipwreck');
-  pathRow('being-a-woman',{big:true});
-  colRow('mystery');
-  addRow('Readable tonight · under an hour',coversFirst(shuffle(catalog.filter(b=>b.words&&b.words<15000),day+1)),{seeAll:true});
-  colRow('gothic');
+  // Everything below takes turns, in a fresh order each visit: themed rows and lists, then subject shelves.
   const ex=coversFirst(catalog.filter(b=>b.subject==='Exploration'));
-  addBillboard('Collection','Explorers’ own journals','Arctic ice, African rivers, Pacific islands. Firsthand accounts from people who went first, most with their original covers.',shuffle(ex.filter(isOriginal),day+3).concat(ex.filter(b=>!isOriginal(b))));
-  addTimeline();
-  colRow('founding');
-  colRow('love');
-  pathRow('craft',{big:true});
-  pathRow('thinking');
-  colRow('strange');
-  colRow('kitchen');
-  colRow('kids');
-  pathRow('wealth',{big:true});
-  colRow('battles');
-  pathRow('resilience');
-  addRow('Older than America · before 1776',coversFirst(shuffle(catalog.filter(b=>Number.isFinite(b.year)&&b.year<1776),day+2)),{seeAll:true});
-  pathRow('patience');pathRow('time');pathRow('speaking');
-  addBillboard('Special collection','Censored & controversial','Banned books, public disputes, and investigations that exposed what institutions wanted kept quiet.',shuffle(catalog.filter(isOriginal),day+7),{button:'Open the collection',onOpen:()=>location.href='./censored.html'});
-  // subject shelves, biggest first, with a spotlight row every few shelves
+  const themed=[
+    ()=>pathRow('today',{big:true,kick:'Still in the news'}),
+    ()=>addRow('Now with the original pictures',picturedBooks.map(id=>byId.get(id)).filter(Boolean),{big:true,kick:'How-to books',tagline:'The drawings are back in their places, right where the book talks about them.'}),
+    ()=>pathRow('being-a-man',{big:true}),
+    ()=>pathRow('still-useful',{big:true,kick:'Still works'}),
+    ()=>colRow('adventure'),
+    ()=>addRow('Original covers, straight from the archive',shuffle(catalog.filter(isOriginal),day),{seeAll:true}),
+    ()=>colRow('shipwreck'),
+    ()=>pathRow('being-a-woman',{big:true}),
+    ()=>colRow('mystery'),
+    ()=>addRow('Readable tonight · under an hour',coversFirst(shuffle(catalog.filter(b=>b.words&&b.words<15000),day+1)),{seeAll:true}),
+    ()=>colRow('gothic'),
+    ()=>addBillboard('Collection','Explorers’ own journals','Arctic ice, African rivers, Pacific islands. Firsthand accounts from people who went first, most with their original covers.',shuffle(ex.filter(isOriginal),day+3).concat(ex.filter(b=>!isOriginal(b)))),
+    ()=>addTimeline(),
+    ()=>colRow('founding'),
+    ()=>colRow('love'),
+    ()=>pathRow('craft',{big:true}),
+    ()=>pathRow('thinking'),
+    ()=>colRow('strange'),
+    ()=>colRow('kitchen'),
+    ()=>colRow('kids'),
+    ()=>pathRow('wealth',{big:true}),
+    ()=>colRow('battles'),
+    ()=>pathRow('resilience'),
+    ()=>addRow('Older than America · before 1776',coversFirst(shuffle(catalog.filter(b=>Number.isFinite(b.year)&&b.year<1776),day+2)),{seeAll:true}),
+    ()=>pathRow('patience'),
+    ()=>pathRow('time'),
+    ()=>pathRow('speaking'),
+    ()=>addBillboard('Special collection','Censored & controversial','Banned books, public disputes, and investigations that exposed what institutions wanted kept quiet.',shuffle(catalog.filter(isOriginal),day+7),{button:'Open the collection',onOpen:()=>location.href='./censored.html'}),
+    ()=>addRow('Epic reads · 30 hours or more',coversFirst(catalog.filter(b=>b.words>450000)).sort((a,b)=>b.words-a.words),{seeAll:true})
+  ];
   const shelves=new Map();
   for(const b of catalog){const s=shelfOf(b);if(!shelves.has(s))shelves.set(s,[]);shelves.get(s).push(b)}
-  const order=[...shelves].sort((a,b)=>b[1].length-a[1].length).filter(([,l])=>l.length>=4);
-  order.forEach(([name,list],i)=>{
-    addRow(name,coversFirst(shuffle(list,day+10+i)),{seeAll:true,big:i%6===3,kick:i%6===3?'Shelf spotlight':undefined,tagline:i%6===3?`${list.length} books · ${list.filter(isOriginal).length} with original covers`:undefined});
-    if(i===2)addRow('Epic reads · 30 hours or more',coversFirst(catalog.filter(b=>b.words>450000)).sort((a,b)=>b.words-a.words),{seeAll:true});
-  });
+  const subjects=shelfOrder.shuffle([...shelves].filter(([,l])=>l.length>=4)).map(([name,list],i)=>()=>addRow(name,coversFirst(shuffle(list,day+10+i)),{seeAll:true,big:i%6===3,kick:i%6===3?'Shelf spotlight':undefined,tagline:i%6===3?`${list.length} books · ${list.filter(isOriginal).length} with original covers`:undefined}));
+  shelfOrder.takeTurns(themed,subjects).forEach(row=>row());
 }
 
 // ---- sheets
@@ -334,18 +337,24 @@ function runInside(same=false,focusBook=''){
   if(!same&&raw!==asked)inPage=0;
   asked=raw;keepSearch();inside.run({query:raw,page:inPage,shelf:inShelf,era:inEra,focusBook});
 }
-// The Documents, Studies and Treaties pages keep their own lists. Search looks in them too and links to the entry.
+// The Documents, Censored, Studies and Treaties pages keep their own lists. Search looks in them too and links to the entry.
 let otherList=null;
+const plainWords=s=>' '+norm(s).replace(/[^a-z0-9]+/g,' ').trim();
 function loadOther(){
-  return otherList??=Promise.all([['documents','Documents',d=>d.documents.concat(d.news)],['studies','Studies',d=>d],['treaty-reference','Treaties',d=>d],['current-events','Treaties',d=>d]].map(([file,page,list])=>fetch(`./data/${file}.json`,{cache:'no-cache'}).then(r=>r.json()).then(d=>list(d).map(x=>({page,href:`./${page.toLowerCase()}.html#${x.id}`,title:x.known||x.title,year:x.year||(x.date||'').slice(0,4),t:norm([x.title,x.known,x.official].join(' ')),x:norm([x.shelf,x.by,x.author,x.parties,x.shows,x.found,x.synopsis].join(' '))}))).catch(()=>[]))).then(l=>l.flat());
+  const get=(file,list)=>fetch(`./data/${file}.json`,{cache:'no-cache'}).then(r=>r.json()).then(list).catch(()=>[]);
+  const entries=page=>l=>l.map(x=>({page,href:`./${page.toLowerCase()}.html#${x.id}`,title:x.known||x.title,year:x.year||(x.date||'').slice(0,4),t:plainWords([x.title,x.known,x.official].join(' ')),x:plainWords([x.shelf,x.by,x.author,x.parties,x.shows,x.found,x.synopsis].join(' '))}));
+  return otherList??=Promise.all([get('documents',d=>entries('Documents')(d.documents.concat(d.news))),get('studies',entries('Studies')),get('treaty-reference',entries('Treaties')),get('current-events',entries('Treaties')),
+    get('censored-list',l=>l.map(([id,title,by,about])=>({page:'Censored',href:'./censored.html#'+id,title,year:by,t:plainWords(title),x:plainWords(by+' '+about)})))]).then(l=>l.flat());
 }
 async function otherPages(words,box){
   const all=await loadOther();if(!box.isConnected)return;
-  const hits=all.map(r=>{let s=0;for(const w of words){if(r.t.includes(w))s+=4;else if(w.length>2&&r.x.includes(w))s+=1;else return null}return{r,s}}).filter(Boolean).sort((a,b)=>b.s-a.s).map(h=>h.r);
+  const terms=plainWords(words.join(' ')).split(' ').filter(Boolean);if(!terms.length)return;
+  const hits=all.map(r=>{let s=0;for(const w of terms){if(r.t.includes(' '+w))s+=4;else if(r.x.includes(' '+w))s+=1;else return null}return{r,s}}).filter(Boolean).sort((a,b)=>b.s-a.s).map(h=>h.r);
   if(!hits.length)return;
   const line=r=>{const a=el('a',null,r.title+' ');a.href=r.href;a.append(el('span',null,[r.page,r.year].filter(Boolean).join(' · ')));return a};
-  box.append(el('h3',null,`On the other pages (${hits.length})`),...hits.slice(0,5).map(line));
-  if(hits.length>5){const m=el('button',null,`Show ${hits.length-5} more`);m.type='button';m.onclick=()=>m.replaceWith(...hits.slice(5,60).map(line));box.append(m)}
+  box.append(el('h3',null,`On the other pages (${hits.length})`));
+  const show=(from,to)=>{box.append(...hits.slice(from,to).map(line));if(hits.length>to){const m=el('button',null,`Show more (${hits.length-to} left)`);m.type='button';m.onclick=()=>{m.remove();show(to,to+40)};box.append(m)}};
+  show(0,5);
 }
 function runSearch(){
   const raw=$('q').value.trim(),q=norm(raw),out=$('results');out.innerHTML='';keepSearch();
