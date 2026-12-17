@@ -62,7 +62,7 @@ function art(r,alt=''){
 }
 function card(r,{note,why}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.title}, ${year(r)}, ${who(r)}`);
-  const p=el('div','poster');p.append(art(r));if(r.internal)p.append(el('span','tag','Read here'));
+  const p=el('div','poster');p.append(art(r));if(r.internal)readHere(p);
   if(r.voice)p.append(el('span','tag voice',r.voice));
   c.append(p,el('div','cap',SCANS[r.id]?r.title:who(r)));
   if(note)c.append(el('div','cap note',note));

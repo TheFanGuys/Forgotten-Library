@@ -25,3 +25,10 @@
   };
   window.shelfOrder = {shuffle, takeTurns, goTo};
 })();
+
+// The strip along the bottom of a cover that says the whole text can be read on this site.
+window.readHere = poster => {
+  const s = document.createElement('span'); s.className = 'reads';
+  s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10 4.500 7 4 3 4v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></svg>Read here';
+  poster.append(s);
+};

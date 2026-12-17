@@ -1,9 +1,9 @@
 // The reading page. Addresses look like read.html#read/<book>/<page>/<note>/<panel>?find=words&m=0
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
-import {openBook} from './book-load.js?v=8';
+import {openBook} from './book-load.js?v=9';
 import {findBook} from './library.js?v=1';
-import {getPictures, addPictures, firstPage} from './book-pictures.js?v=12';
+import {getPictures, addPictures, firstPage} from './book-pictures.js?v=13';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
@@ -22,8 +22,8 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const once = f => { let p; return () => p ||= f().catch(e => { p = undefined; throw e; }); };
 const getExtras = once(async () => {
   const [covers, editions, notes, plates, figures, gallery, pdf] = await Promise.all([
-    import('./book-covers.js?v=found-1'), import('./book-editions.js?v=found-1'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
-    import('./edition-figures.js?v=moths-1'), import('./edition-gallery.js?v=plain-words-1'), import('./book-pdf.js?v=12')]);
+    import('./book-covers.js?v=russia-1'), import('./book-editions.js?v=russia-1'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
+    import('./edition-figures.js?v=moths-1'), import('./edition-gallery.js?v=plain-words-1'), import('./book-pdf.js?v=13')]);
   return {bookCover: covers.bookCover, editions: editions.bookEditions, cards: notes.cards, plates: plates.plates, figures: figures.editionFigures, gallery: gallery.editionGallery, pdfButton: pdf.pdfButton};
 });
 let loaded = null; // {id, data}

@@ -47,7 +47,7 @@ function poster(b,lazy=true){
   const i=new Image();i.alt='';if(lazy)i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>{i.onerror=()=>i.replaceWith(plain(b));i.src=artPath(b)};i.src=thumb(b);p.append(i);return p;
 }
 function card(b,{note,why}={}){
-  const c=el('button','card');c.type='button';c.setAttribute('aria-label',b.title+', '+b.byline);c.append(poster(b));
+  const c=el('button','card');c.type='button';c.setAttribute('aria-label',b.title+', '+b.byline);c.append(poster(b));if(b.read.length)readHere(c.firstChild);
   const cap=el('div','cap');cap.append(document.createTextNode(shortTitle(b.title)+' '),el('span',null,b.year));c.append(cap);
   if(note)c.append(el('div','cap note',note));
   c.onclick=()=>openBook(b,why);return c;
