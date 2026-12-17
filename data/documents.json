@@ -6704,6 +6704,7 @@
   },
   {
    "id": "read-luther-1538",
+   "read": [{"id": "luther-sabbatarians-1538", "label": "Read original text"}],
    "cover": "assets/document-covers/read-luther-1538.webp",
    "list": 34,
    "title": "Wider die Sabbather (Against the Sabbatarians)",
@@ -6712,7 +6713,7 @@
    "by": "Martin Luther",
    "shows": "An open letter arguing against Judaism. Luther wrote it after hearing that some Christians were keeping the Jewish Sabbath.",
    "mind": "He returned to the subject in 1543.",
-   "links": [],
+   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/werkekritischege50luthuoft"}],
    "missing": "This is a history entry. The text is not posted here.",
    "also": [
     "read-luther-1543"
@@ -6819,7 +6820,7 @@
    "by": "Johann Andreas Eisenmenger",
    "shows": "Two thick volumes of quotations from Jewish books, put into German. Eisenmenger uses them to argue that Judaism teaches hostility to Christians.",
    "mind": "Jewish leaders in Frankfurt got the first printing held back in 1700, and it came out in 1711. Later scholars say many passages are mistranslated or taken out of context.",
-   "links": [
+   "links": [{"label": "German facsimile: Part I (1700) and Part II (1742), Frankfurt University Library", "url": "https://sammlungen.ub.uni-frankfurt.de/freimann/content/titleinfo/409074"}, 
     {
      "label": "2026 English edition, both parts (PDF, 15 MB)",
      "url": "https://pub-a60ee1ea5e0d4327b454e6ad5afd0294.r2.dev/Entdecktes-Judenthum%20-%20Paperback%20%2802032026%29.pdf"
@@ -6832,6 +6833,7 @@
   },
   {
    "id": "read-bauer",
+   "read": [{"id": "bauer-judenfrage-1843", "label": "Read original text"}],
    "cover": "assets/document-covers/read-bauer.webp",
    "list": 40,
    "title": "Die Judenfrage (The Jewish Question)",
@@ -6908,6 +6910,7 @@
   },
   {
    "id": "read-gougenot",
+   "read": [{"id": "gougenot-le-juif-1869", "label": "Read original text"}],
    "cover": "assets/document-covers/read-gougenot.webp",
    "list": 43,
    "title": "Le Juif, le judaïsme et la judaïsation des peuples chrétiens",
@@ -6916,11 +6919,12 @@
    "by": "Roger Gougenot des Mousseaux",
    "shows": "A French Catholic writer argues that Jews, working with Freemasons, were weakening Christian nations.",
    "mind": "Alfred Rosenberg, later a Nazi official, translated it into German in 1921.",
-   "links": [],
+   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/bub_gb_rKSanAfQVowC"}],
    "missing": "An English translation circulates online. Its completeness and publication permissions were not verified."
   },
   {
    "id": "read-rohling",
+   "read": [{"id": "rohling-talmudjude-1876", "label": "Read original text"}],
    "cover": "assets/document-covers/read-rohling.webp",
    "list": 44,
    "title": "Der Talmudjude (The Talmud Jew)",
@@ -6929,11 +6933,12 @@
    "by": "August Rohling",
    "shows": "A Catholic professor uses quotations to argue that the Talmud allows Jews to cheat or harm Christians.",
    "mind": "Rabbi Joseph Bloch publicly accused him of making up and misreading passages. Rohling sued him, then dropped the case in 1885 just before trial.",
-   "links": [],
+   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/dertalmudjude00rohl"}],
    "missing": "An English edition exists, but a complete authorized public download was not verified."
   },
   {
    "id": "read-marr",
+   "read": [{"id": "marr-sieg-1879", "label": "Read original text"}],
    "cover": "assets/document-covers/read-marr.webp",
    "list": 45,
    "title": "Der Sieg des Judenthums über das Germanenthum",
@@ -6942,7 +6947,7 @@
    "by": "Wilhelm Marr",
    "shows": "Marr argues that Jews had already won a long struggle against the Germans. He frames it as a conflict between peoples, not religions.",
    "mind": "He helped make “antisemitism” a common word, and started the League of Antisemites the same year.",
-   "links": [],
+   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/dersiegdesjudent00marr_0"}],
    "missing": "An English translation circulates online. Authorization for the public download was not verified."
   },
   {
@@ -6974,7 +6979,7 @@
    "by": "Édouard Drumont",
    "shows": "Drumont answers the people who criticized La France juive.",
    "mind": "Published the same year as the first book.",
-   "links": [],
+   "links": [{"label": "French edition (1886), Google Books", "url": "https://books.google.com/books?id=VXMaAAAAYAAJ&printsec=frontcover"}],
    "missing": "No complete public English edition was verified."
   },
   {
@@ -6987,7 +6992,7 @@
    "by": "Henri Desportes",
    "shows": "A French priest argues that Jews killed Christians to use their blood, and lists cases he says prove it.",
    "mind": "The charge is known as the blood libel, and it is false. Popes rejected it from the 1200s on.",
-   "links": [],
+   "links": [{"label": "French second edition (1889), Google Books", "url": "https://books.google.com/books?id=r0EUAAAAYAAJ"}],
    "missing": "An English edition exists, but a complete authorized public download was not verified."
   },
   {

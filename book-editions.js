@@ -1,5 +1,10 @@
 // Made by tools/build-book-editions.py from catalog.json.
 export const bookEditions={
+  "gougenot-le-juif-1869": "French. Paris: Henri Plon, 1869. Biblioteca Nazionale di Napoli copy. Scan OCR; consult the facsimile for exact wording.",
+  "marr-sieg-1879": "German. Bern: Rudolph Costenoble, 1879. Scan OCR; consult the facsimile for exact wording.",
+  "rohling-talmudjude-1876": "German. Münster: Adolph Russell, fifth edition, 1876. Scan OCR; consult the facsimile for exact wording.",
+  "bauer-judenfrage-1843": "German. Braunschweig: Friedrich Otto, 1843. LMU Munich Library copy, 115 printed pages. Scan OCR; consult the facsimile for exact wording.",
+  "luther-sabbatarians-1538": "German. Weimar edition, volume 50 (1914), original tract on printed pages 312–337. Scan OCR; consult the facsimile for exact wording.",
   "drumont-france-1886-2": "French. Tome II, 13th printing. Scan OCR; check the facsimile for exact wording.",
   "drumont-france-1886-1": "French. Tome I. Scan OCR; check the facsimile for the printing and exact wording.",
   "fritsch-handbuch-1907": "German. Hamburg: Hanseatische Druck- und Verlags-Anstalt, 1907, 26th edition. Universitätsbibliothek Frankfurt, Freimann Collection. Scan OCR; check the facsimile for exact wording.",
