@@ -84,7 +84,7 @@ function openDoc(d,note){
   const also=(d.also||[]).map(i=>byId.get(i)).filter(Boolean),near=also.length?also:d.shelf?inShelf(d.shelf).filter(x=>x!==d).slice(0,6):[];
   if(near.length){const g=el('div','grid');g.append(...near.map(x=>card(x)));body.append(el('h3',null,also.length?'Goes with this':'More like this'),g)}
 }
-function goTo(id){if($('search').classList.contains('open'))closeSearch();if(sheet.classList.contains('open'))closeSheet();const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);s.scrollIntoView({block:'start'})}
+function goTo(id){if($('search').classList.contains('open'))closeSearch();if(sheet.classList.contains('open'))closeSheet();const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);shelfOrder.goTo(s)}
 function pills(){const w=el('div','pills eras');for(const [id,name] of SHELVES){const c=el('button','chip',name+' ('+inShelf(id).length+')');c.type='button';c.onclick=()=>goTo(id);w.append(c)}return w}
 const go={news:()=>goTo('news'),subjects(){const b=shell('Subjects');clearHash();b.append(el('h2','sh-title','Subjects'),pills())}};
 

@@ -122,7 +122,7 @@ function openEntry(r,why){
 }
 function goSection(id){
   if($('search').classList.contains('open'))closeSearch();if(sheet.classList.contains('open'))closeSheet();
-  const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);s.scrollIntoView({block:'start'});
+  const s=$(id);if(!s)return;history.replaceState(null,'','#'+id);shelfOrder.goTo(s);
 }
 function subjectPills(){
   const w=el('div','pills eras');

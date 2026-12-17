@@ -369,7 +369,7 @@ function runSearch(){
   const hits=idx.map(x=>{let sc=0;for(const w of words){if(x.t.includes(w))sc+=x.t.startsWith(w)?6:4;else if(x.a.includes(w))sc+=3;else if(x.s.includes(w))sc+=1;else return null}return{b:x.b,sc:sc+(isOriginal(x.b)?.5:0)}}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
   const deep=el('button','s-inside',`Search inside the books for “${raw}” ›`);deep.type='button';deep.onclick=()=>{$('q').blur();mode='text';asked='';inPage=0;setMode('text');runInside()};out.append(deep);
   const other=el('div','s-other');out.append(other);otherPages(words,other);
-  if(!hits.length){out.append(el('div','empty','No titles or authors match. Try searching inside the books.'));return}
+  if(!hits.length){out.append(el('div','empty','No library titles or authors match. Try searching inside the books.'));return}
   out.append(el('h3',null,`${hits.length} title${hits.length>1?'s':''}`));
   const g=el('div','grid');hits.slice(0,60).forEach(h=>g.append(card(h.b)));out.append(g);
 }
@@ -387,7 +387,7 @@ function fromHash(){
     const books=catalog.filter(b=>shelfOf(b)===p.get('name'));if(books.length)openShelf(p.get('name'),coversFirst(books));return;
   }
   if(location.hash.startsWith('#era')){const e=ERAS.find(e=>e.id===p.get('id'));if(e)openEra(e);return} // home.html#era?id=medieval
-  if(location.hash==='#timeline'){$('timeline').scrollIntoView({block:'center'});return}
+  if(location.hash==='#timeline'){shelfOrder.goTo($('timeline'),'center');return}
   if(!location.hash.startsWith('#search'))return;
   $('q').value=p.get('q')||'';inShelf=p.get('shelf')||'';inEra=p.get('era')||'';inPage=Math.max(0,(parseInt(p.get('page'),10)||1)-1);asked='';mode=p.get('in')==='text'?'text':'title';
   showSearch();setMode(mode);

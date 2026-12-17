@@ -15,5 +15,13 @@
     const all = a.map((row, i) => [i / a.length, 0, row]).concat(b.map((row, i) => [(i + .5) / b.length, 1, row]));
     return all.sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(x => x[2]);
   };
-  window.shelfOrder = {shuffle, takeTurns};
+  // Scrolls to a shelf. Shelves above it take their real height as they come into view, so it checks its aim a few
+  // times, and stops as soon as the person scrolls.
+  const goTo = (row, block = 'start') => {
+    let on = true; const stop = () => { on = false; };
+    for (const type of ['touchstart', 'wheel', 'keydown', 'pointerdown']) addEventListener(type, stop, {once: true, passive: true});
+    const aim = left => { if (!on || !row.isConnected) return; row.scrollIntoView({block, behavior: 'instant'}); if (left) setTimeout(aim, 90, left - 1); };
+    aim(12);
+  };
+  window.shelfOrder = {shuffle, takeTurns, goTo};
 })();
