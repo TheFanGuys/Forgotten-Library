@@ -2977,5 +2977,9 @@ export const curatedSynopses = {
   "epa-mold-moisture-home-2012": "How to clean up mold at home, when to call someone, and how to stop the moisture that causes it.",
   "ftc-identity-theft-2020": "What to do, in order, if someone steals your identity: who to call, how to freeze your credit, how to clear your name, and sample letters to copy.",
   "army-carpentry-1995": "The Army manual for carpenters. It covers reading drawings, estimating materials, laying out a building, forms for concrete, floors, walls, stairs, roofs, doors, windows and drywall, plus simple timber bridges and wharves.",
-  "usda-wood-frame-house-1955": "How to build a wood-frame house from the footings to the paint, with drawings of nearly every step. It is a 1955 book, so the framing still makes sense but codes, paints and termite treatments have changed."
+  "usda-wood-frame-house-1955": "How to build a wood-frame house from the footings to the paint, with drawings of nearly every step. It is a 1955 book, so the framing still makes sense but codes, paints and termite treatments have changed.",
+  "weiss-report-2025": "The special counsel’s own account of why he charged Hunter Biden with gun and tax crimes, why the plea deal fell apart, and why he called President Biden’s criticism of the case wrong.",
+  "hunter-biden-tax-indictment-2023": "The nine tax charges against Hunter Biden, with what he earned, what he spent and what he owed. An indictment is the government’s accusation. He pleaded guilty to all nine counts in September 2024 and was pardoned that December.",
+  "hunter-biden-deposition-2024": "Hunter Biden’s sworn answers to House Republicans and Democrats about Burisma, China, his business partners and his father.",
+  "senate-burisma-report-2020": "The Senate Republicans’ report on Hunter Biden’s work for the Ukrainian gas company Burisma and his family’s foreign payments. Senate Democrats answered it with their own report the same day."
 };

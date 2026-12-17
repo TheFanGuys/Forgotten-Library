@@ -13,6 +13,8 @@ const SHELVES=[
   ['zion','Zionism and Palestine','#8fc1bd','The arguments from 1885 to 1930, from Jews, Arabs, Britain and Congress.'],
   ['faiths','Christians and Jews: the old debate','#c4b08a','Both sides, from the 100s to the 1600s.'],
   ['hatred','Attacks on Jews, and the answers','#a98f8f','The books that spread the hatred, what they led to, and who answered them.'],
+  ['epstein','The Epstein case','#b59ac0','The deal, the jail, the files, and what each side says about them.'],
+  ['hunter','Hunter Biden','#89b0a8','The reports, the court cases and the testimony, from both parties.'],
   ['wh','Presidents and Congress','#8fb4e0','Scandals and investigations, with how each one ended.'],
   ['body','Experiments on people','#d69596','And the rules that came out of them.'],
   ['med','Medicine and drugs','#98bdd0','What was found, and what was left out.'],

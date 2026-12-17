@@ -1,6 +1,6 @@
 // Opens one book's text and cuts it into reader pages. Used by the reading page and by search inside books.
 import {lineWidth} from './book-text.js?v=1';
-import {bookUrls} from './book-shelves.js?v=shelves-8';
+import {bookUrls} from './book-shelves.js?v=shelves-9';
 
 const START = /^\*\*\* START OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$/m;
 const END = /^[ \t]*\*\*\* END OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTEN LIBRARY SOURCE TEXT).*\*\*\*\s*$/m;
