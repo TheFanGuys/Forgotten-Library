@@ -1,5 +1,9 @@
 // Made by tools/build-book-editions.py from catalog.json.
 export const bookEditions={
+  "dearborn-international-jew-1": "Dearborn Publishing Company, 1920, Volume I. Project Gutenberg transcription with the original preface and articles.",
+  "dearborn-international-jew-2": "Dearborn Publishing Company, 1921, Volume II. OCR of the 1921 scan, front matter and all numbered pages 3–255. It may contain transcription errors; compare the linked scan for exact wording.",
+  "dearborn-international-jew-3": "Dearborn Publishing Company, 1921, Volume III. Project Gutenberg transcription with the original preface and articles.",
+  "dearborn-international-jew-4": "Dearborn Publishing Company, 1922, Volume IV. Project Gutenberg transcription with the original preface and articles.",
   "60934": "Doubleday, Page & Co., 1905",
   "1953": "London: Longmans, Green, and Co., 1880",
   "72495": "Macmillan, 1916",
