@@ -1,0 +1,15 @@
+name: Check the Add a book form
+# GitHub hides a form that has an error in it. This catches that before a merge.
+on:
+  pull_request:
+    paths: ['.github/ISSUE_TEMPLATE/**', '.github/workflows/check-form.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q check-jsonschema
+          check-jsonschema --schemafile https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/github-issue-forms.json .github/ISSUE_TEMPLATE/add-book.yml
