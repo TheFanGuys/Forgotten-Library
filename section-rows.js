@@ -37,6 +37,17 @@ documents: [
   ['fd-cia', 'Another Rockefeller looks into the CIA.'],
   ['covid-lockstep', 'Four futures. One had a pandemic.'],
   ['fd-testing', 'Then a real one came.']]},
+ {title: 'The Russian Revolution: start here', big: true, tagline: 'What happened, told by people who do not agree.', picks: [
+  ['ru-gilliard', 'The last years of the Tsar’s family, from the man who taught the children.'],
+  ['ru-kerensky', 'The government in the middle, and how it lost control.'],
+  ['ru-ten-days', 'The takeover, from a reporter who was cheering.'],
+  ['ru-trotsky', 'The takeover, from the man who ran it.'],
+  ['ru-sisson', 'What Washington told Americans. It was based on fakes.'],
+  ['ru-archangel', 'American soldiers fight the Red Army.'],
+  ['ru-russell', 'A supporter goes to look for himself.'],
+  ['ru-goldman', 'Another one, who stayed two years.'],
+  ['ru-terrorism', 'Trotsky says terror is right.'],
+  ['ru-terror', 'What that terror looked like.']]},
  {title: 'The story changed', big: true, tagline: 'What people were told first, and what the records showed later.', picks: [
   ['doc-65', 'Moscow blamed Germany for nearly 50 years. In 1990 it admitted its own police did it.'],
   ['doc-12', 'The second attack that helped start the Vietnam War did not happen, by the NSA’s own history.'],

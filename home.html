@@ -40,12 +40,12 @@
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
-import {readingPaths,collections,scriptureStart} from './home-collections.js?v=4';
-import {pdfButton} from './book-pdf.js?v=12';
-import {bookEditions} from './book-editions.js?v=found-1';
+import {readingPaths,collections,scriptureStart} from './home-collections.js?v=5';
+import {pdfButton} from './book-pdf.js?v=13';
+import {bookEditions} from './book-editions.js?v=russia-1';
 import {addedBatches} from './just-added.js?v=law-1';
-import {picturedBooks,isPictured} from './book-pictures.js?v=12';
-import {insideSearch} from './inside-search.js?v=9';
+import {picturedBooks,isPictured} from './book-pictures.js?v=13';
+import {insideSearch} from './inside-search.js?v=10';
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
@@ -53,7 +53,7 @@ if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('pr
 
 const {books:catalog,covers,byId}=await getLibrary();
 // The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
-let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=found-1').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
+let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=russia-1').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
 
 // Shelf names: fold spelling variants together for display only (catalog unchanged).
@@ -217,6 +217,7 @@ function renderRows(){
     ()=>colRow('kitchen'),
     ()=>colRow('kids'),
     ()=>pathRow('wealth',{big:true}),
+    ()=>colRow('russia'),
     ()=>colRow('battles'),
     ()=>pathRow('resilience'),
     ()=>addRow('Older than America · before 1776',coversFirst(shuffle(catalog.filter(b=>Number.isFinite(b.year)&&b.year<1776),day+2)),{seeAll:true}),

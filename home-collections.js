@@ -85,6 +85,26 @@ export const readingPaths = [
         "How the Navy teaches wiring, generators and motors."
       ],
       [
+        "army-plumbing-2001",
+        "Leaks, drains, pipes, fixtures and septic tanks."
+      ],
+      [
+        "army-electrical-1997",
+        "Switches, outlets, conduit and generators."
+      ],
+      [
+        "navy-tools-1992",
+        "What every tool is for, with a drawing of each."
+      ],
+      [
+        "army-rigging-2001",
+        "Knots, splices, hoists and block and tackle."
+      ],
+      [
+        "army-well-drilling-1994",
+        "Finding water, and getting to it."
+      ],
+      [
         "army-concrete-masonry-1998",
         "Mixing and pouring concrete, and laying block and brick."
       ],
@@ -1199,6 +1219,61 @@ export const collections = [
    [
     "29311",
     ""
+   ]
+  ]
+ },
+ {
+  "key": "russia",
+  "title": "The Russian Revolution",
+  "tagline": "From every side. They do not agree.",
+  "books": [
+   [
+    "3076",
+    "The takeover, from a reporter who was cheering."
+   ],
+   [
+    "6413",
+    "The takeover, from the man who ran it."
+   ],
+   [
+    "60546",
+    "The Tsar’s last years, from the children’s teacher."
+   ],
+   [
+    "70213",
+    "The woman who led the Battalion of Death."
+   ],
+   [
+    "57804",
+    "A British spy hides in Petrograd."
+   ],
+   [
+    "22523",
+    "Americans fight the Red Army near the Arctic."
+   ],
+   [
+    "17350",
+    "Bertrand Russell goes hopeful and comes home worried."
+   ],
+   [
+    "60173",
+    "H. G. Wells argues with Lenin."
+   ],
+   [
+    "60315",
+    "Emma Goldman changes her mind."
+   ],
+   [
+    "38982",
+    "Trotsky says terror is right."
+   ],
+   [
+    "77104",
+    "What that terror looked like."
+   ],
+   [
+    "68923",
+    "Escape from the first Soviet prison camp."
    ]
   ]
  },

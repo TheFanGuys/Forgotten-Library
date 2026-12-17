@@ -1810,7 +1810,9 @@
    ],
    "also": [
     "doc-65",
-    "doc-63"
+    "doc-63",
+    "ru-terror",
+    "ru-island"
    ]
   },
   {
@@ -7210,6 +7212,871 @@
      "url": "https://www.archives.gov/press/press-kits/2023-nprc-fire-anniversary/nprc-fire-anniversary-factsheet"
     }
    ]
+  },
+  {
+   "id": "ru-golder",
+   "cover": "assets/document-covers/ru-golder.webp",
+   "title": "The papers of 1914 to 1917",
+   "year": 1927,
+   "shelf": "russia",
+   "by": "Frank A. Golder, editor",
+   "shows": "Russian government letters, laws, speeches and newspaper reports put into English, from the start of World War I to the Bolshevik takeover. Here you get the papers themselves, not someone’s story about them.",
+   "mind": "An American historian chose and translated them. Other papers have come out since.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/documentsofrussi027937mbp"
+    }
+   ],
+   "also": [
+    "ru-kerensky",
+    "ru-ten-days",
+    "ru-trotsky"
+   ]
+  },
+  {
+   "id": "ru-gilliard",
+   "cover": "assets/document-covers/ru-gilliard.webp",
+   "title": "The Tsar’s children and their tutor",
+   "year": 1921,
+   "shelf": "russia",
+   "by": "Pierre Gilliard, tutor to the Tsar’s children",
+   "read": [
+    {
+     "id": "60546",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Gilliard taught the Tsar’s children for years and went with them to Siberia. He tells of family life, the boy’s illness, the arrest, and what he learned about how they were killed in July 1918.",
+   "mind": "He loved the family and says so. Tests on remains found in 1991 and 2007 later settled that the whole family died.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/cu31924028372088"
+    }
+   ],
+   "also": [
+    "ru-viroubova",
+    "ru-dehn",
+    "ru-rasputin"
+   ]
+  },
+  {
+   "id": "ru-viroubova",
+   "cover": "assets/document-covers/ru-viroubova.webp",
+   "title": "The Empress’s best friend",
+   "year": 1923,
+   "shelf": "russia",
+   "by": "Anna Viroubova",
+   "read": [
+    {
+     "id": "59564",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Her years beside the Empress, what she says Rasputin was really like, and her months in a fortress cell after the Tsar fell.",
+   "mind": "She defends everyone she loved, Rasputin included. The government that jailed her found no proof of the worst stories told about her.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/memoriesofrussia00vyruuoft"
+    }
+   ],
+   "also": [
+    "ru-dehn",
+    "ru-rasputin",
+    "ru-gilliard"
+   ]
+  },
+  {
+   "id": "ru-dehn",
+   "cover": "assets/document-covers/ru-dehn.webp",
+   "title": "Inside the palace when the Tsar fell",
+   "year": 1922,
+   "shelf": "russia",
+   "by": "Lili Dehn",
+   "read": [
+    {
+     "id": "60432",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Dehn was staying with the Empress in March 1917, when soldiers took the palace. She tells it hour by hour.",
+   "mind": "She wrote it to clear the Empress’s name, so it is one side of the story.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/realtsaritsa00dehnuoft"
+    }
+   ],
+   "also": [
+    "ru-viroubova",
+    "ru-gilliard",
+    "ru-rasputin"
+   ]
+  },
+  {
+   "id": "ru-rasputin",
+   "cover": "assets/document-covers/ru-rasputin.webp",
+   "title": "Rasputin and the fall of the Tsar",
+   "year": 1918,
+   "shelf": "russia",
+   "by": "Princess Catherine Radziwill",
+   "read": [
+    {
+     "id": "66358",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "The case against Rasputin as people heard it at the time: how a Siberian holy man got close to the throne and how much harm that did.",
+   "mind": "Much of it is gossip. The author had been to prison in South Africa for forging Cecil Rhodes’s name. The Empress’s friends tell it very differently.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/rasputinrussianr00radzuoft"
+    }
+   ],
+   "also": [
+    "ru-viroubova",
+    "ru-dehn",
+    "ru-gilliard"
+   ]
+  },
+  {
+   "id": "ru-dorr",
+   "cover": "assets/document-covers/ru-dorr.webp",
+   "title": "The summer between two revolutions",
+   "year": 1917,
+   "shelf": "russia",
+   "by": "Rheta Childe Dorr",
+   "read": [
+    {
+     "id": "66371",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "An American reporter sees Russia from May to August 1917: the Tsar gone, the army melting away, and the Bolsheviks growing.",
+   "mind": "She went to Russia as a socialist and left convinced it was a disaster.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/insiderussianrev00dorr"
+    }
+   ],
+   "also": [
+    "ru-yashka",
+    "ru-kerensky",
+    "ru-ten-days"
+   ]
+  },
+  {
+   "id": "ru-yashka",
+   "cover": "assets/document-covers/ru-yashka.webp",
+   "title": "The women’s Battalion of Death",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "Maria Botchkareva, told to Isaac Don Levine",
+   "read": [
+    {
+     "id": "70213",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "A peasant woman fights in the trenches, then is allowed to raise a battalion of women to shame the men into fighting. Later the Bolsheviks nearly shoot her.",
+   "mind": "She told it out loud and a reporter wrote it down. The secret police shot her in 1920, a year after it came out.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/yashkamylifeasp00levigoog"
+    }
+   ],
+   "also": [
+    "ru-dorr",
+    "ru-denikin",
+    "ru-terror"
+   ]
+  },
+  {
+   "id": "ru-kerensky",
+   "cover": "assets/document-covers/ru-kerensky.webp",
+   "title": "The man the Bolsheviks threw out",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "A. F. Kerensky, prime minister of Russia in 1917",
+   "shows": "Kerensky answers questions about the army’s move on the capital in August 1917. That mess wrecked his government and opened the door to the Bolsheviks.",
+   "mind": "He is defending himself. General Denikin, on this shelf, blames Kerensky.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/preludetobolshev00kererich"
+    },
+    {
+     "label": "His longer account: The Catastrophe (1927)",
+     "url": "https://archive.org/details/in.ernet.dli.2015.180014"
+    }
+   ],
+   "also": [
+    "ru-denikin",
+    "ru-trotsky",
+    "ru-golder"
+   ]
+  },
+  {
+   "id": "ru-denikin",
+   "cover": "assets/document-covers/ru-denikin.webp",
+   "title": "A White general remembers",
+   "year": 1922,
+   "shelf": "russia",
+   "by": "General A. I. Denikin",
+   "read": [
+    {
+     "id": "43680",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Denikin was near the top of the army in 1917 and watched it fall apart. He later led the White army in the south against the Reds.",
+   "mind": "This volume stops in 1917, before the civil war. White armies also carried out massacres, including of Jews, and this book does not cover that.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/russianturmoilme00deniuoft"
+    }
+   ],
+   "also": [
+    "ru-kerensky",
+    "ru-trotsky",
+    "ru-terror"
+   ]
+  },
+  {
+   "id": "ru-ten-days",
+   "cover": "assets/document-covers/ru-ten-days.webp",
+   "title": "Ten Days That Shook the World",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "John Reed",
+   "read": [
+    {
+     "id": "3076",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "The most famous eyewitness book on the October 1917 takeover, by an American reporter who was in the rooms where it happened.",
+   "mind": "Reed was cheering for the Bolsheviks, and Lenin wrote a foreword for it. Stalin’s government later banned it because it hardly mentions him.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/tendaysthatshook00reed_1"
+    }
+   ],
+   "also": [
+    "ru-trotsky",
+    "ru-kerensky",
+    "ru-bryant"
+   ]
+  },
+  {
+   "id": "ru-trotsky",
+   "cover": "assets/document-covers/ru-trotsky.webp",
+   "title": "Trotsky tells how they did it",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "Leon Trotsky",
+   "read": [
+    {
+     "id": "6413",
+     "label": "Read it here in full"
+    },
+    {
+     "id": "36303",
+     "label": "His earlier essays: Our Revolution"
+    }
+   ],
+   "shows": "The man who ran the October takeover explains it step by step, and why the Bolsheviks then made peace with Germany.",
+   "mind": "It was written to win people over. He leaves out or excuses the arrests and the closing of the elected assembly.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/bub_gb_uB5YAAAAMAAJ"
+    }
+   ],
+   "also": [
+    "ru-kerensky",
+    "ru-ten-days",
+    "ru-terrorism"
+   ]
+  },
+  {
+   "id": "ru-lenin",
+   "cover": "assets/document-covers/ru-lenin.webp",
+   "title": "Lenin writes to American workers",
+   "year": 1918,
+   "shelf": "russia",
+   "by": "V. I. Lenin",
+   "read": [
+    {
+     "id": "35232",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Lenin asks American workers to back his government. He calls the world war a fight over loot, and says terror is fair when workers use it.",
+   "mind": "He wrote it on August 20, 1918. Ten days later he was shot and wounded, and the Red Terror was made official policy soon after.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/lettertoamerican00leni"
+    }
+   ],
+   "also": [
+    "ru-terrorism",
+    "ru-terror",
+    "ru-hearings"
+   ]
+  },
+  {
+   "id": "ru-sisson",
+   "cover": "assets/document-covers/ru-sisson.webp",
+   "title": "The papers that said Lenin was a German agent",
+   "year": 1918,
+   "shelf": "russia",
+   "by": "U.S. Committee on Public Information",
+   "shows": "In 1918 the U.S. government published Russian papers said to prove that Germany was running Lenin and Trotsky.",
+   "mind": "They were fakes. Historian George Kennan showed in 1956 that nearly all of them were forged. Germany did let Lenin cross its land by train in 1917, and did send money to help the Bolsheviks. These papers are not the proof of it.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/germanbolshevikc00unit"
+    }
+   ],
+   "also": [
+    "ru-hearings",
+    "ru-lenin",
+    "ru-memo"
+   ]
+  },
+  {
+   "id": "ru-hearings",
+   "cover": "assets/document-covers/ru-hearings.webp",
+   "title": "The Senate looks into Bolshevism",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "U.S. Senate Judiciary subcommittee (the Overman Committee)",
+   "shows": "More than 1,200 pages of testimony from early 1919. Ministers, bankers and diplomats back from Russia describe hunger and shootings. John Reed and Louise Bryant take the other side.",
+   "mind": "Some stories told here were never proved. A few witnesses blamed the revolution on Jews, a claim historians reject.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/cu31924030480051"
+    }
+   ],
+   "also": [
+    "ru-ten-days",
+    "ru-memo",
+    "ru-whitepaper"
+   ]
+  },
+  {
+   "id": "ru-bullitt",
+   "cover": "assets/document-covers/ru-bullitt.webp",
+   "title": "The peace offer that went nowhere",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "William C. Bullitt",
+   "read": [
+    {
+     "id": "10713",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Bullitt met Lenin in March 1919 and brought back terms to end the fighting. The president never took it up. Bullitt quit and told the Senate everything.",
+   "mind": "Historians still argue over whether Lenin meant it, or only needed time.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/cu31924014635555"
+    }
+   ],
+   "also": [
+    "ru-hearings",
+    "ru-memo",
+    "ru-archangel"
+   ]
+  },
+  {
+   "id": "ru-memo",
+   "cover": "assets/document-covers/ru-memo.webp",
+   "title": "The State Department’s case against the Bolsheviks",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "U.S. Department of State",
+   "shows": "A memo sent to the Senate in October 1919. It says the Bolsheviks rule by force, have wrecked the economy and plan to spread revolution everywhere.",
+   "mind": "It quotes mostly from the Bolsheviks’ own newspapers. The State Department picked the quotes.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/memorandumoncert00unit"
+    }
+   ],
+   "also": [
+    "ru-whitepaper",
+    "ru-bullitt",
+    "ru-failure"
+   ]
+  },
+  {
+   "id": "ru-whitepaper",
+   "cover": "assets/document-covers/ru-whitepaper.webp",
+   "title": "Britain’s reports on Bolshevism",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "British Foreign Office",
+   "shows": "Telegrams and letters from British diplomats, officers and businessmen in Russia in 1918 and 1919, given to Parliament.",
+   "mind": "Much of it is secondhand, and Britain had troops fighting in Russia at the time. Some writers blame Jews as a group, which historians reject.",
+   "links": [
+    {
+     "label": "Read it at the Internet Archive",
+     "url": "https://archive.org/details/collectionofrepo00grea"
+    }
+   ],
+   "also": [
+    "ru-memo",
+    "ru-hearings",
+    "ru-dukes"
+   ]
+  },
+  {
+   "id": "ru-dukes",
+   "cover": "assets/document-covers/ru-dukes.webp",
+   "title": "A British spy in Petrograd",
+   "year": 1922,
+   "shelf": "russia",
+   "by": "Sir Paul Dukes",
+   "read": [
+    {
+     "id": "57804",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Dukes ran a spy network inside Red Russia in 1919, changing names and papers to stay alive. Along the way he describes food lines, searches and the secret police.",
+   "mind": "He was working for a government that wanted the Bolsheviks gone.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/redduskmorrowduke00duke"
+    }
+   ],
+   "also": [
+    "ru-whitepaper",
+    "ru-prisoner",
+    "ru-terror"
+   ]
+  },
+  {
+   "id": "ru-archangel",
+   "cover": "assets/document-covers/ru-archangel.webp",
+   "title": "When Americans fought the Red Army",
+   "year": 1920,
+   "shelf": "russia",
+   "by": "Officers of the 339th Infantry and others",
+   "read": [
+    {
+     "id": "22523",
+     "label": "Read it here in full"
+    },
+    {
+     "id": "65976",
+     "label": "An officer asks why: Archangel (1924)"
+    },
+    {
+     "id": "46191",
+     "label": "A YMCA man says it was wrong (1920)"
+    }
+   ],
+   "shows": "About 5,000 American soldiers were sent to north Russia in 1918. They fought the Red Army through the winter, long after World War I ended. Three books by people who were there.",
+   "mind": "The three agree the men fought hard. They do not agree on whether they should have been there.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/historyofamerica00moor"
+    }
+   ],
+   "also": [
+    "ru-bullitt",
+    "ru-whitepaper",
+    "ru-prisoner"
+   ]
+  },
+  {
+   "id": "ru-ransome",
+   "cover": "assets/document-covers/ru-ransome.webp",
+   "title": "A friendly reporter in Moscow",
+   "year": 1919,
+   "shelf": "russia",
+   "by": "Arthur Ransome",
+   "read": [
+    {
+     "id": "1324",
+     "label": "Read it here in full"
+    },
+    {
+     "id": "1326",
+     "label": "He goes back: The Crisis in Russia (1921)"
+    }
+   ],
+   "shows": "Ransome talked with Lenin and the other leaders in early 1919 and wrote down what they said. In the second book he describes a country out of fuel and food.",
+   "mind": "He was close to the Bolsheviks and married Trotsky’s secretary. British records opened later show he also passed information to British intelligence.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/russiain1919009888mbp"
+    }
+   ],
+   "also": [
+    "ru-russell",
+    "ru-wells",
+    "ru-bryant"
+   ]
+  },
+  {
+   "id": "ru-russell",
+   "cover": "assets/document-covers/ru-russell.webp",
+   "title": "He went hopeful and came home worried",
+   "year": 1920,
+   "shelf": "russia",
+   "by": "Bertrand Russell",
+   "read": [
+    {
+     "id": "17350",
+     "label": "Read it here in full"
+    },
+    {
+     "id": "69486",
+     "label": "Ethel Snowden, on the same trip"
+    }
+   ],
+   "shows": "Russell backed communism as an idea. After five weeks in Russia and an hour with Lenin, he said the way the Bolsheviks were doing it would end in tyranny.",
+   "mind": "He still blamed the West for making things worse with its blockade.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/practicetheoryof00russuoft"
+    }
+   ],
+   "also": [
+    "ru-wells",
+    "ru-goldman",
+    "ru-ransome"
+   ]
+  },
+  {
+   "id": "ru-wells",
+   "cover": "assets/document-covers/ru-wells.webp",
+   "title": "H. G. Wells argues with Lenin",
+   "year": 1920,
+   "shelf": "russia",
+   "by": "H. G. Wells",
+   "read": [
+    {
+     "id": "60173",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Wells finds Petrograd in ruins, with scientists starving. Then he sits down with Lenin, who wants to wire the whole country for electricity.",
+   "mind": "Wells thought communism was wrong but that the Bolsheviks were the only government left. Winston Churchill attacked him for it in print.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/russiainshadows01well"
+    }
+   ],
+   "also": [
+    "ru-russell",
+    "ru-ransome",
+    "ru-failure"
+   ]
+  },
+  {
+   "id": "ru-failure",
+   "cover": "assets/document-covers/ru-failure.webp",
+   "title": "A socialist’s case against Lenin",
+   "year": 1920,
+   "shelf": "russia",
+   "by": "John Spargo",
+   "read": [
+    {
+     "id": "51594",
+     "label": "Read it here in full"
+    },
+    {
+     "id": "16613",
+     "label": "His first book: Bolshevism (1919)"
+    }
+   ],
+   "shows": "Spargo checks what the Bolsheviks promised against their own reports: farms, factories, strikes, newspapers, prisons.",
+   "mind": "He was a socialist who hated what had been done in socialism’s name. He worked from papers, not from a visit.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/thegreatestfailu00spar"
+    }
+   ],
+   "also": [
+    "ru-memo",
+    "ru-russell",
+    "ru-terrorism"
+   ]
+  },
+  {
+   "id": "ru-goldman",
+   "cover": "assets/document-covers/ru-goldman.webp",
+   "title": "Emma Goldman changes her mind",
+   "year": 1923,
+   "shelf": "russia",
+   "by": "Emma Goldman",
+   "read": [
+    {
+     "id": "60315",
+     "label": "Read it here in full"
+    },
+    {
+     "id": "74192",
+     "label": "The second half: My Further Disillusionment"
+    }
+   ],
+   "shows": "America deported her to Russia in 1919 and she arrived full of hope. Two years later she left, after the Bolsheviks crushed the sailors’ revolt at Kronstadt.",
+   "mind": "She was an anarchist, so she was against the Soviet state for being a state at all.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/mydisillusionmen00golduoft"
+    },
+    {
+     "label": "Her friend Alexander Berkman’s diary: The Bolshevik Myth",
+     "url": "https://archive.org/details/BerkmanAlexanderMythOfBolshevism"
+    }
+   ],
+   "also": [
+    "ru-russell",
+    "ru-terror",
+    "ru-ten-days"
+   ]
+  },
+  {
+   "id": "ru-prisoner",
+   "cover": "assets/document-covers/ru-prisoner.webp",
+   "title": "Caught by the Reds in Siberia",
+   "year": 1921,
+   "shelf": "russia",
+   "by": "Francis McCullagh",
+   "read": [
+    {
+     "id": "79088",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "McCullagh is captured as the White army falls apart, hides that he is a British officer, and gets to Moscow. He also looks into how the Tsar’s family died.",
+   "mind": "He says he is neither for nor against, and he does find good and bad on both sides. He did intelligence work, which he does not dwell on.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/prisonerofredsst00mccurich"
+    }
+   ],
+   "also": [
+    "ru-dukes",
+    "ru-gilliard",
+    "ru-archangel"
+   ]
+  },
+  {
+   "id": "ru-terrorism",
+   "cover": "assets/document-covers/ru-terrorism.webp",
+   "title": "Trotsky defends the terror",
+   "year": 1922,
+   "shelf": "russia",
+   "by": "Leon Trotsky",
+   "read": [
+    {
+     "id": "38982",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Another socialist, Karl Kautsky, said the Bolsheviks had turned to terror and forced labor. Trotsky’s answer is yes, and that it was right.",
+   "mind": "Twenty years later Stalin had Trotsky himself killed.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/cu31924030320810"
+    }
+   ],
+   "also": [
+    "ru-terror",
+    "ru-failure",
+    "ru-lenin"
+   ]
+  },
+  {
+   "id": "ru-bryant",
+   "cover": "assets/document-covers/ru-bryant.webp",
+   "title": "The leaders, up close",
+   "year": 1923,
+   "shelf": "russia",
+   "by": "Louise Bryant",
+   "read": [
+    {
+     "id": "68451",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Lenin, Trotsky, the secret police chief, the head of the church: an American reporter describes the people running Soviet Russia.",
+   "mind": "She liked them and goes easy on them, even the head of the secret police.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/bryant-mirrorsofmoscow"
+    },
+    {
+     "label": "Her first book: Six Red Months in Russia (1918)",
+     "url": "https://archive.org/details/six-months-in-red-russia"
+    }
+   ],
+   "also": [
+    "ru-ten-days",
+    "ru-ransome",
+    "ru-terror"
+   ]
+  },
+  {
+   "id": "ru-terror",
+   "cover": "assets/document-covers/ru-terror.webp",
+   "title": "The Red Terror, with the evidence",
+   "year": 1925,
+   "shelf": "russia",
+   "by": "Sergey Melgounov, historian",
+   "read": [
+    {
+     "id": "77104",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "Melgounov gathered newspaper reports, witness statements and the secret police’s own papers on hostages, torture and mass shootings from 1918 to 1923.",
+   "mind": "He had been jailed by the Bolsheviks and wrote in exile. Historians still use the book, but treat some of its totals as guesses. He also says the Whites killed, but argues the Red killing was policy.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/redterrorinrussi0000serg"
+    }
+   ],
+   "also": [
+    "ru-terrorism",
+    "ru-island",
+    "doc-70"
+   ]
+  },
+  {
+   "id": "ru-island",
+   "cover": "assets/document-covers/ru-island.webp",
+   "title": "Escape from the first Soviet prison camp",
+   "year": 1926,
+   "shelf": "russia",
+   "by": "S. A. Malsagoff",
+   "read": [
+    {
+     "id": "68923",
+     "label": "Read it here in full"
+    }
+   ],
+   "shows": "The Solovetsky camp became the model for the Gulag. Malsagoff describes the work, the hunger and the guards, and how five men escaped in 1925.",
+   "mind": "The Soviet government denied it all. Later escapes and Soviet records backed up the main picture.",
+   "links": [
+    {
+     "label": "Page scans at the Internet Archive",
+     "url": "https://archive.org/details/1926AnIslandHellMalsagoff"
+    }
+   ],
+   "also": [
+    "ru-terror",
+    "doc-70",
+    "doc-63"
+   ]
+  },
+  {
+   "id": "palestine-papers-2011",
+   "title": "The Palestine Papers",
+   "year": 2011,
+   "shelf": "war",
+   "by": "Palestinian negotiators, leaked to Al Jazeera",
+   "shows": "More than 1,600 leaked notes, emails and maps from ten years of peace talks between Israel and the Palestinians. They show Palestinian leaders privately offering far more than they told their own people, including letting Israel keep most of its settlements in East Jerusalem.",
+   "mind": "Palestinian leaders called the coverage slanted. Their chief negotiator, Saeb Erekat, resigned after an inquiry traced the leak to his own office. The papers are mostly one side’s notes of the meetings.",
+   "links": [
+    {
+     "label": "Al Jazeera on the papers",
+     "url": "https://www.aljazeera.com/news/2011/12/27/palestine-papers-the-secret-negotiations"
+    },
+    {
+     "label": "Questions and answers about the leak",
+     "url": "https://www.aljazeera.com/amp/news/2011/1/23/faq-the-palestine-papers"
+    }
+   ],
+   "also": [
+    "wl-cablegate",
+    "doc-15"
+   ]
+  },
+  {
+   "id": "swiss-leaks-2015",
+   "title": "Swiss Leaks: the HSBC accounts",
+   "year": 2015,
+   "shelf": "money",
+   "by": "International Consortium of Investigative Journalists",
+   "shows": "A bank worker walked out with files on more than 100,000 clients of HSBC’s private bank in Switzerland. Reporters found the bank had done business with tax dodgers and people tied to crime, and in some cases helped clients hide money.",
+   "mind": "Having a Swiss account is legal, and the reporters say most clients did nothing wrong. HSBC said its standards had been too low and had since changed. In 2017 it paid about $352 million to settle a tax case in France.",
+   "links": [
+    {
+     "label": "Reporters’ site (ICIJ)",
+     "url": "https://www.icij.org/investigations/swiss-leaks/"
+    },
+    {
+     "label": "The main story",
+     "url": "https://www.icij.org/investigations/swiss-leaks/banking-giant-hsbc-sheltered-murky-cash-linked-dictators-and-arms-dealers/"
+    },
+    {
+     "label": "The 2017 settlement",
+     "url": "https://www.icij.org/investigations/swiss-leaks/hsbc-swiss-france-352m-settlement/"
+    }
+   ],
+   "also": [
+    "doc-15"
+   ]
+  },
+  {
+   "id": "abu-ghraib-2004",
+   "title": "Abu Ghraib: the Army’s own reports",
+   "year": 2004,
+   "shelf": "war",
+   "by": "Maj. Gen. Antonio Taguba; Maj. Gen. George Fay",
+   "shows": "American soldiers abused prisoners at Abu Ghraib prison in Iraq and took pictures. General Taguba’s report found “sadistic, blatant, and wanton criminal abuses.” It leaked to the press in 2004. The Fay report looks at what military intelligence did there.",
+   "mind": "Taguba was told to look only at the military police, not higher up. Eleven soldiers were convicted. People still argue about how far up the blame goes. A 2008 Senate report tied it to decisions made at the top. These reports describe the abuse in plain detail.",
+   "links": [
+    {
+     "label": "The Taguba report (Internet Archive)",
+     "url": "https://archive.org/details/TagubaTortureReport"
+    },
+    {
+     "label": "The Fay report (Internet Archive)",
+     "url": "https://archive.org/details/DTIC_ADA429125"
+    },
+    {
+     "label": "What was blacked out, and by whom (National Security Archive)",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB140/index.htm"
+    }
+   ],
+   "also": [
+    "wl-iraq-logs",
+    "doc-14",
+    "wl-collateral-murder"
+   ],
+   "cover": "assets/document-covers/abu-ghraib-2004.webp"
   }
  ]
 }
