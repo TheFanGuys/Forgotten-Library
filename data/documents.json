@@ -932,132 +932,335 @@
    "nums": [
     42
    ],
-   "title": "The Epstein records",
-   "year": 2024,
-   "shelf": "rights",
-   "shows": "Court and government records released by the Justice Department. Start with its 2020 review of the federal non-prosecution agreement and how prosecutors handled victim notification.",
-   "mind": "A name in an address book or flight log is not proof of anything. The DOJ review of the non-prosecution agreement is the public executive summary, not the full internal report. We do not publish lists of names from raw files.",
+   "title": "The Epstein files: the government’s own archive",
+   "year": 2025,
+   "shelf": "epstein",
+   "shows": "Where the Justice Department puts its Epstein records: court papers, agency files and what it has released under the 2025 law. The main reports and testimony each have their own card on this shelf.",
+   "mind": "A name in an address book or flight log is not proof of anything.",
    "links": [
-    {
-     "label": "Read or download here: William Barr’s 2025 House interview (129-page PDF; one marked privacy redaction)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-barr-interview-2025-redacted.pdf"
-    },
-    {
-     "label": "House Oversight source: William Barr’s interview transcript",
-     "url": "https://oversight.house.gov/wp-content/uploads/2025/09/Barr-Transcript.pdf"
-    },
-    {
-     "label": "Read or download here: Ghislaine Maxwell’s February 2026 House deposition (17-page PDF)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-maxwell-deposition-2026.pdf"
-    },
-    {
-     "label": "Original House copy of the February 2026 deposition (PDF)",
-     "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Maxwell-Final-Transcript.pdf"
-    },
-    {
-     "label": "Read here: DOJ inspector general custody investigation (library summary, 2023)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-oig-custody-findings-2023.html"
-    },
-    {
-     "label": "Read or download here: House Oversight majority staff report (137-page PDF; two images redacted on page 23)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-majority-report-2026-exhibits-redacted.pdf"
-    },
-    {
-     "label": "Read or download here: In re Wild, Eleventh Circuit en banc opinion (2021 PDF)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/in-re-wild-2021.pdf"
-    },
-    {
-     "label": "Read or download here: House Oversight Democrats’ roadmap (25-page staff memorandum, December 2026)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-minority-roadmap-2026.pdf"
-    },
-    {
-     "label": "Read or download here: House Oversight record of Leon Black’s nonappearance (5-page proceeding, not witness testimony)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-leon-black-nonappearance-2026.pdf"
-    },
-    {
-     "label": "Original House source: Leon Black nonappearance proceeding (PDF)",
-     "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Black-Empty-Chair-Final-Transcript.pdf"
-    },
-    {
-     "label": "Read or download here: Pam Bondi’s House Oversight interview (111-page PDF)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-bondi-interview-2026.pdf"
-    },
-    {
-     "label": "Read or download here: DOJ and FBI review memo (July 2025 PDF)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-fbi-memo-2025.pdf"
-    },
-    {
-     "label": "Read or download here: Epstein Files Transparency Act (Public Law 119-38 PDF)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/epstein-files-transparency-act-2025.pdf"
-    },
-    {
-     "label": "Read or download here: DOJ’s Section 3 report to Congress (February 2026 PDF)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-section-3-report-2026.pdf"
-    },
-    {
-     "label": "Read or download here: DOJ review of the 2007 non-prosecution agreement (public executive summary, PDF)",
-     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-opr-executive-summary-2020.pdf"
-    },
-    {
-     "label": "Original DOJ copy of the executive summary (PDF)",
-     "url": "https://www.justice.gov/d9/press-releases/attachments/2020/11/12/epstein._executive_summary.pdf"
-    },
     {
      "label": "Justice Department’s Epstein Library",
      "url": "https://www.justice.gov/epstein"
     },
     {
-     "label": "DOJ’s 2019 federal court records index",
-     "url": "https://www.justice.gov/epstein/doj-disclosures/court-records-united-states-v-epstein-no-119-cr-00490-sdny-2019"
-    },
-    {
-     "label": "House Oversight majority staff report on the Epstein and Maxwell investigations (November 2026)",
-     "url": "https://oversight.house.gov/report/a-review-of-the-federal-governments-mishandling-of-the-jeffrey-epstein-and-ghislaine-maxwell-criminal-investigations/"
-    },
-    {
-     "label": "House Oversight Democrats’ investigation roadmap (December 2026; staff memorandum)",
-     "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-12-15cogrdemsepsteinroadmap7.pdf"
-    },
-    {
-     "label": "DOJ inspector general report on Epstein’s custody and death (June 2023)",
-     "url": "https://oig.justice.gov/reports/investigation-and-review-federal-bureau-prisons-custody-care-and-supervision-jeffrey"
-    },
-    {
-     "label": "DOJ and FBI review memorandum (July 2025)",
-     "url": "https://www.justice.gov/opa/media/1407001/dl"
-    },
-    {
-     "label": "DOJ Section 3 report to Congress on the disclosures (2026)",
-     "url": "https://www.justice.gov/opa/media/1434856/dl"
-    },
-    {
-     "label": "DOJ inspector general audit of the disclosures (project page)",
-     "url": "https://oig.justice.gov/ongoing-work/audit-department-justices-compliance-epstein-files-transparency-act"
-    },
-    {
-     "label": "House Oversight interview and deposition transcripts (official release)",
-     "url": "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-investigation-transcripts/"
-    },
-    {
-     "label": "Alexander Acosta interview transcript (House Oversight release)",
-     "url": "https://oversight.house.gov/release/oversight-committee-releases-acosta-transcript/"
-    },
-    {
-     "label": "Eleventh Circuit opinion in In re Wild on victims’ rights (2021; PDF)",
-     "url": "https://media.ca11.uscourts.gov/opinions/pub/files/201913843.enb.pdf"
-    },
-    {
-     "label": "DOJ disclosure index: court records, agency releases and FOIA material",
+     "label": "Index of everything released",
      "url": "https://www.justice.gov/epstein/doj-disclosures"
     },
     {
-     "label": "Epstein Files Transparency Act (Public Law 119-38)",
-     "url": "https://www.govinfo.gov/app/details/PLAW-119publ38"
+     "label": "Federal court records from the 2019 case",
+     "url": "https://www.justice.gov/epstein/doj-disclosures/court-records-united-states-v-epstein-no-119-cr-00490-sdny-2019"
+    },
+    {
+     "label": "Book: Perversion of Justice, on our Censored page",
+     "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#perversion-of-justice"
+    },
+    {
+     "label": "Book: Filthy Rich, on our Censored page",
+     "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#filthy-rich"
     }
    ],
    "also": [
     "doc-43",
-    "doc-44"
+    "epstein-house-majority-2026",
+    "epstein-house-minority-2026",
+    "epstein-memo-2025"
+   ]
+  },
+  {
+   "id": "epstein-opr-2020",
+   "cover": "assets/documents/epstein-doj-opr-summary-2020.webp",
+   "title": "Why Epstein was not charged: the Justice Department’s review",
+   "year": 2020,
+   "shelf": "epstein",
+   "by": "Justice Department, Office of Professional Responsibility",
+   "shows": "How federal prosecutors in Florida agreed in 2007 not to charge Epstein. The review says U.S. Attorney Alexander Acosta used “poor judgment” but did not commit misconduct. It found no evidence that Epstein’s wealth or connections drove the decision.",
+   "mind": "This is the 13-page public summary, not the full report. A 2026 House report is harder on the prosecutors.",
+   "links": [
+    {
+     "label": "Read or download here: the public summary (13 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-opr-executive-summary-2020.pdf"
+    },
+    {
+     "label": "Justice Department’s copy (PDF)",
+     "url": "https://www.justice.gov/d9/press-releases/attachments/2020/11/12/epstein._executive_summary.pdf"
+    },
+    {
+     "label": "House Oversight: Acosta’s 2025 interview",
+     "url": "https://oversight.house.gov/release/oversight-committee-releases-acosta-transcript/"
+    }
+   ],
+   "also": [
+    "epstein-wild-2021",
+    "epstein-house-majority-2026",
+    "doc-42"
+   ]
+  },
+  {
+   "id": "epstein-wild-2021",
+   "title": "The victims who sued over the Epstein deal: In re Wild",
+   "year": 2021,
+   "shelf": "epstein",
+   "by": "U.S. Court of Appeals for the Eleventh Circuit",
+   "shows": "Courtney Wild, one of Epstein’s victims, said prosecutors broke the law by making a secret deal and not telling the victims. The court called the story a “national disgrace” but ruled 7 to 4 that the law did not let her sue, because Epstein was never charged in federal court there.",
+   "mind": "The four judges who disagreed wrote their own opinions, and they are in the same file.",
+   "links": [
+    {
+     "label": "Read or download here: the full opinion (185 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/in-re-wild-2021.pdf"
+    },
+    {
+     "label": "The court’s copy (PDF)",
+     "url": "https://media.ca11.uscourts.gov/opinions/pub/files/201913843.enb.pdf"
+    }
+   ],
+   "also": [
+    "epstein-opr-2020",
+    "doc-42"
+   ]
+  },
+  {
+   "id": "epstein-custody-2023",
+   "title": "How Epstein died in jail: the inspector general’s report",
+   "year": 2023,
+   "shelf": "epstein",
+   "by": "Justice Department, Office of the Inspector General",
+   "shows": "Jail staff left Epstein without a cellmate, skipped their rounds and faked the records. Many cameras were not recording. The report found nothing to contradict the FBI’s finding that no crime caused his death. The medical examiner ruled it a suicide.",
+   "mind": "What you can read here is the library’s one-page summary. The full report is on the inspector general’s site.",
+   "links": [
+    {
+     "label": "Read here: the library’s short summary",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-oig-custody-findings-2023.html"
+    },
+    {
+     "label": "Inspector general: the full report",
+     "url": "https://oig.justice.gov/reports/investigation-and-review-federal-bureau-prisons-custody-care-and-supervision-jeffrey"
+    }
+   ],
+   "also": [
+    "epstein-memo-2025",
+    "epstein-barr-2025",
+    "doc-42"
+   ]
+  },
+  {
+   "id": "epstein-memo-2025",
+   "title": "The “no client list” memo",
+   "year": 2025,
+   "shelf": "epstein",
+   "by": "Justice Department and FBI",
+   "shows": "Two pages from July 2025. They say the government’s files hold no “client list,” no credible evidence that Epstein blackmailed famous people, and no evidence to open a case on anyone else. They also say he killed himself and harmed more than 1,000 victims.",
+   "mind": "The memo said nothing more should be released. People in both parties objected, and four months later Congress passed a law ordering the files out.",
+   "links": [
+    {
+     "label": "Read or download here: the memo (2 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-fbi-memo-2025.pdf"
+    },
+    {
+     "label": "Justice Department’s copy (PDF)",
+     "url": "https://www.justice.gov/opa/media/1407001/dl"
+    }
+   ],
+   "also": [
+    "epstein-act-2025",
+    "epstein-bondi-2026",
+    "epstein-custody-2023"
+   ]
+  },
+  {
+   "id": "epstein-barr-2025",
+   "title": "William Barr’s testimony on Epstein",
+   "year": 2025,
+   "shelf": "epstein",
+   "by": "William Barr, attorney general when Epstein died, questioned by the House Oversight Committee",
+   "shows": "Barr describes the hours after Epstein’s death, the jail checks that were missed, and why he wanted to rule out anything but suicide. He says he remembers two talks about Epstein with President Trump and knows of no tie between Epstein and spy agencies.",
+   "mind": "One survivor’s name is blacked out on page 93 of this copy. The rest matches the House’s file.",
+   "links": [
+    {
+     "label": "Read or download here: the transcript (129 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-barr-interview-2025-redacted.pdf"
+    },
+    {
+     "label": "House Oversight’s copy (PDF)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2025/09/Barr-Transcript.pdf"
+    }
+   ],
+   "also": [
+    "epstein-custody-2023",
+    "epstein-bondi-2026",
+    "epstein-house-majority-2026"
+   ]
+  },
+  {
+   "id": "epstein-act-2025",
+   "title": "The Epstein Files Transparency Act",
+   "year": 2025,
+   "shelf": "epstein",
+   "by": "U.S. Congress",
+   "shows": "The law that ordered the Justice Department to put its Epstein and Maxwell files online within 30 days. Signed November 19, 2025. It says nothing can be held back just because it would embarrass someone.",
+   "mind": "The law does let the department black out victims’ names, abuse images and anything that would hurt an open case.",
+   "links": [
+    {
+     "label": "Read or download here: the law (4 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/epstein-files-transparency-act-2025.pdf"
+    },
+    {
+     "label": "GovInfo: official copy",
+     "url": "https://www.govinfo.gov/app/details/PLAW-119publ38"
+    }
+   ],
+   "also": [
+    "epstein-section3-2026",
+    "epstein-memo-2025",
+    "doc-42"
+   ]
+  },
+  {
+   "id": "epstein-section3-2026",
+   "title": "What was released and what was held back",
+   "year": 2026,
+   "shelf": "epstein",
+   "by": "Justice Department",
+   "shows": "The report the new law required. In six pages, the department tells Congress what kinds of records it released, what it held back and why.",
+   "mind": "It includes a long list of well-known people named anywhere in the files. Being on it is not proof of anything: the list includes people who only came up in news stories or who worked on the case. House Democrats say the department is still holding back millions of records. The inspector general is auditing the release.",
+   "links": [
+    {
+     "label": "Read or download here: the report to Congress (6 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/doj-section-3-report-2026.pdf"
+    },
+    {
+     "label": "Justice Department’s copy (PDF)",
+     "url": "https://www.justice.gov/opa/media/1434856/dl"
+    },
+    {
+     "label": "Inspector general: the audit of the release",
+     "url": "https://oig.justice.gov/ongoing-work/audit-department-justices-compliance-epstein-files-transparency-act"
+    }
+   ],
+   "also": [
+    "epstein-act-2025",
+    "epstein-bondi-2026",
+    "doc-42"
+   ]
+  },
+  {
+   "id": "epstein-maxwell-2026",
+   "title": "Ghislaine Maxwell takes the Fifth",
+   "year": 2026,
+   "shelf": "epstein",
+   "by": "Ghislaine Maxwell, questioned by the House Oversight Committee",
+   "shows": "On February 9, 2026, Maxwell would not answer the committee’s questions. Her lawyer said she would talk if President Trump granted her clemency.",
+   "mind": "Taking the Fifth is a right, not an admission. Her lawyer also said Presidents Trump and Clinton are both innocent. That is his statement, not a finding.",
+   "links": [
+    {
+     "label": "Read or download here: the transcript (17 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-maxwell-deposition-2026.pdf"
+    },
+    {
+     "label": "House Oversight’s copy (PDF)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Maxwell-Final-Transcript.pdf"
+    }
+   ],
+   "also": [
+    "doc-43",
+    "doc-44",
+    "epstein-house-majority-2026"
+   ]
+  },
+  {
+   "id": "epstein-bondi-2026",
+   "title": "Pam Bondi’s interview on the Epstein files",
+   "year": 2026,
+   "shelf": "epstein",
+   "by": "Pam Bondi, former attorney general, questioned by the House Oversight Committee",
+   "shows": "Members of both parties ask about the “client list,” the White House binders and how the files were released. Bondi says mistakes were made in blacking out names, and that any victim whose name got out is owed an apology.",
+   "mind": "She was not under oath, but lying to Congress is still a crime.",
+   "links": [
+    {
+     "label": "Read or download here: the transcript (111 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-bondi-interview-2026.pdf"
+    },
+    {
+     "label": "House Oversight: more interview transcripts",
+     "url": "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-investigation-transcripts/"
+    }
+   ],
+   "also": [
+    "epstein-memo-2025",
+    "epstein-section3-2026",
+    "epstein-barr-2025"
+   ]
+  },
+  {
+   "id": "epstein-black-2026",
+   "title": "Leon Black does not show up",
+   "year": 2026,
+   "shelf": "epstein",
+   "by": "House Oversight Committee",
+   "shows": "Five pages from September 3, 2026, the day financier Leon Black skipped a deposition he had been ordered to attend. He sued the committee that same day.",
+   "mind": "This is a record of him not being there, not testimony. He had already sat for an interview in June and declined to answer some questions about nondisclosure agreements.",
+   "links": [
+    {
+     "label": "Read or download here: the record (5 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-leon-black-nonappearance-2026.pdf"
+    },
+    {
+     "label": "House Oversight’s copy (PDF)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Black-Empty-Chair-Final-Transcript.pdf"
+    }
+   ],
+   "also": [
+    "epstein-house-majority-2026",
+    "epstein-house-minority-2026"
+   ]
+  },
+  {
+   "id": "epstein-house-majority-2026",
+   "cover": "assets/documents/epstein-house-majority-report-2026.webp",
+   "title": "The House Republicans’ Epstein report",
+   "year": 2026,
+   "shelf": "epstein",
+   "by": "House Oversight Committee, Republican staff",
+   "shows": "What the committee’s majority found after a year of interviews. It says the 2007 deal was wrong, prosecutors failed the victims, the jail failed, and the people around Epstein looked away.",
+   "mind": "It also accuses the committee’s Democrats of releasing records selectively. Read the Democrats’ own report next to it. Two pictures are blacked out on page 23 of this copy.",
+   "links": [
+    {
+     "label": "Read or download here: the report (137 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-majority-report-2026-exhibits-redacted.pdf"
+    },
+    {
+     "label": "House Oversight: the report’s page",
+     "url": "https://oversight.house.gov/report/a-review-of-the-federal-governments-mishandling-of-the-jeffrey-epstein-and-ghislaine-maxwell-criminal-investigations/"
+    }
+   ],
+   "also": [
+    "epstein-house-minority-2026",
+    "epstein-opr-2020",
+    "epstein-maxwell-2026"
+   ]
+  },
+  {
+   "id": "epstein-house-minority-2026",
+   "cover": "assets/documents/epstein-house-minority-roadmap-2026.webp",
+   "title": "The House Democrats’ Epstein report",
+   "year": 2026,
+   "shelf": "epstein",
+   "by": "House Oversight Committee, Democratic staff",
+   "shows": "The other side’s account, from December 15, 2026. It accuses the Trump White House of a cover-up, says the Justice Department broke the law by holding back records, and lists what Democrats plan to investigate next.",
+   "mind": "The Justice Department says it held back only privileged records and nothing to spare anyone embarrassment. Read the Republicans’ report next to it.",
+   "links": [
+    {
+     "label": "Read or download here: the report (25 pages)",
+     "url": "https://thefanguys.github.io/Forgotten-Library/assets/documents/epstein/house-minority-roadmap-2026.pdf"
+    },
+    {
+     "label": "House Oversight Democrats’ copy (PDF)",
+     "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-12-15cogrdemsepsteinroadmap7.pdf"
+    }
+   ],
+   "also": [
+    "epstein-house-majority-2026",
+    "epstein-section3-2026",
+    "epstein-bondi-2026"
    ]
   },
   {
@@ -1068,7 +1271,7 @@
    ],
    "title": "The Maxwell trial",
    "year": 2021,
-   "shelf": "rights",
+   "shelf": "epstein",
    "shows": "Ghislaine Maxwell was convicted of helping Jeffrey Epstein abuse girls and got 20 years.",
    "mind": "Some exhibits are sealed to protect victims.",
    "links": [
@@ -1090,7 +1293,7 @@
    ],
    "title": "Maxwell’s deposition",
    "year": 2020,
-   "shelf": "rights",
+   "shelf": "epstein",
    "shows": "Her sworn answers from an earlier civil lawsuit, unsealed in 2020.",
    "mind": "This is a separate case from the criminal trial.",
    "links": [
@@ -3276,7 +3479,7 @@
    "id": "hunter-senate-2020",
    "title": "Hunter Biden and Burisma: the two Senate reports",
    "year": 2020,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "Senate Homeland Security and Finance committees: Republican staff, and Democratic staff",
    "read": [
     {
@@ -3311,11 +3514,11 @@
    "id": "laptop-report-2022",
    "title": "Report on the Biden Laptop",
    "year": 2022,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "Marco Polo, a private research group run by Garrett Ziegler, a former Trump White House aide",
    "independent": true,
    "shows": "A 644-page private report, not a government one. It goes through files from a laptop Hunter Biden left at a Delaware repair shop in 2019, and says they show hundreds of crimes and conflicts of interest involving business, sex and drugs, and that they implicate his father.",
-   "mind": "We do not host this report or link to it. It prints people’s phone numbers and birth dates, and it has intimate material shared without consent. It is also under copyright. What held up: an FBI agent testified in June 2024 that the laptop was genuine, and prosecutors used its data at the gun trial. Hunter Biden was convicted of gun crimes and pleaded guilty to tax crimes. The special counsel brought no other charges against him, and said the pardon meant he could not discuss whether more were warranted. Hunter Biden sued Marco Polo in 2023 over how it got and used the files. In 2025 he dropped the case, and the judge ruled he cannot bring it again.",
+   "mind": "The report itself is not hosted or linked here. It prints people’s phone numbers and birth dates, and it has intimate material shared without consent. It is also under copyright. What held up: an FBI agent testified in June 2024 that the laptop was genuine, and prosecutors used its data at the gun trial. Hunter Biden was convicted of gun crimes and pleaded guilty to tax crimes. The special counsel brought no other charges against him, and said the pardon meant he could not discuss whether more were warranted. Hunter Biden sued Marco Polo in 2023 over how it got and used the files. In 2025 he dropped the case, and the judge ruled he cannot bring it again.",
    "links": [
     {
      "label": "NBC News: the FBI agent’s testimony about the laptop, June 2024",
@@ -3336,7 +3539,7 @@
    "id": "hunter-irs",
    "title": "The IRS whistleblowers in the Hunter Biden case",
    "year": 2023,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "IRS agents Gary Shapley and Joseph Ziegler; House Ways and Means Committee",
    "shows": "Two IRS agents told Congress that the Justice Department slowed and limited their tax investigation of Hunter Biden. The committee released their testimony in June 2023 and hundreds of pages of emails and memos later that year.",
    "mind": "David Weiss, who ran the case, told the House that he had the authority he needed. House Democrats’ staff report says there was no political interference. The committee’s votes to release the papers split along party lines.",
@@ -3376,7 +3579,7 @@
    "id": "hunter-cases",
    "title": "The Hunter Biden court cases and pardon",
    "year": 2024,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "U.S. District Courts in Delaware and California; the White House",
    "read": [
     {
@@ -3423,7 +3626,7 @@
    "id": "hunter-testimony",
    "title": "Hunter Biden’s testimony to the House",
    "year": 2024,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "Robert Hunter Biden, questioned under oath by House committees",
    "read": [
     {
@@ -3450,7 +3653,7 @@
    "id": "hunter-impeachment",
    "title": "The Biden impeachment inquiry",
    "year": 2024,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "House Oversight, Judiciary, and Ways and Means committees: Republican staff, with a Democratic answer",
    "shows": "House Republicans spent about a year investigating whether Joe Biden gained from the business deals of his son Hunter Biden and other relatives. Their report, in August 2024, said he had engaged in impeachable conduct. House Democrats answered that the inquiry had cleared him.",
    "mind": "The House did not vote to impeach. An FBI source, Alexander Smirnov, had claimed that Burisma paid the Bidens $5 million each. He pleaded guilty in December 2024 to making that up and got six years. In 2026 the Justice Department backed his request to take back the plea, and an appeals court heard it in September. We have not found a ruling.",
@@ -3478,7 +3681,7 @@
    "id": "hunter-weiss",
    "title": "The special counsel’s report on Hunter Biden",
    "year": 2025,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "David Weiss, the U.S. attorney for Delaware appointed by President Trump and made special counsel by Attorney General Garland",
    "read": [
     {
@@ -3513,7 +3716,7 @@
    "id": "hunter-archives",
    "title": "National Archives files on the Biden family’s foreign business",
    "year": 2026,
-   "shelf": "wh",
+   "shelf": "hunter",
    "by": "National Archives and Records Administration",
    "shows": "Records from Joe Biden’s years as vice president, found by searching for Hunter Biden, James Biden and their business partners. This set is small: three files and one email. One of the files is a copy of a newspaper article.",
    "mind": "This is the Archives’ guide to the set, which says how to ask for the records. Other requests about the Bidens are handled separately.",
@@ -5628,7 +5831,7 @@
    "id": "nprc-fire-1973",
    "title": "The 1973 fire at the National Personnel Records Center",
    "year": 1973,
-   "shelf": "war",
+   "shelf": "safe",
    "by": "U.S. National Archives and Records Administration",
    "shows": "A fire destroyed an estimated 16 to 18 million military personnel files. The National Archives explains which groups of Army and Air Force records were hit hardest.",
    "mind": "The archive also describes how staff use alternate records to reconstruct veterans’ service histories.",

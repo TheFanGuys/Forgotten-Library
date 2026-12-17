@@ -3,6 +3,21 @@
 // others show them when an entry is opened. An id that is not on the page is skipped, so nothing breaks if one changes.
 window.ForgottenRows = {
 documents: [
+ {title: 'The Epstein case: start here', big: true, tagline: 'Seven papers, in the order things happened.', picks: [
+  ['epstein-opr-2020', 'The 2007 deal that kept him out of federal court.'],
+  ['epstein-custody-2023', 'What went wrong at the jail the night he died.'],
+  ['epstein-memo-2025', 'Two pages that said there was no client list.'],
+  ['epstein-act-2025', 'Congress answers by ordering the files released.'],
+  ['epstein-section3-2026', 'What the Justice Department says it released and held back.'],
+  ['epstein-house-majority-2026', 'What House Republicans say went wrong.'],
+  ['epstein-house-minority-2026', 'What House Democrats say is still hidden.']]},
+ {title: 'Hunter Biden: start here', big: true, tagline: 'The main records, in the order things happened.', picks: [
+  ['hunter-senate-2020', 'Two Senate reports, out the same day. They do not agree.'],
+  ['hunter-irs', 'Two IRS agents say their tax case was slowed down.'],
+  ['hunter-testimony', 'His own answers, under oath.'],
+  ['hunter-impeachment', 'House Republicans make their case, and Democrats answer.'],
+  ['hunter-cases', 'The charges, the verdict, the plea and the pardon.'],
+  ['hunter-weiss', 'The special counsel explains what he did and why.']]},
  {title: 'The story changed', big: true, tagline: 'What people were told first, and what the records showed later.', picks: [
   ['doc-65', 'Moscow blamed Germany for nearly 50 years. In 1990 it admitted its own police did it.'],
   ['doc-12', 'The second attack that helped start the Vietnam War did not happen, by the NSA’s own history.'],

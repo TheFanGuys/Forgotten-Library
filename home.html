@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
-<link rel="stylesheet" href="./stream.css?v=3">
+<link rel="stylesheet" href="./stream.css?v=4">
 <link rel="stylesheet" href="./inside-search.css?v=2">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
@@ -334,6 +334,19 @@ function runInside(same=false,focusBook=''){
   if(!same&&raw!==asked)inPage=0;
   asked=raw;keepSearch();inside.run({query:raw,page:inPage,shelf:inShelf,era:inEra,focusBook});
 }
+// The Documents, Studies and Treaties pages keep their own lists. Search looks in them too and links to the entry.
+let otherList=null;
+function loadOther(){
+  return otherList??=Promise.all([['documents','Documents',d=>d.documents.concat(d.news)],['studies','Studies',d=>d],['treaty-reference','Treaties',d=>d],['current-events','Treaties',d=>d]].map(([file,page,list])=>fetch(`./data/${file}.json`,{cache:'no-cache'}).then(r=>r.json()).then(d=>list(d).map(x=>({page,href:`./${page.toLowerCase()}.html#${x.id}`,title:x.known||x.title,year:x.year||(x.date||'').slice(0,4),t:norm([x.title,x.known,x.official].join(' ')),x:norm([x.shelf,x.by,x.author,x.parties,x.shows,x.found,x.synopsis].join(' '))}))).catch(()=>[]))).then(l=>l.flat());
+}
+async function otherPages(words,box){
+  const all=await loadOther();if(!box.isConnected)return;
+  const hits=all.map(r=>{let s=0;for(const w of words){if(r.t.includes(w))s+=4;else if(w.length>2&&r.x.includes(w))s+=1;else return null}return{r,s}}).filter(Boolean).sort((a,b)=>b.s-a.s).map(h=>h.r);
+  if(!hits.length)return;
+  const line=r=>{const a=el('a',null,r.title+' ');a.href=r.href;a.append(el('span',null,[r.page,r.year].filter(Boolean).join(' · ')));return a};
+  box.append(el('h3',null,`On the other pages (${hits.length})`),...hits.slice(0,5).map(line));
+  if(hits.length>5){const m=el('button',null,`Show ${hits.length-5} more`);m.type='button';m.onclick=()=>m.replaceWith(...hits.slice(5,60).map(line));box.append(m)}
+}
 function runSearch(){
   const raw=$('q').value.trim(),q=norm(raw),out=$('results');out.innerHTML='';keepSearch();
   if(!q){
@@ -346,6 +359,7 @@ function runSearch(){
   const words=q.split(/\s+/);
   const hits=idx.map(x=>{let sc=0;for(const w of words){if(x.t.includes(w))sc+=x.t.startsWith(w)?6:4;else if(x.a.includes(w))sc+=3;else if(x.s.includes(w))sc+=1;else return null}return{b:x.b,sc:sc+(isOriginal(x.b)?.5:0)}}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
   const deep=el('button','s-inside',`Search inside the books for “${raw}” ›`);deep.type='button';deep.onclick=()=>{$('q').blur();mode='text';asked='';inPage=0;setMode('text');runInside()};out.append(deep);
+  const other=el('div','s-other');out.append(other);otherPages(words,other);
   if(!hits.length){out.append(el('div','empty','No titles or authors match. Try searching inside the books.'));return}
   out.append(el('h3',null,`${hits.length} title${hits.length>1?'s':''}`));
   const g=el('div','grid');hits.slice(0,60).forEach(h=>g.append(card(h.b)));out.append(g);
