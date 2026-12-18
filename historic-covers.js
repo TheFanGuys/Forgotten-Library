@@ -16209,3 +16209,246 @@ Object.assign(historicCovers, {
   "army-electrical-1997": {"path": "assets/covers/army-electrical-1997.webp", "width": 440, "height": 573, "date": 1997, "edition": "Original cover", "credit": "Internet Archive, fm-5-424-theater-of-operations-electrical-systems-1997", "source": "https://archive.org/details/fm-5-424-theater-of-operations-electrical-systems-1997", "alt": "Front cover of Theater of Operations Electrical Systems (FM 5-424)"},
   "navy-tools-1992": {"path": "assets/covers/navy-tools-1992.webp", "width": 440, "height": 569, "date": 1992, "edition": "Original cover", "credit": "Internet Archive, tools_202001", "source": "https://archive.org/details/tools_202001", "alt": "Front cover of Tools and Their Uses (NAVEDTRA 14256)"}
 });
+
+Object.assign(historicCovers, {
+  "uspatent-4081656": {
+    "path": "assets/studies/uspatent-4081656.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1978,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US4081656A/en",
+    "alt": "First page of Arc-Assisted Oxy/Hydrogen Welding (US 4081656)"
+  },
+  "uspatent-4151431": {
+    "path": "assets/studies/uspatent-4151431.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1979,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US4151431A/en",
+    "alt": "First page of Permanent Magnet Motor (US 4151431)"
+  },
+  "uspatent-3890548": {
+    "path": "assets/studies/uspatent-3890548.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1975,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US3890548A/en",
+    "alt": "First page of Pulsed Capacitor Discharge Electric Engine (US 3890548)"
+  },
+  "uspatent-1061206": {
+    "path": "assets/studies/uspatent-1061206.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1913,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US1061206A/en",
+    "alt": "First page of Turbine (US 1061206)"
+  },
+  "nasa-rfc-2008": {
+    "path": "assets/studies/nasa-rfc-2008.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2008,
+    "edition": "Original first page",
+    "credit": "David J. Bents, Bei-Jiann Chang, Donald W. Johnson and Christopher P. Garcia",
+    "source": "https://ntrs.nasa.gov/citations/20080021183",
+    "alt": "First page of Closed-Cycle Hydrogen-Oxygen Regenerative Fuel Cell at the NASA Glenn Research Center — An Update"
+  },
+  "nasa-millis-2004": {
+    "path": "assets/studies/nasa-millis-2004.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2004,
+    "edition": "Original first page",
+    "credit": "Marc G. Millis",
+    "source": "https://ntrs.nasa.gov/citations/20040070788",
+    "alt": "First page of Prospects for Breakthrough Propulsion From Physics"
+  },
+  "doe-plowshare-2022": {
+    "path": "assets/studies/doe-plowshare-2022.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2022,
+    "edition": "Original first page",
+    "credit": "U.S. Department of Energy, Office of Legacy Management",
+    "source": "https://www.energy.gov/sites/default/files/2022-08/PlowshareVelaFactSheet.pdf",
+    "alt": "First page of Plowshare and Vela Uniform"
+  },
+  "doe-fusion-testimony-2009": {
+    "path": "assets/studies/doe-fusion-testimony-2009.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2009,
+    "edition": "Original first page",
+    "credit": "Edmund Synakowski",
+    "source": "https://www.energy.gov/congressional/articles/house-science-and-technology-subcommittee-energy-and-environment-october-29",
+    "alt": "First page of Statement on Fusion Energy Sciences, October 29, 2009"
+  },
+  "uspatent-600457": {
+    "path": "assets/studies/uspatent-600457.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1898,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US600457A/en",
+    "alt": "First page of Electrical Battery (US 600457)"
+  },
+  "nasa-rfc-2020": {
+    "path": "assets/studies/nasa-rfc-2020.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2020,
+    "edition": "Original first page",
+    "credit": "William R. Bennett, Phillip J. Smith and Ian J. Jakupca",
+    "source": "https://ntrs.nasa.gov/citations/20205000357",
+    "alt": "First page of Analysis of 100-W Regenerative Fuel Cell Demonstration"
+  },
+  "nasa-millis-2005": {
+    "path": "assets/studies/nasa-millis-2005.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2005,
+    "edition": "Original first page",
+    "credit": "Marc G. Millis",
+    "source": "https://ntrs.nasa.gov/citations/20060000022",
+    "alt": "First page of Assessing Potential Propulsion Breakthroughs"
+  },
+  "keely-discoveries-1893": {
+    "path": "assets/studies/keely-discoveries-1893.webp",
+    "width": 480,
+    "height": 853,
+    "date": 1893,
+    "edition": "Original first page",
+    "credit": "University of California, Davis",
+    "source": "https://archive.org/details/keelyhisdiscover00moorrich",
+    "alt": "First page of Keely and His Discoveries: Aerial Navigation"
+  },
+  "un-a-72-556": {
+    "path": "assets/studies/un-a-72-556.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2017,
+    "edition": "Original first page",
+    "credit": "United Nations, A/72/556",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F72%2F556&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/72/556)"
+  },
+  "un-a-73-447": {
+    "path": "assets/studies/un-a-73-447.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2018,
+    "edition": "Original first page",
+    "credit": "United Nations, A/73/447",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F73%2F447&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/73/447)"
+  },
+  "un-a-74-507": {
+    "path": "assets/studies/un-a-74-507.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2019,
+    "edition": "Original first page",
+    "credit": "United Nations, A/74/507",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F74%2F507&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/74/507)"
+  },
+  "un-a-hrc-40-73": {
+    "path": "assets/studies/un-a-hrc-40-73.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2019,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/40/73",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F40%2F73&t=pdf",
+    "alt": "First page of Human rights situation in the Occupied Palestinian Territory, including East Jerusalem, with a focus on access to water and environmental degradation (A/HRC/40/73)"
+  },
+  "un-a-75-532": {
+    "path": "assets/studies/un-a-75-532.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2020,
+    "edition": "Original first page",
+    "credit": "United Nations, A/75/532",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F75%2F532&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/75/532)"
+  },
+  "un-a-76-433": {
+    "path": "assets/studies/un-a-76-433.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2021,
+    "edition": "Original first page",
+    "credit": "United Nations, A/76/433",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F76%2F433&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/76/433)"
+  },
+  "un-a-hrc-49-87": {
+    "path": "assets/studies/un-a-hrc-49-87.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2022,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/49/87",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F49%2F87&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/HRC/49/87)"
+  },
+  "un-a-79-384": {
+    "path": "assets/studies/un-a-79-384.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2024,
+    "edition": "Original first page",
+    "credit": "United Nations, A/79/384",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F79%2F384&t=pdf",
+    "alt": "First page of Genocide as colonial erasure (A/79/384)"
+  },
+  "un-a-hrc-55-73": {
+    "path": "assets/studies/un-a-hrc-55-73.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2024,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/55/73",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F55%2F73&t=pdf",
+    "alt": "First page of Anatomy of a genocide (A/HRC/55/73)"
+  },
+  "un-a-80-492": {
+    "path": "assets/studies/un-a-80-492.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2025,
+    "edition": "Original first page",
+    "credit": "United Nations, A/80/492",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F80%2F492&t=pdf",
+    "alt": "First page of Gaza genocide: a collective crime (A/80/492)"
+  },
+  "un-a-hrc-59-23": {
+    "path": "assets/studies/un-a-hrc-59-23.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2025,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/59/23",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F59%2F23&t=pdf",
+    "alt": "First page of From economy of occupation to economy of genocide (A/HRC/59/23)"
+  },
+  "un-a-hrc-61-71": {
+    "path": "assets/studies/un-a-hrc-61-71.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2026,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/61/71",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F61%2F71&t=pdf",
+    "alt": "First page of Torture and genocide (A/HRC/61/71)"
+  }
+});
