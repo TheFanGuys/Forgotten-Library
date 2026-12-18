@@ -31,7 +31,7 @@ async function save(b,btn) {
     await ready;await saveBook(b);await shelf();
     say('Saved for 14 days. Open it under Saved on this device.');
   } catch (e) {say(e.name==='QuotaExceededError'?'Not enough space. Remove a saved book first.':e.message);}
-  finally {busy=false;search();}
+  finally {busy=false;btn.disabled=false;btn.textContent=savedIds.has(String(b.id))?'Save for 14 more days':'Save full text for 14 days';search();}
 }
 async function search(){
   const n=++cur, q=$('query').value.trim().toLocaleLowerCase();
@@ -47,7 +47,25 @@ async function search(){
 }
 $('query').oninput=search;
 const requested=new URLSearchParams(location.search).get('book');
-if(requested)findBook(requested).then(b=>{if(!b)say('No hosted text to save for this link.');else if(!$('query').value){$('query').value=b.title;search();}}).catch(()=>say('Reconnect to find this text.'));
+const params=new URLSearchParams(location.search);
+const entry=params.get('entry');
+if(requested && /^[\w-]+$/.test(requested)){
+ findBook(requested).then(book=>{
+  if(!book || book.external){say('No hosted text to save for this title.');return;}
+  const area=$('saved-card');area.hidden=false;area.replaceChildren(e('h2',book.title),e('p','Save the complete hosted text on this device.'));
+  const button=makeButton('Save full text for 14 days',()=>save(book,button));area.append(button);
+ }).catch(()=>say('Reconnect to find this text.'));
+}
+if(entry && /^(?:book|censored|studies|treaties):[\w-]{1,120}$/.test(entry) && params.get('title')){
+ const card={id:entry.replace(':','--'), title:params.get('title').slice(0,400), by:(params.get('author')||'').slice(0,300), year:(params.get('year')||'').slice(0,30), shows:(params.get('summary')||'').slice(0,1250)};
+ const area=$('saved-card');area.hidden=false;area.replaceChildren(e('h2',card.title),e('p','This saves the catalog card, not a copy of the publication.'));
+ const button=makeButton('Save card for 14 days',async()=>{
+  button.disabled=true;
+  try{await ready;await saveCard(card);await shelf();say('Card saved for 14 days.');}
+  catch(err){say(err.message||'Could not save this card.');}
+  finally{button.disabled=false;}
+ });area.append(button);
+}
 const record=new URLSearchParams(location.search).get('record');
 const view=new URLSearchParams(location.search).get('view');
 async function showCard(){
