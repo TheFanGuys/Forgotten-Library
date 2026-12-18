@@ -995,7 +995,7 @@
    "title": "The Epstein files: the government’s own archive",
    "year": 2025,
    "shelf": "epstein",
-   "shows": "Where the Justice Department puts its Epstein records: court papers, agency files and what it has released under the 2025 law. The main reports and testimony each have their own card on this shelf.",
+   "shows": "Where the Justice Department puts its Epstein records: court papers, agency files and what it has released under the 2025 law. The main reports and testimony each have their own card on this shelf. On December 17, 2026, Congress overrode the veto of H.R. 185, which adds ways to challenge unlawful withholding or redactions under the 2025 law. The vote did not itself release new files.",
    "mind": "A name in an address book or flight log is not proof of anything.",
    "links": [
     {
@@ -1017,13 +1017,26 @@
     {
      "label": "Book: Filthy Rich, on our Censored page",
      "url": "https://thefanguys.github.io/Forgotten-Library/censored.html#filthy-rich"
+    },
+    {
+     "label": "Read the 2026 amendment: Epstein Files Transparency Act II (PDF)",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/pdf/BILLS-119hr185enr.pdf"
+    },
+    {
+     "label": "House veto override vote: 415–5",
+     "url": "https://clerk.house.gov/votes/2026379"
+    },
+    {
+     "label": "Senate veto override vote: 98–1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
     }
    ],
    "also": [
     "doc-43",
     "epstein-house-majority-2026",
     "epstein-house-minority-2026",
-    "epstein-memo-2025"
+    "epstein-memo-2025",
+    "epstein-act-2025"
    ]
   },
   {
@@ -1161,7 +1174,7 @@
    "year": 2025,
    "shelf": "epstein",
    "by": "U.S. Congress",
-   "shows": "The law that ordered the Justice Department to put its Epstein and Maxwell files online within 30 days. Signed November 19, 2025. It says nothing can be held back just because it would embarrass someone.",
+   "shows": "The law that ordered the Justice Department to put its Epstein and Maxwell files online within 30 days. Signed November 19, 2025. It says nothing can be held back just because it would embarrass someone. On December 17, 2026, Congress overrode the veto of H.R. 185. The amendment lets victims and certain state officials sue over allegedly unlawful withholding or redactions. It also gives victims a way to request records about themselves, subject to privacy protections for other victims.",
    "mind": "The law does let the department black out victims’ names, abuse images and anything that would hurt an open case.",
    "links": [
     {
@@ -1171,6 +1184,18 @@
     {
      "label": "GovInfo: official copy",
      "url": "https://www.govinfo.gov/app/details/PLAW-119publ38"
+    },
+    {
+     "label": "Read the 2026 amendment: Epstein Files Transparency Act II (PDF)",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/pdf/BILLS-119hr185enr.pdf"
+    },
+    {
+     "label": "House veto override vote: 415–5",
+     "url": "https://clerk.house.gov/votes/2026379"
+    },
+    {
+     "label": "Senate veto override vote: 98–1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
     }
    ],
    "also": [
