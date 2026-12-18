@@ -46,7 +46,7 @@ import {bookEditions} from './book-editions.js?v=russia-1-remaining';
 import {addedBatches} from './just-added.js?v=law-1';
 import {picturedBooks,isPictured} from './book-pictures.js?v=13';
 import {insideSearch} from './inside-search.js?v=11-offline';
-import('./offline-store.js?v=2').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
+import('./offline-store.js?v=3').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};

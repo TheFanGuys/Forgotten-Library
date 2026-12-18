@@ -1,5 +1,5 @@
 import {getLibrary,findBook} from './library.js?v=1';
-import {saveBook,removeSaved,sweep} from './offline-store.js?v=2';
+import {saveBook,saveCard,getSaved,removeSaved,sweep} from './offline-store.js?v=3';
 const $ = id => document.getElementById(id);
 const e = (tag,text) => {const x=document.createElement(tag); if(text!=null)x.textContent=text; return x;};
 const makeButton = (name,fn) => {const x=e('button',name);x.type='button';x.className='btn btn-more';x.onclick=fn;return x;};
@@ -16,14 +16,14 @@ let timer, savedIds = new Set(), cur = 0, busy = false;
 async function shelf() {
   const rows=(await sweep()).sort((a,b)=>b.saved-a.saved); savedIds=new Set(rows.map(r=>r.id)); $('empty').hidden=rows.length>0;
   const frag=document.createDocumentFragment();
-  for (const {book,expires,bytes,id} of rows) {
+  for (const {book,expires,bytes,id,card} of rows) {
     const row=e('li'), about=e('div'), read=e('a','Read offline');
     about.append(e('strong',book.title),e('small',[book.author,'Until '+new Date(expires).toLocaleString(),(bytes/1048576).toFixed(1)+' MB'].filter(Boolean).join(' · ')));
-    read.className='btn btn-play';read.href='./read.html?offline=1#read/'+encodeURIComponent(id)+'/1';
-    row.append(about,read,makeButton('Remove',async()=>{try{await removeSaved(id);await shelf();search();say('Removed from this device.');}catch{say('Could not remove this copy. Try again.');}}));frag.append(row);
+    read.className='btn btn-play';read.href=card?'./offline.html?view='+encodeURIComponent(id):'./read.html?offline=1#read/'+encodeURIComponent(id)+'/1';
+    row.append(about,read,makeButton('Remove',async()=>{try{await removeSaved(id);await showCard();await shelf();search();say('Removed from this device.');}catch{say('Could not remove this copy. Try again.');}}));frag.append(row);
   }
   $('saved').replaceChildren(frag);clearTimeout(timer);
-  if (rows.length) timer=setTimeout(()=>shelf().then(search).catch(()=>{}),Math.max(0,Math.min(...rows.map(x=>x.expires))-Date.now())+60);
+  if (rows.length) timer=setTimeout(()=>shelf().then(showCard).then(search).catch(()=>{}),Math.max(0,Math.min(...rows.map(x=>x.expires))-Date.now())+60);
 }
 async function save(b,btn) {
   if (busy) return;busy=true;btn.disabled=true;btn.textContent='Saving…';say('Downloading '+b.title+'…');
@@ -47,7 +47,34 @@ async function search(){
 }
 $('query').oninput=search;
 const requested=new URLSearchParams(location.search).get('book');
-if(requested)findBook(requested).then(b=>{if(b&&!$('query').value){$('query').value=b.title;search();}}).catch(()=>{});
+if(requested)findBook(requested).then(b=>{if(!b)say('No hosted text to save for this link.');else if(!$('query').value){$('query').value=b.title;search();}}).catch(()=>say('Reconnect to find this text.'));
+const record=new URLSearchParams(location.search).get('record');
+const view=new URLSearchParams(location.search).get('view');
+async function showCard(){
+ if(!view?.startsWith('card:'))return;
+ const area=$('saved-card');area.hidden=false;
+ const b=await getSaved(view);area.replaceChildren();
+ if(!b?.card){area.append(e('p','This offline card expired or was removed.'));return;}
+ const c=b.card;
+ area.append(e('h2',c.title),e('p',[c.kind,c.author,c.date].filter(Boolean).join(' · ')),e('p',c.summary));
+ if(c.points.length){const list=e('ul');for(const point of c.points)list.append(e('li',point));area.append(list);}
+ for(const v of [c.where,c.note])if(v)area.append(e('p',v));
+ area.append(e('p','Saved card only. Linked sources were not downloaded.'));
+}
+if(record && /^[\w-]+$/.test(record)){
+ fetch('./data/documents.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>{
+  const card=[...d.documents,...d.news].find(x=>x.id===record);if(!card)throw Error();
+  const area=$('saved-card');area.hidden=false;area.append(e('h2',card.title),e('p','Save this card’s text, not its linked documents.'));
+  const button=makeButton('Save card for 14 days',async()=>{
+   button.disabled=true;
+   try{await ready;await saveCard(card);await shelf();say('Card saved for 14 days.');}
+   catch(err){say(err.message||'Could not save this card.');}
+   finally{button.disabled=false;}
+  });area.append(button);
+ }).catch(()=>say('Reconnect to find this card.'));
+}
+showCard().catch(()=>say('Could not open this card.'));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)showCard().catch(()=>{});});
 addEventListener('pageshow',()=>shelf().then(search).catch(()=>say('Device storage is unavailable.')));
 addEventListener('online',search);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)shelf().then(search).catch(()=>{});});
