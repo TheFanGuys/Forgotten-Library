@@ -1,0 +1,144 @@
+[
+  {
+    "id": "21835",
+    "title": "The Jew and American Ideals",
+    "author": "John Spargo",
+    "year": 1921,
+    "source": "https://www.gutenberg.org/ebooks/21835",
+    "download": "https://www.gutenberg.org/cache/epub/21835/pg21835.txt",
+    "rights": "Project Gutenberg distribution terms accompany the source text; public domain in the United States.",
+    "sha256": "f165f44392c0e7eb6a5534072ae1dd0ff4ffde23bdbb5c33323d0159ffaff7f9",
+    "bytes": 173179,
+    "words": 27621,
+    "selection_ids": [
+      4011836,
+      4011837
+    ],
+    "filename": "pg21835.txt.gz",
+    "qa": "Complete source file with start/end notices verified. Translation or edition may differ from selected record.",
+    "subject": "World history",
+    "synopsis": "A 1921 study of American ideals, citizenship, and antisemitism by John Spargo."
+  },
+  {
+    "id": "8696",
+    "title": "The Jew and Other Stories",
+    "author": "Ivan Turgenev",
+    "year": 1899,
+    "source": "https://www.gutenberg.org/ebooks/8696",
+    "download": "https://www.gutenberg.org/cache/epub/8696/pg8696.txt",
+    "rights": "Project Gutenberg distribution terms accompany the source text; public domain in the United States.",
+    "sha256": "c51eb3dae85839fae227a127a0c2ba16990043a16515439649e1a98d100b6cdb",
+    "bytes": 415523,
+    "words": 70838,
+    "selection_ids": [
+      4011842,
+      4011843
+    ],
+    "filename": "pg8696.txt.gz",
+    "qa": "Complete source file with start/end notices verified. Translation or edition may differ from selected record. Constance Garnett translation.",
+    "subject": "Literature",
+    "synopsis": "A collection of short fiction by Ivan Turgenev, translated into English by Constance Garnett."
+  },
+  {
+    "id": "3350",
+    "title": "The Wandering Jew — Complete",
+    "author": "Eugène Sue",
+    "year": 1844,
+    "source": "https://www.gutenberg.org/ebooks/3350",
+    "download": "https://www.gutenberg.org/cache/epub/3350/pg3350.txt",
+    "rights": "Project Gutenberg distribution terms accompany the source text; public domain in the United States.",
+    "sha256": "7b3285154ec1e2e40551b74e770b2b0d0c8b73984fbf859deb36371818228989",
+    "bytes": 3092742,
+    "words": 524516,
+    "selection_ids": [
+      4224318,
+      4224321
+    ],
+    "filename": "pg3350.txt.gz",
+    "qa": "Complete source file with start/end notices verified. Translation or edition may differ from selected record.",
+    "subject": "Literature",
+    "synopsis": "Eugène Sue’s nineteenth-century serial novel, presented in its complete English text."
+  },
+  {
+    "id": "viereck-first-two-thousand-years-1928",
+    "title": "My First Two Thousand Years: The Autobiography of the Wandering Jew",
+    "author": "George Sylvester Viereck and Paul Eldridge",
+    "year": 1928,
+    "source": "https://archive.org/details/myfirsttwothous00vier",
+    "download": "https://archive.org/download/myfirsttwothous00vier/myfirsttwothous00vier_djvu.txt",
+    "rights": "Public domain in the United States (original edition published before 1931).",
+    "sha256": "eeb64b4607f4694e4fcf3d30709bc5decd4bf50f220300082adb6c3dc47c0ef0",
+    "source_sha256": "1b3397e940325670fb71116c5ae73fb2cff34f1e20356e7afb55dd77db5d44b1",
+    "bytes": 1102374,
+    "words": 165242,
+    "selection_ids": [
+      2827659,
+      2827373
+    ],
+    "filename": "pgviereck-first-two-thousand-years-1928.txt.gz",
+    "subject": "Literature",
+    "qa": "Unrestricted original-edition scan OCR; text has not been collated page by page. Consult facsimile for exact wording. Source title page is dated 1929; first printed in 1928.",
+    "edition_year": 1929,
+    "synopsis": "A historical fantasy novel by George Sylvester Viereck and Paul Eldridge, based on the legend of the Wandering Jew."
+  },
+  {
+    "id": "sterling-jew-and-civilization-1924",
+    "title": "The Jew and Civilization",
+    "author": "Ada Sterling",
+    "year": 1924,
+    "source": "https://archive.org/details/jewandcivilizati013819mbp",
+    "download": "https://archive.org/download/jewandcivilizati013819mbp/jewandcivilizati013819mbp_djvu.txt",
+    "rights": "Public domain in the United States (original edition published before 1931).",
+    "sha256": "efc2bffdf4450811f4d9517ac15d1abaeea72c72ff5ff759dabb90e0ccfd9701",
+    "source_sha256": "aaf58481a19d448fc4c9859966dfb1ce3f829e7d5e68258d4f8257672d73ad31",
+    "bytes": 618254,
+    "words": 103870,
+    "selection_ids": [
+      4011838
+    ],
+    "filename": "pgsterling-jew-and-civilization-1924.txt.gz",
+    "subject": "World history",
+    "qa": "Unrestricted original-edition scan OCR; text has not been collated page by page. Consult facsimile for exact wording.",
+    "synopsis": "Ada Sterling’s survey of Jewish contributions to culture, public life, and society."
+  },
+  {
+    "id": "strack-jew-and-human-sacrifice-1909",
+    "title": "The Jew and Human Sacrifice: Human Blood and Jewish Ritual",
+    "author": "Hermann Leberecht Strack",
+    "year": 1909,
+    "source": "https://archive.org/details/jewhumansacrific00stra",
+    "download": "https://archive.org/download/jewhumansacrific00stra/jewhumansacrific00stra_djvu.txt",
+    "rights": "Public domain in the United States (original edition published before 1931).",
+    "sha256": "d65d08664118d10a099017182043aece519148f65aa36eae7e5f5d5e665dab89",
+    "source_sha256": "2dcdbc6e2abc1f8ec7c5e305a840392a4eea16299f4a6e5ff54efe8862f1133c",
+    "bytes": 626123,
+    "words": 91108,
+    "selection_ids": [
+      4011841
+    ],
+    "filename": "pgstrack-jew-and-human-sacrifice-1909.txt.gz",
+    "subject": "World history",
+    "qa": "Unrestricted original-edition scan OCR; text has not been collated page by page. Consult facsimile for exact wording.",
+    "synopsis": "A historical and sociological study examining and refuting accusations of ritual murder against Jews."
+  },
+  {
+    "id": "vignaud-columbus-1913",
+    "title": "Columbus a Spaniard and a Jew",
+    "author": "Henry Vignaud",
+    "year": 1913,
+    "source": "https://archive.org/details/cu31924020403923",
+    "download": "https://archive.org/download/cu31924020403923/cu31924020403923_djvu.txt",
+    "rights": "Public domain in the United States (original edition published before 1931).",
+    "sha256": "42f8216c19842e4b500a18f36051eb91d43ceb3ad5754e896f0ff919ac6d2430",
+    "source_sha256": "2241294a0e8ce0f0be043342264f9e164c3fb9a91387a5e79cb749a64e82c7c1",
+    "bytes": 22059,
+    "words": 3786,
+    "selection_ids": [
+      837627
+    ],
+    "filename": "pgvignaud-columbus-1913.txt.gz",
+    "subject": "World history",
+    "qa": "Unrestricted Cornell University scan OCR; consult facsimile for exact wording.",
+    "synopsis": "An article from the American Historical Review assessing claims about Christopher Columbus’s ancestry."
+  }
+]

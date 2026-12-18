@@ -1,0 +1,46 @@
+name: Import verified Anna selection batch
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/anna-verified-import.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency:
+  group: add-book
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Import checksummed public-domain source texts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4; do
+            python3 tools/import-anna-verified.py
+            BOOK_DIRS=books node tools/build-library.mjs
+            git add books catalog.json library.json tools/line-widths.json data/censored-list.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Import seven verified titles from selected reading list"
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch --depth=1 origin main
+            git reset --hard origin/main
+            sleep 10
+          done
+          exit 1
+      - name: Publish and reindex with existing site workflows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
+          gh workflow run search-index.yml --repo "$GITHUB_REPOSITORY" --ref main || true
