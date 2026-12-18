@@ -16341,6 +16341,16 @@ Object.assign(historicCovers, {
     "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F72%2F556&t=pdf",
     "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/72/556)"
   },
+  "un-a-hrc-34-70": {
+    "path": "assets/studies/un-a-hrc-34-70.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2017,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/34/70",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F34%2F70&t=pdf",
+    "alt": "First page of Report of the Special Rapporteur on the situation of human rights in the Palestinian territories occupied since 1967 (A/HRC/34/70)"
+  },
   "un-a-73-447": {
     "path": "assets/studies/un-a-73-447.webp",
     "width": 480,
@@ -16350,6 +16360,16 @@ Object.assign(historicCovers, {
     "credit": "United Nations, A/73/447",
     "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F73%2F447&t=pdf",
     "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/73/447)"
+  },
+  "un-a-hrc-37-75": {
+    "path": "assets/studies/un-a-hrc-37-75.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2018,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/37/75",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F37%2F75&t=pdf",
+    "alt": "First page of Report of the Special Rapporteur on the situation of human rights in the Palestinian territories occupied since 1967 (A/HRC/37/75)"
   },
   "un-a-74-507": {
     "path": "assets/studies/un-a-74-507.webp",
@@ -16381,6 +16401,16 @@ Object.assign(historicCovers, {
     "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F75%2F532&t=pdf",
     "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/75/532)"
   },
+  "un-a-hrc-44-60": {
+    "path": "assets/studies/un-a-hrc-44-60.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2020,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/44/60",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F44%2F60&t=pdf",
+    "alt": "First page of Situation of human rights in the Occupied Palestinian Territory, including East Jerusalem, with a focus on collective punishment (A/HRC/44/60)"
+  },
   "un-a-76-433": {
     "path": "assets/studies/un-a-76-433.webp",
     "width": 480,
@@ -16390,6 +16420,16 @@ Object.assign(historicCovers, {
     "credit": "United Nations, A/76/433",
     "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F76%2F433&t=pdf",
     "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/76/433)"
+  },
+  "un-a-hrc-47-57": {
+    "path": "assets/studies/un-a-hrc-47-57.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2021,
+    "edition": "Original first page",
+    "credit": "United Nations, A/HRC/47/57",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F47%2F57&t=pdf",
+    "alt": "First page of Situation of human rights in the Occupied Palestinian Territory, including East Jerusalem, with a focus on the legal status of the settlements (A/HRC/47/57)"
   },
   "un-a-hrc-49-87": {
     "path": "assets/studies/un-a-hrc-49-87.webp",
