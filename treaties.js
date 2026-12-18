@@ -118,6 +118,16 @@ function shell(label){
 const sourceName=r=>r.access==='scan'?'Open digitized scan':r.access==='record'?'Open source record':r.access==='news'?'Read the report':'Read source text';
 // Hand-picked rows, from section-rows.js. Each card carries the reason it was picked.
 function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
+function offlineCard(type,id,title,author,year,summary){
+  const p=new URLSearchParams({entry:type+':'+id,title:String(title||'').slice(0,400),author:String(author||'').slice(0,300),year:String(year||'').slice(0,30),summary:String(summary||'').slice(0,1250)});
+  const a=el('a','btn btn-more','Save card offline');a.href='./offline.html?'+p;return a;
+}
+function offlineText(href,label='Save full text offline'){
+  if(!href)return null;
+  const u=new URL(href,location.href), id=u.hash.match(/^#read\/([\w-]+)(?:\/|$)/)?.[1];
+  if(!id||u.origin!==location.origin)return null;
+  const a=el('a','btn btn-more',label);a.href='./offline.html?book='+encodeURIComponent(id);return a;
+}
 function openEntry(r,why){
   shell(r.title);history.replaceState(null,'','#'+r.id);
   const s=SCANS[r.id],head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover'),info=el('div'),m=el('div','meta');
@@ -129,6 +139,8 @@ function openEntry(r,why){
   const read=r.internal&&link('',r.internal,'btn btn-play');if(read){read.innerHTML=PLAY+'Read now';a.append(read)}
   const src=r.source&&link(read?'Open archival source':sourceName(r),r.source,read?'btn btn-more':'btn btn-play');if(src)a.append(src);
   if(r.transcript_source&&r.transcript_source!==r.source){const t=link('Open transcription',r.transcript_source,'btn btn-more');if(t)a.append(t)}
+  const save=offlineText(r.internal);if(save)a.append(save);
+  a.append(offlineCard('treaties',r.id,r.title,who(r),r.year,r.synopsis));
   body.append(a);if(!r.internal)body.append(el('p','access-note','This opens the source’s own website. It is not stored in the library.'));
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   body.append(el('p','syn',r.synopsis),opinionsOn('treaties:'+r.id));

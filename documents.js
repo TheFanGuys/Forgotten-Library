@@ -74,17 +74,17 @@ function openDoc(d,note){
   if(d.status&&d.cover)body.append(newsArt(d));
   if(d.status)body.append(el('span','status',d.status));
   body.append(el('h2',null,d.title),el('div','by',d.official||[d.year,shelfOf(d)[1]].join(' · ')),el('p',null,d.shows),opinionsOn('documents:'+d.id));
+  const offline=el('div','sources');
+  const snapshot=el('a','btn btn-more','Save card offline');snapshot.href='./offline.html?record='+encodeURIComponent(d.id);offline.append(snapshot);
+  for(const r of d.read||[]){const save=el('a','btn btn-more',(d.read.length===1?'Save full text offline':'Save offline: '+r.label));save.href='./offline.html?book='+encodeURIComponent(r.id);offline.append(save);}
+  body.insertBefore(offline,body.querySelector('p'));
   if(note)body.append(part('Why it’s on this list',note));
   if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');body.append(w)}
   const box=el('div','sources');
   for(const r of d.read||[]) {
     box.append(source(r.label,'./read.html#read/'+r.id+'/1',true));
-    const save=el('a','btn btn-more','Save offline: '+r.label.replace(/^Read here:\s*/i,''));
-    save.href='./offline.html?book='+encodeURIComponent(r.id);box.append(save);
   }
-  const offline=el('a','btn btn-more',d.status?'Save news card offline':'Save document card offline');
-  offline.href='./offline.html?record='+encodeURIComponent(d.id);
-  body.append(offline);
+
 
   for(const l of d.links)box.append(source(l.label,l.url));
   if(box.children.length&&!d.status)body.append(box);

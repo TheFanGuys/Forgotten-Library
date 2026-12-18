@@ -100,6 +100,16 @@ function shell(label){
 }
 // Hand-picked rows, from section-rows.js. Each card carries the reason it was picked.
 function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
+function offlineCard(type,id,title,author,year,summary){
+  const p=new URLSearchParams({entry:type+':'+id,title:String(title||'').slice(0,400),author:String(author||'').slice(0,300),year:String(year||'').slice(0,30),summary:String(summary||'').slice(0,1250)});
+  const a=el('a','btn btn-more','Save card offline');a.href='./offline.html?'+p;return a;
+}
+function offlineText(href,label='Save full text offline'){
+  if(!href)return null;
+  const u=new URL(href,location.href), id=u.hash.match(/^#read\/([\w-]+)(?:\/|$)/)?.[1];
+  if(!id||u.origin!==location.origin)return null;
+  const a=el('a','btn btn-more',label);a.href='./offline.html?book='+encodeURIComponent(id);return a;
+}
 function openEntry(r,why){
   shell(r.known);history.replaceState(null,'','#'+r.id);
   const head=el('div','d-head'),bg=el('div','bgimg'),cv=el('div','d-cover'),info=el('div'),m=el('div','meta');
@@ -110,7 +120,9 @@ function openEntry(r,why){
   const gut=/gutenberg\.org/.test(r.source);
   if(r.internal){const n=link('',r.internal,'btn btn-play');n.innerHTML=PLAY+'Read now';a.append(n)}
   const src=r.source&&link(r.internal&&r.licenseUrl?'Original source':r.sourceName?'Read the full PDF':r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
-    body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${r.sourceName||(gut?'Project Gutenberg':'the Internet Archive')}.`));
+    const save=offlineText(r.internal);if(save)a.append(save);
+  a.append(offlineCard('studies',r.id,r.known||r.title,r.author,r.year,[r.found,r.changed].filter(Boolean).join(" ")));
+  body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${r.sourceName||(gut?'Project Gutenberg':'the Internet Archive')}.`));
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   for(const [label,text,cls] of [['What it found',r.found,'why'],['What it changed',r.changed,'why changed'],['What critics say',r.debate,'why debate']])if(text){const w=el('div',cls);w.append(el('b',null,label==='What it found'&&harm(r)?'What it claimed':label),document.createTextNode(text));body.append(w)}
   body.append(opinionsOn('studies:'+r.id));

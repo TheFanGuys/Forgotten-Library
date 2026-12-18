@@ -263,7 +263,9 @@ function openBook(b,note){
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
   if(b.external){play.target='_blank';play.rel='noopener'}
   a.append(play);
-  if(!b.external){const save=el('a','btn btn-more','Save offline');save.href='./offline.html?book='+encodeURIComponent(b.id);a.append(save)}
+  const save=el('a','btn btn-more',b.external?'Save card offline':'Save full text offline');
+  const extra = new URLSearchParams({entry:'book:'+b.id,title:b.title,author:b.author||'',year:b.year||'',summary:'External edition. The full text is not hosted in this library.'});
+  save.href='./offline.html?'+(b.external?extra:'book='+encodeURIComponent(b.id));a.append(save);
   if(b.download&&!b.external)a.append(pdfButton(b,{className:'btn btn-more',edition:bookEditions[b.id]||'',coverSrc:c?'./'+c.path:cv.querySelector('img')?.src||''}));
   if(b.download){const d=el('a','btn btn-more','Text file');d.href=b.download;d.rel='noopener';a.append(d)}
   body.append(a);

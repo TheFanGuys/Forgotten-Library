@@ -1,3 +1,7 @@
+function offlineCard(type,id,title,author,year,summary){
+  const p=new URLSearchParams({entry:type+':'+id,title:String(title||'').slice(0,400),author:String(author||'').slice(0,300),year:String(year||'').slice(0,30),summary:String(summary||'').slice(0,1250)});
+  const a=el('a','btn btn-more','Save card offline');a.href='./offline.html?'+p;return a;
+}
 /* Censored & Controversial: builds the page from the entries in censored.html (#entries). Look lives in stream.css. */
 (()=>{
 const $=id=>document.getElementById(id);
@@ -149,9 +153,10 @@ function openBook(b,why){
     return u.origin===location.origin && /^(?:read|index)\.html$/.test(u.pathname.split('/').pop()) ? u.hash.match(/^#read\/([\w-]+)(?:\/|$)/)?.[1] : '';
   }).filter(Boolean))];
   for(const id of offlineIds){
-    const save=el('a','btn btn-more',offlineIds.length===1?'Save offline':'Save '+(offlineIds.indexOf(id)+1)+' offline');
+    const save=el('a','btn btn-more',offlineIds.length===1?'Save full text offline':'Save text '+(offlineIds.indexOf(id)+1)+' offline');
     save.href='./offline.html?book='+encodeURIComponent(id);a.append(save);
   }
+  a.append(offlineCard('censored',b.id,b.title,b.author,b.year,b.desc.join(' ')));
   const star=el('button','btn btn-more btn-list');const paint=on=>{star.setAttribute('aria-pressed',String(on));star.textContent=on?'★ On my list':'☆ My list'};
   paint(saved().includes(b.id));star.onclick=()=>{paint(toggle(b.id));const row=$('my-list');if(row)row.dataset.n='1'};a.append(star);body.append(a);
   if(b.read.length>1){const v=el('div','vols');b.read.forEach(n=>v.append(play(n,n.textContent.trim().replace(/^Read /i,'').replace(/^./,c=>c.toUpperCase()))));body.append(v)}
