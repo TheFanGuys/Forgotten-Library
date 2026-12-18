@@ -1,0 +1,15 @@
+.offline-main {max-width:700px;margin:auto;padding:clamp(20px,5vw,42px);padding-bottom:calc(50px + env(safe-area-inset-bottom));}
+.offline-main h1 {font-size:clamp(2.2rem,8vw,4rem);margin:.4em 0 .15em;}
+.offline-main h2 {margin-top:1.7em}
+.offline-main .sub {color:#bcb7ae;line-height:1.55}
+.offline-main label {display:block;font-weight:600;margin:1em 0 .45em}
+.offline-main input {display:block;box-sizing:border-box;width:100%;font:inherit;min-height:48px;border-radius:8px;border:1px solid #57524d;background:#1b1a1c;color:#eee;padding:12px;}
+.offline-main ul {list-style:none;padding:0;margin:0}
+.offline-main li {display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #443f3b;padding:14px 0;flex-wrap:wrap}
+.offline-main li div {min-width:13rem;flex:1;overflow-wrap:anywhere}
+.offline-main li strong,.offline-main li small {display:block}
+.offline-main li small {color:#bcb7ae;margin-top:4px}
+.offline-main .btn {min-height:44px;max-width:100%}
+.offline-main .status {min-height:1.5em;color:#ffd09a;margin:12px 0}
+.offline-main .preview-tag {display:block}
+.offline-main .preview-tag[hidden] {display:none}

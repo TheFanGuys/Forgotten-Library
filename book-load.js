@@ -8,7 +8,11 @@ const END = /^[ \t]*\*\*\* END OF (?:(?:THE|THIS) PROJECT GUTENBERG|THE FORGOTTE
 const SIZE = 50;
 const cut = s => s.trim().split(/\r?\n\s*\r?\n/).filter(x => x.trim());
 
-async function file(book, name) {
+async function file(book, name, saved) {
+  if (saved) {
+    if (!saved[name]) throw Error('This saved copy is incomplete.');
+    return new Response(saved[name]);
+  }
   let f;
   for (const url of bookUrls(book.id, name)) { try { f = await fetch(url); if (f.ok) break; } catch { f = undefined; } }
   if (!f?.ok) throw Error('This book could not be opened. Check your connection.');
@@ -18,7 +22,7 @@ async function file(book, name) {
 // Starts opening a book. `section(n)` gives page n as soon as its text has arrived, which matters for the law
 // dictionaries: they are 15 times the size of a usual book. `full` gives the whole book. `total` and `width` come from
 // the book list; when they are not known yet, pages wait for the whole book.
-export function openBook(book) {
+export function openBook(book, saved) {
   const ready = book.sections > 0 && Number.isFinite(book.width);
   const d = {total: book.sections || 0, width: book.width || 0, whole: null}, waiting = [];
   const early = text => {
@@ -28,7 +32,7 @@ export function openBook(book) {
     for (let i = waiting.length - 1; i >= 0; i--) { const w = waiting[i]; if (parts.length >= w.n * SIZE) { waiting.splice(i, 1); w.done(parts.slice((w.n - 1) * SIZE, w.n * SIZE).join('\n\n')); } }
   };
   async function read() {
-    const files = (book.parts || ['pg' + book.id + '.txt.gz']).map(n => file(book, n)); files.forEach(f => f.catch(() => {}));
+    const files = (book.parts || ['pg' + book.id + '.txt.gz']).map(n => file(book, n, saved)); files.forEach(f => f.catch(() => {}));
     const gz = new DecompressionStream('gzip'), bits = [], words = new TextDecoder();
     const send = (async () => { const w = gz.writable.getWriter(); try { for (const f of files) { const r = (await f).body.getReader(); for (;;) { const {done, value} = await r.read(); if (done) break; await w.write(value); } } await w.close(); } catch (e) { w.abort(e).catch(() => {}); throw e; } })();
     send.catch(() => {});
