@@ -16492,3 +16492,566 @@ Object.assign(historicCovers, {
     "alt": "First page of Torture and genocide (A/HRC/61/71)"
   }
 });
+
+Object.assign(historicCovers, {
+  "patent-wo2006045333a1": {
+    "path": "assets/studies/patent-wo2006045333a1.webp",
+    "width": 480,
+    "height": 680,
+    "date": 2006,
+    "edition": "Original first page",
+    "credit": "WIPO",
+    "source": "https://patents.google.com/patent/WO2006045333A1/en",
+    "alt": "First page of Permanent Magnet Machine (WO2006045333A1)"
+  },
+  "patent-wo2009019001a2": {
+    "path": "assets/studies/patent-wo2009019001a2.webp",
+    "width": 480,
+    "height": 680,
+    "date": 2009,
+    "edition": "Original first page",
+    "credit": "WIPO",
+    "source": "https://patents.google.com/patent/WO2009019001A2/de",
+    "alt": "First page of Vorrichtung mit einer Anordnung von Magneten (WO2009019001A2)"
+  },
+  "patent-wo1990010337a1": {
+    "path": "assets/studies/patent-wo1990010337a1.webp",
+    "width": 480,
+    "height": 680,
+    "date": 1990,
+    "edition": "Original first page",
+    "credit": "WIPO",
+    "source": "https://patents.google.com/patent/WO1990010337A1/en",
+    "alt": "First page of Magnetic Motor (WO1990010337A1)"
+  },
+  "patent-us1061142a": {
+    "path": "assets/studies/patent-us1061142a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1913,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US1061142A/en",
+    "alt": "First page of Fluid Propulsion (US1061142A)"
+  },
+  "patent-us685957a": {
+    "path": "assets/studies/patent-us685957a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1901,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US685957A/en",
+    "alt": "First page of Apparatus For The Utilization Of Radiant Energy (US685957A)"
+  },
+  "patent-us685958a": {
+    "path": "assets/studies/patent-us685958a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1901,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US685958A/en",
+    "alt": "First page of Method Of Utilizing Radiant Energy (US685958A)"
+  },
+  "patent-us390721a": {
+    "path": "assets/studies/patent-us390721a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US390721A/en",
+    "alt": "First page of Dynamo-Electric Machine (US390721A)"
+  },
+  "patent-us381968a": {
+    "path": "assets/studies/patent-us381968a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US381968A/en",
+    "alt": "First page of Electro-Magnetic Motor (US381968A)"
+  },
+  "patent-us381969a": {
+    "path": "assets/studies/patent-us381969a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US381969A/en",
+    "alt": "First page of Electro-Magnetic Motor (US381969A)"
+  },
+  "patent-us381970a": {
+    "path": "assets/studies/patent-us381970a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US381970A/en",
+    "alt": "First page of System Of Electrical Distribution (US381970A)"
+  },
+  "patent-us382279a": {
+    "path": "assets/studies/patent-us382279a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US382279A/en",
+    "alt": "First page of Electro-Magnetic Motor (US382279A)"
+  },
+  "patent-us382280a": {
+    "path": "assets/studies/patent-us382280a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US382280A/en",
+    "alt": "First page of Electrical Transmission Of Power (US382280A)"
+  },
+  "patent-us382281a": {
+    "path": "assets/studies/patent-us382281a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US382281A/en",
+    "alt": "First page of Electrical Transmission Of Power (US382281A)"
+  },
+  "patent-us382282a": {
+    "path": "assets/studies/patent-us382282a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1888,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US382282A/en",
+    "alt": "First page of Method Of Converting And Distributing Electric Current (US382282A)"
+  },
+  "patent-us645576a": {
+    "path": "assets/studies/patent-us645576a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1900,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US645576A/en",
+    "alt": "First page of System Of Transmission Of Electrical Energy (US645576A)"
+  },
+  "patent-us649621a": {
+    "path": "assets/studies/patent-us649621a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1900,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US649621A/en",
+    "alt": "First page of Apparatus For Transmission Of Electrical Energy (US649621A)"
+  },
+  "patent-us568176a": {
+    "path": "assets/studies/patent-us568176a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1896,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US568176A/en",
+    "alt": "First page of Apparatus for Producing Electric Currents of High Frequency and Potential (US568176A)"
+  },
+  "patent-us512340a": {
+    "path": "assets/studies/patent-us512340a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1894,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US512340A/en",
+    "alt": "First page of Coil For Electro-Magnets (US512340A)"
+  },
+  "patent-us613809a": {
+    "path": "assets/studies/patent-us613809a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1898,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US613809A/en",
+    "alt": "First page of Method Of And Apparatus For Controlling Mechanism Of Moving Vessels Or Vehicles (US613809A)"
+  },
+  "patent-us1119732a": {
+    "path": "assets/studies/patent-us1119732a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1914,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US1119732A/en",
+    "alt": "First page of Apparatus For Transmitting Electrical Energy (US1119732A)"
+  },
+  "patent-us787412a": {
+    "path": "assets/studies/patent-us787412a.webp",
+    "width": 480,
+    "height": 706,
+    "date": 1905,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US787412A/en",
+    "alt": "First page of Art Of Transmitting Electrical Energy Through The Natural Mediums (US787412A)"
+  },
+  "patent-us20170211192a1": {
+    "path": "assets/studies/patent-us20170211192a1.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2017,
+    "edition": "Original first page",
+    "credit": "USPTO",
+    "source": "https://patents.google.com/patent/US20170211192A1/en",
+    "alt": "First page of Oxyhydrogen Generator And Method For Producing Oxyhydrogen Gas (US20170211192A1)"
+  },
+  "un-a-77-356": {
+    "path": "assets/studies/un-a-77-356.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2022,
+    "edition": "Original first page",
+    "credit": "Francesca Albanese",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F77%2F356&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/77/356)"
+  },
+  "un-a-hrc-53-59": {
+    "path": "assets/studies/un-a-hrc-53-59.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "Francesca Albanese",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F53%2F59&t=pdf",
+    "alt": "First page of Arbitrary deprivation of liberty in the occupied Palestinian territory: the Palestinian experience behind and beyond bars (A/HRC/53/59)"
+  },
+  "un-a-78-545": {
+    "path": "assets/studies/un-a-78-545.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "Francesca Albanese",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F78%2F545&t=pdf",
+    "alt": "First page of Situation of human rights in the Palestinian territories occupied since 1967 (A/78/545)"
+  },
+  "un-a-81-249": {
+    "path": "assets/studies/un-a-81-249.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2026,
+    "edition": "Original first page",
+    "credit": "Francesca Albanese",
+    "source": "https://documents.un.org/api/symbol/access?l=en&s=A%2F81%2F249&t=pdf",
+    "alt": "First page of Truth under the rubble: media in the time of genocide (A/81/249)"
+  },
+  "legal-dci-palestine-district-2024": {
+    "path": "assets/studies/legal-dci-palestine-district-2024.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2024,
+    "edition": "Original first page",
+    "credit": "U.S. District Court for the Northern District of California, Judge Jeffrey S. White",
+    "source": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_23-cv-05829/pdf/USCOURTS-cand-4_23-cv-05829-0.pdf",
+    "alt": "First page of Defense for Children International–Palestine v. Biden — District Court Order"
+  },
+  "legal-dci-palestine-appeal-2024": {
+    "path": "assets/studies/legal-dci-palestine-appeal-2024.webp",
+    "width": 480,
+    "height": 742,
+    "date": 2024,
+    "edition": "Original first page",
+    "credit": "U.S. Court of Appeals for the Ninth Circuit, per curiam",
+    "source": "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/07/15/24-704.pdf",
+    "alt": "First page of Defense for Children International–Palestine v. Biden — Ninth Circuit Opinion"
+  },
+  "doe-hydrogen-shot-2024": {
+    "path": "assets/studies/doe-hydrogen-shot-2024.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2024,
+    "edition": "Original first page",
+    "credit": "McKenzie Hubert, Anne Marie Esposito, David Peterson, Eric Miller and Joseph Stanford",
+    "source": "https://www.energy.gov/sites/default/files/2024-12/hydrogen-shot-water-electrolysis-technology-assessment.pdf",
+    "alt": "First page of Hydrogen Shot: Water Electrolysis Technology Assessment"
+  },
+  "off-grid-hydrogen-2025": {
+    "path": "assets/studies/off-grid-hydrogen-2025.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2025,
+    "edition": "Original first page",
+    "credit": "Leonardo Fernandes, Francisco Machado, Lucas Marcon and André Fonseca",
+    "source": "https://www.mdpi.com/2673-4141/6/3/72/pdf",
+    "alt": "First page of Unified Case Study Analysis of Techno-Economic Tools to Study the Viability of Off-Grid Hydrogen Production Plants"
+  },
+  "doe-hydrogen-program-2024": {
+    "path": "assets/studies/doe-hydrogen-program-2024.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2024,
+    "edition": "Original first page",
+    "credit": "U.S. Department of Energy",
+    "source": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/hydrogen-program-plan-2024.pdf",
+    "alt": "First page of Department of Energy Hydrogen Program Plan"
+  },
+  "alenezi-thermoelectric-water-2023": {
+    "path": "assets/studies/alenezi-thermoelectric-water-2023.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "Anwur Alenezi, Hyung-Ho Jung and Yousef Alabaiadly",
+    "source": "https://www.mdpi.com/2073-4433/14/2/276/pdf",
+    "alt": "First page of Experimental and Numerical Analysis of an Atmospheric Water Harvester Using a Thermoelectric Cooler"
+  },
+  "riahi-thermoelectric-malaysia-2021": {
+    "path": "assets/studies/riahi-thermoelectric-malaysia-2021.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2021,
+    "edition": "Original first page",
+    "credit": "Ali Riahi, Nor Azazi Zakaria, Nasir Md Noh, Mohd Zaki Mat Amin, Azman Mat Jusoh, Marini Mohamad Ideris, Mohd Zharif Muhammad, Mohd Asri Ramli, Mohd Remy Rozainy Mohd Arif Zainol, Syafiq Shaharuddin and Mohd Fazly Yusof",
+    "source": "https://www.mdpi.com/2071-1050/13/3/1399/pdf",
+    "alt": "First page of Performance Investigation of 18 Thermoelectric Cooler (TEC) Units to Supply Continuous Daily Fresh Water from Malaysia’s Atmosphere"
+  },
+  "kim-mof801-water-2018": {
+    "path": "assets/studies/kim-mof801-water-2018.webp",
+    "width": 480,
+    "height": 631,
+    "date": 2018,
+    "edition": "Original first page",
+    "credit": "Hyunho Kim, Sameer R. Rao, Eugene A. Kapustin, Lin Zhao, Sungwoo Yang, Omar M. Yaghi and Evelyn N. Wang",
+    "source": "https://www.nature.com/articles/s41467-018-03162-7.pdf",
+    "alt": "First page of Adsorption-Based Atmospheric Water Harvesting Device for Arid Climates"
+  },
+  "li-water-energy-2023": {
+    "path": "assets/studies/li-water-energy-2023.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "Hou-Jun Li, Liang Cheng, Peng Sun, Fang-Fang Li and Jun Qiu",
+    "source": "https://www.mdpi.com/2073-4441/15/5/878/pdf",
+    "alt": "First page of Potential Analysis of Atmospheric Water Harvesting Technologies from the Perspective of “Trading-in Energy for Water”"
+  },
+  "kazantsev-air-hes-2015": {
+    "path": "assets/studies/kazantsev-air-hes-2015.webp",
+    "width": 480,
+    "height": 619,
+    "date": 2015,
+    "edition": "Original first page",
+    "credit": "Andrey Kazantsev",
+    "source": "https://patentimages.storage.googleapis.com/9b/08/49/1c229824843f55/US20150104292A1.pdf",
+    "alt": "First page of Aero-Hydroelectric Power Station — US20150104292A1"
+  },
+  "albornoz-atacama-fog-2023": {
+    "path": "assets/studies/albornoz-atacama-fog-2023.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "Francisco Albornoz, Camilo del Río, Virginia Carter, Rodrigo Escobar and Lucas Vásquez",
+    "source": "https://www.mdpi.com/2071-1050/15/22/15720/pdf",
+    "alt": "First page of Fog Water Collection for Local Greenhouse Vegetable Production in the Atacama Desert"
+  },
+  "khoury-fog-water-2023": {
+    "path": "assets/studies/khoury-fog-water-2023.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "Dani Khoury, Maurice Millet, Yasmine Jabali and Olivier Delhomme",
+    "source": "https://www.mdpi.com/2076-3298/10/12/224/pdf",
+    "alt": "First page of Fog Water: A General Review of Its Physical and Chemical Aspects"
+  },
+  "berkowicz-dew-monitoring-2026": {
+    "path": "assets/studies/berkowicz-dew-monitoring-2026.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2026,
+    "edition": "Original first page",
+    "credit": "Simon M. Berkowicz and Bert G. Heusinkveld",
+    "source": "https://www.mdpi.com/2073-4433/17/8/724/pdf",
+    "alt": "First page of Atmospheric Water Harvesting in a Changing Climate and Potential of Citizen Science for Long-Term Dew Monitoring"
+  },
+  "huang-radiative-dew-2026": {
+    "path": "assets/studies/huang-radiative-dew-2026.webp",
+    "width": 480,
+    "height": 638,
+    "date": 2026,
+    "edition": "Original first page",
+    "credit": "Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He and Aaswath P. Raman",
+    "source": "https://www.nature.com/articles/s43246-026-01318-3.pdf",
+    "alt": "First page of Slippery Hydrophilic Radiative Cooling Surfaces for Optimal Dew Condensation and Collection"
+  },
+  "chen-humidity-2018": {
+    "path": "assets/studies/chen-humidity-2018.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2018,
+    "edition": "Original first page",
+    "credit": "Ling-Hsi Chen and Chiachung Chen",
+    "source": "https://www.mdpi.com/1424-8220/18/2/637/pdf",
+    "alt": "First page of Uncertainly Analysis of Two Types of Humidity Sensors by a Humidity Generator with a Divided-Flow System"
+  },
+  "guo-darpa-awe-2022": {
+    "path": "assets/studies/guo-darpa-awe-2022.webp",
+    "width": 480,
+    "height": 631,
+    "date": 2022,
+    "edition": "Original first page",
+    "credit": "Youhong Guo, Weixin Guan, Chuxin Lei, Hengyi Lu, Wen Shi and Guihua Yu",
+    "source": "https://www.nature.com/articles/s41467-022-30505-2.pdf",
+    "alt": "First page of Scalable Super Hygroscopic Polymer Films for Sustainable Moisture Harvesting in Arid Environments"
+  },
+  "cirillo-magnetocaloric-2023": {
+    "path": "assets/studies/cirillo-magnetocaloric-2023.webp",
+    "width": 480,
+    "height": 679,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "Luca Cirillo, Adriana Greco and Claudia Masselli",
+    "source": "https://www.mdpi.com/1996-1073/16/13/5095/pdf",
+    "alt": "First page of A Solid-to-Solid 2D Model of a Magnetocaloric Cooler with Thermal Diodes: A Sustainable Way for Refrigerating"
+  },
+  "nasa-stirling-comparison-1987": {
+    "path": "assets/studies/nasa-stirling-comparison-1987.webp",
+    "width": 480,
+    "height": 616,
+    "date": 1987,
+    "edition": "Original first page",
+    "credit": "Richard K. Shaltens",
+    "source": "https://ntrs.nasa.gov/api/citations/19870018131/downloads/19870018131.pdf",
+    "alt": "First page of Comparison of Stirling Engines for Use With a 25-kW Dish-Electric Conversion System"
+  },
+  "nasa-stirling-designs-1989": {
+    "path": "assets/studies/nasa-stirling-designs-1989.webp",
+    "width": 480,
+    "height": 623,
+    "date": 1989,
+    "edition": "Original first page",
+    "credit": "Richard K. Shaltens and Jeffrey G. Schreiber",
+    "source": "https://ntrs.nasa.gov/api/citations/19890017410/downloads/19890017410.pdf",
+    "alt": "First page of Comparison of Conceptual Designs for 25 kWe Advanced Stirling Conversion Systems for Dish Electric Applications"
+  },
+  "nasa-stirling-status-1991": {
+    "path": "assets/studies/nasa-stirling-status-1991.webp",
+    "width": 480,
+    "height": 624,
+    "date": 1991,
+    "edition": "Original first page",
+    "credit": "Richard K. Shaltens and Jeffrey G. Schreiber",
+    "source": "https://ntrs.nasa.gov/api/citations/19910021709/downloads/19910021709.pdf",
+    "alt": "First page of Status of the Advanced Stirling Conversion System Project for 25 kW Dish Stirling Applications"
+  },
+  "nasa-stirling-density-2016": {
+    "path": "assets/studies/nasa-stirling-density-2016.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2016,
+    "edition": "Original first page",
+    "credit": "Maxwell H. Briggs",
+    "source": "https://ntrs.nasa.gov/api/citations/20160011721/downloads/20160011721.pdf",
+    "alt": "First page of Improving Free-Piston Stirling Engine Power Density"
+  },
+  "nasa-thermoelectric-2010": {
+    "path": "assets/studies/nasa-thermoelectric-2010.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2010,
+    "edition": "Original first page",
+    "credit": "Jon C. Goldsby",
+    "source": "https://ntrs.nasa.gov/api/citations/20100012830/downloads/20100012830.pdf",
+    "alt": "First page of Direct Electricity From Heat: A Solution to Assist Aircraft Power Demands"
+  },
+  "noaa-otec-1981": {
+    "path": "assets/studies/noaa-otec-1981.webp",
+    "width": 480,
+    "height": 622,
+    "date": 1982,
+    "edition": "Original first page",
+    "credit": "NOAA, Office of Ocean Minerals and Energy",
+    "source": "https://www.govinfo.gov/content/pkg/CZIC-tk1056-u55a-1981/pdf/CZIC-tk1056-u55a-1981.pdf",
+    "alt": "First page of Ocean Thermal Energy Conversion Report to Congress: Fiscal Year 1981"
+  },
+  "doe-oak-ridge-2015": {
+    "path": "assets/studies/doe-oak-ridge-2015.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2015,
+    "edition": "Original first page",
+    "credit": "U.S. Department of Energy, Oak Ridge Environmental Management Program",
+    "source": "https://www.energy.gov/sites/prod/files/2015/02/f19/ORNL%20fact%20sheet.pdf",
+    "alt": "First page of Oak Ridge National Laboratory: Environmental Management Program"
+  },
+  "gao-fusion-facilities-2025": {
+    "path": "assets/studies/gao-fusion-facilities-2025.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2025,
+    "edition": "Original first page",
+    "credit": "U.S. Government Accountability Office",
+    "source": "https://www.gao.gov/assets/gao-25-107204.pdf",
+    "alt": "First page of National Nuclear Security Administration: Improvements Needed for Managing Recapitalization of Fusion Facilities"
+  },
+  "gao-fusion-energy-2023": {
+    "path": "assets/studies/gao-fusion-energy-2023.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2023,
+    "edition": "Original first page",
+    "credit": "U.S. Government Accountability Office",
+    "source": "https://www.gao.gov/assets/gao-23-105813.pdf",
+    "alt": "First page of Fusion Energy: Potentially Transformative Technology Still Faces Fundamental Challenges"
+  },
+  "gao-fusion-commercialization-2025": {
+    "path": "assets/studies/gao-fusion-commercialization-2025.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2025,
+    "edition": "Original first page",
+    "credit": "U.S. Government Accountability Office",
+    "source": "https://www.gao.gov/assets/gao-25-107037.pdf",
+    "alt": "First page of Fusion Energy: Additional Planning Would Strengthen DOE’s Efforts to Facilitate Commercialization"
+  },
+  "gao-arpa-e-2012": {
+    "path": "assets/studies/gao-arpa-e-2012.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2012,
+    "edition": "Original first page",
+    "credit": "U.S. Government Accountability Office",
+    "source": "https://www.gao.gov/assets/gao-12-112.pdf",
+    "alt": "First page of Department of Energy: Advanced Research Projects Agency-Energy Could Benefit from Information on Applicants’ Prior Funding"
+  },
+  "gao-wind-farms-2004": {
+    "path": "assets/studies/gao-wind-farms-2004.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2004,
+    "edition": "Original first page",
+    "credit": "U.S. Government Accountability Office",
+    "source": "https://www.gao.gov/assets/gao-04-756.pdf",
+    "alt": "First page of Renewable Energy: Wind Power’s Contribution to Electric Power Generation and Impact on Farms and Rural Communities"
+  },
+  "gao-wind-technology-2024": {
+    "path": "assets/studies/gao-wind-technology-2024.webp",
+    "width": 480,
+    "height": 622,
+    "date": 2024,
+    "edition": "Original first page",
+    "credit": "U.S. Government Accountability Office",
+    "source": "https://www.gao.gov/assets/gao-24-106687.pdf",
+    "alt": "First page of Wind Energy: Technologies and Approaches to Help Address Environmental Effects"
+  }
+});
