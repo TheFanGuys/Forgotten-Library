@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0b0d">
+<title>Public Domain · The Forgotten Library</title><link rel="apple-touch-icon" href="./site-icon-live-180-v3.png"><link rel="stylesheet" href="./stream.css?v=6">
+<style>
+main{max-width:1000px;margin:auto;padding:24px 16px 50px}h1{font-size:clamp(2.3rem,7vw,4.8rem);margin:.23em 0}.intro{max-width:42rem;color:#cfcbc5;line-height:1.55}.filter{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:24px 0}.filter div{flex:1;min-width:190px}label{display:block;margin-bottom:3px;color:#e1dacf}input,select{width:100%;min-height:46px;box-sizing:border-box;background:#242226;color:#fff;font:inherit;border:1px solid #706860;border-radius:6px;padding:8px}.results{padding:0;list-style:none}.results li{border-bottom:1px solid #424046;padding:14px 0;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.results li div{flex:1;min-width:12em;overflow-wrap:anywhere}.results small{display:block;color:#c5c0b8;margin-top:4px}.results a{min-height:44px}.controls{display:flex;align-items:center;justify-content:space-between;margin-top:18px;font-size:.9rem}.controls button{min-height:44px}.controls button:disabled{opacity:.45}#preview[hidden]{display:none}
+</style></head><body><main>
+<a href="./home.html" class="btn btn-more">← Library</a><p id="preview" hidden>PREVIEW · not the live site</p>
+<h1>Public Domain</h1><p class="intro">Browse 25,087 editions matched to public-domain copies in Project Gutenberg’s U.S. catalog. Editions already hosted here open in our reader. Other editions open at Project Gutenberg and aren’t available in Offline Library yet.</p>
+<div class="filter"><div><label for="q">Title or author</label><input id="q" type="search" placeholder="Try Jane Austen or King James" autocomplete="off"></div><div><label for="language">Language</label><select id="language"><option value="">All languages</option><option value="en">English</option></select></div></div>
+<p id="status" role="status">Loading the collection…</p><ol id="results" class="results"></ol>
+<div class="controls" id="controls" hidden><button id="back" type="button" class="btn btn-more">Previous</button><span id="page"></span><button id="next" type="button" class="btn btn-more">Next</button></div>
+<p class="intro">Rights apply to the linked edition in the United States. <a href="https://www.gutenberg.org/policy/license">Source and rights policy</a></p>
+</main><script type="module" src="./public-domain.js?v=1"></script></body></html>
