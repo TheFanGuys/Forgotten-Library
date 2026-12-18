@@ -82,7 +82,11 @@ export async function saveBook(book) {
     files[name] = await download(id, name, BOOK_LIMIT - bytes, i === 0); bytes += files[name].size;
   }
   const saved = Date.now(), expires = saved + retention, row = {id, book:{...book,id}, files, saved, expires, bytes};
-  await transaction('readwrite', (s, set, stop) => {
+  return storeRow(row);
+}
+async function storeRow(row) {
+  const {id,saved,bytes}=row;
+  return transaction('readwrite', (s, set, stop) => {
     let used = 0; const r = s.openCursor();
     r.onsuccess = () => {
       const c = r.result;
@@ -91,5 +95,14 @@ export async function saveBook(book) {
       s.put(row); set(row.expires);
     };
   });
-  return expires;
+}
+
+// A card stores only its published editorial text. It does not download attachments.
+export async function saveCard(card) {
+  const id='card:'+card.id, saved=Date.now(), expires=saved+retention;
+  if(!/^[\w-]+$/.test(card.id)||typeof card.title!=='string')throw Error('Invalid card.');
+  const clean={kind:card.status?'News':'Document',title:card.title,author:card.by||card.official||'',date:String(card.date||card.year||''),summary:card.shows||'',points:Array.isArray(card.points)?card.points.filter(x=>typeof x==='string'):[],where:card.where||'',note:card.mind||''};
+  const bytes=new Blob([JSON.stringify(clean)]).size;
+  if(bytes>1024*1024)throw Error('This card is too large to save.');
+  return storeRow({id,book:{id,title:clean.title,author:clean.author},card:clean,saved,expires,bytes});
 }

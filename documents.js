@@ -77,7 +77,15 @@ function openDoc(d,note){
   if(note)body.append(part('Why it’s on this list',note));
   if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');body.append(w)}
   const box=el('div','sources');
-  for(const r of d.read||[])box.append(source(r.label,'./read.html#read/'+r.id+'/1',true));
+  for(const r of d.read||[]) {
+    box.append(source(r.label,'./read.html#read/'+r.id+'/1',true));
+    const save=el('a','btn btn-more','Save offline: '+r.label.replace(/^Read here:\s*/i,''));
+    save.href='./offline.html?book='+encodeURIComponent(r.id);box.append(save);
+  }
+  const offline=el('a','btn btn-more',d.status?'Save news card offline':'Save document card offline');
+  offline.href='./offline.html?record='+encodeURIComponent(d.id);
+  body.append(offline);
+
   for(const l of d.links)box.append(source(l.label,l.url));
   if(box.children.length&&!d.status)body.append(box);
   if(d.status&&box.children.length){const jump=el('button','status','Jump to sources ↓');jump.type='button';jump.onclick=()=>{box.scrollIntoView({block:'start'});box.firstChild.focus({preventScroll:true})};body.append(jump)}

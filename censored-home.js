@@ -144,6 +144,14 @@ function openBook(b,why){
   if(b.read.length===1)a.append(play(b.read[0],'Read now'));
   else if(!b.read.length&&outside)a.append(play(outside,'Read free'));
   else if(!b.read.length)b.buy.forEach(n=>{used.add(n);a.append(link(n,'btn btn-buy'))});
+  const offlineIds=[...new Set(b.read.map(n=>{
+    const u=new URL(n.href,location.href);
+    return u.origin===location.origin && /^(?:read|index)\.html$/.test(u.pathname.split('/').pop()) ? u.hash.match(/^#read\/([\w-]+)(?:\/|$)/)?.[1] : '';
+  }).filter(Boolean))];
+  for(const id of offlineIds){
+    const save=el('a','btn btn-more',offlineIds.length===1?'Save offline':'Save '+(offlineIds.indexOf(id)+1)+' offline');
+    save.href='./offline.html?book='+encodeURIComponent(id);a.append(save);
+  }
   const star=el('button','btn btn-more btn-list');const paint=on=>{star.setAttribute('aria-pressed',String(on));star.textContent=on?'★ On my list':'☆ My list'};
   paint(saved().includes(b.id));star.onclick=()=>{paint(toggle(b.id));const row=$('my-list');if(row)row.dataset.n='1'};a.append(star);body.append(a);
   if(b.read.length>1){const v=el('div','vols');b.read.forEach(n=>v.append(play(n,n.textContent.trim().replace(/^Read /i,'').replace(/^./,c=>c.toUpperCase()))));body.append(v)}
