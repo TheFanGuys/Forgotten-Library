@@ -116,6 +116,7 @@ function openEntry(r,why){
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
   if(r.title!==r.known)fact('Full title',r.title);fact('By',r.author);fact('Year',String(r.year));
   const sec=sectionOf(r);if(sec){const s=el('a',null,r.shelf);s.href='#'+sec[0];s.onclick=e=>{e.preventDefault();goSection(sec[0])};fact('Shelf',s)}
+  if(r.licenseUrl){fact('Edition',r.license);fact('License',link('CC BY-NC-ND 4.0',r.licenseUrl,''))}
   body.append(f);
   const near=inSection(r.shelf).filter(x=>x!==r);
   if(near.length){const g=el('div','grid');g.append(...near.map(x=>card(x)));body.append(el('h3',null,'More like this'),g)}

@@ -921,5 +921,23 @@
    "kind": "title page"
   },
   "internal": "./index.html#read/dillingham-commission/1"
+ },
+ {
+  "id": "inside-the-antisemitic-mind",
+  "title": "Inside the Antisemitic Mind: The Language of Jew-Hatred in Contemporary Germany",
+  "known": "Inside the Antisemitic Mind",
+  "author": "Monika Schwarz-Friesel and Jehuda Reinharz",
+  "year": 2017,
+  "shelf": "Race and civil rights",
+  "found": "The authors examine letters, emails, postcards and faxes sent to Jewish and Israeli institutions in Germany. They trace how antisemitic stereotypes appear in everyday language, including messages whose writers deny holding prejudices.",
+  "source": "https://archive.org/details/oapen-20.500.12657-31717",
+  "cover": {
+   "path": "./assets/studies/inside-the-antisemitic-mind.webp",
+   "original": true,
+   "kind": "cover"
+  },
+  "internal": "./books/inside-the-antisemitic-mind-2017.pdf",
+  "license": "© 2017 Brandeis University. Brandeis University Press. Original PDF, unchanged.",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
  }
 ]
