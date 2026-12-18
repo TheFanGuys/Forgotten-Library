@@ -4,19 +4,30 @@
    "id": "farm-bill-2026",
    "title": "The 2026 Farm Bill",
    "official": "Farm, Food, and National Security Act of 2026 (H.R. 11270)",
-   "date": "2026-12-14",
-   "status": "Passed the House. Waiting on the Senate. Not law yet.",
-   "checked": "2026-12-15",
-   "shows": "The five-year law that sets the rules for farm programs, crop insurance, food aid and rural lending. The last one passed in 2018 and has been running on extensions.",
+   "date": "2026-12-17",
+   "status": "House passed · Senate cloture vote 92–7",
+   "checked": "2026-12-17",
+   "shows": "Can buyers from China still purchase U.S. farmland? Yes, where state law and federal security restrictions permit. The House bill expands reporting and leaves those purchases possible.",
    "points": [
-    "States would get two more years before they have to pay part of food stamp (SNAP) costs.",
-    "Gas stations could sell E15, gas with 15% ethanol, all year.",
-    "Beef sold in stores would have to show its country of origin again.",
-    "Stores could not be charged fees for taking food stamp cards."
+    "§ 12402 · A foreign buyer would generally report a purchase to USDA within 90 days after closing. The rule also covers transfers and leases longer than five years. The deadline matters because the transaction can take place before the report is filed.",
+    "§ 12401 · USDA would share information with the Committee on Foreign Investment in the United States, including the identities of buyers in potentially risky transactions. The committee can already review certain deals near military installations.",
+    "§ 12403 · Within 180 days of enactment and annually afterward, USDA would report on holdings by citizens and companies headquartered in countries of concern, including China. The review would examine acreage by state, farm payments, industrial espionage and proximity to water supplies and other critical infrastructure.",
+    "§ 12404 · USDA would maintain an ownership database. The filer’s name and price would remain out of public view for at least 30 days after filing.",
+    "§§ 4102 and 4105 · State cost sharing for SNAP benefits would move from fiscal 2028 to 2030. The bill also extends protection against fees for retailers accepting SNAP payments.",
+    "§ 12625 · Retailers would identify the origin of covered beef. Ground beef labels could list all reasonably possible countries of origin.",
+    "§ 12808 · A change in summer fuel volatility rules would allow year-round sales of E15 gasoline, which contains 15% ethanol."
    ],
-   "where": "The House passed it 376 to 43 on December 11. The Senate voted 83 to 6 on December 14 to start on it. It still needs a final Senate vote and the president’s signature.",
-   "mind": "Farm groups and leaders of both parties pushed for it. Some conservatives object to the cost of the food stamp delay. Some oil-state senators object to year-round E15. Some health and environmental groups object to what it says on pesticides.",
+   "where": "The House passed H.R. 11270 on December 11 by 376–43. On December 17 the Senate voted 92–7 to limit debate. Roll call 315 records that procedural vote. It does not record final passage.",
+   "mind": "Critics wanted a nationwide prohibition on farmland purchases by Chinese entities, especially near sensitive sites. Speaker Mike Johnson discussed a separate measure after the House vote. The text linked here contains no such ban. It also gives buyers no new exemption from existing restrictions.",
    "links": [
+    {
+     "label": "Foreign farmland provisions · §§ 12401–12404",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/xhtml/BILLS-119hr11270rds.html#toc-HA91926B89546442AABF28D06E18C96FA"
+    },
+    {
+     "label": "90-day reporting rule · § 12402",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/xhtml/BILLS-119hr11270rds.html#toc-HB07E62DD2ED34F61B3F2BB5191A95954"
+    },
     {
      "label": "Read the bill",
      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/xhtml/BILLS-119hr11270rds.html"
@@ -24,26 +35,49 @@
     {
      "label": "House committee summary",
      "url": "https://agriculture.house.gov/uploadedfiles/titlesummary_negotiated_ffns26.pdf"
+    },
+    {
+     "label": "Senate roll call 315",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm"
+    },
+    {
+     "label": "Reuters · The proposed China restriction",
+     "url": "https://www.reuters.com/legal/government/us-house-consider-measures-fix-problems-with-farm-bill-speaker-johnson-says-2026-12-13/"
     }
-   ]
+   ],
+   "cover": "assets/news/farm-bill-2026.webp"
   },
   {
    "id": "uap-release-9",
    "title": "The new UFO files",
    "official": "PURSUE Release 09, Department of War",
    "date": "2026-12-11",
-   "status": "Released. More batches are expected.",
-   "checked": "2026-12-15",
-   "shows": "The Pentagon’s ninth batch of UFO records this year: 81 files, including three audio recordings. That makes 602 in all.",
+   "status": "Release 09 · December 11, 2026",
+   "checked": "2026-12-17",
+   "shows": "What did the Air Force tell the public after the 1952 Washington sightings? Three recordings capture the briefing and reporters’ questions. They accompany 78 PDFs in the ninth release.",
    "points": [
-    "Most came from the Pentagon. Twelve came from the FAA and two from the National Archives.",
-    "They include records on the 1952 sightings over Washington, D.C."
+    "Start with the July 1952 press conference. In the first recording, Maj. Gen. John Samford lays out the Air Force account of unusual sightings around Washington, D.C.",
+    "The second recording covers atmospheric conditions that could affect radar. Compare that discussion with eyewitness accounts and the times and locations in the Washington reports.",
+    "In the third recording reporters ask about interceptor aircraft and what measurements investigators would need to identify an object.",
+    "The batch also includes Navy aviation hazard reports and FAA records. Of the 81 files, 67 came from the Department of War, 12 from the FAA and two from the National Archives."
    ],
-   "where": "The releases began May 8, 2026.",
-   "mind": "A file means someone reported something. It does not prove what it was. Some headlines about this batch go further than the records do.",
+   "where": "PURSUE began releasing material on May 8, 2026. The December 11 release brought the running total to 602 files. Several files can describe the same encounter.",
+   "mind": "An observer’s account, a radar return and an official explanation are different kinds of evidence. The recordings preserve what officials said in 1952. Readers can compare those explanations with the underlying incident reports.",
    "links": [
     {
-     "label": "See the files",
+     "label": "1952 briefing · Part 1 on DVIDS",
+     "url": "https://www.dvidshub.net/video/1032655/dow-uap-pr171-general-samford-press-conference-part-1-washington-dc-1952"
+    },
+    {
+     "label": "1952 briefing · Part 2 on DVIDS",
+     "url": "https://www.dvidshub.net/video/1032660/dow-uap-pr172-general-samford-press-conference-part-2-washington-dc-1952"
+    },
+    {
+     "label": "1952 briefing · Part 3 on DVIDS",
+     "url": "https://www.dvidshub.net/video/1032662/dow-uap-pr173-general-samford-press-conference-part-3-washington-dc-1952"
+    },
+    {
+     "label": "PURSUE · Full release catalog",
      "url": "https://www.war.gov/ufo/"
     }
    ],
@@ -51,29 +85,43 @@
     "doc-17",
     "doc-18",
     "doc-90"
-   ]
+   ],
+   "cover": "assets/news/uap-release-9.webp"
   },
   {
    "id": "fbi-review-2026",
    "title": "The FBI’s review of its Trump–Russia case",
    "official": "FBI Internal Affairs report on Crossfire Hurricane",
    "date": "2026-12-09",
-   "status": "Released with parts blacked out.",
-   "checked": "2026-12-15",
-   "shows": "The FBI’s own look at how its agents handled the investigation of the 2016 Trump campaign. It runs 447 pages and was kept private until this month.",
+   "status": "Declassified · December 3, 2026",
+   "checked": "2026-12-17",
+   "shows": "The FBI’s internal review of Crossfire Hurricane referred 13 employees for possible discipline. The 447 pages examine what agents knew, what they recorded and what reached surveillance judges.",
    "points": [
-    "It sent 13 employees’ cases on for possible discipline.",
-    "Some agents told investigators the evidence was thin."
+    "The investigation began after Australian officials relayed remarks by Trump campaign adviser George Papadopoulos about possible Russian assistance. The review records agents’ different assessments of that lead.",
+    "Investigators examined recorded conversations in which Papadopoulos denied campaign involvement in Russian efforts. The review questions how agents handled information that cut against their theory.",
+    "The Carter Page surveillance applications raise a separate issue. The review examines how agents checked Page’s earlier contacts with another U.S. agency and what they told Justice Department lawyers.",
+    "The review also covers disputes over Christopher Steele’s reporting and whether officials should have warned the campaign. Employee interviews and internal messages show how those decisions were debated."
    ],
-   "where": "It was declassified December 3 and released by the White House December 9.",
-   "mind": "The news coverage is sharply split, and some claims go past what the pages show. We have not read the full report yet. The 2019 watchdog review also found serious FBI errors, but said there was a valid reason to open the case.",
+   "where": "The White House released the redacted review on December 9. The three scans below come from the Counterlawfare Institute archive. Together they contain 150, 150 and 147 pages. The separate 2019 inspector general review is available in the library.",
+   "mind": "A referral asks officials to consider discipline. It does not establish what sanction, if any, followed. The 2019 inspector general found sufficient grounds to open the investigation and identified 17 significant inaccuracies or omissions in the Carter Page surveillance applications.",
    "links": [
+    {
+     "label": "FBI review · Part 1 of 3 · 150 pages",
+     "url": "https://counterlawfare.org/uploads/pdfs/2c81ca8705394bcfacc776d1a6569ad5.pdf"
+    },
+    {
+     "label": "FBI review · Part 2 of 3 · 150 pages",
+     "url": "https://counterlawfare.org/uploads/pdfs/b6241237e4654ee587219ef2ff71e410.pdf"
+    },
+    {
+     "label": "FBI review · Part 3 of 3 · 147 pages",
+     "url": "https://counterlawfare.org/uploads/pdfs/c2c3130832004f40a251c28991f9fbfa.pdf"
+    },
     {
      "label": "The 2019 watchdog review",
      "url": "https://www.justice.gov/storage/120919-examination.pdf"
     }
    ],
-   "missing": "We are still looking for the official copy of the new report.",
    "also": [
     "doc-152",
     "doc-153"
@@ -83,7 +131,8 @@
      "id": "fisa-review-2019",
      "label": "Read here: the 2019 watchdog review"
     }
-   ]
+   ],
+   "cover": "assets/news/fbi-review-2026.webp"
   }
  ],
  "documents": [
@@ -6704,7 +6753,12 @@
   },
   {
    "id": "read-luther-1538",
-   "read": [{"id": "luther-sabbatarians-1538", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "luther-sabbatarians-1538",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-luther-1538.webp",
    "list": 34,
    "title": "Wider die Sabbather (Against the Sabbatarians)",
@@ -6713,7 +6767,12 @@
    "by": "Martin Luther",
    "shows": "An open letter arguing against Judaism. Luther wrote it after hearing that some Christians were keeping the Jewish Sabbath.",
    "mind": "He returned to the subject in 1543.",
-   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/werkekritischege50luthuoft"}],
+   "links": [
+    {
+     "label": "Edition facsimile and source",
+     "url": "https://archive.org/details/werkekritischege50luthuoft"
+    }
+   ],
    "missing": "This is a history entry. The text is not posted here.",
    "also": [
     "read-luther-1543"
@@ -6721,7 +6780,12 @@
   },
   {
    "id": "read-luther-hamphoras",
-   "read": [{"id": "luther-schem-hamphoras-1543", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "luther-schem-hamphoras-1543",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-luther-hamphoras.webp",
    "list": 35,
    "title": "Vom Schem Hamphoras",
@@ -6778,7 +6842,12 @@
   },
   {
    "id": "read-luther-1543",
-   "read": [{"id": "luther-jueden-luegen-1543", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "luther-jueden-luegen-1543",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-luther-1543.webp",
    "list": 38,
    "title": "On the Jews and Their Lies",
@@ -6820,7 +6889,11 @@
    "by": "Johann Andreas Eisenmenger",
    "shows": "Two thick volumes of quotations from Jewish books, put into German. Eisenmenger uses them to argue that Judaism teaches hostility to Christians.",
    "mind": "Jewish leaders in Frankfurt got the first printing held back in 1700, and it came out in 1711. Later scholars say many passages are mistranslated or taken out of context.",
-   "links": [{"label": "German facsimile: Part I (1700) and Part II (1742), Frankfurt University Library", "url": "https://sammlungen.ub.uni-frankfurt.de/freimann/content/titleinfo/409074"}, 
+   "links": [
+    {
+     "label": "German facsimile: Part I (1700) and Part II (1742), Frankfurt University Library",
+     "url": "https://sammlungen.ub.uni-frankfurt.de/freimann/content/titleinfo/409074"
+    },
     {
      "label": "2026 English edition, both parts (PDF, 15 MB)",
      "url": "https://pub-a60ee1ea5e0d4327b454e6ad5afd0294.r2.dev/Entdecktes-Judenthum%20-%20Paperback%20%2802032026%29.pdf"
@@ -6833,7 +6906,12 @@
   },
   {
    "id": "read-bauer",
-   "read": [{"id": "bauer-judenfrage-1843", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "bauer-judenfrage-1843",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-bauer.webp",
    "list": 40,
    "title": "Die Judenfrage (The Jewish Question)",
@@ -6859,7 +6937,12 @@
   },
   {
    "id": "read-marx",
-   "read": [{"id": "marx-on-the-jewish-question", "label": "Read in Forgotten Library"}],
+   "read": [
+    {
+     "id": "marx-on-the-jewish-question",
+     "label": "Read in Forgotten Library"
+    }
+   ],
    "cover": "assets/document-covers/read-marx.webp",
    "list": 41,
    "title": "Zur Judenfrage (On the Jewish Question)",
@@ -6884,7 +6967,12 @@
   },
   {
    "id": "read-wagner",
-   "read": [{"id": "wagner-judaism-in-music", "label": "Read in Forgotten Library"}],
+   "read": [
+    {
+     "id": "wagner-judaism-in-music",
+     "label": "Read in Forgotten Library"
+    }
+   ],
    "cover": "assets/document-covers/read-wagner.webp",
    "list": 42,
    "title": "Das Judenthum in der Musik (Jewishness in Music)",
@@ -6910,7 +6998,12 @@
   },
   {
    "id": "read-gougenot",
-   "read": [{"id": "gougenot-le-juif-1869", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "gougenot-le-juif-1869",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-gougenot.webp",
    "list": 43,
    "title": "Le Juif, le judaïsme et la judaïsation des peuples chrétiens",
@@ -6919,12 +7012,22 @@
    "by": "Roger Gougenot des Mousseaux",
    "shows": "A French Catholic writer argues that Jews, working with Freemasons, were weakening Christian nations.",
    "mind": "Alfred Rosenberg, later a Nazi official, translated it into German in 1921.",
-   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/bub_gb_rKSanAfQVowC"}],
+   "links": [
+    {
+     "label": "Edition facsimile and source",
+     "url": "https://archive.org/details/bub_gb_rKSanAfQVowC"
+    }
+   ],
    "missing": "An English translation circulates online. Its completeness and publication permissions were not verified."
   },
   {
    "id": "read-rohling",
-   "read": [{"id": "rohling-talmudjude-1876", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "rohling-talmudjude-1876",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-rohling.webp",
    "list": 44,
    "title": "Der Talmudjude (The Talmud Jew)",
@@ -6933,12 +7036,22 @@
    "by": "August Rohling",
    "shows": "A Catholic professor uses quotations to argue that the Talmud allows Jews to cheat or harm Christians.",
    "mind": "Rabbi Joseph Bloch publicly accused him of making up and misreading passages. Rohling sued him, then dropped the case in 1885 just before trial.",
-   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/dertalmudjude00rohl"}],
+   "links": [
+    {
+     "label": "Edition facsimile and source",
+     "url": "https://archive.org/details/dertalmudjude00rohl"
+    }
+   ],
    "missing": "An English edition exists, but a complete authorized public download was not verified."
   },
   {
    "id": "read-marr",
-   "read": [{"id": "marr-sieg-1879", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "marr-sieg-1879",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-marr.webp",
    "list": 45,
    "title": "Der Sieg des Judenthums über das Germanenthum",
@@ -6947,12 +7060,26 @@
    "by": "Wilhelm Marr",
    "shows": "Marr argues that Jews had already won a long struggle against the Germans. He frames it as a conflict between peoples, not religions.",
    "mind": "He helped make “antisemitism” a common word, and started the League of Antisemites the same year.",
-   "links": [{"label": "Edition facsimile and source", "url": "https://archive.org/details/dersiegdesjudent00marr_0"}],
+   "links": [
+    {
+     "label": "Edition facsimile and source",
+     "url": "https://archive.org/details/dersiegdesjudent00marr_0"
+    }
+   ],
    "missing": "An English translation circulates online. Authorization for the public download was not verified."
   },
   {
    "id": "read-drumont-france",
-   "read": [{"id": "drumont-france-1886-1", "label": "Lire le tome I"}, {"id": "drumont-france-1886-2", "label": "Lire le tome II"}],
+   "read": [
+    {
+     "id": "drumont-france-1886-1",
+     "label": "Lire le tome I"
+    },
+    {
+     "id": "drumont-france-1886-2",
+     "label": "Lire le tome II"
+    }
+   ],
    "cover": "assets/document-covers/read-drumont-france.webp",
    "list": 46,
    "title": "La France juive (Jewish France)",
@@ -6979,7 +7106,12 @@
    "by": "Édouard Drumont",
    "shows": "Drumont answers the people who criticized La France juive.",
    "mind": "Published the same year as the first book.",
-   "links": [{"label": "French edition (1886), Google Books", "url": "https://books.google.com/books?id=VXMaAAAAYAAJ&printsec=frontcover"}],
+   "links": [
+    {
+     "label": "French edition (1886), Google Books",
+     "url": "https://books.google.com/books?id=VXMaAAAAYAAJ&printsec=frontcover"
+    }
+   ],
    "missing": "No complete public English edition was verified."
   },
   {
@@ -6992,12 +7124,22 @@
    "by": "Henri Desportes",
    "shows": "A French priest argues that Jews killed Christians to use their blood, and lists cases he says prove it.",
    "mind": "The charge is known as the blood libel, and it is false. Popes rejected it from the 1200s on.",
-   "links": [{"label": "French second edition (1889), Google Books", "url": "https://books.google.com/books?id=r0EUAAAAYAAJ"}],
+   "links": [
+    {
+     "label": "French second edition (1889), Google Books",
+     "url": "https://books.google.com/books?id=r0EUAAAAYAAJ"
+    }
+   ],
    "missing": "An English edition exists, but a complete authorized public download was not verified."
   },
   {
    "id": "read-drumont-testament",
-   "read": [{"id": "drumont-testament-1891", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "drumont-testament-1891",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-drumont-testament.webp",
    "list": 49,
    "title": "Le testament d’un antisémite",
@@ -7011,7 +7153,16 @@
   },
   {
    "id": "read-chamberlain",
-   "read": [{"id": "chamberlain-foundations-1", "label": "Read Volume I in full"}, {"id": "chamberlain-foundations-2", "label": "Read Volume II in full"}],
+   "read": [
+    {
+     "id": "chamberlain-foundations-1",
+     "label": "Read Volume I in full"
+    },
+    {
+     "id": "chamberlain-foundations-2",
+     "label": "Read Volume II in full"
+    }
+   ],
    "cover": "assets/document-covers/read-chamberlain.webp",
    "list": 50,
    "title": "Foundations of the Nineteenth Century",
@@ -7033,7 +7184,12 @@
   },
   {
    "id": "read-protocols",
-   "read": [{"id": "protocols-1920-forgery", "label": "Read in Forgotten Library"}],
+   "read": [
+    {
+     "id": "protocols-1920-forgery",
+     "label": "Read in Forgotten Library"
+    }
+   ],
    "cover": "assets/document-covers/read-protocols.webp",
    "list": 51,
    "title": "The Protocols of the Elders of Zion",
@@ -7062,7 +7218,12 @@
   },
   {
    "id": "read-fritsch",
-   "read": [{"id": "fritsch-handbuch-1907", "label": "Read original text"}],
+   "read": [
+    {
+     "id": "fritsch-handbuch-1907",
+     "label": "Read original text"
+    }
+   ],
    "cover": "assets/document-covers/read-fritsch.webp",
    "list": 52,
    "title": "Handbuch der Judenfrage (Handbook of the Jewish Question)",
@@ -7076,7 +7237,12 @@
   },
   {
    "id": "read-world-unrest",
-      "read": [{"id": "cause-of-world-unrest-1920", "label": "Read the full 1920 edition here"}],
+   "read": [
+    {
+     "id": "cause-of-world-unrest-1920",
+     "label": "Read the full 1920 edition here"
+    }
+   ],
    "cover": "assets/document-covers/read-world-unrest.webp",
    "list": 53,
    "title": "The Cause of World Unrest",
@@ -7097,7 +7263,24 @@
   },
   {
    "id": "read-international-jew",
-      "read": [{"id": "dearborn-international-jew-1", "label": "Read Volume I in full"}, {"id": "dearborn-international-jew-2", "label": "Read Volume II in full"}, {"id": "dearborn-international-jew-3", "label": "Read Volume III in full"}, {"id": "dearborn-international-jew-4", "label": "Read Volume IV in full"}],
+   "read": [
+    {
+     "id": "dearborn-international-jew-1",
+     "label": "Read Volume I in full"
+    },
+    {
+     "id": "dearborn-international-jew-2",
+     "label": "Read Volume II in full"
+    },
+    {
+     "id": "dearborn-international-jew-3",
+     "label": "Read Volume III in full"
+    },
+    {
+     "id": "dearborn-international-jew-4",
+     "label": "Read Volume IV in full"
+    }
+   ],
    "cover": "assets/document-covers/read-international-jew.webp",
    "list": 54,
    "title": "The International Jew",
@@ -8194,7 +8377,68 @@
     "read-international-jew"
    ]
   },
-    {"id": "la-libre-parole", "title": "La Libre Parole", "year": 1892, "shelf": "jewish-writings", "cover": "assets/document-covers/la-libre-parole.webp", "by": "Édouard Drumont and the editors of La Libre Parole", "official": "French daily newspaper · 1892–1924", "shows": "Édouard Drumont founded this Paris daily in 1892. It became a platform for antisemitic campaigns and opposed Alfred Dreyfus during the Dreyfus Affair.", "mind": "RetroNews lists 11,499 issues, from August 27, 1892 to May 22, 1924. That is the archive’s stated coverage, not a verified complete run. The issues are in French.", "links": [{"label": "Browse 11,499 French issues (RetroNews / BnF)", "url": "https://www.retronews.fr/journaux/libre-parole"}, {"label": "Original French issue (Gallica / BnF)", "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1657075w"}, {"label": "Bibliographic record (BnF)", "url": "https://catalogue.bnf.fr/ark:/12148/cb328070581"}], "also": ["read-drumont-france", "read-world-unrest"]},
-    {"id": "der-sturmer", "title": "Der Stürmer", "year": 1923, "shelf": "jewish-writings", "cover": "assets/document-covers/der-sturmer.webp", "by": "Julius Streicher and the editors of Der Stürmer", "official": "German weekly newspaper · 1923–1945", "shows": "Julius Streicher founded this Nürnberg weekly in 1923. It used articles and cartoons to spread antisemitic propaganda. The paper ended in 1945.", "mind": "The online source below is one German issue, not the whole run. The University of Michigan lists microfilm holdings spanning 1923–1945. A complete online run or English translation is not verified.", "links": [{"label": "Digitized German issue (Kenyon College)", "url": "https://digital.kenyon.edu/bulmash/1210/"}, {"label": "1923–1945 microfilm holdings (University of Michigan)", "url": "https://guides.lib.umich.edu/c.php?g=282822&p=1884517"}, {"label": "History of the paper (German Historical Museum)", "url": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/die-zeitung-der-stuermer"}, {"label": "Julius Streicher biography (U.S. Holocaust Memorial Museum)", "url": "https://encyclopedia.ushmm.org/content/en/article/julius-streicher-biography"}], "also": ["read-world-unrest", "la-libre-parole", "read-international-jew"]}
+  {
+   "id": "la-libre-parole",
+   "title": "La Libre Parole",
+   "year": 1892,
+   "shelf": "jewish-writings",
+   "cover": "assets/document-covers/la-libre-parole.webp",
+   "by": "Édouard Drumont and the editors of La Libre Parole",
+   "official": "French daily newspaper · 1892–1924",
+   "shows": "Édouard Drumont founded this Paris daily in 1892. It became a platform for antisemitic campaigns and opposed Alfred Dreyfus during the Dreyfus Affair.",
+   "mind": "RetroNews lists 11,499 issues, from August 27, 1892 to May 22, 1924. That is the archive’s stated coverage, not a verified complete run. The issues are in French.",
+   "links": [
+    {
+     "label": "Browse 11,499 French issues (RetroNews / BnF)",
+     "url": "https://www.retronews.fr/journaux/libre-parole"
+    },
+    {
+     "label": "Original French issue (Gallica / BnF)",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1657075w"
+    },
+    {
+     "label": "Bibliographic record (BnF)",
+     "url": "https://catalogue.bnf.fr/ark:/12148/cb328070581"
+    }
+   ],
+   "also": [
+    "read-drumont-france",
+    "read-world-unrest"
+   ]
+  },
+  {
+   "id": "der-sturmer",
+   "title": "Der Stürmer",
+   "year": 1923,
+   "shelf": "jewish-writings",
+   "cover": "assets/document-covers/der-sturmer.webp",
+   "by": "Julius Streicher and the editors of Der Stürmer",
+   "official": "German weekly newspaper · 1923–1945",
+   "shows": "Julius Streicher founded this Nürnberg weekly in 1923. It used articles and cartoons to spread antisemitic propaganda. The paper ended in 1945.",
+   "mind": "The online source below is one German issue, not the whole run. The University of Michigan lists microfilm holdings spanning 1923–1945. A complete online run or English translation is not verified.",
+   "links": [
+    {
+     "label": "Digitized German issue (Kenyon College)",
+     "url": "https://digital.kenyon.edu/bulmash/1210/"
+    },
+    {
+     "label": "1923–1945 microfilm holdings (University of Michigan)",
+     "url": "https://guides.lib.umich.edu/c.php?g=282822&p=1884517"
+    },
+    {
+     "label": "History of the paper (German Historical Museum)",
+     "url": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/die-zeitung-der-stuermer"
+    },
+    {
+     "label": "Julius Streicher biography (U.S. Holocaust Memorial Museum)",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/julius-streicher-biography"
+    }
+   ],
+   "also": [
+    "read-world-unrest",
+    "la-libre-parole",
+    "read-international-jew"
+   ]
+  }
  ]
 }
