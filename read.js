@@ -1,7 +1,8 @@
 // The reading page. Addresses look like read.html#read/<book>/<page>/<note>/<panel>?find=words&m=0
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
-import {openBook} from './book-load.js?v=9';
+import {openBook} from './book-load.js?v=10-offline';
+import {getSaved} from './offline-store.js?v=1';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=13';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
@@ -15,6 +16,14 @@ const quote = s => '“' + s + '”';
 const years = y => Number.isFinite(y) ? (y < 0 ? -y + ' BCE' : String(y)) : '';
 const address = (id, page, rest = '') => '#read/' + id + '/' + page + rest;
 const preview = /preview/i.test(location.pathname);
+const offlineMode = new URLSearchParams(location.search).get('offline') === '1';
+let expiryTimer, lastSaved;
+function watchExpiry(until) {
+  clearTimeout(expiryTimer);
+  expiryTimer=setTimeout(()=>{loaded=null; route();}, Math.max(0,until-Date.now())+20);
+}
+document.addEventListener('visibilitychange',()=>{if(offlineMode&&!document.hidden)route();});
+addEventListener('pageshow', e=>{if(offlineMode&&e.persisted)route();});
 $('previewTag').hidden = !preview;
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
@@ -27,9 +36,9 @@ const getExtras = once(async () => {
   return {bookCover: covers.bookCover, editions: editions.bookEditions, cards: notes.cards, plates: plates.plates, figures: figures.editionFigures, gallery: gallery.editionGallery, pdfButton: pdf.pdfButton};
 });
 let loaded = null; // {id, data}
-function load(book) {
+function load(book, saved) {
   if (loaded?.id === book.id) return loaded.data;
-  const data = openBook(book);
+  const data = openBook(book, saved);
   loaded = {id: book.id, data};
   data.full.catch(() => { if (loaded?.data === data) loaded = null; });
   return data;
@@ -100,6 +109,7 @@ let book = null, page = 1, data = null, extras = null;
 async function openMore(part) {
   if (!book || !data) return;
   const b = book, body = openSheet('Book details and downloads');
+  if(offlineMode){body.append(el('h2','',b.title),el('p','r-said','This is your saved text. Reconnect and open the regular reader for pictures and downloads.'));return;}
   body.append(el('h2', '', b.title), el('div', 'by', [b.author, years(b.year)].filter(Boolean).join(' · ')));
   const wait = el('p', 'r-said', 'Loading…'); body.append(wait);
   let x, whole; try { [x, whole] = await Promise.all([getExtras(), data.full]); } catch { wait.textContent = 'The details could not load. Close this and try again.'; return; }
@@ -179,6 +189,7 @@ $('sheet').addEventListener('click', e => { const a = e.target.closest('a[href^=
 
 // ---- where Back goes: the search results, or the page that sent the reader here
 function setBack(id) {
+  if (offlineMode) { $('back').href='./offline.html'; $('backLabel').textContent='Offline Library'; return; }
   let list = null; try { const r = JSON.parse(sessionStorage.getItem('fl-return') || 'null'); if (r?.book === id && /^(?:#search|notes\.html)/.test(r.list)) list = r; } catch {}
   // An old-style link passes through index.html, which notes the page it was on.
   const pageOf = s => { try { const u = new URL(s); return u.origin === location.origin ? u.pathname.split('/').pop() || 'index.html' : ''; } catch { return ''; } };
@@ -239,15 +250,24 @@ async function route() {
   if (book?.id !== id) { $('body').replaceChildren(); $('head').hidden = $('rBar').hidden = $('end').hidden = true; $('wait').hidden = false; $('wait').textContent = 'Opening book…'; $('openFind').disabled = $('openMore').disabled = true; $('rName').textContent = ''; book = data = null; }
   $('related').hidden = true; $('findBar').hidden = !query; root.classList.toggle('finding', !!query); setBack(id);
   let b, d, x, section;
-  try { b = await findBook(id); } catch (e) { if (mine === turn) failed(e.message + '. '); return; }
+  let saved;
+  try {
+    if (offlineMode) {
+      saved = await getSaved(id);
+      if (mine !== turn) return;
+      if (!saved) { loaded = book = data = null; $('rName').textContent=''; $('head').hidden=$('rBar').hidden=$('end').hidden=true; $('openFind').disabled=$('openMore').disabled=true; failed('This offline copy expired or was removed. ', false); $('wait').lastElementChild.href='./offline.html'; return; }
+      if(lastSaved !== saved.saved){loaded=null;lastSaved=saved.saved;}
+      b=saved.book; watchExpiry(saved.expires);
+    } else b = await findBook(id);
+  } catch (e) { if (mine === turn) failed(e.message + '. '); return; }
   if (mine !== turn) return;
   if (!b) { document.title = 'Book not found · The Forgotten Library'; failed('That book isn’t in the library. ', false); return; }
   $('rName').textContent = b.title; document.title = (preview ? 'PREVIEW · ' : '') + b.title + ' · The Forgotten Library';
   let total, want, pics;
   try {
-    const coming = getPictures(b); d = load(b); await d.known; total = d.total; want = Math.max(1, Math.min(total, Math.floor(Number(number)) || 1));
+    const coming = offlineMode ? Promise.resolve(null) : getPictures(b); d = load(b, saved?.files); await d.known; total = d.total; want = Math.max(1, Math.min(total, Math.floor(Number(number)) || 1));
     if (book?.id === id && !d.whole) $('pageLabel').textContent = 'Opening page ' + want + '…';
-    section = await d.section(want); if (note) x = await getExtras();
+    section = await d.section(want); if (note && !offlineMode) x = await getExtras();
     // The list of pictures is small. Wait for it briefly so the page does not jump, and go on without it if it is slow.
     pics = await Promise.race([coming, new Promise(r => setTimeout(r, 2500, null))]);
   } catch (e) { if (mine === turn) failed(e.message + ' '); return; }
@@ -256,7 +276,7 @@ async function route() {
   let passage = null, found = null;
   if (query) found = findInSection(section, query);
   const list = blocks(section, d.width, found?.ranges), plain = list.slice();
-  const card = note && x.cards.find(c => c.book === id && c.id === note && c.section === page);
+  const card = note && x?.cards.find(c => c.book === id && c.id === note && c.section === page);
   if (card) {
     const parts = section.split(/\r?\n\s*\r?\n/), p = parts[card.paragraph];
     if (p?.replace(/\s+/g, ' ').includes(card.anchor)) {
@@ -268,7 +288,8 @@ async function route() {
   }
   body.replaceChildren(...list); $('wait').hidden = true;
   if (pics) addPictures(id, pics, page, plain);
-  $('head').hidden = page !== 1; if (page === 1) drawHead(b);
+  $('head').hidden = page !== 1; if (page === 1 && !offlineMode) drawHead(b);
+  if (offlineMode) { $('endHome').href = './offline.html'; if(page===1)$('head').replaceChildren(el('h1','',b.title),el('div','by',b.author||'')); }
   if ($('part').options.length !== total) $('part').replaceChildren(...Array.from({length: total}, (_, i) => new Option('Page ' + (i + 1) + ' of ' + total, i + 1)));
   $('part').value = page; $('part').disabled = total === 1; $('pageLabel').textContent = 'Page ' + page + ' of ' + total; $('line').style.width = 100 * page / total + '%';
   $('prev').disabled = page === 1; $('next').disabled = page === total; $('rBar').hidden = $('end').hidden = false;
@@ -283,7 +304,7 @@ async function route() {
   else scrollTo(0, 0);
   still = scrollY;
   if (panel === 'illustrations') openMore('pictures'); else if (panel === 'find') openFind(query);
-  getExtras().catch(() => {});
+  if(!offlineMode)getExtras().catch(() => {});
 }
 // "Done" keeps the reader's place instead of jumping to the top of the page.
 $('findDone').onclick = e => {
