@@ -2,7 +2,7 @@
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
 import {openBook} from './book-load.js?v=10-offline';
-import {getSaved} from './offline-store.js?v=1';
+import {getSaved} from './offline-store.js?v=2';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=13';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';

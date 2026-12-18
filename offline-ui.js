@@ -1,5 +1,5 @@
 import {getLibrary,findBook} from './library.js?v=1';
-import {saveBook,removeSaved,sweep} from './offline-store.js?v=1';
+import {saveBook,removeSaved,sweep} from './offline-store.js?v=2';
 const $ = id => document.getElementById(id);
 const e = (tag,text) => {const x=document.createElement(tag); if(text!=null)x.textContent=text; return x;};
 const makeButton = (name,fn) => {const x=e('button',name);x.type='button';x.className='btn btn-more';x.onclick=fn;return x;};
@@ -7,7 +7,8 @@ const say = text => {$('message').textContent=text;};
 $('preview').hidden = !/preview/i.test(location.pathname);
 const ready = (async()=>{
   if (!('serviceWorker' in navigator)) throw Error('Offline reading is not supported in this browser.');
-  await navigator.serviceWorker.register('./offline-worker.js');
+  if (!navigator.serviceWorker.controller) await navigator.serviceWorker.register('./offline-worker.js');
+  else if (navigator.onLine) navigator.serviceWorker.register('./offline-worker.js').catch(()=>{});
   await Promise.race([navigator.serviceWorker.ready, new Promise((_,bad)=>setTimeout(()=>bad(Error('The offline reader could not finish setup. Reload while connected.')),20000))]);
 })();
 ready.catch(e=>say(e.message));

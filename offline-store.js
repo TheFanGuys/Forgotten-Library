@@ -49,8 +49,8 @@ export function getSaved(id) {
   });
 }
 export function removeSaved(id) {return transaction('readwrite', s => {s.delete(String(id));});}
-async function download(id, name, remaining) {
-  if (!/^[a-zA-Z0-9._-]+\.gz$/.test(name)) throw Error('This edition has an unsupported text file.');
+async function download(id, name, remaining, first) {
+  if (!/^[a-zA-Z0-9._-]+\.gz(?:\.part-\d+)?$/.test(name)) throw Error('This edition has an unsupported text file.');
   for (const url of bookUrls(id, name)) {
     const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 45000);
     try {
@@ -66,7 +66,7 @@ async function download(id, name, remaining) {
       }
       const blob = new Blob(chunks);
       const magic = new Uint8Array(await blob.slice(0,2).arrayBuffer());
-      if (magic[0] === 31 && magic[1] === 139) return blob;
+      if (blob.size && (!first || (magic[0] === 31 && magic[1] === 139))) return blob;
     } catch (e) {if (e.message === 'This book is too large to save.') throw e;}
     finally {clearTimeout(timer);}
   }
@@ -78,8 +78,8 @@ export async function saveBook(book) {
   const id = String(book.id);
   const names = book.parts?.length ? book.parts : ['pg' + id + '.txt.gz'];
   const files = {}; let bytes = 0;
-  for (const name of names) {
-    files[name] = await download(id, name, BOOK_LIMIT - bytes); bytes += files[name].size;
+  for (const [i, name] of names.entries()) {
+    files[name] = await download(id, name, BOOK_LIMIT - bytes, i === 0); bytes += files[name].size;
   }
   const saved = Date.now(), expires = saved + retention, row = {id, book:{...book,id}, files, saved, expires, bytes};
   await transaction('readwrite', (s, set, stop) => {
