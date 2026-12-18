@@ -13,6 +13,7 @@ const SECTIONS=[
   ['land','Land, food and roads','#a2c4a4'],
   ['cities','Cities and poverty','#d0b376'],
   ['schools','Schools','#8fb4e0'],
+  ['engineering','Energy and engineering','#a2c4a4'],
   ['harm','Studies that did harm','#c98080']
 ];
 const sectionOf=r=>SECTIONS.find(s=>s[1]===r.shelf);
@@ -78,7 +79,7 @@ function renderRows(){
   $('rows').replaceChildren();
   const start=()=>addRow('Reports that changed the rules',START.map(id=>byId.get(id)).filter(Boolean),{id:'start',big:true,notes:true,kick:'Start here',tagline:'One study, and what was different afterward.'});
   const few=()=>addRow('Powerful, but not well known',little(),{id:'little-known',tagline:countOf(little())+' most people have never heard of.'});
-  mixForgottenRows('studies',SECTIONS.map(([id,label])=>()=>{const l=inSection(label);addRow(label,l,{id,tagline:id==='harm'?'Influential and wrong. They are here because they shaped real laws.':countOf(l)})}),pickedRow,[start,few]);
+  mixForgottenRows('studies',SECTIONS.map(([id,label])=>()=>{const l=inSection(label);addRow(label,l,{id,tagline:id==='harm'?'Historical examples of discredited claims and prejudice.':countOf(l)})}),pickedRow,[start,few]);
 }
 
 // ---- sheets
@@ -108,7 +109,7 @@ function openEntry(r,why){
   const body=el('div','d-body'),a=el('div','actions');
   const gut=/gutenberg\.org/.test(r.source);
   if(r.internal){const n=link('',r.internal,'btn btn-play');n.innerHTML=PLAY+'Read now';a.append(n)}
-  const src=r.source&&link(r.sourceName?'Read the full PDF':r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
+  const src=r.source&&link(r.internal&&r.licenseUrl?'Original source':r.sourceName?'Read the full PDF':r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
     body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${r.sourceName||(gut?'Project Gutenberg':'the Internet Archive')}.`));
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   for(const [label,text,cls] of [['What it found',r.found,'why'],['What it changed',r.changed,'why changed'],['What critics say',r.debate,'why debate']])if(text){const w=el('div',cls);w.append(el('b',null,label==='What it found'&&harm(r)?'What it claimed':label),document.createTextNode(text));body.append(w)}
@@ -116,7 +117,7 @@ function openEntry(r,why){
   const f=el('dl','facts'),fact=(k,v)=>{if(!v)return;const d=el('dd');d.append(v);f.append(el('dt',null,k),d)};
   if(r.title!==r.known)fact('Full title',r.title);fact('By',r.author);fact('Year',String(r.year));
   const sec=sectionOf(r);if(sec){const s=el('a',null,r.shelf);s.href='#'+sec[0];s.onclick=e=>{e.preventDefault();goSection(sec[0])};fact('Shelf',s)}
-  if(r.licenseUrl){fact('Edition',r.license);fact('License',link('CC BY-NC-ND 4.0',r.licenseUrl,''))}
+  if(r.licenseUrl){fact('Edition',r.license);fact('License',link(r.licenseName||'CC BY-NC-ND 4.0',r.licenseUrl,''))}
   body.append(f);
   const near=inSection(r.shelf).filter(x=>x!==r);
   if(near.length){const g=el('div','grid');g.append(...near.map(x=>card(x)));body.append(el('h3',null,'More like this'),g)}
