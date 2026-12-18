@@ -939,5 +939,18 @@
   "internal": "./books/inside-the-antisemitic-mind-2017.pdf",
   "license": "© 2017 Brandeis University. Brandeis University Press. Original PDF, unchanged.",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+ },
+ {
+  "id": "amnesty-apartheid-2022",
+  "title": "Israel’s Apartheid Against Palestinians: Cruel System of Domination and Crime Against Humanity",
+  "known": "Israel’s Apartheid Against Palestinians",
+  "year": 2022,
+  "author": "Amnesty International",
+  "shelf": "Race and civil rights",
+  "found": "Amnesty International examines land ownership, movement restrictions and legal status. It argues that the policies it documents amount to apartheid under international law.",
+  "source": "https://www.amnesty.org/en/wp-content/uploads/2022/02/MDE1551412022ENGLISH.pdf",
+  "sourceName": "Amnesty International",
+  "license": "© Amnesty International 2022. MDE 15/5141/2022. The license excludes separately credited third-party material.",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
  }
 ]
