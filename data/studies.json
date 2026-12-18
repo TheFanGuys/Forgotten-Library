@@ -952,5 +952,23 @@
   "sourceName": "Amnesty International",
   "license": "© Amnesty International 2022. MDE 15/5141/2022. The license excludes separately credited third-party material.",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+ },
+ {
+  "id": "handel-dayan-2017",
+  "title": "Multilayered Surveillance in Israel/Palestine: Dialectics of Inclusive Exclusion",
+  "known": "Multilayered Surveillance in Israel/Palestine",
+  "author": "Ariel Handel and Hilla Dayan",
+  "year": 2017,
+  "shelf": "Race and civil rights",
+  "found": "Handel and Dayan examine how surveillance affects Palestinians, Jewish Israeli citizens and supporters of Israel abroad. They argue that the same system can exclude some people while drawing others into political life.",
+  "source": "https://ojs.library.queensu.ca/index.php/surveillance-and-society/article/view/6643",
+  "internal": "./books/handel-dayan-2017.pdf",
+  "cover": {
+   "path": "./assets/studies/handel-dayan-2017.webp",
+   "kind": "title page",
+   "original": true
+  },
+  "license": "© 2017 Ariel Handel and Hilla Dayan. Surveillance & Society 15(3/4), pp. 471–476. Original PDF, unchanged.",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
  }
 ]
