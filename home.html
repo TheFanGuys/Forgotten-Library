@@ -13,17 +13,19 @@
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
 <link rel="modulepreload" href="./jacket.js?v=1">
+<link rel="stylesheet" href="./library-nav.css?v=1">
+<script src="./browse-data.js?v=1"></script>
 </head>
 <body>
 <header class="top" id="top"><div class="bar">
   <a class="logo" href="./home.html">Forgotten Library<small>Old books, streaming</small></a>
-  <nav class="nav"><button id="surpriseNav" type="button">Surprise me</button><a href="#rows">Shelves</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies</a><a href="./notes.html">Notes</a><a href="./offline.html">Offline</a></nav>
+  <nav class="library-nav" aria-label="Library"><a href="./home.html" aria-current="page">Home</a><a href="./categories.html">All Categories</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies</a><a href="./notes.html">Notes</a><a href="./offline.html">Offline Library</a></nav>
   <span class="spacer"></span>
   <button class="icon-btn" id="openSearch" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
-<div class="chips" id="chips"><button class="chip chip-hot" id="surpriseChip" type="button">Surprise me</button><a class="chip" href="#rows">Shelves</a><a class="chip" href="./documents.html">Documents</a><a class="chip" href="./censored.html">Censored</a><a class="chip" href="./treaties.html">Treaties</a><a class="chip" href="./studies.html">Studies</a><a class="chip" href="./notes.html">Notes &amp; pictures</a><a class="chip" href="./offline.html">Offline Library</a></div>
 </header>
 
 <section class="hero" id="hero" aria-label="Featured book"></section>
+<div class="page-actions" aria-label="On this page"><button id="surpriseNav" type="button">Surprise me</button></div>
 <main id="rows"></main>
 <footer class="foot"><div class="links"><a href="./documents.html">Documents</a><a href="./censored.html">Censored &amp; Controversial</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies that changed things</a><a href="./notes.html">Research notes and pictures</a><a href="https://www.gutenberg.org/">Project Gutenberg</a></div>Texts from Project Gutenberg and credited archives. Original covers from the Internet Archive.</footer>
 
@@ -58,7 +60,7 @@ let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
 
 // Shelf names: fold spelling variants together for display only (catalog unchanged).
-const fold={'fine arts':'Fine Arts','world history':'World History','ancient civilizations':'Ancient Civilizations','government & law':'Government & Law','government and law':'Government & Law','astronomy':'Astronomy & Mathematics','astronomy and mathematics':'Astronomy & Mathematics','botany':'Botany & Gardening','gardening':'Botany & Gardening','horticulture':'Botany & Gardening','botanical medicine':'Medicine','earth science':'Natural History','zoology':'Natural History','schools':'Education','physics and chemistry':'Science','religion':'Christianity & Religion','christianity':'Christianity & Religion','strategy':'Strategy & War','printing':'Arts and crafts','treaties':'Government & Law'};
+const fold=window.LibraryBrowse.fold;
 const shelfOf=b=>fold[(b.subject||'').toLowerCase()]||b.subject||'Other';
 
 const BIBLE={id:'bible',title:'The Holy Bible',author:'King James Version',external:'https://www.gutenberg.org/ebooks/10',synopsis:'The Old Testament traces creation, the history of Israel, and its law, poetry, and prophets. The New Testament recounts the life and teachings of Jesus, follows the early church, and includes letters to Christian communities.'};
@@ -66,7 +68,7 @@ const cover=b=>covers.get(b.id)||null;
 const isOriginal=b=>!!covers.get(b.id)?.original;
 const coverBadge=b=>covers.get(b.id).titlePage?'ORIGINAL TITLE PAGE':'ORIGINAL COVER';
 // The timeline. Each era runs from its first year up to the next one's.
-const ERAS=[['ancient','Ancient world',-Infinity,'Before 500'],['medieval','Medieval',500,'500–1499'],['early-modern','Early modern',1500,'1500–1699'],['enlightenment','Enlightenment',1700,'1700–1799'],['industrial','Industrial age',1800,'1800–1899'],['early-20th','Early 20th century',1900,'1900–1919'],['modern','1920 and later',1920,'Newer reports and studies']].map(([id,label,from,years],i)=>({id,label,from,years,art:i<6?`./assets/era-${i}.webp`:''}));
+const ERAS=window.LibraryBrowse.eras.map(([id,label,from,years],i)=>({id,label,from,years,art:i<6?`./assets/era-${i}.webp`:''}));
 const eraOf=b=>Number.isFinite(b.year)?ERAS.findLast(e=>b.year>=e.from):null;
 const eraBooks=e=>catalog.filter(b=>eraOf(b)===e).sort((a,b)=>a.year-b.year);
 const openEra=e=>openShelf(e.label,eraBooks(e),e.years+' · oldest first · ');
@@ -292,10 +294,10 @@ function openShelf(title,books,lead=''){
   sheetShell();
   const body=el('div','d-body');body.style.paddingTop='46px';
   const h=el('h2',null,title);h.style.cssText='font:700 26px/1.1 var(--serif);margin:0 0 4px';body.append(h);
-  body.append(el('div','meta',`${lead}${books.length.toLocaleString()} books · ${books.filter(isOriginal).length} with original covers`));
+  body.append(el('div','meta',`${lead}${books.length.toLocaleString()} books · ${books.filter(x=>isOriginal(Array.isArray(x)?x[0]:x)).length} with original covers`));
   const g=el('div','grid');g.style.marginTop='16px';
   let n=0;const io2=new IntersectionObserver(e=>{if(e[0].isIntersecting)more()},{root:sheet,rootMargin:'400px'});
-  const more=()=>{books.slice(n,n+48).forEach(b=>g.append(card(b)));n+=48;if(n>=books.length)io2.disconnect()};
+  const more=()=>{books.slice(n,n+48).forEach(b=>g.append(Array.isArray(b)?card(b[0],{note:b[1]}):card(b)));n+=48;if(n>=books.length)io2.disconnect()};
   const sentinel=el('div');body.append(g,sentinel);sheet.append(body);more();io2.observe(sentinel);
 }
 
@@ -304,7 +306,7 @@ function surprise(){
   const pool=catalog.filter(isOriginal);const b=pool[Math.floor(Math.random()*pool.length)];
   openBook(b);sheet.querySelector('.d-cover')?.classList.add('surprise-spin');
 }
-$('surpriseChip').onclick=surprise;$('surpriseNav').onclick=surprise;
+$('surpriseNav').onclick=surprise;
 
 // ---- search
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -388,6 +390,11 @@ renderHero();renderRows();getSynopses();
 function fromHash(){
   const m=location.hash.match(/^#book\/([\w-]+)/);if(m&&byId.get(m[1])){openBook(byId.get(m[1]));return}
   const cut=location.hash.indexOf('?'),p=new URLSearchParams(cut<0?'':location.hash.slice(cut+1));
+  if(location.hash.startsWith('#collection?')){
+    const key=p.get('id'),path=readingPaths.find(x=>x.key===key),collection=collections.find(x=>x.key===key);
+    if(path)openShelf(path.title,pathItems(path));else if(collection)openShelf(collection.title,collection.books.map(([id])=>byId.get(id)).filter(Boolean));
+    return;
+  }
   if(location.hash.startsWith('#shelf')){ // home.html#shelf?name=Government & Law
     const books=catalog.filter(b=>shelfOf(b)===p.get('name'));if(books.length)openShelf(p.get('name'),coversFirst(books));return;
   }

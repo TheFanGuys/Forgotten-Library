@@ -4,31 +4,7 @@ const $=id=>document.getElementById(id);
 const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
 if(/preview/i.test(location.pathname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title}
 // id, name, color, one line about it
-const SHELVES=[
-  ['sept11','9/11','#c9a0a0','The official reports, and the independent groups that question them.'],
-  ['covid','COVID and the pandemic drills','#9fc3a6','The practice runs before 2020, and the fight over what happened.'],
-  ['global','Global plans and big meetings','#a5b4d8','The UN, the World Economic Forum and others, in their own words.'],
-  ['found','Foundations and private power','#c2a878','Rockefeller, Carnegie, Ford, Gates, Soros: what they paid for, and who pushed back.'],
-  ['spy','Spying and secret programs','#b1a3d2','What agencies did when no one was looking.'],
-  ['wikileaks','WikiLeaks','#c9a56b','What the site published, what it showed, and what people dispute.'],
-  ['war','War and foreign policy','#cb9269','How the decisions were really made.'],
-  ['russia','The Russian Revolution','#c98a6b','From every side: the Tsar’s family, the Bolsheviks, the generals, the spies and the prisoners.'],
-  ['zion','Zionism and Palestine','#8fc1bd','The arguments from 1885 to 1930, from Jews, Arabs, Britain and Congress.'],
-  ['faiths','Christians and Jews: the old debate','#c4b08a','Both sides, from the 100s to the 1600s.'],
-  ['jewish-writings','Writings about Jews, 1543 to 1945','#a98f8f','In the order they came out: what each one says, and what happened after.'],
-  ['epstein','The Epstein case','#b59ac0','The deal, the jail, the files, and what each side says about them.'],
-  ['hunter','Hunter Biden','#89b0a8','The reports, the court cases and the testimony, from both parties.'],
-  ['wh','Presidents and Congress','#8fb4e0','Scandals and investigations, with how each one ended.'],
-  ['body','Experiments on people','#d69596','And the rules that came out of them.'],
-  ['med','Medicine and drugs','#98bdd0','What was found, and what was left out.'],
-  ['corp','Companies and what they knew','#e4bf77','Their own papers, mostly released by courts.'],
-  ['money','Money and banks','#a2c4a4','Warnings, crashes and hidden accounts.'],
-  ['safe','Disasters and safety','#c98080','Most had warnings.'],
-  ['rights','Rights, police and justice','#d0b376','Official findings on people who were failed.'],
-  ['atro','Atrocities on the record','#a9a4a0','Evidence gathered so no one could deny it.'],
-  ['mind','Famous studies, tested again','#9cc7bd','Some held up. Some did not.'],
-  ['ufo','UFO files','#8fd0c8','What the government has released.']
-];
+const SHELVES=window.LibraryBrowse.documents;
 const START=['doc-1','doc-3','doc-2','doc-4','doc-10','doc-101','doc-31','doc-125','sept11-nist7','sept11-uaf7','global-21','global-2030','covid-event201'];
 const shelfOf=d=>SHELVES.find(s=>s[0]===d.shelf),norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
 const count=n=>n+(n===1?' document':' documents'),longDate=s=>new Date(s+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
@@ -114,11 +90,11 @@ function runSearch(){
 }
 let wait;$('q').oninput=()=>{clearTimeout(wait);wait=setTimeout(runSearch,120)};$('q').onkeydown=e=>{if(e.key==='Enter')$('q').blur()};$('openSearch').onclick=openSearch;$('closeSearch').onclick=closeSearch;
 const top_=$('top'),onScroll=()=>top_.classList.toggle('solid',scrollY>20);addEventListener('scroll',onScroll,{passive:true});onScroll();
-function fromHash(){const h=location.hash.slice(1),id=h==='hatred'?'jewish-writings':h;if(!id)return;if(byId.has(id))openDoc(byId.get(id));else if($(id)?.matches('.row'))goTo(id)}
+function fromHash(){const h=location.hash.slice(1),legacy=window.ForgottenRows.documents.find(r=>'picked-'+norm(r.title).replace(/ /g,'-')===h),id=legacy?window.LibraryBrowse.pickedId('documents',legacy):h==='hatred'?'jewish-writings':h;if(!id)return;if(byId.has(id))openDoc(byId.get(id));else if($(id)?.matches('.row'))goTo(id)}
 try{
   const res=await fetch('./data/documents.json',{cache:'no-cache'});if(!res.ok)throw Error('documents');({news,documents:docs}=await res.json());
   byId=new Map([...news,...docs].map(d=>[d.id,d]));for(const d of byId.values()){d._t=norm(d.title+' '+(d.official||''));d._x=norm([d.year||d.date,d.by,d.independent?'independent':'',d.shows,d.mind,d.where,d.status,d.id==='farm-bill-2026'?'Chinese farm land AFIDA CFIUS':'',shelfOf(d)?.[1],...(d.points||[])].join(' '))}
   $('rows').replaceChildren();addNews();const start=()=>addRow('start','Start with these',START.map(i=>byId.get(i)).filter(Boolean),'Some of the most asked about.',{big:true,kick:'The collection'});
-  mixForgottenRows('documents',SHELVES.map(([id,name,,line])=>()=>addRow(id,name,inShelf(id),line)),r=>addRow('picked-'+norm(r.title).replace(/ /g,'-'),r.title,r.picks.map(([id,note])=>[byId.get(id),note]).filter(([d])=>d),r.tagline,{big:r.big,kick:r.big?'Hand-picked':undefined}),[start]);
+  mixForgottenRows('documents',SHELVES.map(([id,name,,line])=>()=>addRow(id,name,inShelf(id),line)),r=>addRow(window.LibraryBrowse.pickedId('documents',r),r.title,r.picks.map(([id,note])=>[byId.get(id),note]).filter(([d])=>d),r.tagline,{big:r.big,kick:r.big?'Hand-picked':undefined}),[start]);
   document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go[b.dataset.go]());fromHash();addEventListener('hashchange',fromHash);
 }catch(e){console.error(e);$('rows').replaceChildren(el('p','empty','The documents could not load. Check your connection and reload.'))}

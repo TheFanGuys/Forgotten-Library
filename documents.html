@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="./treaties.css?v=5">
 <noscript><style>.hero,.chips,#openSearch,.nav button{display:none!important}main{padding-top:90px}</style></noscript>
 <link rel="stylesheet" href="./documents.css?v=3">
-<link rel="modulepreload" href="./documents.js?v=15-save">
+<link rel="modulepreload" href="./documents.js?v=15-save-nav1">
 <link rel="modulepreload" href="./library.js?v=1">
 <style>
 .news-art{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:9px;margin-bottom:16px}
@@ -21,17 +21,19 @@
 .news-card .go{margin-top:auto;padding-top:14px}
 .doc-sheet>.news-art{max-width:64ch}
 </style>
+<link rel="stylesheet" href="./library-nav.css?v=1">
+<script src="./browse-data.js?v=1"></script>
 </head>
 <body>
 <header class="top" id="top"><div class="bar">
   <a class="logo" href="./home.html">Forgotten Library<small>Documents</small></a>
-  <nav class="nav"><a href="./home.html">Home</a><button data-go="news" type="button">In the News</button><button data-go="subjects" type="button">Subjects</button><a href="./studies.html">Studies</a><a href="./treaties.html">Treaties</a><a href="./censored.html">Censored</a><a href="./offline.html">Offline Library</a></nav>
+  <nav class="library-nav" aria-label="Library"><a href="./home.html">Home</a><a href="./categories.html">All Categories</a><a href="./documents.html" aria-current="page">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies</a><a href="./notes.html">Notes</a><a href="./offline.html">Offline Library</a></nav>
   <span class="spacer"></span>
   <button class="icon-btn" id="openSearch" type="button" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
-<div class="chips"><a class="chip" href="./offline.html">Offline Library</a><a class="chip" href="./home.html">Home</a><button class="chip chip-hot" data-go="news" type="button">In the News</button><button class="chip" data-go="subjects" type="button">Subjects</button><a class="chip" href="./studies.html">Studies</a><a class="chip" href="./treaties.html">Treaties</a><a class="chip" href="./censored.html">Censored</a></div>
 </header>
 <main class="doc-main">
 <div class="intro"><h1>Documents</h1><p>Secret files, investigations, hearings and court rulings. Read the real thing and decide for yourself. Official reports and the independent groups that question them sit side by side.</p></div>
+<div class="page-actions" aria-label="On this page"><button data-go="news" type="button">In the News</button><button data-go="subjects" type="button">Subjects</button></div>
 <div id="rows"><p class="empty" id="loading">Opening the files…</p></div>
 <noscript><div class="intro"><p>Turn on JavaScript to browse the documents.</p></div></noscript>
 </main>
@@ -45,6 +47,6 @@
 </section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <script src="./shelf-order.js?v=3"></script><script src="./section-rows.js?v=6"></script>
-<script type="module" src="./documents.js?v=15-save"></script>
+<script type="module" src="./documents.js?v=15-save-nav1"></script>
 </body>
 </html>

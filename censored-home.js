@@ -102,7 +102,7 @@ const school=all.filter(b=>/^school removals/i.test(b.sub));
 function renderRows(){
   rowsEl.innerHTML='';
   addRow('My list',myList(),{id:'my-list'});
-  const changed=()=>addRow('What changed between editions?',['doctor-zhivago','cia-cult-of-intelligence','snepp-decent-interval','wright-spycatcher','pentagon-papers','permanent-record','school-index-23484801'].map(id=>byId.get(id)).filter(Boolean),{big:true,notes:true,kick:'Start here',tagline:'Some books were smuggled, some went to court, and some had pages cut before they reached the shelf.'});
+  const changed=()=>addRow('What changed between editions?',['doctor-zhivago','cia-cult-of-intelligence','snepp-decent-interval','wright-spycatcher','pentagon-papers','permanent-record','school-index-23484801'].map(id=>byId.get(id)).filter(Boolean),{id:'edition-changes',big:true,notes:true,kick:'Start here',tagline:'Some books were smuggled, some went to court, and some had pages cut before they reached the shelf.'});
   const rest=[];
   rest.push(()=>addRow('Read free, right here',mix(all.filter(b=>b.read.length),1),{tagline:'The full book opens in our reader.'}));
   rest.push(()=>addRow('Top 10 removed from schools',school.filter(b=>b.removed).sort((a,b)=>b.removed-a.removed||a.title.localeCompare(b.title)).slice(0,10),{top10:true,tagline:'By number of school systems that pulled them, from PEN America’s 2024–25 index. Ties are in title order.'}));
@@ -111,7 +111,7 @@ function renderRows(){
   rest.push(()=>addRow('Censorship records',mix(bans.filter(b=>!school.includes(b)),3),{tagline:'Banned, seized, burned or taken to court.'}));
   rest.push(()=>addBillboard('School shelves',`${school.length} books pulled from schools`,'Titles removed during the 2024–25 school year, from PEN America’s index.',shuffle(school,day+4)));
   [...rooms].filter(([r])=>r!=='Censorship records').sort((a,b)=>b[1].length-a[1].length).forEach(([room,list],i)=>rest.push(()=>addRow(room,mix(list,10+i),{big:i%5===2,kick:i%5===2?'Shelf spotlight':undefined,tagline:i%5===2?`${list.length} books`:undefined})));
-  mixForgottenRows('censored',rest,r=>addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:new Map(r.picks)}),[changed]);
+  mixForgottenRows('censored',rest,r=>addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{id:window.LibraryBrowse.pickedId('censored',r),big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:new Map(r.picks)}),[changed]);
 }
 
 // ---- sheets
@@ -237,7 +237,20 @@ function runSearch(){
 
 // ---- header, links to one entry (censored.html#id)
 const top=$('top'),onScroll=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
-function fromHash(){const b=byId.get(decodeURIComponent(location.hash.slice(1)));if(b){closeSearch();back=null;onShelf=false;openBook(b)}}
+function fromHash(){
+  const hash=location.hash.slice(1);
+  if(hash.startsWith('category?')){
+    const p=new URLSearchParams(hash.slice(9)),group=p.get('name'),topic=p.get('topic');
+    const books=(rooms.get(group)||[]).filter(b=>!topic||b.sub===topic);
+    if(books.length)openShelf(topic||group,mix(books,10));
+    return;
+  }
+  if(hash==='read-free'){go.free();return}
+  if(hash==='my-list'){go.list();return}
+  if((hash.startsWith('picked-')||hash==='edition-changes')&&$(hash)?.matches('.row')){shelfOrder.goTo($(hash));return}
+  let id;try{id=decodeURIComponent(hash)}catch{return}
+  const b=byId.get(id);if(b){closeSearch();back=null;onShelf=false;openBook(b)}
+}
 addEventListener('hashchange',fromHash);
 renderHero();renderRows();fromHash();
 })();

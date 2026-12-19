@@ -11,19 +11,21 @@
 <link rel="stylesheet" href="./stream.css?v=6">
 <link rel="stylesheet" href="./treaties.css?v=5">
 <noscript><style>.hero,.chips,#openSearch,.nav button{display:none!important}main{padding-top:90px}</style></noscript>
+<link rel="stylesheet" href="./library-nav.css?v=1">
+<script src="./browse-data.js?v=1"></script>
 </head>
 <body>
 <header class="top" id="top"><div class="bar">
   <a class="logo" href="./home.html">Forgotten Library<small>Old books, streaming</small></a>
-  <nav class="nav"><button data-go="surprise" type="button">Surprise me</button><a href="./home.html">Home</a><button data-go="little" type="button">Little known</button><button data-go="harm" type="button">Discredited</button><button data-go="subjects" type="button">Subjects</button><a href="./treaties.html">Treaties</a><a href="./censored.html">Censored</a></nav>
+  <nav class="library-nav" aria-label="Library"><a href="./home.html">Home</a><a href="./categories.html">All Categories</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html" aria-current="page">Studies</a><a href="./notes.html">Notes</a><a href="./offline.html">Offline Library</a></nav>
   <span class="spacer"></span>
   <button class="icon-btn" id="openSearch" type="button" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
-<div class="chips"><button class="chip chip-hot" data-go="surprise" type="button">Surprise me</button><a class="chip" href="./home.html">Home</a><button class="chip" data-go="little" type="button">Little known</button><button class="chip" data-go="harm" type="button">Discredited</button><button class="chip" data-go="subjects" type="button">Subjects</button><a class="chip" href="./treaties.html">Treaties</a><a class="chip" href="./censored.html">Censored</a></div>
 </header>
 
 <section class="hero" id="hero" aria-label="Featured study"></section>
 <main>
 <div class="intro"><h1>Studies That Changed Things</h1><p>Reports that rewrote laws, medicine and money, some famous and some nearly forgotten. Every one opens in full in our reader, and each shows what it found, what it changed and what critics say.</p></div>
+<div class="page-actions" aria-label="On this page"><button data-go="surprise" type="button">Surprise me</button><button data-go="little" type="button">Little known</button><button data-go="harm" type="button">Discredited</button><button data-go="subjects" type="button">Subjects</button></div>
 <div id="rows"><p class="empty" id="loading">Opening the shelves…</p></div>
 <noscript><div class="intro"><p>Turn on JavaScript to browse the shelves.</p></div></noscript>
 </main>
@@ -37,6 +39,6 @@
 </section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <script src="./shelf-order.js?v=3"></script><script src="./section-rows.js?v=6"></script>
-<script type="module" src="./studies.js?v=offline-save-1"></script>
+<script type="module" src="./studies.js?v=offline-save-1-nav1"></script>
 </body>
 </html>

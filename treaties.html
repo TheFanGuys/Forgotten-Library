@@ -11,19 +11,21 @@
 <link rel="stylesheet" href="./stream.css?v=6">
 <link rel="stylesheet" href="./treaties.css?v=6">
 <noscript><style>.hero,.chips,#openSearch,.nav button{display:none!important}main{padding-top:90px}</style></noscript>
+<link rel="stylesheet" href="./library-nav.css?v=1">
+<script src="./browse-data.js?v=1"></script>
 </head>
 <body>
 <header class="top" id="top"><div class="bar">
   <a class="logo" href="./home.html">Forgotten Library<small>Old books, streaming</small></a>
-  <nav class="nav"><button data-go="surprise" type="button">Surprise me</button><a href="./home.html">Home</a><button data-go="current" type="button">Ukraine &amp; NATO</button><button data-go="eras" type="button">Eras</button><button data-go="legal" type="button">Law books</button><a href="./studies.html">Studies</a><a href="./censored.html">Censored</a></nav>
+  <nav class="library-nav" aria-label="Library"><a href="./home.html">Home</a><a href="./categories.html">All Categories</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html" aria-current="page">Treaties</a><a href="./studies.html">Studies</a><a href="./notes.html">Notes</a><a href="./offline.html">Offline Library</a></nav>
   <span class="spacer"></span>
   <button class="icon-btn" id="openSearch" type="button" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
-<div class="chips"><button class="chip chip-hot" data-go="surprise" type="button">Surprise me</button><a class="chip" href="./home.html">Home</a><button class="chip" data-go="current" type="button">Ukraine &amp; NATO</button><button class="chip" data-go="eras" type="button">Eras</button><button class="chip" data-go="legal" type="button">Law books</button><a class="chip" href="./studies.html">Studies</a><a class="chip" href="./censored.html">Censored</a></div>
 </header>
 
 <section class="hero" id="hero" aria-label="Featured treaty"></section>
 <main>
 <div class="intro"><h1>Treaties &amp; Legal Reference</h1><p>Read the agreements that drew borders, ended wars, and set rules between nations. Then look up the language in the legal classics.</p></div>
+<div class="page-actions" aria-label="On this page"><button data-go="surprise" type="button">Surprise me</button><button data-go="current" type="button">Ukraine &amp; NATO</button><button data-go="eras" type="button">Eras</button><button data-go="legal" type="button">Law books</button></div>
 <div id="rows"><p class="empty" id="loading">Opening the shelves…</p></div>
 <noscript><div class="intro"><p>Turn on JavaScript to browse the shelves. You can still <a href="https://www.archives.gov/milestone-documents/treaty-of-paris">read the 1783 treaty at the National Archives</a>.</p></div></noscript>
 </main>
@@ -37,6 +39,6 @@
 </section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <script src="./shelf-order.js?v=3"></script><script src="./section-rows.js?v=6"></script>
-<script type="module" src="./treaties.js?v=offline-save-1"></script>
+<script type="module" src="./treaties.js?v=offline-save-1-nav1"></script>
 </body>
 </html>

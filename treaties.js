@@ -4,16 +4,7 @@ const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt
 if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title}
 
 // id (used in links such as treaties.html#legal-reference), era name in the data, color
-const SECTIONS=[
-  ['ukraine-nato','Ukraine, Russia and NATO','#8fb4e0'],
-  ['founding','Founding era','#d0b376'],
-  ['expansion','Expansion','#cb9269'],
-  ['world-power','Becoming a world power','#b1a3d2'],
-  ['world-war-and-cold-war','World War II and the Cold War','#98bdd0'],
-  ['modern','Modern era','#a2c4a4'],
-  ['beyond-us','Beyond the United States','#d69596'],
-  ['legal-reference','Legal Reference','#e4bf77']
-];
+const SECTIONS=window.LibraryBrowse.treaties;
 const sectionOf=r=>SECTIONS.find(s=>s[1]===r.era);
 // Real scans already in the library. Everything else gets a typeset plate.
 const SCANS={
@@ -94,7 +85,7 @@ function addRow(title,list,{id,big=false,kick,tagline,notes=false,why}={}){
 const inSection=label=>all.filter(r=>r.era===label).sort(byYear);
 function renderRows(){
   $('rows').replaceChildren();
-  const map=()=>addRow('How the U.S. map was drawn',US_MAP.map(id=>byId.get(id)).filter(Boolean),{big:true,notes:true,kick:'In order',tagline:'Seven agreements that set or moved the nation’s borders.'});
+  const map=()=>addRow('How the U.S. map was drawn',US_MAP.map(id=>byId.get(id)).filter(Boolean),{id:'us-map',big:true,notes:true,kick:'In order',tagline:'Seven agreements that set or moved the nation’s borders.'});
   mixForgottenRows('treaties',SECTIONS.map(s=>()=>section(s)),pickedRow,[map]);
 }
 function section([id,label]){const l=inSection(label);addRow(label,l,id==='ukraine-nato'?{id,big:true,notes:true,kick:'Behind the news',tagline:'How it came to war, in both sides’ own documents and in date order. Each one says what is disputed.'}:{id,tagline:countOf(l)})}
@@ -117,7 +108,7 @@ function shell(label){
 }
 const sourceName=r=>r.access==='scan'?'Open digitized scan':r.access==='record'?'Open source record':r.access==='news'?'Read the report':'Read source text';
 // Hand-picked rows, from section-rows.js. Each card carries the reason it was picked.
-function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
+function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{id:window.LibraryBrowse.pickedId('treaties',r),big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
 function offlineCard(type,id,title,author,year,summary){
   const p=new URLSearchParams({entry:type+':'+id,title:String(title||'').slice(0,400),author:String(author||'').slice(0,300),year:String(year||'').slice(0,30),summary:String(summary||'').slice(0,1250)});
   const a=el('a','btn btn-more','Save card offline');a.href='./offline.html?'+p;return a;
@@ -189,7 +180,7 @@ function runSearch(){
 const top=$('top'),onScroll=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
 function fromHash(){
   let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch{}
-  if(SECTIONS.some(s=>s[0]===id))goSection(id);
+  if(document.getElementById(id)?.matches('.row')||SECTIONS.some(s=>s[0]===id))goSection(id);
   else if(byId.has(id)){if($('search').classList.contains('open'))closeSearch();openEntry(byId.get(id))}
 }
 try{
