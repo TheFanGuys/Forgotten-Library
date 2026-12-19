@@ -4,18 +4,7 @@ const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt
 if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title}
 
 // id (used in links such as studies.html#health), shelf name in the data, color
-const SECTIONS=[
-  ['health','Health and medicine','#98bdd0'],
-  ['work','Work and safety','#cb9269'],
-  ['rights','Race and civil rights','#d69596'],
-  ['money','Money and power','#e4bf77'],
-  ['government','Government on the record','#b1a3d2'],
-  ['land','Land, food and roads','#a2c4a4'],
-  ['cities','Cities and poverty','#d0b376'],
-  ['schools','Schools','#8fb4e0'],
-  ['engineering','Energy and engineering','#a2c4a4'],
-  ['harm','Studies that did harm','#c98080']
-];
+const SECTIONS=window.LibraryBrowse.studies;
 const sectionOf=r=>SECTIONS.find(s=>s[1]===r.shelf);
 const START=['flexner-report','powell-arid-region','factory-commission','pecora-report','smoking-health-1964','assassination-plots','philadelphia-negro','bennett-soil-erosion','challenger-report','interregional-highways'];
 const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
@@ -99,7 +88,7 @@ function shell(label){
   sheet.classList.add('open');scrim.classList.add('open');document.body.classList.add('locked');setTimeout(()=>x.focus({preventScroll:true}),50);
 }
 // Hand-picked rows, from section-rows.js. Each card carries the reason it was picked.
-function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
+function pickedRow(r){const reasons=new Map(r.picks);addRow(r.title,r.picks.map(([id])=>byId.get(id)).filter(Boolean),{id:window.LibraryBrowse.pickedId('studies',r),big:r.big,kick:r.big?'Hand-picked':undefined,tagline:r.tagline,why:reasons})}
 function offlineCard(type,id,title,author,year,summary){
   const p=new URLSearchParams({entry:type+':'+id,title:String(title||'').slice(0,400),author:String(author||'').slice(0,300),year:String(year||'').slice(0,30),summary:String(summary||'').slice(0,1250)});
   const a=el('a','btn btn-more','Save card offline');a.href='./offline.html?'+p;return a;
@@ -167,7 +156,7 @@ function runSearch(){
 const top=$('top'),onScroll=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
 function fromHash(){
   let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch{}
-  if(SECTIONS.some(s=>s[0]===id)||['start','little-known'].includes(id))goSection(id);
+  if(document.getElementById(id)?.matches('.row')||SECTIONS.some(s=>s[0]===id)||['start','little-known'].includes(id))goSection(id);
   else if(byId.has(id)){if($('search').classList.contains('open'))closeSearch();openEntry(byId.get(id))}
 }
 try{
