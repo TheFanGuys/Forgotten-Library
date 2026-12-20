@@ -1,11 +1,11 @@
-function offlineCard(type,id,title,author,year,summary){
-  const p=new URLSearchParams({entry:type+':'+id,title:String(title||'').slice(0,400),author:String(author||'').slice(0,300),year:String(year||'').slice(0,30),summary:String(summary||'').slice(0,1250)});
-  const a=el('a','btn btn-more','Save card offline');a.href='./offline.html?'+p;return a;
-}
 /* Censored & Controversial: builds the page from the entries in censored.html (#entries). Look lives in stream.css. */
 (()=>{
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+function offlineCard(type,id,title,author,year,summary){
+  const p=new URLSearchParams({entry:type+':'+id,title:String(title||'').slice(0,400),author:String(author||'').slice(0,300),year:String(year||'').slice(0,30),summary:String(summary||'').slice(0,1250)});
+  const a=el('a','btn btn-more','Save card offline');a.href='./offline.html?'+p;return a;
+}
 if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('previewTag').hidden=false;document.title='PREVIEW · '+document.title}
 const ART=window.ForgottenCensoredOriginals||{};
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
