@@ -17,7 +17,7 @@
 <body>
 <header class="top" id="top"><div class="bar">
   <a class="logo" href="./home.html">Forgotten Library<small>Old books, streaming</small></a>
-  <nav class="nav"><button id="surpriseNav" type="button">Surprise me</button><a href="#rows">Shelves</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies</a><a href="./notes.html">Notes</a><a href="./offline.html">Offline</a></nav>
+  <nav class="nav"><button id="surpriseNav" type="button">Surprise me</button><a href="#rows">Shelves</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies</a><a href="./notes.html">Notes</a><a href="./public-domain.html">Public domain</a><a href="./offline.html">Offline</a></nav>
   <span class="spacer"></span>
   <button class="icon-btn" id="openSearch" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
 <div class="chips" id="chips"><button class="chip chip-hot" id="surpriseChip" type="button">Surprise me</button><a class="chip" href="#rows">Shelves</a><a class="chip" href="./documents.html">Documents</a><a class="chip" href="./censored.html">Censored</a><a class="chip" href="./treaties.html">Treaties</a><a class="chip" href="./studies.html">Studies</a><a class="chip" href="./notes.html">Notes &amp; pictures</a><a class="chip" href="./offline.html">Offline Library</a></div>
@@ -25,6 +25,7 @@
 
 <section class="hero" id="hero" aria-label="Featured book"></section>
 <main id="rows"></main>
+<section class="foot" aria-label="Public-domain collection"><a class="btn btn-more" href="./public-domain.html">Browse 25,087 public-domain editions</a></section>
 <footer class="foot"><div class="links"><a href="./documents.html">Documents</a><a href="./censored.html">Censored &amp; Controversial</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies that changed things</a><a href="./notes.html">Research notes and pictures</a><a href="https://www.gutenberg.org/">Project Gutenberg</a></div>Texts from Project Gutenberg and credited archives. Original covers from the Internet Archive.</footer>
 
 <div class="scrim" id="scrim"></div>
@@ -373,6 +374,8 @@ function runSearch(){
   const words=q.split(/\s+/);
   const hits=idx.map(x=>{let sc=0;for(const w of words){if(x.t.includes(w))sc+=x.t.startsWith(w)?6:4;else if(x.a.includes(w))sc+=3;else if(x.s.includes(w))sc+=1;else return null}return{b:x.b,sc:sc+(isOriginal(x.b)?.5:0)}}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
   const deep=el('button','s-inside',`Search inside the books for “${raw}” ›`);deep.type='button';deep.onclick=()=>{$('q').blur();mode='text';asked='';inPage=0;setMode('text');runInside()};out.append(deep);
+  const collection=el('a','btn btn-more','Search the 25,087 public-domain editions ›');
+  collection.href='./public-domain.html?q='+encodeURIComponent(raw);out.append(collection);
   const other=el('div','s-other');out.append(other);otherPages(words,other);
   if(!hits.length){out.append(el('div','empty','No library titles or authors match. Try searching inside the books.'));return}
   out.append(el('h3',null,`${hits.length} title${hits.length>1?'s':''}`));
