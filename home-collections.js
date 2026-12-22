@@ -248,68 +248,164 @@ export const readingPaths = [
  {
   "key": "being-a-woman",
   "title": "Being a Woman",
-  "tagline": "Start with Scripture, then read women who exercise wisdom, courage, skill, and care in different callings.",
+  "tagline": "Faith, family, loss, relationships, nutrition and women’s health from historical and modern perspectives.",
   "books": [
-   [
-    "514",
-    "The March sisters take different paths; watch how Marmee pairs correction with affection and example."
-   ],
-   [
-    "17366",
-    "Nightingale shows that practical care depends on observation, attention, and disciplined judgment."
-   ],
-   [
-    "1260",
-    "Jane has to decide what love can ask of her without surrendering her conscience."
-   ],
-   [
-    "394",
-    "Gaskell shows how tact, friendship, and generosity hold a small community together when money is tight."
-   ],
-   [
-    "105",
-    "Compare Anne Elliot's quiet judgment with the louder advice she receives from people around her."
-   ],
-   [
-    "145",
-    "Dorothea Brooke's ambition to do good meets the restrictions of her marriage and social world."
-   ],
-   [
-    "72445",
-    "Mason asks what parents owe a child as a person, not merely as someone to manage."
-   ],
-   [
-    "61045",
-    "Fisher explains Montessori's methods for parents interested in giving children purposeful independence."
-   ],
-   [
-    "72757",
-    "Robinson recalls her years among the women who worked in the Lowell textile mills."
-   ],
-   [
-    "60820",
-    "Read how Frances Mary Buss put her convictions about girls' education into practice by building schools."
-   ],
-   [
-    "36774",
-    "Read Alice Freeman Palmer's contributions for the perspective of a teacher and college president on education."
-   ],
-   [
-    "60474",
-    "Pfeiffer's final travel account records her observations in Madagascar and the difficulties she encountered there."
-   ],
-   [
-    "14302",
-    "Wheeler argues for creating rooms that work for the people who live in them rather than just impressing visitors."
-   ],
-   [
-    "969",
-    "Helen's choices about protecting her child put moral courage ahead of social approval."
-   ],
-   [
-    "34060",
-    "Campbell reports on women's paid work by looking closely at their trades, wages, and lives."
-   ]
+     [
+        "motherless-daughters",
+        "Mother loss in childhood can shape identity, relationships, confidence and later milestones. Edelman brings together her own story and the experiences of other daughters."
+     ],
+     [
+        "motherless-mothers",
+        "Explores parenting after the loss of a mother, including grief that resurfaces when raising children and building a family."
+     ],
+     [
+        "loss-that-is-forever",
+        "Interviews and clinical observations explore how early parental death can shape adult attachment, grief and identity."
+     ],
+     [
+        "let-me-be-a-woman",
+        "Written to her daughter, Elliot reflects on Christian identity, love, marriage, discipline and vocation."
+     ],
+     [
+        "hidden-art-homemaking",
+        "Practical reflections on creating a welcoming home through cooking, art, music, gardening and everyday creativity."
+     ],
+     [
+        "taking-charge-fertility",
+        "Explains menstrual cycles, ovulation and signs of fertility, with charting methods for understanding reproductive patterns."
+     ],
+     [
+        "doing-harm",
+        "Investigates gaps in medical research and the treatment of women’s symptoms, particularly chronic pain, autoimmune disease and delayed diagnosis."
+     ],
+     [
+        "estrogen-matters",
+        "Revisits the interpretation of menopause hormone research. The authors argue for reassessing the benefits and harms of estrogen therapy; individual risks still matter. Revised 2024."
+     ],
+     [
+        "menopause-brain",
+        "Examines menopause through neuroscience, including changes in sleep, cognition and brain health."
+     ],
+     [
+        "roar-sims",
+        "Explores women’s exercise physiology, nutrition and recovery, with attention to reproductive life stages and strength. Revised edition available."
+     ],
+     [
+        "next-level-sims",
+        "Examines training, nutrition and recovery for women navigating perimenopause and menopause."
+     ],
+     [
+        "real-food-pregnancy",
+        "A dietitian examines prenatal nutrition research and argues for nutrient-dense foods, discussing disagreements with standard guidance."
+     ],
+     [
+        "real-food-fertility",
+        "Explores preconception nutrition, reproductive cycles and lifestyle questions for both partners."
+     ],
+     [
+        "ultra-processed-people",
+        "Examines how industrial food production, marketing and formulation shape eating patterns and health."
+     ],
+     [
+        "nutrition-physical-degeneration",
+        "Historical comparisons of traditional and industrialized diets, dental health and nutrition. Observational evidence does not establish all of the author’s conclusions."
+     ],
+     [
+        "peat-nutrition-women",
+        "Peat’s collection of essays on diet, pregnancy, stress, hormones and aging. Different editions expand the collection. His hypotheses are not established clinical recommendations."
+     ],
+     [
+        "peat-pms-menopause",
+        "Peat presents an alternative interpretation of female hormonal physiology, menopause and aging. His views differ from those of many clinicians and should be read as hypotheses, not treatment instructions."
+     ],
+     [
+        "peat-progesterone",
+        "Discusses Peat’s theories about progesterone, thyroid function and hormone-related symptoms. This is an author’s perspective, not a validated treatment protocol."
+     ],
+     [
+        "peat-generative-energy",
+        "Explores the author’s biological energy framework, metabolism, thyroid function and reproductive health. Its therapeutic claims are not established clinical guidance."
+     ],
+     [
+        "blackwell-laws-of-life-1852",
+        "Blackwell’s lectures argue that physical education and understanding the body belong in girls’ upbringing. She discusses exercise, hygiene, and development in the context of nineteenth-century medicine."
+     ],
+     [
+        "jacobi-menstruation-1877",
+        "Jacobi examines the evidence for compulsory rest during menstruation, challenging claims that periods made women unfit for study. Her prize-winning essay combines physiological observations with questionnaires."
+     ],
+     [
+        "65496",
+        "Blackwell recounts her struggle to enter medical school, her work in dispensaries and hospitals, and her efforts to expand women’s medical education."
+     ],
+     [
+        "mccarrison-deficiency-1921",
+        "McCarrison investigates the connection between nutrient deficiencies, experimental diets and disease. An early account of nutritional medicine; read its historical conclusions in light of later research."
+     ],
+     [
+        "6598",
+        "Practical home management, household health and Christian family life, viewed through an 1869 manual."
+     ],
+     [
+        "514",
+        "The March sisters take different paths; watch how Marmee pairs correction with affection and example."
+     ],
+     [
+        "17366",
+        "Nightingale shows that practical care depends on observation, attention, and disciplined judgment."
+     ],
+     [
+        "1260",
+        "Jane has to decide what love can ask of her without surrendering her conscience."
+     ],
+     [
+        "394",
+        "Gaskell shows how tact, friendship, and generosity hold a small community together when money is tight."
+     ],
+     [
+        "105",
+        "Compare Anne Elliot's quiet judgment with the louder advice she receives from people around her."
+     ],
+     [
+        "145",
+        "Dorothea Brooke's ambition to do good meets the restrictions of her marriage and social world."
+     ],
+     [
+        "72445",
+        "Mason asks what parents owe a child as a person, not merely as someone to manage."
+     ],
+     [
+        "61045",
+        "Fisher explains Montessori's methods for parents interested in giving children purposeful independence."
+     ],
+     [
+        "72757",
+        "Robinson recalls her years among the women who worked in the Lowell textile mills."
+     ],
+     [
+        "60820",
+        "Read how Frances Mary Buss put her convictions about girls' education into practice by building schools."
+     ],
+     [
+        "36774",
+        "Read Alice Freeman Palmer's contributions for the perspective of a teacher and college president on education."
+     ],
+     [
+        "60474",
+        "Pfeiffer's final travel account records her observations in Madagascar and the difficulties she encountered there."
+     ],
+     [
+        "14302",
+        "Wheeler argues for creating rooms that work for the people who live in them rather than just impressing visitors."
+     ],
+     [
+        "969",
+        "Helen's choices about protecting her child put moral courage ahead of social approval."
+     ],
+     [
+        "34060",
+        "Campbell reports on women's paid work by looking closely at their trades, wages, and lives."
+     ]
   ]
  },
  {

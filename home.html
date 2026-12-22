@@ -40,7 +40,8 @@
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
-import {readingPaths,collections,scriptureStart} from './home-collections.js?v=5';
+import {readingPaths,collections,scriptureStart} from './home-collections.js?v=6';
+import {curatedReadingEditions} from './curated-reading-editions.js?v=1';
 import {pdfButton} from './book-pdf.js?v=13';
 import {bookEditions} from './book-editions.js?v=russia-1-remaining';
 import {addedBatches} from './just-added.js?v=law-1';
@@ -53,6 +54,7 @@ const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt
 if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title;}
 
 const {books:catalog,covers,byId}=await getLibrary();
+for(const b of curatedReadingEditions)byId.set(b.id,b);
 // The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
 let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=russia-1').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
@@ -99,7 +101,7 @@ function poster(b,{tag}={}){
 }
 function card(b,{tag,note,big}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${b.title}, ${b.author||''} ${yr(b.year)}`);
-  c.append(poster(b,{tag}));
+  c.append(poster(b,{tag:tag||(b.access==='publisher'?'PUBLISHER':b.access==='source'?'SOURCE':undefined)}));
   const cap=el('div','cap');cap.append(document.createTextNode(shortTitle(b.title)+' '),el('span',null,yr(b.year)));c.append(cap);
   if(big&&note){const n=el('div','cap note',note);c.append(n)}
   c.onclick=()=>openBook(b,note);return c;
@@ -156,7 +158,7 @@ function addRow(title,items,{top10=false,big=false,tag,seeAll,limit=24,tagline,k
   if(kick)tt.append(el('span','kick',kick));
   tt.append(el('h2',null,title));if(tagline)tt.append(el('span','tagline',tagline));hd.append(tt);
   const books=list.map(x=>x[0]);
-  if(seeAll&&list.length>limit){const a=el('button','see',`See all ${list.length} ›`);a.onclick=()=>openShelf(title,books);hd.append(a)}
+  if(seeAll&&(list.length>limit||title==='Being a Woman')){const a=el('button','see',`See all ${list.length} ›`);a.onclick=()=>openShelf(title,books);hd.append(a)}
   const r=el('div','rail'+(top10?' top10':'')+(big?' big':''));
   r._fill=()=>{
     const makers=list.slice(0,limit).map(([b,note],i)=>()=>{
@@ -204,7 +206,7 @@ function renderRows(){
     ()=>colRow('adventure'),
     ()=>addRow('Original covers, straight from the archive',shuffle(catalog.filter(isOriginal),day),{seeAll:true}),
     ()=>colRow('shipwreck'),
-    ()=>pathRow('being-a-woman',{big:true}),
+    ()=>pathRow('being-a-woman',{big:true,seeAll:true,limit:50}),
     ()=>colRow('mystery'),
     ()=>addRow('Readable tonight · under an hour',coversFirst(shuffle(catalog.filter(b=>b.words&&b.words<15000),day+1)),{seeAll:true}),
     ()=>colRow('gothic'),
@@ -249,7 +251,7 @@ function sheetShell(){
   setTimeout(()=>x.focus({preventScroll:true}),50);
 }
 function openBook(b,note){
-  sheetShell();if(!b.external)history.replaceState(null,'','#book/'+b.id);
+  sheetShell();if(b.id!=='bible')history.replaceState(null,'','#book/'+b.id);
   const c=cover(b),head=el('div','d-head');
   const bg=el('div','bgimg');if(c)bg.style.backgroundImage=`url("${thumb(c.path)}")`;head.append(bg);
   const cv=el('div','d-cover');if(c){const i=new Image();i.alt='';cv.style.background=`center/cover url("${thumb(c.path)}")`;i.src='./'+c.path;cv.append(i)}else cv.append(jacket(b));
@@ -257,21 +259,21 @@ function openBook(b,note){
   const m=el('div','meta');m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)));
   if(isOriginal(b))m.append(el('span','badge gold',coverBadge(b)));else if(c)m.append(el('span','badge','ILLUSTRATED'));
   if(isPictured(b.id))m.append(el('span','badge gold','WITH PICTURES'));
-  m.append(el('span','badge','PUBLIC DOMAIN'));info.append(m);
+  m.append(el('span','badge',b.access?(b.access==='publisher'?'PUBLISHER EDITION':'EXTERNAL SOURCE'):'PUBLIC DOMAIN'));info.append(m);
   head.append(cv,info);sheet.append(head);
   const body=el('div','d-body'),a=el('div','actions');
-  const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
+  const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.access==='publisher'?'Publisher / reading options':b.access==='source'?'View source':b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
   if(b.external){play.target='_blank';play.rel='noopener'}
   a.append(play);
   const save=el('a','btn btn-more',b.external?'Save card offline':'Save full text offline');
-  const extra = new URLSearchParams({entry:'book:'+b.id,title:b.title,author:b.author||'',year:b.year||'',summary:'External edition. The full text is not hosted in this library.'});
+  const extra = new URLSearchParams({entry:'book:'+b.id,title:b.title,author:b.author||'',year:b.year||'',summary:(b.synopsis||'')+' External edition. The full text is not hosted in this library.'});
   save.href='./offline.html?'+(b.external?extra:'book='+encodeURIComponent(b.id));a.append(save);
   if(b.download&&!b.external)a.append(pdfButton(b,{className:'btn btn-more',edition:bookEditions[b.id]||'',coverSrc:c?'./'+c.path:cv.querySelector('img')?.src||''}));
   if(b.download){const d=el('a','btn btn-more','Text file');d.href=b.download;d.rel='noopener';a.append(d)}
   body.append(a);
-  if(note){const w=el('div','why');w.append(el('b',null,b.external?'Suggested passages':'Why it’s on this list'),document.createTextNode(note));body.append(w)}
+  if(note){const w=el('div','why');w.append(el('b',null,b.id==='bible'?'Suggested passages':'Why it’s on this list'),document.createTextNode(note));body.append(w)}
   const syn=el('p','syn');body.append(syn);putSynopsis(syn,b);if(!b.external)body.append(opinionsOn('book:'+b.id));
-  if(b.external){sheet.append(body);return}
+  if(b.external){if(b.id.startsWith('peat-')){const articles=el('a','btn btn-more','Read the author’s articles');articles.href='https://raypeat.com/articles/';articles.target='_blank';articles.rel='noopener';body.append(articles)}sheet.append(body);return}
   const f=el('dl','facts');
   const fact=(k,v)=>{if(!v)return;f.append(el('dt',null,k));const dd=el('dd');if(v instanceof Node)dd.append(v);else dd.textContent=v;f.append(dd)};
   fact('Author',b.author||'Unknown');
@@ -308,7 +310,7 @@ $('surpriseChip').onclick=surprise;$('surpriseNav').onclick=surprise;
 
 // ---- search
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-const idx=catalog.map(b=>({b,t:norm([b.title,...(b.aliases||[])].join(' ')),a:norm(b.author),s:norm(shelfOf(b))}));
+const idx=[...catalog,...curatedReadingEditions].map(b=>({b,t:norm([b.title,...(b.aliases||[])].join(' ')),a:norm(b.author),s:norm(shelfOf(b))}));
 // The search lives in the address (#search?q=...&in=text&page=2), so Back and reloads return to the same results.
 let mode='title',inPage=0,inShelf='',inEra='',asked=''; // asked: the words last looked up inside the books
 const quoted=s=>`“${s}”`;
@@ -366,7 +368,7 @@ function runSearch(){
   if(!q){
     out.append(el('h3',null,'Browse by purpose'));
     const chips=el('div');chips.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px';
-    [...readingPaths,...collections].forEach(p=>{const c=el('button','chip',p.title);c.onclick=()=>{closeSearch();openShelf(p.title,p.books.map(([id])=>byId.get(id)).filter(Boolean))};chips.append(c)});
+    [...readingPaths,...collections].forEach(p=>{const c=el('button','chip',p.title);c.onclick=()=>{closeSearch();openShelf(p.title,pathItems(p).map(([b])=>b))};chips.append(c)});
     out.append(chips,el('h3',null,'Top searches'));
     const g=el('div','grid');['1228','1342','345','2680','944','1661','3300','11','514','23','76','120'].map(id=>byId.get(id)).filter(Boolean).forEach(b=>g.append(card(b)));out.append(g);return;
   }
