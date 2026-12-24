@@ -1,14 +1,16 @@
 // Original pictures shown in their places inside how-to books.
 // tools/place-pictures.py makes a folder for each book: the pictures, and pictures.json, which says which paragraph each
 // one belongs to. Paragraphs are counted the way book-load.js cuts a book, so a text must not change without running it again.
-import {shelves} from './book-shelves.js?v=picks-25';
+import {shelves} from './book-shelves.js?v=trades-25';
 
 export const picturedBooks = ('army-plumbing-2001 army-well-drilling-1994 army-rigging-2001 army-electrical-1997 navy-tools-1992 army-carpentry-1995 usda-wood-frame-house-1955 usda-home-canning-2015 navy-electrician-basic-1998 army-concrete-masonry-1998 army-welding-theory-1988 usda-home-repairs-outside-1986 usda-home-repairs-inside-1979 usda-plumbing-repairs-1972 epa-mold-moisture-home-2012 ' +
   '54244 68706 41394 56113 42124 76850 68285 40411 63071 16900 67533 10998 62609 38415 42602 27687 54546 50696 54383 60277 48134 61732 67922 26354 15678 14248 79502 34877 47917 68118 38248 31415 47823 33941 51213 70980 28269 26151 40286 57548 24077 73658 78973 41749 20467 37596 58592 40796 47694 51393 ' +
   '34501 34093 34110 55846 45493 51813 67284 55474 78603 26672 68844 34602 76930 63128 36064 68243 72042 65061 6745 13177 70339 64281 24682 26113 75361 ' +
   '43867 27257 65618 72062 66702 69019 48173 61123 58391 24855 56776 76260 71669 60765 15460 41851 22107 66616 34701 39033 67166 23991 23666 38321 26598 ' +
   '43604 71855 43574 20763 41668 58452 61150 62312 78854 20776 15147 20386 9550 23319 34822 ' +
-  '20846 70226 42949 53854 38681 44215 39053 22766 23770 22298').split(' ');
+  '20846 70226 42949 53854 38681 44215 39053 22766 23770 22298 ' +
+  // old trades manuals, Dec 24, 2026
+  '38384 48846 49769 49512 49675 49252 49253 50068 26535 57391 63207 67844 13510 30983 7969 52074 20282 69488 39225 53139 49273 21531 25269 61880 36936').split(' ');
 // Studies that came from PDFs, and books added Dec 24, 2026. Their pictures are kept beside the site.
 const here = 'inside-the-antisemitic-mind handel-dayan-2017 cook-war-on-palestine-2024 btselem-2021 monterescu-handel-terroir-2020 sparc-2020 stove-2023 ram-pump-2023 solar-chimneys-2025 pavement-energy-2026 uspto-mpep uspto-6545444 uspto-4936961 17976 53143 woodcraft-nessmuk-1918 39272 30155 25420 6317 12797 31318 2488'.split(' ');
 picturedBooks.push(...here);
