@@ -23,7 +23,7 @@ function grain() {
   return grainTile = c;
 }
 
-export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint, art}) {
+export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint, art, onZoom, onPinch}) {
   const win = stage.querySelector('.b-window'), flow = stage.querySelector('.b-flow');
   const desk = make('b-desk'), left = make('b-paper'), right = make('b-paper'), hold = make('b-hold'), air = make('b-air');
   stage.prepend(desk); win.prepend(left, right); if (layer) flow.before(layer); win.append(hold); stage.append(air);
@@ -34,31 +34,43 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
   const flat = fn => { if (!on || level) return fn(); level++; stage.style.transform = 'none'; try { return fn(); } finally { level--; stage.style.transform = on && G ? G.tilt : ''; } };
   // A spot on the glass, moved to where it would be with the book lying flat.
   function point(x, y) {
-    if (!on || !G?.deg) return [x, y];
-    const r = main.getBoundingClientRect(), ox = r.left + G.x + G.bw / 2, oy = r.top + G.y + G.ph / 2, a = G.deg * PI / 180, Y = y - oy, v = Y / (Math.cos(a) + Y * Math.sin(a) / G.far);
-    return [ox + (x - ox) * (1 - v * Math.sin(a) / G.far), oy + v];
+    if (!on || !G) return [x, y];
+    const r = main.getBoundingClientRect(), vx = (x - r.left - panX) / zoom, vy = (y - r.top - panY) / zoom; if (!G.deg) return [r.left + vx, r.top + vy];
+    const cx = G.x + G.bw / 2, cy = G.y + G.ph / 2, a = G.deg * PI / 180, Y = vy - cy, v = Y / (Math.cos(a) + Y * Math.sin(a) / G.far);
+    return [r.left + cx + (vx - cx) * (1 - v * Math.sin(a) / G.far), r.top + cy + v];
   }
   let weave = null; if (art) { const i = new Image(); i.onload = () => { weave = i; if (on && G && !busy) drawDesk(); }; i.src = art + 'cloth.png'; }
   const paper = () => PAPER[root.dataset.paper] || PAPER.aged;
 
   // ---- the size of the book
+  // zoom: 1 fills the window. Smaller shows more of the desk and lamp, larger comes closer. The words on each page stay the same.
+  let zoom = 1, pair = false, panX = 0, panY = 0; // pair: a phone zoomed out far enough to show both pages
+  const FAR = .36, NEAR = 2.6;
   function measure() {
-    const W = main.clientWidth, H = main.clientHeight, two = W >= 700 && W > H * 1.12, wide = W >= 600, cs = getComputedStyle(stage), T = parseFloat(cs.paddingTop) || 0, D = parseFloat(cs.paddingBottom) || 0;
-    const m = two ? {l: 42, r: 42, t: T + 6, b: D + 24} : wide ? {l: 44, r: 40, t: T + 8, b: D + 24} : {l: 9, r: 17, t: T + 4, b: D + 16};
-    const deg = two ? 13 : wide ? 8 : 0, grow = two ? 1.055 : wide ? 1.03 : 1;
-    let ph = Math.floor(H - m.t - m.b), pw = two ? Math.floor(Math.min((W - m.l - m.r) / 2 / grow, Math.max(ph * .8, 380))) : Math.floor((W - m.l - m.r) / grow);
-    const far = Math.round(ph * 2.1), tilt = deg ? 'perspective(' + far + 'px) rotateX(' + deg + 'deg)' : 'none';
-    const px = Math.round(clamp(pw * .085, 20, 64)), pt = Math.round(clamp(ph * .06, 30, 54)), pb = Math.round(clamp(ph * .06, 32, 54));
-    const bw = two ? pw * 2 : pw, x = Math.round((W - bw + (two ? 0 : m.l - m.r)) / 2), y = Math.round(m.t + (H - m.t - m.b - ph) / 2);
-    return {W, H, two, wide, deg, far, tilt, pw, ph, px, pt, pb, bw, x, y, tw: pw - 2 * px, th: ph - pt - pb, dpr: Math.min(devicePixelRatio || 1, pw * ph > 420000 ? 2 : 3)};
+    const W = main.clientWidth, H = main.clientHeight, facing = W >= 700 && W > H * 1.12, wide = W >= 600, cs = getComputedStyle(stage), T = parseFloat(cs.paddingTop) || 0, D = parseFloat(cs.paddingBottom) || 0;
+    const m = facing ? {l: 42, r: 42, t: T + 6, b: D + 24} : wide ? {l: 44, r: 40, t: T + 8, b: D + 24} : {l: 9, r: 17, t: T + 4, b: D + 16}, grow = facing ? 1.055 : wide ? 1.03 : 1;
+    const ph = Math.floor(H - m.t - m.b), pw = facing ? Math.floor(Math.min((W - m.l - m.r) / 2 / grow, Math.max(ph * .8, 380))) : Math.floor((W - m.l - m.r) / grow);
+    const both = W / (pw * 2.11 + 64), two = facing || pair, z = zoom, vw = z < 1 ? W / z : W, vh = z < 1 ? H / z : H, more = vw - W; // the desk in view, in the book's own measure
+    const deg = two ? 13 : wide ? 8 : Math.min(8, Math.max(0, 1 - z) * 30), far = Math.round(ph * 2.1);
+    const px = Math.round(clamp(pw * .085, 20, 64)), pt = Math.round(clamp(ph * .06, 30, 54)), pb = Math.round(clamp(ph * .06, 32, 54)), bw = two ? pw * 2 : pw;
+    const x = Math.round(two ? (vw - bw) / 2 : (W - bw + m.l - m.r) / 2 + more * .62), over = z < 1 ? (vh - (T + D) / z - ph - 34) : 0, y = Math.round(z < 1 ? Math.max(T / z + 4, T / z + (m.t - T) + over * .62) : m.t);
+    const cx = x + bw / 2, cy = y + ph / 2, tilt = 'translate(' + panX + 'px,' + panY + 'px) scale(' + z + ')' + (deg ? ' translate(' + cx + 'px,' + cy + 'px) perspective(' + far + 'px) rotateX(' + deg + 'deg) translate(' + -cx + 'px,' + -cy + 'px)' : '');
+    const sharp = Math.min(devicePixelRatio || 1, pw * ph > 420000 ? 2 : 3);
+    return {W: vw, H: vh, sw: W, sh: H, facing, both, two, wide, deg, far, tilt, pw, ph, px, pt, pb, bw, x, y, tw: pw - 2 * px, th: ph - pt - pb, dpr: Math.max(.75, sharp * (z < 1 ? Math.max(z, .5) : Math.min(z, 3 / sharp)))};
+  }
+  // Puts the stage and the page window where measure() said, and tells the room how much desk is free above the book.
+  function seat() {
+    Object.assign(stage.style, {right: 'auto', bottom: 'auto', width: G.W + 'px', height: G.H + 'px', transformOrigin: '0 0', touchAction: zoom > 1 ? 'none' : ''});
+    Object.assign(win.style, {left: G.x + 'px', top: G.y + 'px', width: G.bw + 'px', height: G.ph + 'px'});
+    const a = G.deg * PI / 180, up = G.ph / 2 * Math.cos(a) / (1 + G.ph / 2 * Math.sin(a) / G.far);
+    main.style.setProperty('--free', Math.round((G.y + G.ph / 2 - up - 12) * zoom + panY) + 'px'); main.style.setProperty('--z', zoom.toFixed(3));
   }
   const step = () => G.two ? 2 : 1;
   function size(c, w, h) { const W = Math.round(w * G.dpr), H = Math.round(h * G.dpr); if (c.width !== W || c.height !== H) { c.width = W; c.height = H; } c.style.width = w + 'px'; c.style.height = h + 'px'; }
   function layout() {
-    G = measure(); ghosts.clear(); stage.style.transformOrigin = (G.x + G.bw / 2) + 'px ' + (G.y + G.ph / 2) + 'px';
+    G = measure(); ghosts.clear(); seat();
     const s = stage.style, set = (k, v) => s.setProperty(k, v + 'px');
     set('--pw', G.pw); set('--ph', G.ph); set('--px', G.px); set('--pt', G.pt); set('--tw', G.tw); set('--th', G.th);
-    Object.assign(win.style, {left: G.x + 'px', top: G.y + 'px', width: G.bw + 'px', height: G.ph + 'px'});
     // A table keeps its columns lined up, so its type shrinks to fit the page. A very wide one scrolls sideways instead.
     for (const t of body.querySelectorAll('.table')) {
       const wide = Math.max(...t.textContent.split('\n').map(l => l.length)), fit = (G.tw - 4) / (wide * .605), most = parseFloat(getComputedStyle(body).fontSize) * .68;
@@ -138,9 +150,10 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
     g.font = '12px ' + serif; g.fillText(String(i + 1), G.pw / 2, y);
   }
   function drawDesk() {
+    const O = Math.max(80, G.W);
     size(desk, G.W, G.H); const g = desk.getContext('2d'), p = paper(), {x, y, bw, ph, two, wide} = G, dark = p === PAPER.night; g.setTransform(G.dpr, 0, 0, G.dpr, 0, 0); g.clearRect(0, 0, G.W, G.H);
     const done = clamp((meta.page - 1 + leaf / leaves) / meta.total, 0, 1), most = two ? 19 : wide ? 16 : 9, L = two ? 4 + (most - 4) * done : 0, R = 4 + (most - 4) * (1 - done), B = two ? 13 : wide ? 12 : 8, lip = two ? 10 : wide ? 9 : 4, thick = wide ? 6 : 4;
-    const bx = two ? x - L - lip : -80, br = x + bw + R + lip, by = y - lip * .7, bh = ph + B + lip * 1.7, mid = two ? x + bw / 2 : x;
+    const bx = two ? x - L - lip : -O, br = x + bw + R + lip, by = y - lip * .7, bh = ph + B + lip * 1.7, mid = two ? x + bw / 2 : x;
     const board = d => { g.beginPath(); g.roundRect(bx, by + d, br - bx, bh, wide ? 7 : 4); };
     // three shadows on the wood: a wide soft one, a nearer one, and a thin dark line where the cover touches
     for (const [blur, dy, a] of [[70, 40, .55], [26, 16, .5], [7, 5, .65]]) { g.save(); g.shadowColor = 'rgba(10,5,0,' + a + ')'; g.shadowBlur = blur * G.dpr; g.shadowOffsetY = dy * G.dpr; g.fillStyle = '#120b06'; board(thick * .5); g.fill(); g.restore(); }
@@ -151,19 +164,19 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
     const roll = g.createLinearGradient(mid - 46, 0, mid + 46, 0); for (const [o, a] of [[0, 0], [.18, .35], [.3, .05], [.5, .5], [.7, .05], [.82, .35], [1, 0]]) roll.addColorStop(o, 'rgba(0,0,0,' + a + ')'); g.fillStyle = roll; g.fillRect(mid - 46, by, 92, bh);
     g.restore(); g.save(); g.lineWidth = 1; g.beginPath(); g.roundRect(bx + .5, by + .5, br - bx - 1, bh - 1, wide ? 7 : 4); const rim = g.createLinearGradient(0, by, 0, by + bh); rim.addColorStop(0, 'rgba(255,255,255,.34)'); rim.addColorStop(.1, 'rgba(255,255,255,.1)'); rim.addColorStop(1, 'rgba(255,255,255,.2)'); g.strokeStyle = rim; g.stroke(); g.restore();
     // the shadow the pages drop on the cover
-    g.save(); g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 8 * G.dpr; g.shadowOffsetY = 3 * G.dpr; g.fillStyle = '#2a1c10'; g.fillRect(two ? x - L : -80, y, bw + R + (two ? L : x + 80), ph + B); g.restore();
+    g.save(); g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 8 * G.dpr; g.shadowOffsetY = 3 * G.dpr; g.fillStyle = '#2a1c10'; g.fillRect(two ? x - L : -O, y, bw + R + (two ? L : x + O), ph + B); g.restore();
     // the block of pages: every sheet its own shade, seen from in front and a little from each side
     let seed = 4021; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647, tone = f => { const v = (.6 + .4 * rnd()) * (1 - .34 * f), [a, b, c] = p.edge; return 'rgb(' + (a * v | 0) + ',' + (b * v * .985 | 0) + ',' + (c * v * .95 | 0) + ')'; }, fine = 1 / Math.min(2, G.dpr);
-    for (let i = B; i >= 0; i -= fine) { const f = i / B, j = (rnd() - .5) * .9; g.fillStyle = tone(f); g.fillRect(two ? x - L * f - j : -80, y + ph + i, bw + (two ? L * f : x + 80) + R * f + j, fine + .3); }
+    for (let i = B; i >= 0; i -= fine) { const f = i / B, j = (rnd() - .5) * .9; g.fillStyle = tone(f); g.fillRect(two ? x - L * f - j : -O, y + ph + i, bw + (two ? L * f : x + O) + R * f + j, fine + .3); }
     const side = (from, w, dir) => {
       for (let i = w; i >= 0; i -= fine) { const f = i / w, j = (rnd() - .5) * 1.1; g.fillStyle = tone(f); g.fillRect(dir > 0 ? from + i : from - i - fine, y + f * B * .32 + j, fine + .3, ph + f * B * .68); }
       const q = g.createLinearGradient(from, 0, from + dir * w, 0); q.addColorStop(0, 'rgba(40,22,5,.42)'); q.addColorStop(.25, 'rgba(40,22,5,.08)'); q.addColorStop(1, 'rgba(40,22,5,.25)'); g.fillStyle = q; g.fillRect(dir > 0 ? from : from - w, y, w, ph);
     };
     side(x + bw, R, 1); if (two) side(x, L, -1);
-    const q = g.createLinearGradient(0, y + ph, 0, y + ph + B); q.addColorStop(0, 'rgba(40,22,5,.5)'); q.addColorStop(.3, 'rgba(40,22,5,.08)'); q.addColorStop(1, 'rgba(40,22,5,.22)'); g.fillStyle = q; g.fillRect(two ? x - L : -80, y + ph, bw + R + (two ? L : x + 80), B);
+    const q = g.createLinearGradient(0, y + ph, 0, y + ph + B); q.addColorStop(0, 'rgba(40,22,5,.5)'); q.addColorStop(.3, 'rgba(40,22,5,.08)'); q.addColorStop(1, 'rgba(40,22,5,.22)'); g.fillStyle = q; g.fillRect(two ? x - L : -O, y + ph, bw + R + (two ? L : x + O), B);
     const gut = g.createLinearGradient(mid - 40, 0, mid + 40, 0); gut.addColorStop(0, 'rgba(20,10,2,0)'); gut.addColorStop(.5, 'rgba(20,10,2,.85)'); gut.addColorStop(1, 'rgba(20,10,2,0)'); g.fillStyle = gut; g.fillRect(mid - 40, y + ph, 80, B);
     // With one page showing, the left page runs off the side of the screen.
-    if (!two) { g.fillStyle = p.page; g.fillRect(-80, y, x + 80, ph); const e = g.createLinearGradient(x, 0, x - 60, 0); e.addColorStop(0, 'rgba(48,27,8,.66)'); e.addColorStop(.12, 'rgba(48,27,8,.36)'); e.addColorStop(.5, 'rgba(48,27,8,.13)'); e.addColorStop(1, 'rgba(48,27,8,.03)'); g.fillStyle = e; g.fillRect(-80, y, x + 80, ph); }
+    if (!two) { g.fillStyle = p.page; g.fillRect(-O, y, x + O, ph); const e = g.createLinearGradient(x, 0, x - 60, 0); e.addColorStop(0, 'rgba(48,27,8,.66)'); e.addColorStop(.12, 'rgba(48,27,8,.36)'); e.addColorStop(.5, 'rgba(48,27,8,.13)'); e.addColorStop(1, 'rgba(48,27,8,.03)'); g.fillStyle = e; g.fillRect(-O, y, x + O, ph); }
   }
   function dress() {
     const lab = (c, i, s) => { drawPaper(c, s, i); furniture(c.getContext('2d'), i, s); };
@@ -335,17 +348,65 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
   function refresh() { flat(refresh_); }
   function refresh_() { if (!on || !meta.title || !body.childNodes.length) return; finish(); held = null; const s = spot; layout(); leaf = 0; place(aim?.() ?? pageOfSpot(s)); dress(); haunt(); onLeaf({leaf, last: Math.min(leaves, leaf + step()), leaves, two: G.two, spot}); }
   let later; const soon = () => { if (!on) return; clearTimeout(later); later = setTimeout(refresh, 60); };
-  new ResizeObserver(() => { if (on && G && (main.clientWidth !== G.W || main.clientHeight !== G.H)) soon(); }).observe(main);
+  new ResizeObserver(() => { if (on && G && (main.clientWidth !== G.sw || main.clientHeight !== G.sh)) soon(); }).observe(main);
   new MutationObserver(soon).observe(root, {attributes: true, attributeFilter: ['data-size', 'data-paper']});
   new MutationObserver(l => { if (l.some(m => m.target !== body)) soon(); }).observe(flow, {childList: true, subtree: true});
   // Moving through links with a keyboard can scroll the page box sideways. Turn to that page instead.
   flow.addEventListener('focusin', e => { if (on && e.target !== body) { win.scrollLeft = win.scrollTop = 0; reveal(e.target); } });
   win.addEventListener('scroll', () => { win.scrollLeft = win.scrollTop = 0; });
 
-  // ---- fingers and mouse
+  // ---- zoom
   let grab = null, slid = false;
+  const holdPan = () => { const w = main.clientWidth, h = main.clientHeight; panX = zoom > 1 ? clamp(panX, w * (1 - zoom), 0) : 0; panY = zoom > 1 ? clamp(panY, h * (1 - zoom), 0) : 0; };
+  // While fingers move only the desk is drawn again, roughly. The page itself keeps its picture and its words.
+  function glide(z, cx, cy) {
+    const was = zoom; zoom = clamp(z, FAR, NEAR); if (cx == null) { cx = main.clientWidth / 2; cy = main.clientHeight / 2; }
+    if (zoom > 1) { const k = zoom / Math.max(1, was); panX = cx - (cx - panX) * k; panY = cy - (cy - panY) * k; } holdPan();
+    const mode = G.two, l = leaf; G = measure(); if (G.two !== mode) { zoom = was; G = measure(); return; } const d = G.dpr; seat(); stage.style.transform = G.tilt; G.dpr = Math.min(1, d); drawDesk(); G.dpr = d; leaf = l;
+  }
+  // Where a zoom comes to rest. A phone shows one page, or steps back far enough to show the whole open book.
+  function rest(z) {
+    if (Math.abs(z - 1) < .05) z = 1; if (G.facing) return [z, false];
+    if (pair ? z < G.both * 1.18 : z < .74) return [Math.min(z, G.both), true]; return [Math.max(z, .74), false];
+  }
+  function settleZoom() { const [z, p] = rest(zoom); zoom = z; pair = p; holdPan(); refresh(); if (layer) onLayout?.(); onZoom?.(zoom); }
+  let gliding = 0;
+  function zoomTo(z, now) {
+    z = clamp(Number(z) || 1, FAR, NEAR); if (!on || !G || now) { zoom = z; const p = main.clientWidth >= 700 && main.clientWidth > main.clientHeight * 1.12; pair = !p && z < .74; if (on && G) settleZoom(); return; }
+    finish(); cancelAnimationFrame(gliding); const [to, p] = rest(z); if (p !== pair || calm.matches) { zoom = to; pair = p; holdPan(); refresh(); onLayout?.(); onZoom?.(zoom); return; }
+    const from = zoom; let n = 0; const tick = () => { n++; glide(from + (to - from) * smooth(n / 9)); if (n < 9) gliding = requestAnimationFrame(tick); else { zoom = to; settleZoom(); } }; gliding = requestAnimationFrame(tick);
+  }
+  const fingers = new Map(); let pinch = null;
+  const spread = () => { const [a, b] = [...fingers.values()], r = main.getBoundingClientRect(); return {d: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, x: (a[0] + b[0]) / 2 - r.left, y: (a[1] + b[1]) / 2 - r.top}; };
+  main.addEventListener('pointerdown', e => {
+    if (!on || !G || e.pointerType === 'mouse' || !stage.contains(e.target)) return; fingers.set(e.pointerId, [e.clientX, e.clientY]);
+    if (fingers.size === 2) { if (busy?.drag) busy.undo = true; finish(); grab = null; sweep = null; onPinch?.(); getSelection()?.removeAllRanges(); cancelAnimationFrame(gliding); pinch = {...spread(), z: zoom, raf: 0}; slid = true; }
+    if (fingers.size > 1) { e.stopPropagation(); e.preventDefault(); }
+  }, true);
+  addEventListener('pointermove', e => {
+    if (!fingers.has(e.pointerId)) return; fingers.set(e.pointerId, [e.clientX, e.clientY]); if (!pinch || fingers.size < 2) return; e.stopPropagation();
+    if (!pinch.raf) pinch.raf = requestAnimationFrame(() => { if (!pinch) return; pinch.raf = 0; if (fingers.size < 2) return; const s = spread(), z = pinch.z * s.d / pinch.d; if (zoom > 1) { panX += s.x - pinch.x; panY += s.y - pinch.y; } pinch.x = s.x; pinch.y = s.y; glide(z, s.x, s.y); });
+  }, true);
+  const lifted = e => { if (!fingers.delete(e.pointerId) || !pinch || fingers.size > 1) return; cancelAnimationFrame(pinch.raf); pinch = null; grab = null; slid = true; setTimeout(() => { slid = false; }, 350); settleZoom(); };
+  addEventListener('pointerup', lifted, true); addEventListener('pointercancel', lifted, true);
+  // The browser's own page zoom stays out of the way over the book.
+  main.addEventListener('touchmove', e => { if (on && e.touches.length > 1 && e.cancelable) e.preventDefault(); }, {passive: false});
+  main.addEventListener('gesturestart', e => { if (on) e.preventDefault(); });
+  let wheel; main.addEventListener('wheel', e => {
+    if (!on || !G || !stage.contains(e.target)) return;
+    if (e.ctrlKey) { e.preventDefault(); finish(); const r = main.getBoundingClientRect(); glide(zoom * Math.exp(-clamp(e.deltaY, -60, 60) * .008), e.clientX - r.left, e.clientY - r.top); clearTimeout(wheel); wheel = setTimeout(settleZoom, 180); }
+    else if (zoom > 1) { e.preventDefault(); panX -= e.deltaX; panY -= e.deltaY; slide(); }
+  }, {passive: false});
+  const slide = () => { holdPan(); G.tilt = measure().tilt; seat(); if (!level) stage.style.transform = G.tilt; };
+  // Up close, one finger moves the book about and the arrows turn the page.
+  let sweep = null;
+  stage.addEventListener('pointerdown', e => { if (on && zoom > 1 && e.isPrimary && e.pointerType !== 'mouse' && fingers.size < 2) { sweep = {id: e.pointerId, x: e.clientX, y: e.clientY, far: 0}; slid = false; e.stopImmediatePropagation(); } });
+  addEventListener('pointermove', e => { if (!sweep || sweep.id !== e.pointerId || pinch) return; const dx = e.clientX - sweep.x, dy = e.clientY - sweep.y; sweep.far += Math.hypot(dx, dy); sweep.x = e.clientX; sweep.y = e.clientY; if (sweep.far > 8) slid = true; panX += dx; panY += dy; slide(); });
+  for (const k of ['pointerup', 'pointercancel']) addEventListener(k, e => { if (sweep?.id === e.pointerId) sweep = null; });
+
+  // ---- fingers and mouse
   stage.addEventListener('pointerdown', e => {
-    slid = false; grab = null; if (!on || !G || !e.isPrimary || e.button) return;
+    slid = false; grab = null; if (pinch || !on || !G || !e.isPrimary || e.button) return;
     const o = main.getBoundingClientRect(), [fx, fy] = point(e.clientX, e.clientY), x = fx - o.left - G.x, wide = e.target.closest('.table.wide');
     // A mouse drag in the text selects words, so it only takes hold of a page near its outer edge.
     if (wide || (e.pointerType === 'mouse' && x > G.px && x < G.bw - G.px)) return;
@@ -381,8 +442,8 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
 
   return {
     get on() { return on; }, turn, before, show, reveal, refresh,
-    use(v) { on = v; root.classList.toggle('book', v); if (!v) { finish(); held = null; clearTimeout(idle); stage.style.transform = ''; flow.style.transform = ''; if (layer) layer.style.transform = ''; for (const t of body.querySelectorAll('.table')) t.style.fontSize = ''; for (const i of body.querySelectorAll('.pic img')) i.style.width = i.style.height = ''; } },
-    flat, point, get two() { return !!G?.two; }, shows(r) { return flat(() => this.shows_(r)); }, shows_(r) { const q = r?.getClientRects()[0]; if (!q || !G) return false; const k = pageOf(q); return k >= leaf && k < leaf + step(); },
+    use(v) { on = v; root.classList.toggle('book', v); if (!v) { finish(); held = null; clearTimeout(idle); for (const k of ['transform', 'width', 'height', 'right', 'bottom', 'transformOrigin', 'touchAction']) stage.style[k] = ''; flow.style.transform = ''; if (layer) layer.style.transform = ''; for (const t of body.querySelectorAll('.table')) t.style.fontSize = ''; for (const i of body.querySelectorAll('.pic img')) i.style.width = i.style.height = ''; } },
+    zoomTo, get zoom() { return zoom; }, flat, point, get two() { return !!G?.two; }, shows(r) { return flat(() => this.shows_(r)); }, shows_(r) { const q = r?.getClientRects()[0]; if (!q || !G) return false; const k = pageOf(q); return k >= leaf && k < leaf + step(); },
     cloth(c) { if (c && c !== cloth) { cloth = c; if (on && G) drawDesk(); } },
     can(dir) { return !on || !G || !edgeOf(dir) || (dir > 0 ? meta.page < meta.total : meta.page > 1); }
   };

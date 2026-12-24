@@ -15,8 +15,8 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
 <link rel="stylesheet" href="./stream.css?v=7">
 <link rel="stylesheet" href="./read.css?v=2">
-<link rel="stylesheet" href="./book-view.css?v=3">
-<link rel="stylesheet" href="./marks.css?v=2">
+<link rel="stylesheet" href="./book-view.css?v=4">
+<link rel="stylesheet" href="./marks.css?v=3">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
 </head>
@@ -30,7 +30,7 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
   <div class="r-pill">
   <button class="icon-btn" id="mark" type="button" aria-label="Bookmark this page" aria-pressed="false" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><path d="M6.500 4h11v16.500L12 16.200 6.500 20.500Z"/></svg></button>
   <button class="icon-btn" id="openMarks" type="button" aria-label="Highlighter" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M14.500 4.500 19.500 9.500 11 18H6v-5ZM11.500 7.500l5 5M4 21h16"/></svg></button>
-  <button class="icon-btn" id="openLamp" type="button" aria-label="Reading lamp" aria-controls="lampPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.200 3h7.600l3.200 8.500H5z" fill="currentColor"/><path d="M12 11.500V20M8 20.500h8"/></svg><span id="lampLevel"></span></button>
+  <button class="icon-btn" id="openLamp" type="button" aria-label="Lamp, desk and zoom" aria-controls="lampPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.200 3h7.600l3.200 8.500H5z" fill="currentColor"/><path d="M12 11.500V20M8 20.500h8"/></svg><span id="lampLevel"></span></button>
   <button class="icon-btn r-aa" id="openType" type="button" aria-label="Text size and colors">A<small>a</small></button>
   <button class="icon-btn" id="openMore" type="button" aria-label="Book details and downloads" disabled><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
   </div>
@@ -59,6 +59,6 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" inert></section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <noscript><p class="r-wait">This page needs JavaScript to open a book.</p></noscript>
-<script type="module" src="./read.js?v=29-lamp"></script>
+<script type="module" src="./read.js?v=30-zoom"></script>
 </body>
 </html>

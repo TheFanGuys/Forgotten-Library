@@ -8,7 +8,7 @@ html.book .r-main{position:fixed;inset:0;max-width:none;margin:0;padding:0;overf
 html.book :is(.r-end,.r-related){display:none}
 html.book .r-wait{position:absolute;left:0;right:0;top:38%;z-index:5;margin:0;color:#f3e9d8;text-shadow:0 1px 4px #000}
 /* the padding is the room kept clear for the floating bars */
-.book .b-stage{position:absolute;inset:0;padding:calc(env(safe-area-inset-top) + 58px) 0 calc(env(safe-area-inset-bottom) + 68px);touch-action:pan-y pinch-zoom}
+.book .b-stage{position:absolute;inset:0;padding:calc(env(safe-area-inset-top) + 58px) 0 calc(env(safe-area-inset-bottom) + 68px);touch-action:none}
 .book.finding .b-stage{padding-top:calc(env(safe-area-inset-top) + 108px)}
 /* print and pictures soak into the paper instead of sitting on it */
 html.book:not([data-paper=night]) .b-flow{mix-blend-mode:multiply}
