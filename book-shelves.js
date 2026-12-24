@@ -10,7 +10,9 @@ export const shelves = {
 // Books on shelf 1 (every book added up to Dec 15, 2026) need no entry here.
 // When a new book's files are put on shelf 2 or 3, add its id to that list.
 const onShelf = {
-  2: [ // Newer how-to manuals, Dec 16, 2026
+  2: [ // hand-picked books, Dec 24, 2026
+    '60979','7213','17976','34258','53143','4509','39272','820','30155','25420','6317','2055','12797','781','31318','11030','45109','37134','25141','2848','130','64317','2600',
+    // // Newer how-to manuals, Dec 16, 2026
     'army-plumbing-2001','army-well-drilling-1994','army-rigging-2001','army-electrical-1997','navy-tools-1992',
     // Russian Revolution, Dec 16, 2026
     '6413','36303','38982','35232','1324','1326','68451','10713','16613','17350','51594','77104','68923','57804','79088','69486','60173','66371','70213','43680','8465','59564','60546','60432','66358','65976','22523','46191',
