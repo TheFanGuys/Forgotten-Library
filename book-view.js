@@ -256,8 +256,10 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
   }
   function finish() { if (!busy) return; const b = busy; busy = null; cancelAnimationFrame(b.raf); if (b.undo) b.back?.(); air.classList.remove('on'); hold.hidden = true; }
   function run(to, ms) {
-    const b = busy, from = b.t, t0 = performance.now(), time = Math.max(160, ms * Math.abs(to - from));
-    const tick = now => { if (busy !== b) return; const k = clamp((now - t0) / time, 0, 1); b.t = from + (to - from) * (b.drag ? 1 - (1 - k) ** 2 : smooth(k)); if (k < 1) { draw(b.t, b.skew); b.raf = requestAnimationFrame(tick); } else finish(); };
+    const b = busy, from = b.t, time = Math.max(160, ms * Math.abs(to - from));
+    // Time only counts in small steps, so a phone that stutters slows the turn down instead of skipping it.
+    let was = 0, spent = 0;
+    const tick = now => { if (busy !== b) return; spent += was ? Math.min(34, now - was) : 0; was = now; const k = clamp(spent / time, 0, 1); b.t = from + (to - from) * (b.drag ? 1 - (1 - k) ** 2 : smooth(k)); if (k < 1) { draw(b.t, b.skew); b.raf = requestAnimationFrame(tick); } else finish(); };
     b.raf = requestAnimationFrame(tick);
   }
   function said() { spot = findSpot(); onLeaf({leaf, last: Math.min(leaves, leaf + step()), leaves, two: G.two, spot}); }

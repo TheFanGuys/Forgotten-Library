@@ -6,7 +6,7 @@ import {getSaved} from './offline-store.js?v=3';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=13';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
-import {createBook} from './book-view.js?v=1';
+import {createBook} from './book-view.js?v=2';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
