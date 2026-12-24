@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
-<link rel="stylesheet" href="./stream.css?v=6">
+<link rel="stylesheet" href="./stream.css?v=7">
 <link rel="stylesheet" href="./inside-search.css?v=2">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
@@ -19,7 +19,7 @@
   <a class="logo" href="./home.html">Forgotten Library<small>Old books, streaming</small></a>
   <nav class="nav"><button id="surpriseNav" type="button">Surprise me</button><a href="#rows">Shelves</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies</a><a href="./notes.html">Notes</a><a href="./offline.html">Offline</a></nav>
   <span class="spacer"></span>
-  <button class="icon-btn" id="openSearch" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
+  <button class="icon-btn" id="openSearch" data-hint="Title, author, genre or any word" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
 <div class="chips" id="chips"><button class="chip chip-hot" id="surpriseChip" type="button">Surprise me</button><a class="chip" href="#rows">Shelves</a><a class="chip" href="./documents.html">Documents</a><a class="chip" href="./censored.html">Censored</a><a class="chip" href="./treaties.html">Treaties</a><a class="chip" href="./studies.html">Studies</a><a class="chip" href="./notes.html">Notes &amp; pictures</a><a class="chip" href="./offline.html">Offline Library</a></div>
 </header>
 
@@ -30,8 +30,8 @@
 <div class="scrim" id="scrim"></div>
 <article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Book details"></article>
 <section class="search" id="search" role="dialog" aria-label="Search">
-  <div class="s-bar"><input id="q" type="search" placeholder="Titles, authors, subjects" autocomplete="off" enterkeyhint="search"><button class="s-cancel" id="closeSearch">Cancel</button></div>
-  <div class="s-tabs" role="group" aria-label="What to search"><button id="tabTitles" type="button" aria-pressed="true">Titles &amp; authors</button><button id="tabInside" type="button" aria-pressed="false">Inside books</button></div>
+  <div class="s-bar"><input id="q" type="search" placeholder="Title, author, genre or any word" aria-label="Search the library" autocomplete="off" enterkeyhint="search"><button class="s-cancel" id="closeSearch">Cancel</button></div>
+  <div class="s-tabs" role="group" aria-label="What to search"><button id="tabTitles" type="button" aria-pressed="true">Find a book</button><button id="tabInside" type="button" aria-pressed="false">Inside books</button></div>
   <div class="s-results" id="results"></div>
 </section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
@@ -194,6 +194,14 @@ function renderRows(){
 
   const rec=recent().map(id=>byId.get(id)).filter(Boolean);
   if(rec.length)addRow('Continue where you left off',rec);
+  // Bookmarks and highlights made in the reader (read.js keeps them as fl-marks).
+  let kept={};try{kept=JSON.parse(localStorage.getItem('fl-marks')||'{}')||{}}catch{}
+  const keptBooks=Object.keys(kept).map(id=>byId.get(id)).filter(Boolean).reverse();
+  if(keptBooks.length){
+    addRow('Your bookmarks and highlights',keptBooks,{tagline:'Kept on this device. Open a book’s ••• menu to see them all.'});
+    // A card opens at the newest bookmark in that book.
+    rowsEl.lastElementChild.addEventListener('click',e=>{const c=e.target.closest('.card'),b=c&&keptBooks[[...c.parentElement.querySelectorAll('.card')].indexOf(c)];if(!b)return;const m=kept[b.id],bm=(m.bm||[]).at(-1),p=bm?0:Object.keys(m.hl||{})[0],h=p&&m.hl[p][0];e.stopPropagation();remember(b);location.href=`./read.html#read/${b.id}/`+(bm?`${bm.p}?at=${bm.u}.${bm.s}`:h?`${p}?at=${h.v}.${h.s}`:1)},true);
+  }
   addRow('Top 10 in the Library',['1342','345','1661','11','23','76','1228','3300','2680','514'].map(id=>byId.get(id)).filter(Boolean),{top10:true});
   addRow('Just added',justAdded(),{seeAll:true,tagline:'The newest books on the shelves.'});
   // Everything below takes turns, in a fresh order each visit: themed rows and lists, then subject shelves.
@@ -310,25 +318,30 @@ $('surpriseChip').onclick=surprise;$('surpriseNav').onclick=surprise;
 
 // ---- search
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-const idx=[...catalog,...curatedReadingEditions].map(b=>({b,t:norm([b.title,...(b.aliases||[])].join(' ')),a:norm(b.author),s:norm(shelfOf(b))}));
+const plainWords=s=>' '+norm(s).replace(/['’]/g,'').replace(/(\p{L}+)-(\p{L}+)/gu,'$1 $2 $1$2').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+// What search looks at. Descriptions arrive a moment after the page does and are added then.
+const FIELDS=[['t','Title',10],['a','Author',8],['g','Genre',5],['y','Year',5],['d','Description',2]];
+const idx=[...curatedReadingEditions,...catalog].map(b=>({b,t:plainWords([b.title,...(b.aliases||[])].join(' ')),a:plainWords(b.author),g:plainWords(shelfOf(b)+' '+(b.subject||'')),y:' '+(Number.isFinite(b.year)?b.year+' '+Math.floor(b.year/10)*10+'s':''),d:plainWords(b.synopsis)}));
+let described=false;const describe=()=>getSynopses().then(l=>{if(described||!Object.keys(l).length)return;described=true;for(const x of idx)if(!x.b.synopsis&&l[x.b.id]){x.syn=l[x.b.id];x.d=plainWords(x.syn)}if(mode==='title'&&$('search').classList.contains('open')&&$('q').value.trim())runSearch()});
 // The search lives in the address (#search?q=...&in=text&page=2), so Back and reloads return to the same results.
+let sBy='',sGenre='',sEra='',sSort='',sShown=30;
 let mode='title',inPage=0,inShelf='',inEra='',asked=''; // asked: the words last looked up inside the books
 const quoted=s=>`“${s}”`;
-function searchHash(){const p=new URLSearchParams(),q=mode==='text'?asked:$('q').value.trim();if(q)p.set('q',q);if(mode==='text'){p.set('in','text');if(inShelf)p.set('shelf',inShelf);if(inEra)p.set('era',inEra);if(inPage)p.set('page',inPage+1)}const s=p.toString();return '#search'+(s?'?'+s:'')}
+function searchHash(){const p=new URLSearchParams(),q=mode==='text'?asked:$('q').value.trim();if(q)p.set('q',q);if(mode==='text'){p.set('in','text');if(inShelf)p.set('shelf',inShelf);if(inEra)p.set('era',inEra);if(inPage)p.set('page',inPage+1)}else for(const [k,v] of [['by',sBy],['genre',sGenre],['when',sEra],['sort',sSort]])if(v)p.set(k,v);const s=p.toString();return '#search'+(s?'?'+s:'')}
 // A book opened from search results gets a way back to them.
 function keepReturn(id){try{if($('search').classList.contains('open'))sessionStorage.setItem('fl-return',JSON.stringify({list:searchHash(),book:id,query:''}));else sessionStorage.removeItem('fl-return')}catch{}}
 const keepSearch=()=>{if($('search').classList.contains('open')&&!sheet.classList.contains('open'))history.replaceState(null,'',searchHash())};
 function showSearch(){$('search').classList.add('open');document.body.classList.add('locked')}
-function openSearch(){showSearch();$('q').focus();setMode(mode)}
+function openSearch(){describe();showSearch();$('q').focus();setMode(mode)}
 function closeSearch(){inside.stop();$('search').classList.remove('open');if(!sheet.classList.contains('open'))document.body.classList.remove('locked');if(location.hash.startsWith('#search'))history.replaceState(null,'',location.pathname+location.search)}
 $('openSearch').onclick=openSearch;$('closeSearch').onclick=closeSearch;
-let tmr;$('q').oninput=()=>{clearTimeout(tmr);if(mode==='title')tmr=setTimeout(runSearch,120);else if($('q').value.trim()!==asked)insideIntro()};
+let tmr;$('q').oninput=()=>{clearTimeout(tmr);if(mode==='title')tmr=setTimeout(()=>{sShown=30;runSearch()},140);else if($('q').value.trim()!==asked)insideIntro()};
 $('q').onkeydown=e=>{if(e.key!=='Enter'||e.isComposing)return;e.preventDefault();$('q').blur();if(mode==='text')runInside()};
 const inside=insideSearch({el,eras:ERAS,eraOf,byId,catalog,shelfOf,openBook,out:$('results'),cover:b=>poster(b),onPage:n=>{inPage=n;keepSearch();$('results').scrollTop=0},onFilter:(s,e)=>{inShelf=s;inEra=e;inPage=0;runInside(true)},
   saveReturn:(book,query)=>{try{sessionStorage.setItem('fl-return',JSON.stringify({list:searchHash(),book,query}))}catch{}}});
 function setMode(m){
   mode=m;inside.stop();$('tabTitles').setAttribute('aria-pressed',m==='title');$('tabInside').setAttribute('aria-pressed',m==='text');
-  $('q').placeholder=m==='text'?'A word or phrase':'Titles, authors, subjects';
+  $('q').placeholder=m==='text'?'A word or phrase':'Title, author, genre or any word';
   if(m==='title')runSearch();else if(asked&&asked===$('q').value.trim())runInside(true);else insideIntro();
 }
 $('tabTitles').onclick=()=>setMode('title');$('tabInside').onclick=()=>{setMode('text');if(!$('q').value.trim())$('q').focus()};
@@ -346,7 +359,6 @@ function runInside(same=false,focusBook=''){
 }
 // The Documents, Censored, Studies and Treaties pages keep their own lists. Search looks in them too and links to the entry.
 let otherList=null;
-const plainWords=s=>' '+norm(s).replace(/[^a-z0-9]+/g,' ').trim();
 function loadOther(){
   const get=(file,list)=>fetch(`./data/${file}.json`,{cache:'no-cache'}).then(r=>r.json()).then(list).catch(()=>[]);
   const entries=page=>l=>l.map(x=>({page,href:`./${page.toLowerCase()}.html#${x.id}`,title:x.known||x.title,year:x.year||(x.date||'').slice(0,4),t:plainWords([x.title,x.known,x.official].join(' ')),x:plainWords([x.shelf,x.by,x.author,x.parties,x.shows,x.found,x.synopsis].join(' '))}));
@@ -363,22 +375,92 @@ async function otherPages(words,box){
   const show=(from,to)=>{box.append(...hits.slice(from,to).map(line));if(hits.length>to){const m=el('button',null,`Show more (${hits.length-to} left)`);m.type='button';m.onclick=()=>{m.remove();show(to,to+40)};box.append(m)}};
   show(0,5);
 }
+const SMALL=new Set('a an the of and or in on by to for from with about book books'.split(' '));
+const hasWord=(text,w)=>text.includes(' '+w)||w.length>4&&w.endsWith('s')&&text.includes(' '+w.slice(0,-1));
+// Every word has to turn up somewhere. A title counts most, then author, genre, year and description.
+function findBooks(terms){
+  const out=[];
+  for(const x of idx){
+    let sc=0;const at={};let all=true;
+    for(const w of terms){let best=0;for(const [k,,pts] of FIELDS)if(hasWord(x[k],w)){at[k]=(at[k]||0)+1;best=Math.max(best,pts)}if(!best){all=false;break}sc+=best}
+    if(!all)continue;
+    if(x.t.startsWith(' '+terms.join(' ')))sc+=8;if((x.t+' ').includes(' '+terms.join(' ')+' '))sc+=5;
+    out.push({x,b:x.b,at,sc:sc+(isOriginal(x.b)?.5:0)});
+  }
+  return out.sort((p,q)=>q.sc-p.sc);
+}
+// Shows the words that matched. Works on the text as printed, so accents and capitals stay.
+function marked(text,terms){
+  const f=document.createDocumentFragment();let at=0;
+  for(const m of text.matchAll(/[\p{L}\p{N}'’]+/gu)){const w=plainWords(m[0]).trim();if(!terms.some(t=>w.startsWith(t)||t.length>4&&t.endsWith('s')&&w.startsWith(t.slice(0,-1))))continue;f.append(text.slice(at,m.index),el('mark',null,m[0]));at=m.index+m[0].length}
+  f.append(text.slice(at));return f;
+}
+function snippet(text,terms){
+  const hit=[...text.matchAll(/[\p{L}\p{N}'’]+/gu)].find(m=>terms.some(t=>plainWords(m[0]).trim().startsWith(t)));
+  let a=hit?Math.max(0,hit.index-70):0;if(a)a=text.indexOf(' ',a)+1;let b=Math.min(text.length,a+190);if(b<text.length)b=text.lastIndexOf(' ',b);
+  return (a?'…':'')+text.slice(a,b)+(b<text.length?'…':'');
+}
+function resultRow(h,terms){
+  const b=h.b,c=el('button','q-row'),t=el('span','q-text'),syn=b.synopsis||h.x.syn||'';c.type='button';
+  const st=el('strong');st.append(marked(b.title,terms));const by=el('span','q-by');by.append(marked([b.author,yr(b.year),shelfOf(b)].filter(Boolean).join(' · '),terms));t.append(st,by);
+  if(syn){const d=el('span','q-syn');d.append(marked(snippet(syn,terms),terms));t.append(d)}
+  c.append(poster(b),t);c.onclick=()=>openBook(b);return c;
+}
+// For a misspelled word: the closest words that are in the library.
+let vocab=null;
+function closest(w){
+  if(!vocab){vocab=new Map();for(const x of idx)for(const v of new Set((x.t+x.a+x.g).split(' ')))if(v.length>3)vocab.set(v,(vocab.get(v)||0)+1)}
+  const far=w.length>6?2:1,out=[];
+  for(const [v,n] of vocab){if(Math.abs(v.length-w.length)>far)continue;
+    let p=Array.from({length:v.length+1},(_,i)=>i),pp=null;for(let i=1;i<=w.length;i++){const q=[i];for(let j=1;j<=v.length;j++){q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(w[i-1]!==v[j-1]));if(pp&&i>1&&j>1&&w[i-1]===v[j-2]&&w[i-2]===v[j-1])q[j]=Math.min(q[j],pp[j-2]+1)}pp=p;p=q}
+    if(p[v.length]<=far)out.push([p[v.length]-(v[0]===w[0]?.5:0),-n,v])}
+  return out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,3).map(x=>x[2]);
+}
+const shelfCounts=()=>{const m=new Map();for(const b of catalog)m.set(shelfOf(b),(m.get(shelfOf(b))||0)+1);return [...m].sort((a,b)=>a[0].localeCompare(b[0]))};
+const goShelf=name=>openShelf(name,coversFirst(catalog.filter(b=>shelfOf(b)===name)));
 function runSearch(){
-  const raw=$('q').value.trim(),q=norm(raw),out=$('results');out.innerHTML='';keepSearch();
-  if(!q){
-    out.append(el('h3',null,'Browse by purpose'));
-    const chips=el('div');chips.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px';
+  const raw=$('q').value.trim(),out=$('results');out.innerHTML='';keepSearch();
+  const every=plainWords(raw).split(' ').filter(Boolean),terms=every.some(w=>!SMALL.has(w))?every.filter(w=>!SMALL.has(w)):every;
+  const chipBox=()=>{const c=el('div','q-chips');out.append(c);return c};
+  if(!terms.length){
+    out.append(el('h3',null,'Browse by genre'));const genres=chipBox();
+    for(const [name,n] of shelfCounts()){const c=el('button','chip',`${name} (${n})`);c.type='button';c.onclick=()=>goShelf(name);genres.append(c)}
+    out.append(el('h3',null,'Browse by purpose'));const chips=chipBox();
     [...readingPaths,...collections].forEach(p=>{const c=el('button','chip',p.title);c.onclick=()=>{closeSearch();openShelf(p.title,pathItems(p).map(([b])=>b))};chips.append(c)});
-    out.append(chips,el('h3',null,'Top searches'));
+    out.append(el('h3',null,'Top searches'));
     const g=el('div','grid');['1228','1342','345','2680','944','1661','3300','11','514','23','76','120'].map(id=>byId.get(id)).filter(Boolean).forEach(b=>g.append(card(b)));out.append(g);return;
   }
-  const words=q.split(/\s+/);
-  const hits=idx.map(x=>{let sc=0;for(const w of words){if(x.t.includes(w))sc+=x.t.startsWith(w)?6:4;else if(x.a.includes(w))sc+=3;else if(x.s.includes(w))sc+=1;else return null}return{b:x.b,sc:sc+(isOriginal(x.b)?.5:0)}}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
-  const deep=el('button','s-inside',`Search inside the books for “${raw}” ›`);deep.type='button';deep.onclick=()=>{$('q').blur();mode='text';asked='';inPage=0;setMode('text');runInside()};out.append(deep);
-  const other=el('div','s-other');out.append(other);otherPages(words,other);
-  if(!hits.length){out.append(el('div','empty','No library titles or authors match. Try searching inside the books.'));return}
-  out.append(el('h3',null,`${hits.length} title${hits.length>1?'s':''}`));
-  const g=el('div','grid');hits.slice(0,60).forEach(h=>g.append(card(h.b)));out.append(g);
+  const found=findBooks(terms),era=ERAS.find(e=>e.id===sEra);
+  const inPick=found.filter(h=>(!sGenre||shelfOf(h.b)===sGenre)&&(!era||eraOf(h.b)===era));
+  let hits=sBy?inPick.filter(h=>h.at[sBy]===terms.length):inPick;
+  if(sSort)hits=hits.slice().sort({old:(p,q)=>(p.b.year??9999)-(q.b.year??9999),new:(p,q)=>(q.b.year??-9999)-(p.b.year??-9999),az:(p,q)=>p.b.title.localeCompare(q.b.title),short:(p,q)=>(p.b.words||1e9)-(q.b.words||1e9)}[sSort]);
+  const again=()=>{sShown=30;runSearch()};
+  if(found.length){
+    // Where the words were found, and ways to narrow it down.
+    const where=chipBox();where.setAttribute('role','group');where.setAttribute('aria-label','Where to look');
+    for(const [k,label] of [['','Anywhere'],...FIELDS]){const n=k?inPick.filter(h=>h.at[k]===terms.length).length:inPick.length;if(k&&!n&&sBy!==k)continue;const c=el('button','chip',`${label} (${n.toLocaleString()})`);c.type='button';c.setAttribute('aria-pressed',sBy===k);c.onclick=()=>{sBy=k;again()};where.append(c)}
+    const picks=el('div','in-picks q-picks'),pick=(label,value,opts,set)=>{const l=el('label',null,label),p=el('select');for(const [v,t] of opts)p.add(new Option(t,v,false,v===value));p.onchange=()=>{set(p.value);again()};l.append(p);picks.append(l)};
+    const g=new Map();for(const h of found)g.set(shelfOf(h.b),(g.get(shelfOf(h.b))||0)+1);if(sGenre&&!g.has(sGenre))g.set(sGenre,0);
+    pick('Genre',sGenre,[['','All genres'],...[...g].sort((a,b)=>b[1]-a[1]).map(([n,c])=>[n,`${n} (${c})`])],v=>sGenre=v);
+    pick('Written',sEra,[['','Any time'],...ERAS.map(e=>[e.id,e.label])],v=>sEra=v);
+    pick('Order',sSort,[['','Best match'],['az','Title A to Z'],['old','Oldest first'],['new','Newest first'],['short','Shortest first']],v=>sSort=v);
+    out.append(picks);
+  }
+  const shelf=shelfCounts().filter(([n])=>terms.every(w=>hasWord(plainWords(n),w)));
+  if(shelf.length){const c=chipBox();for(const [n,k] of shelf.slice(0,4)){const b=el('button','chip chip-gold',`See the whole ${n} shelf (${k}) ›`);b.type='button';b.onclick=()=>goShelf(n);c.append(b)}}
+  if(hits.length){
+    out.append(el('h3',null,`${hits.length.toLocaleString()} book${hits.length>1?'s':''}`));
+    const list=el('div','q-list');list.append(...hits.slice(0,sShown).map(h=>resultRow(h,terms)));out.append(list);
+    if(hits.length>sShown){const m=el('button','btn btn-more q-more',`Show more (${(hits.length-sShown).toLocaleString()} left)`);m.type='button';m.onclick=()=>{const from=sShown;sShown+=30;list.append(...hits.slice(from,sShown).map(h=>resultRow(h,terms)));if(hits.length>sShown)m.textContent=`Show more (${(hits.length-sShown).toLocaleString()} left)`;else m.remove()};out.append(m)}
+  }else{
+    const box=el('div','empty',found.length?'No books fit those choices.':`No book has ${quoted(raw)} in its title, author, genre or description.`);
+    if(found.length){const c=el('button','btn btn-play','Clear the choices');c.type='button';c.onclick=()=>{sBy=sGenre=sEra=sSort='';again()};box.append(c)}
+    else{const odd=terms.find(w=>!idx.some(x=>FIELDS.some(([k])=>hasWord(x[k],w)))),near=odd?closest(odd):[];
+      if(near.length){const c=el('div','q-chips');c.append(el('span',null,'Did you mean'));for(const w of near){const b=el('button','chip',w);b.type='button';b.onclick=()=>{$('q').value=every.map(t=>t===odd?w:t).join(' ');again()};c.append(b)}box.append(c)}}
+    out.append(box);
+  }
+  const deep=el('button','s-inside',`Search inside the books for “${raw}” ›`);deep.type='button';deep.onclick=()=>{$('q').blur();mode='text';asked='';inPage=0;setMode('text');runInside()};
+  const other=el('div','s-other');out.append(deep,other);otherPages(terms,other);
 }
 
 // ---- header goes solid on scroll
@@ -396,7 +478,7 @@ function fromHash(){
   if(location.hash.startsWith('#era')){const e=ERAS.find(e=>e.id===p.get('id'));if(e)openEra(e);return} // home.html#era?id=medieval
   if(location.hash==='#timeline'){shelfOrder.goTo($('timeline'),'center');return}
   if(!location.hash.startsWith('#search'))return;
-  $('q').value=p.get('q')||'';inShelf=p.get('shelf')||'';inEra=p.get('era')||'';inPage=Math.max(0,(parseInt(p.get('page'),10)||1)-1);asked='';mode=p.get('in')==='text'?'text':'title';
+  $('q').value=p.get('q')||'';sBy=p.get('by')||'';sGenre=p.get('genre')||'';sEra=p.get('when')||'';sSort=p.get('sort')||'';sShown=30;describe();inShelf=p.get('shelf')||'';inEra=p.get('era')||'';inPage=Math.max(0,(parseInt(p.get('page'),10)||1)-1);asked='';mode=p.get('in')==='text'?'text':'title';
   showSearch();setMode(mode);
   if(mode==='text'&&$('q').value.trim()){
     let back='';try{const r=JSON.parse(sessionStorage.getItem('fl-return')||'null');if(r?.list===location.hash)back=r.book}catch{}

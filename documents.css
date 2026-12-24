@@ -1,7 +1,7 @@
 /* The Documents page. Most of the look comes from stream.css and treaties.css. */
 .doc-main{padding-top:calc(env(safe-area-inset-top) + 80px)}
-@media (max-width:760px){.doc-main{padding-top:calc(env(safe-area-inset-top) + 122px)}}
-#news{scroll-margin-top:120px}
+@media (max-width:1100px){.doc-main{padding-top:calc(env(safe-area-inset-top) + 172px)}}
+#news{scroll-margin-top:170px}
 .news{display:grid;gap:14px;padding:0 var(--pad);grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
 .news-card{display:block;width:100%;text-align:left;padding:18px;border-radius:12px;background:linear-gradient(160deg,rgba(200,38,47,.2),var(--bg2) 60%);box-shadow:0 0 0 1px var(--line)}
 .news-card:active{background:var(--card)}

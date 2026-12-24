@@ -6,7 +6,8 @@ import {getSaved} from './offline-store.js?v=3';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=14';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
-import {createBook} from './book-view.js?v=3';
+import {createBook} from './book-view.js?v=4';
+import './marks.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -47,7 +48,42 @@ function load(book, saved) {
 
 // ---- the open book. "Scroll" in the text sheet goes back to one long page.
 let shown = null; // what the open book last reported
-const view = createBook({main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
+// ---- highlights and bookmarks, kept on this phone or computer: fl-marks = {book: {t, a, hl: {page: [marks]}, bm: [{p, u, s, q}]}}
+const MARKS = 'fl-marks';
+const allMarks = () => { try { return JSON.parse(localStorage.getItem(MARKS) || '{}') || {}; } catch { return {}; } };
+const mine = () => allMarks()[book?.id] || {};
+function saveMine(change) {
+  const all = allMarks(), m = all[book.id] ||= {t: book.title, a: book.author || ''}; change(m);
+  for (const p in m.hl || {}) if (!m.hl[p].length) delete m.hl[p];
+  if (!Object.keys(m.hl || {}).length && !(m.bm || []).length) delete all[book.id];
+  try { localStorage.setItem(MARKS, JSON.stringify(all)); } catch { alert('This browser could not save that. Its storage may be full or turned off.'); }
+}
+const layer = el('div', 'b-marks'); layer.setAttribute('aria-hidden', 'true');
+const marks = ReaderMarks.createMarks({stage: $('stage'), layer, skip: 'figure,.cap', units: () => [...$('body').querySelectorAll('[data-u]')], key: e => +e.dataset.u,
+  get: () => mine().hl?.[page] || [], set: list => saveMine(m => { (m.hl ||= {})[page] = list.map(h => ({...h, q: marks.textOf(h.v, h.s, h.e).slice(0, 160)})); }), turn: d => view.on ? view.turn(d) : go(page + d), onTool: t => { if (t) quiet(false); }});
+$('rBar').append(marks.makeTray());
+const setLight = ReaderMarks.createLight($('stage')); setLight(settings().light);
+const bmRange = b => marks.find(b.u, b.s);
+// The bookmark that is on the open page, if there is one.
+function hereMark() { const list = (mine().bm || []).filter(b => b.p === page); return view.on ? list.find(b => view.shows(bmRange(b))) : list.find(b => { const r = bmRange(b)?.getClientRects()[0]; return r && r.top > -20 && r.top < innerHeight; }); }
+function showRibbon() { const on = !!(book && data && hereMark()); $('mark').setAttribute('aria-pressed', on); $('mark').setAttribute('aria-label', on ? 'Remove the bookmark on this page' : 'Bookmark this page'); $('ribbon').hidden = !on || !view.on; }
+$('mark').onclick = () => {
+  if (!book || !data) return; const old = hereMark();
+  if (old) saveMine(m => { m.bm = m.bm.filter(b => !(b.p === old.p && b.u === old.u && b.s === old.s)); });
+  else { const ws = marks.words(), w = ws.find(w => w.starts) || ws[0], b = w ? {p: page, u: w.u, s: w.s, q: w.text.slice(w.s, w.s + 110).replace(/[\s_=]+/g, ' ').trim()} : {p: page, u: 0, s: 0, q: ''}; saveMine(m => { (m.bm ||= []).push(b); }); }
+  showRibbon();
+};
+$('openMarks').onclick = () => marks.on ? marks.close() : marks.open();
+const placeOf = (id, b) => address(id, b.p, '?at=' + b.u + '.' + b.s);
+// The list in the "..." sheet.
+function markList() {
+  const m = mine(), rows = [...(m.bm || []).map(b => ({...b, kind: 'bm'})), ...Object.entries(m.hl || {}).flatMap(([p, l]) => l.map(h => ({p: +p, u: h.v, s: h.s, e: h.e, c: h.c, q: h.q, kind: 'hl'})))].sort((a, b) => a.p - b.p || a.u - b.u || a.s - b.s);
+  if (!rows.length) return null; const box = el('div'), list = el('ol', 'r-hits r-marks');
+  box.append(el('h3', '', 'Your bookmarks and highlights · ' + rows.length));
+  for (const r of rows) { const li = el('li'), a = el('a'), dot = el('i'); a.href = placeOf(book.id, r); dot.style.background = r.kind === 'bm' ? '#c8262f' : r.c; if (r.kind === 'bm') dot.className = 'bm'; const small = el('small', '', (r.kind === 'bm' ? 'Bookmark · ' : 'Highlight · ') + unit() + r.p); small.prepend(dot); a.append(small, r.q || 'Open this spot'); li.append(a); list.append(li); }
+  box.append(list); return box;
+}
+const view = createBook({layer, onLayout: () => marks.draw(), paint: marks.paint, main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); showRibbon(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
 view.use(root.classList.contains('book'));
 const unit = () => view.on ? 'Part ' : 'Page ';
 function showPlace() {
@@ -137,7 +173,7 @@ async function openMore(part) {
   const actions = el('div', 'actions'), text = el('a', 'btn btn-more', 'Text file'), source = el('a', 'btn btn-more', 'Source');
   text.href = textUrl; text.download = (/^\d+$/.test(b.id) ? 'pg' : '') + b.id + '.txt';
   source.href = b.edition_source || b.source; source.target = '_blank'; source.rel = 'noopener';
-  actions.append(pdf.button, text, source); body.append(actions);
+  actions.append(pdf.button, text, source); body.append(actions); const list = markList(); if (list) body.append(list);
   const facts = el('dl', 'facts'), fact = (k, v) => { if (v) facts.append(el('dt', '', k), el('dd', '', v)); };
   fact('Shelf', b.subject); fact('Edition', x.editions[b.id]); if (b.words) fact('Length', count(b.words, 'word')); body.append(facts);
   const notes = x.cards.filter(c => c.book === b.id), gallery = x.gallery(b);
@@ -161,8 +197,9 @@ async function openMore(part) {
 function settings() { try { return JSON.parse(localStorage.getItem('fl-reader') || '{}'); } catch { return {}; } }
 function openType() {
   const body = openSheet('Text size and colors'), sizes = el('div', 'r-sizes'), themes = el('div', 'r-themes');
+  const lightBox = ReaderMarks.lightSlider(settings().light, v => { setLight(v); try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), light: v})); } catch {} });
   const look = el('div', 'r-look'), papers = el('div', 'r-papers');
-  body.append(el('h2', '', 'Text'), look, sizes, themes, papers);
+  body.append(el('h2', '', 'Text'), look, sizes, themes, papers, lightBox);
   const set = change => {
     // Keep the line being read where it is while the size changes.
     const line = view.on ? null : [...$('body').children].find(p => p.getBoundingClientRect().bottom > 90), was = line?.getBoundingClientRect().top;
@@ -173,7 +210,7 @@ function openType() {
     try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), ...s})); } catch {}
     if (line && scrollY > 0) scrollBy(0, line.getBoundingClientRect().top - was);
     if (flip) { view.use(s.view === 'book'); shown = null; draw(); }
-    themes.hidden = view.on; papers.hidden = !view.on; themes.style.display = view.on ? 'none' : ''; papers.style.display = view.on ? '' : 'none';
+    themes.hidden = view.on; papers.hidden = !view.on; themes.style.display = view.on ? 'none' : ''; papers.style.display = view.on ? '' : 'none'; lightBox.style.display = view.on ? '' : 'none';
     asBook.setAttribute('aria-pressed', view.on); asScroll.setAttribute('aria-pressed', !view.on); inks.forEach(([b, k]) => b.setAttribute('aria-pressed', s.paper === k));
     less.disabled = s.size <= 0; more.disabled = s.size >= 6; dark.setAttribute('aria-pressed', s.theme !== 'light'); light.setAttribute('aria-pressed', s.theme === 'light');
   };
@@ -299,7 +336,7 @@ async function route() {
   book = b; data = d; page = want; const body = $('body');
   let passage = null, found = null;
   if (query) found = findInSection(section, query);
-  const list = blocks(section, d.width, found?.ranges), plain = list.slice();
+  const list = blocks(section, d.width, found?.ranges), plain = list.slice(); list.forEach((e, i) => { e.dataset.u = i; }); marks.reset();
   const card = note && x?.cards.find(c => c.book === id && c.id === note && c.section === page);
   if (card) {
     const parts = section.split(/\r?\n\s*\r?\n/), p = parts[card.paragraph];
@@ -324,15 +361,18 @@ async function route() {
     $('findTerm').textContent = quote(query); $('findLabel').textContent = hitCount ? '' : 'Not on this page'; $('findPrev').hidden = $('findNext').hidden = hitCount < 2; $('findDone').href = address(id, page);
     getExtras().then(y => { if (mine === turn) drawRelated(y, query); }).catch(() => {});
   } else hitCount = 0;
+  const at = /^(\d+)\.(\d+)$/.exec(params.get('at') || ''), saved_ = at && marks.find(at[1], +at[2]);
   if (view.on) {
     let spot = 0; if (first && !query && !passage) try { const s = JSON.parse(sessionStorage.getItem('fl-spot')); if (s?.at === id + '/' + page) spot = s.spot; } catch {}
-    view.show({page, total, title: b.title, spot, at: hitCount ? body.querySelector('mark[data-hit="' + hit + '"]') : passage});
+    view.show({page, total, title: b.title, spot, at: hitCount ? body.querySelector('mark[data-hit="' + hit + '"]') : passage || saved_});
     if (!offlineMode) getExtras().then(y => { if (book === b) view.cloth(y.bookCover(b).style.getPropertyValue('--jacket-cloth')); }).catch(() => {});
   }
   if (hitCount) showHit();
   else if (view.on) passage?.focus({preventScroll: true});
   else if (passage) { passage.focus({preventScroll: true}); (passage.previousElementSibling?.matches('figure') ? passage.previousElementSibling : passage).scrollIntoView({block: 'start'}); }
+  else if (saved_) scrollBy(0, saved_.getClientRects()[0].top - innerHeight * .3);
   else scrollTo(0, 0);
+  if (!view.on) marks.draw(); $('openMarks').disabled = $('mark').disabled = false; showRibbon();
   still = scrollY;
   if (panel === 'illustrations') openMore('pictures'); else if (panel === 'find') openFind(query);
   if(!offlineMode)getExtras().catch(() => {});
@@ -348,7 +388,7 @@ $('findDone').onclick = e => {
 const go = n => { if (book && n >= 1 && n <= data.total && n !== page) { document.activeElement?.blur?.(); location.hash = address(book.id, n); } };
 $('prev').onclick = () => view.on ? view.turn(-1) : go(page - 1); $('next').onclick = () => view.on ? view.turn(1) : go(page + 1); $('endNext').onclick = () => go(page + 1); $('part').onchange = () => go(Number($('part').value));
 addEventListener('keydown', e => {
-  if (e.key === 'Escape') { closeSheet(); return; }
+  if (e.key === 'Escape') { if (marks.on) marks.close(); else closeSheet(); return; }
   if (e.metaKey || e.ctrlKey || e.altKey || $('sheet').classList.contains('open') || e.target.closest('input,select,.table')) return;
   const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (dir) view.on ? view.turn(dir) : go(page + dir);
 });
@@ -360,6 +400,9 @@ addEventListener('scroll', () => {
   const y = scrollY, end = y + innerHeight > root.scrollHeight - 120;
   if (y < 80 || end) { quiet(false); still = y; } else if (y - still > 12) { quiet(true); still = y; } else if (still - y > 12) { quiet(false); still = y; }
 }, {passive: true});
-$('body').addEventListener('click', e => { if (!e.target.closest('a,button,.table') && !String(getSelection())) quiet(!root.classList.contains('quiet')); });
+$('body').addEventListener('click', e => { if (!marks.on && !e.target.closest('a,button,.table') && !String(getSelection())) quiet(!root.classList.contains('quiet')); });
 
+new ResizeObserver(() => { if (!view.on) marks.draw(); }).observe($('body'));
+addEventListener('scroll', () => { if (!view.on) showRibbon(); }, {passive: true});
+addEventListener('storage', e => { if (e.key === MARKS) { marks.draw(); showRibbon(); } });
 addEventListener('hashchange', route); route();

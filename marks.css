@@ -1,0 +1,21 @@
+/* Highlighter, eraser and light, shared by both readers. See marks.js. */
+.b-marks{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none}
+.b-marks i{position:absolute;border-radius:3px;pointer-events:none}
+.b-light{position:absolute;inset:0;z-index:4;pointer-events:none}
+.b-light[hidden],html:not(.book) .b-light{display:none}
+.b-light.lamp{background:radial-gradient(75% 62% at 50% 36%,rgba(255,176,82,.30),rgba(190,96,26,.42) 48%,rgba(38,14,2,.86));mix-blend-mode:multiply}
+.b-light.day{background:linear-gradient(140deg,rgba(255,255,255,.95),rgba(236,245,255,.7) 45%,rgba(214,230,250,.35));mix-blend-mode:overlay}
+.m-tray{display:none;align-items:center;gap:2px;width:100%;max-width:560px;margin:0 auto;padding:2px 4px}
+.marking .m-tray{display:flex}
+.m-tray button{flex:1 1 0;min-width:0;height:46px;padding:0;display:grid;place-items:center;border:0;border-radius:9px;background:none;color:inherit;font:700 14px/1 system-ui,sans-serif;cursor:pointer}
+.m-tray button:disabled{opacity:.3}
+.m-tray .m-color i{width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.m-tray button[aria-pressed=true]{background:rgba(128,128,128,.28);box-shadow:inset 0 0 0 2px currentColor}
+.m-tray .m-done{flex:1.5 1 0}
+.marking .b-stage,.marking .b-stage *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:crosshair}
+.marking.book .b-stage{touch-action:none}
+html.marking:not(.book) .b-stage *{touch-action:pan-y}
+.m-light{display:flex;align-items:center;gap:10px;margin:16px 0 4px;font:600 13px/1 system-ui,sans-serif}
+.m-light input{flex:1;min-width:0;height:44px;accent-color:#c98a3a}
+/* scrolling text sits on top of its highlights */
+html:not(.book) .b-marks+.b-flow>*{position:relative;z-index:1}
