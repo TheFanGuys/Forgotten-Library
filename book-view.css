@@ -117,3 +117,5 @@ html.book .r-bar .r-line{left:28px;right:28px;opacity:.55}
 /* Stable word spacing keeps paragraphs pleasant at narrow widths and on browsers
    without hyphenation dictionaries. Verse, centered headings and tables retain alignment. */
 .book .r-text{text-align:start;text-wrap:pretty}
+/* A normal printed reading spread is denser than a giant display headline. User-sized type remains exactly as chosen. */
+@media(min-width:700px) and (min-aspect-ratio:112/100){html.book:not([data-size]){--fs:17px}html.book .r-text{line-height:1.47}.book .b-stage{padding-top:calc(env(safe-area-inset-top) + 48px);padding-bottom:calc(env(safe-area-inset-bottom) + 58px)}.book.finding .b-stage{padding-top:calc(env(safe-area-inset-top) + 108px)}}
