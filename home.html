@@ -41,7 +41,7 @@
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=picks-25';
-import {curatedReadingEditions} from './curated-reading-editions.js?v=1';
+import {curatedReadingEditions} from './curated-reading-editions.js?v=peat-art-1';
 import {pdfButton} from './book-pdf.js?v=13';
 import {bookEditions} from './book-editions.js?v=picks-25';
 import {addedBatches} from './just-added.js?v=picks-25';
@@ -54,7 +54,7 @@ const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt
 if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title;}
 
 const {books:catalog,covers,byId}=await getLibrary();
-for(const b of curatedReadingEditions)byId.set(b.id,b);
+for(const b of curatedReadingEditions){byId.set(b.id,b);if(b.illustratedCover)covers.set(b.id,{path:b.illustratedCover,original:false,titlePage:false})}
 // The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
 let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=picks-25').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
@@ -274,6 +274,7 @@ function openBook(b,note){
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.access==='publisher'?'Publisher / reading options':b.access==='source'?'View source':b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
   if(b.external){play.target='_blank';play.rel='noopener'}
   a.append(play);
+  if(b.borrow){const borrow=el('a','btn btn-more','Borrow at Open Library');borrow.href=b.borrow;borrow.target='_blank';borrow.rel='noopener';a.append(borrow)}
   const save=el('a','btn btn-more',b.external?'Save card offline':'Save full text offline');
   const extra = new URLSearchParams({entry:'book:'+b.id,title:b.title,author:b.author||'',year:b.year||'',summary:(b.synopsis||'')+' External edition. The full text is not hosted in this library.'});
   save.href='./offline.html?'+(b.external?extra:'book='+encodeURIComponent(b.id));a.append(save);
@@ -281,6 +282,7 @@ function openBook(b,note){
   if(b.download){const d=el('a','btn btn-more','Text file');d.href=b.download;d.rel='noopener';a.append(d)}
   body.append(a);
   if(note){const w=el('div','why');w.append(el('b',null,b.id==='bible'?'Suggested passages':'Why it’s on this list'),document.createTextNode(note));body.append(w)}
+  if(b.editionNote){const ed=el('p','syn');ed.textContent=b.editionNote;body.append(ed)}
   const syn=el('p','syn');body.append(syn);putSynopsis(syn,b);if(!b.external)body.append(opinionsOn('book:'+b.id));
   if(b.external){if(b.id.startsWith('peat-')){const articles=el('a','btn btn-more','Read the author’s articles');articles.href='https://raypeat.com/articles/';articles.target='_blank';articles.rel='noopener';body.append(articles)}sheet.append(body);return}
   const f=el('dl','facts');
