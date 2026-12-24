@@ -158,7 +158,11 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://raypeat.com/products.shtml",
     "access": "publisher",
-    "synopsis": "Peat’s collection of essays on diet, pregnancy, stress, hormones and aging. Different editions expand the collection. His hypotheses are not established clinical recommendations."
+    "synopsis": "Peat’s collection of essays on diet, pregnancy, stress, hormones and aging. Different editions expand the collection. His hypotheses are not established clinical recommendations.",
+    "illustratedCover": "assets/covers/peat-nutrition-women.webp",
+    "borrow": "https://openlibrary.org/books/OL24381379M/Nutrition_for_women",
+    "borrowEdition": "Open Library · 1981, 4th edition",
+    "editionNote": "First published 1975; the library loan is the 1981 fourth edition."
   },
   {
     "id": "peat-pms-menopause",
@@ -168,7 +172,11 @@ export const curatedReadingEditions = [
     "subject": "Medicine",
     "external": "https://raypeat.com/products.shtml",
     "access": "publisher",
-    "synopsis": "Peat presents an alternative interpretation of female hormonal physiology, menopause and aging. His views differ from those of many clinicians and should be read as hypotheses, not treatment instructions."
+    "synopsis": "Peat presents an alternative interpretation of female hormonal physiology, menopause and aging. His views differ from those of many clinicians and should be read as hypotheses, not treatment instructions.",
+    "illustratedCover": "assets/covers/peat-pms-menopause.webp",
+    "borrow": "https://openlibrary.org/works/OL36887955W/From_PMS_to_menopause?edition=key%3A%2Fbooks%2FOL49823991M",
+    "borrowEdition": "Open Library · 1997 edition",
+    "editionNote": "1997 edition, 194 pages."
   },
   {
     "id": "peat-progesterone",
