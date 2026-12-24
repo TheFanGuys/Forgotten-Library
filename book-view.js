@@ -35,7 +35,7 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
   function measure() {
     const W = main.clientWidth, H = main.clientHeight, two = W >= 700 && W > H * 1.12;
     const m = two ? {l: 30, r: 30, t: 14, b: 24} : {l: 9, r: 16, t: 8, b: 18};
-    let ph = Math.floor(H - m.t - m.b), pw = two ? Math.floor(Math.min((W - m.l - m.r) / 2, Math.max(ph * .78, 380))) : Math.floor(Math.min(W - m.l - m.r, ph * .82 > 420 ? ph * .82 : W));
+    let ph = Math.floor(H - m.t - m.b), pw = two ? Math.floor(Math.min((W - m.l - m.r) / 2, Math.max(ph * .78, 380))) : Math.floor(W - m.l - m.r);
     const px = Math.round(clamp(pw * .085, 20, 64)), pt = Math.round(clamp(ph * .06, 30, 54)), pb = Math.round(clamp(ph * .06, 32, 54));
     const bw = two ? pw * 2 : pw, x = Math.round((W - bw + (two ? 0 : m.l - m.r)) / 2), y = Math.round(m.t + (H - m.t - m.b - ph) / 2);
     return {W, H, two, pw, ph, px, pt, pb, bw, x, y, tw: pw - 2 * px, th: ph - pt - pb, dpr: Math.min(devicePixelRatio || 1, pw * ph > 420000 ? 2 : 3)};
