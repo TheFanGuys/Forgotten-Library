@@ -5,14 +5,21 @@
 const COLORS = [['Yellow', '#f2c14e'], ['Pink', '#ec6a86'], ['Green', '#46c08a'], ['Blue', '#48b4ff']];
 const el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
 const ICON = {
-  erase: '<path d="M8.5 19.500h11M5 15.500 14 6.300a1.800 1.800 0 0 1 2.600 0l2.600 2.600a1.800 1.800 0 0 1 0 2.600L11.500 19.500H8.500L5 16.500a.7.7 0 0 1 0-1ZM9.700 10.700l5.100 5.100"/>',
   undo: '<path d="M8.500 5 4.500 9l4 4M5 9h9.500a5 5 0 0 1 0 10H10"/>', prev: '<path d="M15 5l-7 7 7 7"/>', next: '<path d="M9 5l7 7-7 7"/>'
 };
+// Pens and an eraser standing in the bar, drawn to look like the real thing.
+let made = 0;
+function pen(c) {
+  const n = 'pen' + ++made;
+  return `<svg viewBox="0 0 30 58" width="30" height="58" aria-hidden="true"><defs><linearGradient id="${n}b"><stop offset="0" stop-color="#17181b"/><stop offset=".22" stop-color="#6b6e75"/><stop offset=".36" stop-color="#3a3c42"/><stop offset=".75" stop-color="#1c1d21"/><stop offset="1" stop-color="#090a0b"/></linearGradient><linearGradient id="${n}t"><stop offset="0" stop-color="#000" stop-opacity=".38"/><stop offset=".3" stop-color="#fff" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient></defs>
+  <path d="M10.500 14.500 19.500 5v14h-9z" fill="${c}"/><path d="M10.500 14.500 19.500 5v14h-9z" fill="url(#${n}t)"/><path d="M8.500 19h13l1.500 7H7z" fill="#26282c"/><path d="M8.500 19h13l1.500 7H7z" fill="url(#${n}b)" opacity=".8"/><rect x="5.500" y="26" width="19" height="34" rx="1.500" fill="url(#${n}b)"/><rect x="5.500" y="31" width="19" height="6" fill="${c}"/><rect x="5.500" y="31" width="19" height="6" fill="url(#${n}t)"/></svg>`;
+}
+const RUBBER = '<svg viewBox="0 0 36 58" width="36" height="58" aria-hidden="true"><defs><linearGradient id="rubA" x1="0" y1="0" x2="1" y2=".25"><stop offset="0" stop-color="#fffdf8"/><stop offset=".6" stop-color="#e6e1d8"/><stop offset="1" stop-color="#b9b2a6"/></linearGradient><linearGradient id="rubB"><stop offset="0" stop-color="#1d3f63"/><stop offset=".3" stop-color="#3f74a8"/><stop offset="1" stop-color="#16314e"/></linearGradient></defs><path d="M4 21q0-3 3-3.600L27.500 13q4.500-.6 4.500 3.500V33H4z" fill="url(#rubA)"/><path d="M4 21q0-3 3-3.600L27.500 13q4.500-.6 4.500 3.500" fill="none" stroke="#fff" stroke-opacity=".8"/><rect x="3" y="30" width="30" height="30" fill="url(#rubB)"/><rect x="3" y="35" width="30" height="2.500" fill="#fff" opacity=".85"/></svg>';
 const svg = k => '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICON[k] + '</svg>';
 
 // units(): the paragraphs or verses on show, in order. key(e): the number a mark is saved under. skip: parts that are not the text.
 // get()/set(list): the saved marks of this page, each {v: key, s: first letter, e: end letter, c: color, id}.
-function createMarks({stage, layer, units, key, skip, get, set, turn, onTool}) {
+function createMarks({stage, layer, units, key, skip, get, set, turn, onTool, measure = f => f(), point = (x, y) => [x, y]}) {
   const root = document.documentElement; let tool = null, past = [], drag = null, preview = null, tray = null;
   function nodes(u) { const w = document.createTreeWalker(u, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentElement.closest(skip) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT}), out = []; let n, at = 0; while ((n = w.nextNode())) { out.push([n, at]); at += n.length; } return out; }
   // Where letters s to e of a unit are on the screen, one box for each line.
@@ -36,7 +43,8 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool}) {
     return out;
   }
   const dim = () => root.dataset.theme === 'dark' || (root.classList.contains('book') ? root.dataset.paper === 'night' : root.dataset.theme !== 'light'), strength = () => dim() ? .38 : .55;
-  function draw() {
+  function draw() { measure(draw_); }
+  function draw_() {
     const o = layer.getBoundingClientRect(), a = strength();
     layer.replaceChildren(...rects().map(r => { const d = el('i'); d.style.cssText = `left:${r.left - o.left - 1.5}px;top:${r.top - o.top}px;width:${r.right - r.left + 3}px;height:${r.bottom - r.top}px;background:${r.c};opacity:${a}`; return d; }));
   }
@@ -44,8 +52,9 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool}) {
   function paint(g, ox, oy, w) { g.save(); g.globalAlpha = strength(); for (const r of rects()) if (r.right > ox && r.left < ox + w) { g.fillStyle = r.c; g.beginPath(); g.roundRect(r.left - ox - 1.5, r.top - oy, r.right - r.left + 3, r.bottom - r.top, 3); g.fill(); } g.restore(); }
 
   // Every word on screen now, in reading order.
-  function words() {
-    const h = stage.getBoundingClientRect(), v = h.width ? h : {left: 0, right: innerWidth, top: 0, bottom: innerHeight}, out = [];
+  function words() { return measure(words_); }
+  function words_() {
+    const h = (stage.querySelector('.b-window') || stage).getBoundingClientRect(), v = h.width ? h : {left: 0, right: innerWidth, top: 0, bottom: innerHeight}, out = [];
     const seen = r => r.right > v.left && r.left < v.right && r.bottom > Math.max(0, v.top) && r.top < Math.min(innerHeight, v.bottom);
     for (const u of units()) {
       if (![...u.getClientRects()].some(seen)) continue; const list = nodes(u), text = list.map(x => x[0].data).join('');
@@ -70,10 +79,10 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool}) {
 
   stage.addEventListener('pointerdown', e => {
     if (!tool || !e.isPrimary || e.button) return; e.stopImmediatePropagation(); e.preventDefault();
-    const ws = words(), at = near(ws, e.clientX, e.clientY); if (at < 0) return; drag = {id: e.pointerId, ws, from: at, to: at}; show();
+    const ws = words(), at = near(ws, ...point(e.clientX, e.clientY)); if (at < 0) return; drag = {id: e.pointerId, ws, from: at, to: at}; show();
   }, true);
   const show = () => { preview = change(get(), spans(drag.ws, drag.from, drag.to), tool); draw(); };
-  addEventListener('pointermove', e => { if (!drag || e.pointerId !== drag.id) return; e.stopImmediatePropagation(); const at = near(drag.ws, e.clientX, e.clientY); if (at >= 0 && at !== drag.to) { drag.to = at; show(); } }, true);
+  addEventListener('pointermove', e => { if (!drag || e.pointerId !== drag.id) return; e.stopImmediatePropagation(); const at = near(drag.ws, ...point(e.clientX, e.clientY)); if (at >= 0 && at !== drag.to) { drag.to = at; show(); } }, true);
   addEventListener('pointerup', e => { if (!drag || e.pointerId !== drag.id) return; e.stopImmediatePropagation(); const d = drag; drag = null; commit(spans(d.ws, d.from, d.to)); }, true);
   addEventListener('pointercancel', e => { if (!drag || e.pointerId !== drag.id) return; drag = null; preview = null; draw(); }, true);
   stage.addEventListener('click', e => { if (tool) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
@@ -86,8 +95,8 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool}) {
     tray = el('div', 'm-tray'); tray.setAttribute('role', 'toolbar'); tray.setAttribute('aria-label', 'Highlighter');
     const add = (c, label, html, go) => { const b = el('button', c); b.type = 'button'; b.setAttribute('aria-label', label); b.title = label; b.innerHTML = html; b.onclick = go; tray.append(b); return b; };
     add('m-turn', 'Page back', svg('prev'), () => turn(-1));
-    for (const [name, c] of COLORS) { const b = add('m-color', name + ' highlighter', '<i></i>', () => pick(c)); b.dataset.tool = c; b.style.setProperty('--c', c); b.onpointerdown = e => e.preventDefault(); }
-    add('', 'Eraser', svg('erase'), () => pick('erase')).dataset.tool = 'erase'; add('m-undo', 'Undo', svg('undo'), undo);
+    for (const [name, c] of COLORS) { const b = add('m-color', name + ' highlighter', pen(c), () => pick(tool === c ? null : c)); b.dataset.tool = c; b.style.setProperty('--c', c); b.onpointerdown = e => e.preventDefault(); }
+    add('m-rubber', 'Eraser', RUBBER, () => pick(tool === 'erase' ? null : 'erase')).dataset.tool = 'erase'; add('m-undo', 'Undo', svg('undo'), undo);
     add('m-turn', 'Next page', svg('next'), () => turn(1)); add('m-done', 'Done', 'Done', () => pick(null)); state(); return tray;
   }
   return {draw, paint, words, makeTray, COLORS, get on() { return !!tool; }, open() { pick(COLORS[0][1]); }, close() { pick(null); }, reset() { past = []; drag = preview = null; state(); },
@@ -95,14 +104,40 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool}) {
     textOf(v, s, e) { const u = units().find(u => String(key(u)) === String(v)); return u ? nodes(u).map(x => x[0].data).join('').slice(s, e).replace(/\s+/g, ' ') : ''; }};
 }
 
-// The light over the book: -100 is daylight from a window, 0 is as it was, 100 is a warm lamp in a dark room.
-function createLight(stage) {
-  const a = el('div', 'b-light'); a.setAttribute('aria-hidden', 'true'); stage.append(a);
-  return v => { v = Math.max(-100, Math.min(100, Number(v) || 0)); a.hidden = !v; a.className = 'b-light ' + (v < 0 ? 'day' : 'lamp'); a.style.opacity = Math.abs(v) / 100; };
+// The desk and the reading lamp. b: brightness 0 to 100. w: warmth 0 to 100. x: where the lamp stands, -100 left to 100 right.
+const LAMP = {b: 80, w: 55, x: 72}, LOOKS = [['Daylight', {b: 100, w: 8}], ['Evening', {b: 80, w: 55}], ['Night', {b: 42, w: 82}]];
+const clean = v => { const o = {}; for (const k in LAMP) { const n = Number(v?.[k]); o[k] = Number.isFinite(n) ? Math.max(k === 'x' ? -100 : 0, Math.min(100, n)) : LAMP[k]; } return o; };
+function createLamp(scene) {
+  const room = el('div', 'b-room'), foot = el('i', 'b-foot'), light = el('div', 'b-light'), glow = el('div', 'b-glow');
+  for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow, foot); scene.prepend(room); scene.append(light);
+  return v => {
+    const {b, w, x} = clean(v), t = b / 100, h = w / 100, mix = (p, q, k) => p + (q - p) * k, day = Math.max(0, (t - .8) / .2);
+    const near = [mix(250, 255, h), mix(252, 214, h), mix(255, 146, h)], far = [mix(226, 240, h), mix(232, 164, h), mix(245, 84, h)], top = mix(.42, 1, t ** .8), low = mix(.05, .97, t ** 1.9);
+    const c = (k, warm) => 'rgb(' + near.map((n, i) => Math.round(mix(n, far[i], warm * (1 - day)) * k)).join(',') + ')', px = 50 + x * .34;
+    light.style.background = `radial-gradient(ellipse 105% 135% at ${px}% 6%, ${c(top, 0)}, ${c(mix(top, low, .1), .1)} 22%, ${c(mix(top, low, .36), .4)} 48%, ${c(mix(top, low, .7), .75)} 74%, ${c(low, 1)})`;
+    glow.style.background = `radial-gradient(ellipse 46% 58% at ${50 + x * .42}% -4%, rgba(${near.map(Math.round)},${(.34 * (1 - day) * mix(.5, 1, t)).toFixed(3)}), transparent)`;
+    foot.style.left = 50 + x * .56 + '%';
+  };
 }
-function lightSlider(value, on) {
-  const box = el('label', 'm-light'), i = el('input'); i.type = 'range'; i.min = -100; i.max = 100; i.step = 5; i.value = value || 0; i.setAttribute('aria-label', 'Light: daylight to lamp light');
-  i.oninput = () => { if (Math.abs(i.value) < 8) i.value = 0; on(Number(i.value)); }; box.append(el('span', '', 'Daylight'), i, el('span', '', 'Lamp')); return box;
+function lampPanel(value, on) {
+  let v = clean(value); const box = el('div', 'm-lamp'), looks = el('div', 'm-looks'), inputs = {};
+  const change = p => { v = clean({...v, ...p}); for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w); on(v); };
+  for (const [name, look] of LOOKS) { const b = el('button', '', name); b.type = 'button'; b.look = look; b.onclick = () => change(look); looks.append(b); }
+  box.append(el('b', '', 'Reading lamp'), looks);
+  for (const [k, name, a, z, lo] of [['b', 'Brightness', 'Dim', 'Bright', 0], ['w', 'Warmth', 'White', 'Amber', 0], ['x', 'Lamp position', 'Left', 'Right', -100]]) {
+    const l = el('label', 'm-' + k), i = inputs[k] = el('input'), ends = el('span'); i.type = 'range'; i.min = lo; i.max = 100; i.step = 1; i.setAttribute('aria-label', name); i.oninput = () => change({[k]: Number(i.value)}); ends.append(el('small', '', a), el('small', '', z)); l.append(el('em', '', name), i, ends); box.append(l);
+  }
+  for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w);
+  return box;
 }
-globalThis.ReaderMarks = {createMarks, createLight, lightSlider};
+// The first version kept one number, -100 daylight to 100 lamp.
+const fromOld = n => !Number(n) ? {...LAMP} : n < 0 ? clean({b: 80 - .2 * n, w: 55 + .47 * n}) : clean({b: 80 - .4 * n, w: 55 + .35 * n});
+// A small window that opens from a button and closes on a tap anywhere else.
+function popover(button, panel) {
+  const show = v => { panel.hidden = !v; button.setAttribute('aria-expanded', v); }; show(false);
+  button.addEventListener('click', () => show(panel.hidden));
+  addEventListener('pointerdown', e => { if (!panel.hidden && !panel.contains(e.target) && !button.contains(e.target)) show(false); }, true);
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { show(false); button.focus(); } }); return show;
+}
+globalThis.ReaderMarks = {createMarks, createLamp, lampPanel, fromOld, popover};
 })();
