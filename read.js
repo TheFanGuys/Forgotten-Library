@@ -6,8 +6,8 @@ import {getSaved} from './offline-store.js?v=3';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=14';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
-import {createBook} from './book-view.js?v=5';
-import './marks.js?v=2';
+import {createBook} from './book-view.js?v=6';
+import './marks.js?v=3';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -64,7 +64,8 @@ const marks = ReaderMarks.createMarks({stage: $('stage'), layer, skip: 'figure,.
 $('dock').append(marks.makeTray());
 // The reading lamp: brightness, warmth and which side it stands on, kept as fl-reader.lamp.
 const setLamp = ReaderMarks.createLamp($('main')), lamp = settings().lamp || ReaderMarks.fromOld(settings().light), lit = v => { setLamp(v); $('lampLevel').textContent = Math.round(v.b) + '%'; };
-lit(lamp); $('lampPanel').append(ReaderMarks.lampPanel(lamp, v => { lit(v); try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), lamp: v})); } catch {} })); ReaderMarks.popover($('openLamp'), $('lampPanel'));
+const lampBox = ReaderMarks.lampPanel(lamp, v => { lit(v); try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), lamp: v})); } catch {} }, {get: () => settings().zoom || 1, set: z => view.zoomTo(z)});
+lit(lamp); $('lampPanel').append(lampBox); ReaderMarks.popover($('openLamp'), $('lampPanel'));
 const bmRange = b => marks.find(b.u, b.s);
 // The bookmark that is on the open page, if there is one.
 function hereMark() { const list = (mine().bm || []).filter(b => b.p === page); return view.on ? list.find(b => view.shows(bmRange(b))) : list.find(b => { const r = bmRange(b)?.getClientRects()[0]; return r && r.top > -20 && r.top < innerHeight; }); }
@@ -85,8 +86,8 @@ function markList() {
   for (const r of rows) { const li = el('li'), a = el('a'), dot = el('i'); a.href = placeOf(book.id, r); dot.style.background = r.kind === 'bm' ? '#c8262f' : r.c; if (r.kind === 'bm') dot.className = 'bm'; const small = el('small', '', (r.kind === 'bm' ? 'Bookmark · ' : 'Highlight · ') + unit() + r.p); small.prepend(dot); a.append(small, r.q || 'Open this spot'); li.append(a); list.append(li); }
   box.append(list); return box;
 }
-const view = createBook({art: './reader-art/', layer, onLayout: () => marks.draw(), paint: marks.paint, main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); showRibbon(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
-view.use(root.classList.contains('book'));
+const view = createBook({art: './reader-art/', onPinch: () => marks.cancel(), onZoom: z => { try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), zoom: z})); } catch {} lampBox.showZoom(); }, layer, onLayout: () => marks.draw(), paint: marks.paint, main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); showRibbon(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
+view.zoomTo(settings().zoom, true); view.use(root.classList.contains('book'));
 const unit = () => view.on ? 'Part ' : 'Page ';
 function showPlace() {
   const total = data.total, part = view.on && shown ? shown.last / shown.leaves : 1;

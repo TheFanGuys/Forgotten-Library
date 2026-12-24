@@ -6,8 +6,8 @@
 .b-room{background:#5a3b25 url(reader-art/desk.webp) 50% 40%/cover}
 .b-light{z-index:4;mix-blend-mode:multiply}
 .b-glow{mix-blend-mode:screen}
-.b-foot{position:absolute;top:0;width:clamp(210px,25vw,360px);aspect-ratio:1;transform:translate(-50%,-52%);background:url(reader-art/lamp.webp) center/contain no-repeat;filter:drop-shadow(0 16px 16px rgba(10,5,0,.6)) drop-shadow(0 3px 3px rgba(10,5,0,.6))}
-@media(max-width:599px){.b-foot{display:none}}
+/* the lamp stands just behind the book, so it slides into view as the book gets smaller */
+.b-foot{--l:clamp(200px,25vw,350px);position:absolute;top:calc(var(--free,0px) - var(--l)*.965);width:var(--l);aspect-ratio:1;transform:translateX(-50%) scaleX(var(--flip,1));background:url(reader-art/lamp-2.webp) center/contain no-repeat}
 html:not(.book) :is(.b-room,.b-light,.b-glow){display:none}
 /* the tools */
 .m-tray{display:none;align-items:center;gap:2px;width:100%;max-width:560px;margin:0 auto;padding:2px 4px}
@@ -37,6 +37,6 @@ html:not(.book) .b-marks+.b-flow>*{position:relative;z-index:1}
 .m-lamp input::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:var(--t)}.m-lamp input::-moz-range-track{height:8px;border-radius:9px;background:var(--t)}
 .m-lamp input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#e9dfcc 60%,#c9bba1);box-shadow:0 2px 6px rgba(0,0,0,.6)}
 .m-lamp input::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:#f4ecdc;box-shadow:0 2px 6px rgba(0,0,0,.6)}
-.m-b{--t:linear-gradient(90deg,#2a1c0e,#a8773a,#fff1cf)}.m-w{--t:linear-gradient(90deg,#eaf2ff,#ffe3ad,#ff9d3c)}.m-x{--t:rgba(255,255,255,.2)}
+.m-b{--t:linear-gradient(90deg,#2a1c0e,#a8773a,#fff1cf)}.m-w{--t:linear-gradient(90deg,#eaf2ff,#ffe3ad,#ff9d3c)}.m-x,.m-z{--t:rgba(255,255,255,.2)}
 /* dark paper already saves the eyes, so the lamp only tints it */
 html.book[data-paper=night] .b-light,html.book[data-theme=dark] .b-light{opacity:.38}

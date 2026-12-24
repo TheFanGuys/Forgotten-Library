@@ -55,7 +55,7 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool, me
   function words() { return measure(words_); }
   function words_() {
     const h = (stage.querySelector('.b-window') || stage).getBoundingClientRect(), v = h.width ? h : {left: 0, right: innerWidth, top: 0, bottom: innerHeight}, out = [];
-    const seen = r => r.right > v.left && r.left < v.right && r.bottom > Math.max(0, v.top) && r.top < Math.min(innerHeight, v.bottom);
+    const seen = r => r.right > v.left && r.left < v.right && r.bottom > v.top && r.top < v.bottom;
     for (const u of units()) {
       if (![...u.getClientRects()].some(seen)) continue; const list = nodes(u), text = list.map(x => x[0].data).join('');
       for (const m of text.matchAll(/\S+/g)) { const bs = boxes(list, m.index, m.index + m[0].length); if (bs.some(seen)) out.push({u: key(u), s: m.index, e: m.index + m[0].length, bs, text, starts: seen(bs[0])}); }
@@ -99,7 +99,7 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool, me
     add('m-rubber', 'Eraser', RUBBER, () => pick(tool === 'erase' ? null : 'erase')).dataset.tool = 'erase'; add('m-undo', 'Undo', svg('undo'), undo);
     add('m-turn', 'Next page', svg('next'), () => turn(1)); add('m-done', 'Done', 'Done', () => pick(null)); state(); return tray;
   }
-  return {draw, paint, words, makeTray, COLORS, get on() { return !!tool; }, open() { pick(COLORS[0][1]); }, close() { pick(null); }, reset() { past = []; drag = preview = null; state(); },
+  return {draw, paint, words, cancel() { if (drag) { drag = null; preview = null; draw(); } }, makeTray, COLORS, get on() { return !!tool; }, open() { pick(COLORS[0][1]); }, close() { pick(null); }, reset() { past = []; drag = preview = null; state(); },
     find(v, s) { const u = units().find(u => String(key(u)) === String(v)); if (!u) return null; const n = nodes(u).findLast(x => x[1] <= s); if (!n) return u; const r = document.createRange(), at = Math.min(s - n[1], n[0].length - 1); r.setStart(n[0], Math.max(0, at)); r.setEnd(n[0], Math.max(0, at) + 1); return r; },
     textOf(v, s, e) { const u = units().find(u => String(key(u)) === String(v)); return u ? nodes(u).map(x => x[0].data).join('').slice(s, e).replace(/\s+/g, ' ') : ''; }};
 }
@@ -116,18 +116,23 @@ function createLamp(scene) {
     const c = (k, warm) => 'rgb(' + near.map((n, i) => Math.round(mix(n, far[i], warm * (1 - day)) * k)).join(',') + ')', px = 50 + x * .34;
     light.style.background = `radial-gradient(ellipse 105% 135% at ${px}% 6%, ${c(top, 0)}, ${c(mix(top, low, .1), .1)} 22%, ${c(mix(top, low, .36), .4)} 48%, ${c(mix(top, low, .7), .75)} 74%, ${c(low, 1)})`;
     glow.style.background = `radial-gradient(ellipse 46% 58% at ${50 + x * .42}% -4%, rgba(${near.map(Math.round)},${(.34 * (1 - day) * mix(.5, 1, t)).toFixed(3)}), transparent)`;
-    foot.style.left = 50 + x * .56 + '%';
+    foot.style.left = 50 + x * .4 + '%'; foot.style.setProperty('--flip', x < 0 ? -1 : 1);
   };
 }
-function lampPanel(value, on) {
+function lampPanel(value, on, zoom) {
   let v = clean(value); const box = el('div', 'm-lamp'), looks = el('div', 'm-looks'), inputs = {};
   const change = p => { v = clean({...v, ...p}); for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w); on(v); };
   for (const [name, look] of LOOKS) { const b = el('button', '', name); b.type = 'button'; b.look = look; b.onclick = () => change(look); looks.append(b); }
-  box.append(el('b', '', 'Reading lamp'), looks);
+  box.append(el('b', '', zoom ? 'Lamp and desk' : 'Reading lamp'), looks);
   for (const [k, name, a, z, lo] of [['b', 'Brightness', 'Dim', 'Bright', 0], ['w', 'Warmth', 'White', 'Amber', 0], ['x', 'Lamp position', 'Left', 'Right', -100]]) {
     const l = el('label', 'm-' + k), i = inputs[k] = el('input'), ends = el('span'); i.type = 'range'; i.min = lo; i.max = 100; i.step = 1; i.setAttribute('aria-label', name); i.oninput = () => change({[k]: Number(i.value)}); ends.append(el('small', '', a), el('small', '', z)); l.append(el('em', '', name), i, ends); box.append(l);
   }
   for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w);
+  if (zoom) { // zoom: {get, set}. The slider runs from the whole desk to up close, with the usual size in the middle.
+    const l = el('label', 'm-z'), i = el('input'), ends = el('span'), out = z => z < 1 ? (z - 1) / .64 * 100 : (z - 1) / 1.6 * 100, into = n => n < 0 ? 1 + n / 100 * .64 : 1 + n / 100 * 1.6;
+    i.type = 'range'; i.min = -100; i.max = 100; i.setAttribute('aria-label', 'Zoom'); ends.append(el('small', '', 'More desk'), el('small', '', 'Closer')); l.append(el('em', '', 'Zoom'), i, ends); box.append(l);
+    let late; box.showZoom = () => { i.value = Math.round(out(zoom.get())); }; i.oninput = () => { clearTimeout(late); late = setTimeout(() => zoom.set(into(Math.abs(i.value) < 7 ? 0 : Number(i.value))), 60); }; box.showZoom();
+  }
   return box;
 }
 // The first version kept one number, -100 daylight to 100 lamp.
