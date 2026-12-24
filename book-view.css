@@ -100,3 +100,22 @@ html:not(.book) .r-top .r-row{gap:0}
 .r-marks i.bm{width:9px;height:13px;border-radius:0;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
 @media(max-width:430px){.r-back span{display:none}}
 @media(max-width:599px){.b-ribbon{right:4px;width:13px;height:46px}}
+
+/* Low-profile floating controls, like handheld reading tools resting beside the book. */
+html.book{--pill:rgba(25,25,24,.95)}
+html.book :is(.r-pill,.r-name,.r-find,.r-dock){border-radius:999px;border:1px solid rgba(255,255,255,.075);box-shadow:0 3px 7px rgba(0,0,0,.24),0 8px 24px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+html.book .r-top .r-row{gap:8px;padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
+html.book .r-name{height:35px;max-width:38vw;font-weight:600;letter-spacing:.005em}
+html.book .r-dock{padding:0 9px;height:52px}
+html.book .r-pill{height:44px;padding:0 5px}
+html.book .r-bar .r-line{left:28px;right:28px;opacity:.55}
+.book .r-text{--ink:#27241f;color:var(--ink);letter-spacing:.002em}
+.book[data-paper=night] .r-text{--ink:#cfc5b3}
+@media(min-width:700px) and (min-aspect-ratio:112/100){html.book .r-bar{padding-bottom:calc(env(safe-area-inset-bottom) + 12px)}}
+@media(max-width:430px){html.book .r-top .r-row{padding-inline:6px;gap:4px}html.book .r-pill{padding-inline:3px}html.book .r-dock{padding-inline:5px}html.book .m-tray button{width:37px}html.book .r-bar .r-row button{width:35px;min-width:35px}}
+@media(max-width:360px){html.book .m-tray button{width:31px}html.book .r-dock{padding-inline:2px}}
+/* Stable word spacing keeps paragraphs pleasant at narrow widths and on browsers
+   without hyphenation dictionaries. Verse, centered headings and tables retain alignment. */
+.book .r-text{text-align:start;text-wrap:pretty}
+/* A normal printed reading spread is denser than a giant display headline. User-sized type remains exactly as chosen. */
+@media(min-width:700px) and (min-aspect-ratio:112/100){html.book:not([data-size]){--fs:17px}html.book .r-text{line-height:1.47}.book .b-stage{padding-top:calc(env(safe-area-inset-top) + 48px);padding-bottom:calc(env(safe-area-inset-bottom) + 58px)}.book.finding .b-stage{padding-top:calc(env(safe-area-inset-top) + 108px)}}

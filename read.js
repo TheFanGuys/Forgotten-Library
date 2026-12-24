@@ -6,8 +6,8 @@ import {getSaved} from './offline-store.js?v=picks-25';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=picks-25';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=picks-25';
-import {createBook} from './book-view.js?v=6';
-import './marks.js?v=3';
+import {createBook} from './book-view.js?v=8-real';
+import './marks.js?v=5-real';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -199,6 +199,7 @@ async function openMore(part) {
   }
   (part === 'pictures' ? pictures : part === 'notes' ? research : null)?.scrollIntoView({block: 'start'});
 }
+function defaultTextSize() { return view.on && matchMedia('(min-width:700px) and (min-aspect-ratio:112/100)').matches ? 1 : 2; }
 function settings() { try { return JSON.parse(localStorage.getItem('fl-reader') || '{}'); } catch { return {}; } }
 function openType() {
   const body = openSheet('Text size and colors'), sizes = el('div', 'r-sizes'), themes = el('div', 'r-themes');
@@ -207,7 +208,7 @@ function openType() {
   const set = change => {
     // Keep the line being read where it is while the size changes.
     const line = view.on ? null : [...$('body').children].find(p => p.getBoundingClientRect().bottom > 90), was = line?.getBoundingClientRect().top;
-    const s = {theme: 'dark', paper: 'aged', ...settings(), size: Number(root.dataset.size ?? 2), view: view.on ? 'book' : 'scroll', ...change}, flip = (s.view === 'book') !== view.on, bright = s.view === 'book' ? s.paper !== 'night' : s.theme === 'light';
+    const s = {theme: 'dark', paper: 'aged', ...settings(), size: Number(root.dataset.size ?? defaultTextSize()), view: view.on ? 'book' : 'scroll', ...change}, flip = (s.view === 'book') !== view.on, bright = s.view === 'book' ? s.paper !== 'night' : s.theme === 'light';
     if (root.dataset.paper !== s.paper) root.dataset.paper = s.paper;
     root.dataset.size = s.size; if (bright) root.dataset.theme = 'light'; else delete root.dataset.theme;
     document.querySelector('meta[name=theme-color]').content = s.view === 'book' ? '#20150d' : bright ? '#faf6ec' : '#0b0b0d';
@@ -218,7 +219,7 @@ function openType() {
     asBook.setAttribute('aria-pressed', view.on); asScroll.setAttribute('aria-pressed', !view.on); inks.forEach(([b, k]) => b.setAttribute('aria-pressed', s.paper === k));
     less.disabled = s.size <= 0; more.disabled = s.size >= 6; dark.setAttribute('aria-pressed', s.theme !== 'light'); light.setAttribute('aria-pressed', s.theme === 'light');
   };
-  const size = () => Number(root.dataset.size ?? 2);
+  const size = () => Number(root.dataset.size ?? defaultTextSize());
   const less = button('', 'A', () => set({size: Math.max(0, size() - 1)})), more = button('', 'A', () => set({size: Math.min(6, size() + 1)}));
   less.setAttribute('aria-label', 'Smaller text'); more.setAttribute('aria-label', 'Larger text');
   const dark = button('', 'Dark', () => set({theme: 'dark'})), light = button('', 'Light', () => set({theme: 'light'}));

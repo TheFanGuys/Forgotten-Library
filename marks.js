@@ -111,12 +111,18 @@ function createLamp(scene) {
   const room = el('div', 'b-room'), foot = el('i', 'b-foot'), light = el('div', 'b-light'), glow = el('div', 'b-glow');
   for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow, foot); scene.prepend(room); scene.append(light);
   return v => {
-    const {b, w, x} = clean(v), t = b / 100, h = w / 100, mix = (p, q, k) => p + (q - p) * k, day = Math.max(0, (t - .8) / .2);
-    const near = [mix(250, 255, h), mix(252, 214, h), mix(255, 146, h)], far = [mix(226, 240, h), mix(232, 164, h), mix(245, 84, h)], top = mix(.42, 1, t ** .8), low = mix(.05, .97, t ** 1.9);
-    const c = (k, warm) => 'rgb(' + near.map((n, i) => Math.round(mix(n, far[i], warm * (1 - day)) * k)).join(',') + ')', px = 50 + x * .34;
-    light.style.background = `radial-gradient(ellipse 105% 135% at ${px}% 6%, ${c(top, 0)}, ${c(mix(top, low, .1), .1)} 22%, ${c(mix(top, low, .36), .4)} 48%, ${c(mix(top, low, .7), .75)} 74%, ${c(low, 1)})`;
-    glow.style.background = `radial-gradient(ellipse 46% 58% at ${50 + x * .42}% -4%, rgba(${near.map(Math.round)},${(.34 * (1 - day) * mix(.5, 1, t)).toFixed(3)}), transparent)`;
-    foot.style.left = 50 + x * .4 + '%'; foot.style.setProperty('--flip', x < 0 ? -1 : 1);
+    const {b, w, x} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
+    // A reading lamp illuminates a finite area. Add neutral ambient reflection and
+    // a broad, asymmetrical key-light falloff. The dark edge is deliberately not black.
+    const px=50+x*.52, near=mix(.60,1,t**.28), far=mix(.24,.91,t**3.0);
+    const deskNear=[mix(102,235,t),mix(103,222,t)-16*h,mix(108,204,t)-42*h],deskFar=[mix(31,76,t),mix(34,78,t),mix(37,80,t)];
+    const rgb=a=>'rgb('+a.map(Math.round).join(',')+')', dist=q=>rgb(deskNear.map((a,i)=>mix(a,deskFar[i],q)));
+    // Position the lamp's pool of light separately from the book; a dark desk stays dark outside that pool.
+    room.style.backgroundImage=`radial-gradient(ellipse 87% 127% at ${px+Math.sign(x)*6}% -2%, ${dist(0)} 0%, ${dist(.08)} 24%, ${dist(.38)} 54%, ${dist(.81)} 88%, ${dist(1)} 100%)`;
+    const c=(k,warm)=>'rgb('+[k*255,k*mix(253,232,h*warm),k*mix(250,180,h*warm)].map(n=>Math.round(n)).join(',')+')';
+    light.style.background=`radial-gradient(ellipse 76% 137% at ${px}% -5%, ${c(near,1)} 0%, ${c(mix(near,far,.015),.90)} 17%, ${c(mix(near,far,.26),.65)} 38%, ${c(mix(near,far,.80),.24)} 76%, ${c(far,.08)} 100%)`;
+    glow.style.background=`radial-gradient(ellipse 82% 95% at ${px}% 3%, rgba(255,${Math.round(mix(250,210,h))},${Math.round(mix(243,151,h))},${mix(.04,.18,t)}), rgba(210,177,121,${mix(.02,.08,t)}) 43%, transparent 100%)`;
+    foot.style.left = (50+x*.60)+'%'; foot.style.setProperty('--flip',x<0?-1:1); foot.style.setProperty('--lamp-lit',t.toFixed(3));
   };
 }
 function lampPanel(value, on, zoom) {

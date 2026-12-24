@@ -40,3 +40,13 @@ html:not(.book) .b-marks+.b-flow>*{position:relative;z-index:1}
 .m-b{--t:linear-gradient(90deg,#2a1c0e,#a8773a,#fff1cf)}.m-w{--t:linear-gradient(90deg,#eaf2ff,#ffe3ad,#ff9d3c)}.m-x,.m-z{--t:rgba(255,255,255,.2)}
 /* dark paper already saves the eyes, so the lamp only tints it */
 html.book[data-paper=night] .b-light,html.book[data-theme=dark] .b-light{opacity:.38}
+
+/* Real-desktop material: finely grained warm-grey laminate, rather than exaggerated plank seams. */
+.b-room{background:linear-gradient(115deg,rgba(96,96,93,.96),rgba(185,177,157,.95)),url(reader-art/desk.webp) 50% 40%/cover;background-color:#a8a297}
+.b-foot{--l:clamp(160px,22vw,300px);top:calc(var(--free,0px) - var(--l)*.80);filter:drop-shadow(0 10px 12px rgba(15,12,8,.15))}
+/* Optical desk material and independently positioned photographic antique lamp. */
+.b-room{background:#686764 url(reader-art/desk-real.webp) 50% 50%/cover;isolation:isolate}
+.b-room:before{content:"";position:absolute;inset:0;background:url(reader-art/desk-real.webp) center/cover;opacity:.28;mix-blend-mode:soft-light}
+.b-glow{mix-blend-mode:screen}
+.b-foot{--l:clamp(200px,23vw,340px);top:calc(var(--free,0px) - var(--l)*.91);background-image:url(reader-art/lamp-real.webp);filter:drop-shadow(-13px 17px 17px rgba(0,0,0,.45)) brightness(calc(.66 + .35 * var(--lamp-lit, .80)));transform:translateX(-50%) scaleX(var(--flip,1))}
+@media(max-width:599px){.b-foot{--l:clamp(172px,38vw,230px);top:calc(var(--free,0px) - var(--l)*.91)}}

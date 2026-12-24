@@ -5,8 +5,8 @@ const root = document.documentElement, PI = Math.PI;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), smooth = t => t * t * (3 - 2 * t);
 const make = c => { const e = document.createElement('canvas'); e.className = c || ''; e.setAttribute('aria-hidden', 'true'); return e; };
 const PAPER = {
-  aged:  {page: '#ecdcb8', ink: '#2b2015', faint: 'rgba(70,45,15,.66)', edge: [226,206,166], stain: '120,72,20', grain: 1},
-  white: {page: '#fbf8f0', ink: '#211d17', faint: 'rgba(50,42,30,.6)', edge: [240,234,220], stain: '120,95,55', grain: .5},
+  aged:  {page: '#f5ebd7', ink: '#28251f', faint: 'rgba(70,55,34,.68)', edge: [239,227,204], stain: '120,72,20', grain: 1},
+  white: {page: '#fcfaf4', ink: '#211d17', faint: 'rgba(50,42,30,.6)', edge: [240,234,220], stain: '120,95,55', grain: .5},
   night: {page: '#1d1a16', ink: '#cfc5b3', faint: 'rgba(207,197,179,.55)', edge: [78,70,58], stain: '0,0,0', grain: .55}
 };
 
@@ -39,6 +39,8 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
     const cx = G.x + G.bw / 2, cy = G.y + G.ph / 2, a = G.deg * PI / 180, Y = vy - cy, v = Y / (Math.cos(a) + Y * Math.sin(a) / G.far);
     return [r.left + cx + (vx - cx) * (1 - v * Math.sin(a) / G.far), r.top + cy + v];
   }
+  let fibres = null;
+  if (art) { const t = new Image(); t.onload = () => { fibres=t; if(on&&G&&!busy)dress(); }; t.src=art+'paper-real.webp'; }
   let weave = null; if (art) { const i = new Image(); i.onload = () => { weave = i; if (on && G && !busy) drawDesk(); }; i.src = art + 'cloth.png'; }
   const paper = () => PAPER[root.dataset.paper] || PAPER.aged;
 
@@ -49,10 +51,10 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
   function measure() {
     const W = main.clientWidth, H = main.clientHeight, facing = W >= 700 && W > H * 1.12, wide = W >= 600, cs = getComputedStyle(stage), T = parseFloat(cs.paddingTop) || 0, D = parseFloat(cs.paddingBottom) || 0;
     const m = facing ? {l: 42, r: 42, t: T + 6, b: D + 24} : wide ? {l: 44, r: 40, t: T + 8, b: D + 24} : {l: 9, r: 17, t: T + 4, b: D + 16}, grow = facing ? 1.055 : wide ? 1.03 : 1;
-    const ph = Math.floor(H - m.t - m.b), pw = facing ? Math.floor(Math.min((W - m.l - m.r) / 2 / grow, Math.max(ph * .8, 380))) : Math.floor((W - m.l - m.r) / grow);
+    const ph = Math.floor(Math.max(160,H - m.t - m.b)), pw = facing ? Math.floor(Math.min((W - m.l - m.r) / 2 / grow, W * .39, Math.max(ph * .71, 265))) : Math.floor((W - m.l - m.r) / grow);
     const both = W / (pw * 2.11 + 64), two = facing || pair, z = zoom, vw = z < 1 ? W / z : W, vh = z < 1 ? H / z : H, more = vw - W; // the desk in view, in the book's own measure
-    const deg = two ? 13 : wide ? 8 : Math.min(8, Math.max(0, 1 - z) * 30), far = Math.round(ph * 2.1);
-    const px = Math.round(clamp(pw * .085, 20, 64)), pt = Math.round(clamp(ph * .06, 30, 54)), pb = Math.round(clamp(ph * .06, 32, 54)), bw = two ? pw * 2 : pw;
+    const deg = two ? 11 : wide ? 8 : Math.min(8, Math.max(0, 1 - z) * 30), far = Math.round(ph * 2.1);
+    const px = Math.round(clamp(pw * .10, 20, 64)), pt = Math.round(clamp(ph * .06, 30, 54)), pb = Math.round(clamp(ph * .06, 32, 54)), bw = two ? pw * 2 : pw;
     const x = Math.round(two ? (vw - bw) / 2 : (W - bw + m.l - m.r) / 2 + more * .62), over = z < 1 ? (vh - (T + D) / z - ph - 34) : 0, y = Math.round(z < 1 ? Math.max(T / z + 4, T / z + (m.t - T) + over * .62) : m.t);
     const cx = x + bw / 2, cy = y + ph / 2, tilt = 'translate(' + panX + 'px,' + panY + 'px) scale(' + z + ')' + (deg ? ' translate(' + cx + 'px,' + cy + 'px) perspective(' + far + 'px) rotateX(' + deg + 'deg) translate(' + -cx + 'px,' + -cy + 'px)' : '');
     const sharp = Math.min(devicePixelRatio || 1, pw * ph > 420000 ? 2 : 3);
@@ -105,24 +107,35 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
   // ---- drawing paper, page edges and the cover board
   function sheet(g, side, i) { // side: which edge is at the spine. i: the page, so the print on its other side shows through
     const {pw, ph} = G, p = paper(), night = p === PAPER.night;
+    g.clearRect(0, 0, pw, ph); g.save();
+    // At the binding a relaxed sheet dips softly, then flattens towards the fore-edge.
+    // The clip only touches the outer paper margin; live text stays in the same columns.
+    const inner = side === 'l' ? pw : 0, sign = side === 'l' ? -1 : 1, bend = Math.min(10, ph * .015);
+    g.beginPath(); g.moveTo(inner, bend); g.bezierCurveTo(inner+sign*pw*.036,bend,inner+sign*pw*.095,-1,inner+sign*pw*.23,0);
+    g.lineTo(inner+sign*(pw-1.5),0); g.quadraticCurveTo(inner+sign*pw,0,inner+sign*pw,1.5);
+    g.lineTo(inner+sign*pw,ph-1.5); g.quadraticCurveTo(inner+sign*pw,ph,inner+sign*(pw-1.5),ph);
+    g.lineTo(inner+sign*pw*.23,ph); g.bezierCurveTo(inner+sign*pw*.10,ph,inner+sign*pw*.055,ph-bend*.4,inner,ph-bend*.4); g.closePath(); g.clip();
     g.fillStyle = p.page; g.fillRect(0, 0, pw, ph);
     const tint = (x0, y0, x1, y1, stops) => { const q = g.createLinearGradient(x0, y0, x1, y1); for (const [o, c] of stops) q.addColorStop(o, c); g.fillStyle = q; g.fillRect(0, 0, pw, ph); };
+    if(fibres&&!night){g.save();g.globalCompositeOperation='multiply';g.globalAlpha=.18*p.grain;g.drawImage(fibres,0,0,pw,ph);g.restore();}
     const st = a => 'rgba(' + p.stain + ',' + a * p.grain + ')', S = side === 'l' ? pw : 0, E = pw - S;
     // age: soft clouds, browner edges, a few specks. Every page has its own.
     let seed = ((i ?? 0) + 3) * 7919 % 2147483647; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647; rnd();
-    for (let k = 0; k < 7; k++) { const x = rnd() * pw, y = rnd() * ph, r = (.16 + rnd() * .3) * ph, q = g.createRadialGradient(x, y, 0, x, y, r), a = k % 2 ? 'rgba(255,250,232,' + .16 * p.grain * (night ? .12 : 1) : null; q.addColorStop(0, a ? a + ')' : st(.075)); q.addColorStop(1, a ? 'rgba(255,250,232,0)' : st(0)); g.fillStyle = q; g.fillRect(0, 0, pw, ph); }
-    tint(0, 0, 0, ph, [[0, st(.16)], [.025, st(.07)], [.1, st(0)], [.9, st(0)], [.975, st(.08)], [1, st(.2)]]);
-    tint(E, 0, S, 0, [[0, st(.2)], [.03, st(.08)], [.13, st(0)], [1, st(0)]]);
+    for (let k = 0; k < 7; k++) { const x = rnd() * pw, y = rnd() * ph, r = (.16 + rnd() * .3) * ph, q = g.createRadialGradient(x, y, 0, x, y, r), a = k % 2 ? 'rgba(255,250,232,' + .065 * p.grain * (night ? .12 : 1) : null; q.addColorStop(0, a ? a + ')' : st(.03)); q.addColorStop(1, a ? 'rgba(255,250,232,0)' : st(0)); g.fillStyle = q; g.fillRect(0, 0, pw, ph); }
+    tint(0, 0, 0, ph, [[0, st(.06)], [.025, st(.025)], [.1, st(0)], [.9, st(0)], [.975, st(.035)], [1, st(.1)]]);
+    tint(E, 0, S, 0, [[0, st(.13)], [.03, st(.035)], [.13, st(0)], [1, st(0)]]);
     if (!night) for (let k = 0; k < 9 * p.grain; k++) { const x = rnd() * pw, y = rnd() * ph; g.fillStyle = st(.05 + rnd() * .12); g.beginPath(); g.arc(x, y, .5 + rnd() * rnd() * 2.2, 0, 7); g.fill(); }
-    g.globalAlpha = p.grain; g.fillStyle = g.createPattern(grain(), 'repeat'); g.fillRect(0, 0, pw, ph); g.globalAlpha = 1;
+    g.globalAlpha = p.grain * .30; g.fillStyle = g.createPattern(grain(), 'repeat'); g.fillRect(0, 0, pw, ph); g.globalAlpha = 1;
     const behind = ghosts.get(side === 'l' ? i - 1 : i + 1);
-    if (behind) { g.save(); g.globalAlpha = night ? .035 : G.wide ? .08 : .06; g.translate(pw, 0); g.scale(-1, 1); g.drawImage(behind, 0, 0, pw, ph); g.restore(); }
-    // the page rises out of the spine, rolls over and falls away to its outer edge
-    const k = night ? 1.5 : 1, ink = night ? 'rgba(0,0,0,' : 'rgba(48,27,8,';
-    tint(S, 0, E, 0, [[0, ink + .62 * k + ')'], [.012, ink + .43 * k + ')'], [.035, ink + .27 * k + ')'], [.075, ink + .14 * k + ')'], [.135, ink + .05 * k + ')'], [.21, ink + '0)'], [.7, ink + '0)'], [1, ink + .1 * k + ')']]);
-    tint(S, 0, E, 0, [[0, 'rgba(255,255,255,0)'], [.13, 'rgba(255,255,255,0)'], [.3, 'rgba(255,253,244,' + (night ? .035 : .24) + ')'], [.52, 'rgba(255,253,244,' + (night ? .01 : .08) + ')'], [.8, 'rgba(255,255,255,0)'], [1, 'rgba(255,255,255,0)']]);
-    // At the top the paper dips into the spine, so a little dark shows above it.
-    const d = side === 'l' ? -1 : 1, w = pw * .085; g.fillStyle = night ? '#050403' : '#22140a'; g.beginPath(); g.moveTo(S, 0); g.lineTo(S + d * w, 0); g.quadraticCurveTo(S + d * w * .3, .4, S, Math.min(9, ph * .012)); g.fill();
+    if (behind) { g.save(); g.globalAlpha = night ? .018 : G.wide ? .045 : .022; g.translate(pw, 0); g.scale(-1, 1); g.drawImage(behind, 0, 0, pw, ph); g.restore(); }
+    // A deep narrow crease and broad, gentle ambient occlusion at the gutter. The
+    // right leaf catches the desk lamp; the opposite one rolls into softer light.
+    const k = night ? 1.15 : 1, ink = night ? 'rgba(0,0,0,' : 'rgba(45,38,27,';
+    tint(S, 0, E, 0, [[0, ink + .70 * k + ')'], [.004, ink + .60 * k + ')'], [.012, ink + .35 * k + ')'], [.032, ink + .24 * k + ')'], [.067, ink + .13 * k + ')'], [.15, ink + .04 * k + ')'], [.25, ink + '0)'], [.90, ink + '0)'], [1, ink + .085 * k + ')']]);
+    tint(S, 0, E, 0, [[0, 'rgba(255,255,255,0)'], [.046, 'rgba(255,255,255,0)'], [.12, 'rgba(255,253,244,' + (night ? .02 : .16) + ')'], [.34, 'rgba(255,253,244,' + (night ? .01 : .045) + ')'], [.64, 'rgba(255,255,255,0)'], [1, 'rgba(255,255,255,0)']]);
+    // Almost invisible edge-light from the thin cut sheet, not an artificial outline.
+    g.strokeStyle = night ? 'rgba(255,255,255,.03)' : 'rgba(255,255,245,.18)'; g.lineWidth = .7;
+    g.beginPath(); g.moveTo(E + (side==='l'?.4:-.4), 2); g.lineTo(E + (side==='l'?.4:-.4), ph-2); g.stroke(); g.restore();
   }
   // The print of a page on its own, small and soft, for showing through from behind.
   const ghosts = new Map(); let idle;
@@ -143,40 +156,50 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
     const serif = getComputedStyle(body).fontFamily;
     if (i < 0 || i >= leaves) return;
     if (i || meta.page > 1) {
-      g.font = 'italic 12px ' + serif; let t = meta.title; const most = G.tw;
+      g.font = 'italic 11px ' + serif; let t = meta.title; const most = G.tw;
       if (g.measureText(t).width > most) { while (t && g.measureText(t + '…').width > most) t = t.slice(0, -1); t = t.trimEnd() + '…'; }
       g.fillText(t, G.pw / 2, G.pt * .5);
     }
-    g.font = '12px ' + serif; g.fillText(String(i + 1), G.pw / 2, y);
+    g.font = '11px ' + serif; g.fillText(String(i + 1), G.pw / 2, y);
   }
   function drawDesk() {
     const O = Math.max(80, G.W);
-    size(desk, G.W, G.H); const g = desk.getContext('2d'), p = paper(), {x, y, bw, ph, two, wide} = G, dark = p === PAPER.night; g.setTransform(G.dpr, 0, 0, G.dpr, 0, 0); g.clearRect(0, 0, G.W, G.H);
-    const done = clamp((meta.page - 1 + leaf / leaves) / meta.total, 0, 1), most = two ? 19 : wide ? 16 : 9, L = two ? 4 + (most - 4) * done : 0, R = 4 + (most - 4) * (1 - done), B = two ? 13 : wide ? 12 : 8, lip = two ? 10 : wide ? 9 : 4, thick = wide ? 6 : 4;
-    const bx = two ? x - L - lip : -O, br = x + bw + R + lip, by = y - lip * .7, bh = ph + B + lip * 1.7, mid = two ? x + bw / 2 : x;
-    const board = d => { g.beginPath(); g.roundRect(bx, by + d, br - bx, bh, wide ? 7 : 4); };
-    // three shadows on the wood: a wide soft one, a nearer one, and a thin dark line where the cover touches
-    for (const [blur, dy, a] of [[70, 40, .55], [26, 16, .5], [7, 5, .65]]) { g.save(); g.shadowColor = 'rgba(10,5,0,' + a + ')'; g.shadowBlur = blur * G.dpr; g.shadowOffsetY = dy * G.dpr; g.fillStyle = '#120b06'; board(thick * .5); g.fill(); g.restore(); }
-    // the cover board: its front edge, then its cloth
-    g.save(); board(thick); g.fillStyle = cloth; g.fill(); g.fillStyle = 'rgba(0,0,0,.55)'; g.fill(); board(0); g.fillStyle = cloth; g.fill(); g.clip();
-    if (weave) { const w = g.createPattern(weave, 'repeat'); w.setTransform?.(new DOMMatrix().scale(.5)); g.globalCompositeOperation = 'multiply'; g.globalAlpha = .8; g.fillStyle = w; g.fillRect(bx, by, br - bx, bh); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }
-    g.fillStyle = 'rgba(0,0,0,' + (dark ? .5 : .2) + ')'; g.fillRect(bx, by, br - bx, bh);
-    const roll = g.createLinearGradient(mid - 46, 0, mid + 46, 0); for (const [o, a] of [[0, 0], [.18, .35], [.3, .05], [.5, .5], [.7, .05], [.82, .35], [1, 0]]) roll.addColorStop(o, 'rgba(0,0,0,' + a + ')'); g.fillStyle = roll; g.fillRect(mid - 46, by, 92, bh);
-    g.restore(); g.save(); g.lineWidth = 1; g.beginPath(); g.roundRect(bx + .5, by + .5, br - bx - 1, bh - 1, wide ? 7 : 4); const rim = g.createLinearGradient(0, by, 0, by + bh); rim.addColorStop(0, 'rgba(255,255,255,.34)'); rim.addColorStop(.1, 'rgba(255,255,255,.1)'); rim.addColorStop(1, 'rgba(255,255,255,.2)'); g.strokeStyle = rim; g.stroke(); g.restore();
-    // the shadow the pages drop on the cover
-    g.save(); g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 8 * G.dpr; g.shadowOffsetY = 3 * G.dpr; g.fillStyle = '#2a1c10'; g.fillRect(two ? x - L : -O, y, bw + R + (two ? L : x + O), ph + B); g.restore();
-    // the block of pages: every sheet its own shade, seen from in front and a little from each side
-    let seed = 4021; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647, tone = f => { const v = (.6 + .4 * rnd()) * (1 - .34 * f), [a, b, c] = p.edge; return 'rgb(' + (a * v | 0) + ',' + (b * v * .985 | 0) + ',' + (c * v * .95 | 0) + ')'; }, fine = 1 / Math.min(2, G.dpr);
-    for (let i = B; i >= 0; i -= fine) { const f = i / B, j = (rnd() - .5) * .9; g.fillStyle = tone(f); g.fillRect(two ? x - L * f - j : -O, y + ph + i, bw + (two ? L * f : x + O) + R * f + j, fine + .3); }
-    const side = (from, w, dir) => {
-      for (let i = w; i >= 0; i -= fine) { const f = i / w, j = (rnd() - .5) * 1.1; g.fillStyle = tone(f); g.fillRect(dir > 0 ? from + i : from - i - fine, y + f * B * .32 + j, fine + .3, ph + f * B * .68); }
-      const q = g.createLinearGradient(from, 0, from + dir * w, 0); q.addColorStop(0, 'rgba(40,22,5,.42)'); q.addColorStop(.25, 'rgba(40,22,5,.08)'); q.addColorStop(1, 'rgba(40,22,5,.25)'); g.fillStyle = q; g.fillRect(dir > 0 ? from : from - w, y, w, ph);
+    size(desk, G.W, G.H); const g = desk.getContext('2d'), p = paper(), {x,y,bw,ph,two,wide,pw} = G;
+    g.setTransform(G.dpr,0,0,G.dpr,0,0); g.clearRect(0,0,G.W,G.H);
+    const mid = two ? x+bw/2 : x, right = x+bw;
+    const done = clamp((meta.page-1+leaf/leaves)/meta.total,0,1), most = two?12:wide?10:5;
+    const L = two?3+(most-3)*done:0, R=3+(most-3)*(1-done), B=two?11:wide?8:5, lip=wide?6:3;
+    const leftEdge=two?x-L:-O, bx=leftEdge-lip, br=right+R+lip, by=y-lip*.65, bottom=y+ph+B+lip;
+    const curve = Math.min(10,ph*.015), thick=wide?4:3;
+    const board = d => { g.beginPath(); g.roundRect(bx,by+d,br-bx,bottom-by,wide?4:2.5); };
+    // Contact shadow hugs the cover; much softer and shorter bounce shadow below it.
+    for(const [blur,dx,dy,a] of [[26,-15,16,.23],[12,-7,6,.42],[3,-2,2,.68]]){
+      g.save();g.shadowColor='rgba(16,12,8,'+a+')';g.shadowBlur=blur*G.dpr;g.shadowOffsetX=dx*G.dpr;g.shadowOffsetY=dy*G.dpr;g.fillStyle='#191613';board(thick*.75);g.fill();g.restore();
+    }
+    // Cloth-bound board with narrow bevel; no thick border or rounded tablet silhouette.
+    board(thick);g.fillStyle='#0b0c0c';g.fill();board(0);g.save();g.fillStyle='#181a19';g.fill();g.clip();
+    if(weave){const w=g.createPattern(weave,'repeat');w.setTransform?.(new DOMMatrix().scale(.42));g.globalCompositeOperation='multiply';g.globalAlpha=.24;g.fillStyle=w;g.fillRect(bx,by,br-bx,bottom-by);g.globalCompositeOperation='source-over';g.globalAlpha=1;}
+    const b=g.createLinearGradient(0,by,0,bottom);b.addColorStop(0,'rgba(255,255,255,.14)');b.addColorStop(.05,'rgba(255,255,255,.01)');b.addColorStop(.88,'rgba(0,0,0,.06)');b.addColorStop(1,'rgba(0,0,0,.5)');g.fillStyle=b;g.fillRect(bx,by,br-bx,bottom-by);g.restore();
+    board(.3);g.strokeStyle='rgba(255,255,255,.13)';g.lineWidth=.8;g.stroke();
+    // Fine, individually layered signatures. Each slightly curved edge falls into the spine.
+    let seed=3123;const rnd=()=> (seed=seed*16807%2147483647)/2147483647;
+    const col=(f,k=.0)=>{const v=(.89+.10*rnd())*(1-.14*f-k),[a,b,c]=p.edge;return 'rgb('+[(a*v)|0,(b*v)|0,(c*v)|0]+')';};
+    const side=(from,w,dir)=>{
+      for(let i=w;i>=0;i-=.6){const f=i/w,j=(rnd()-.5)*.5;g.fillStyle=col(f);g.fillRect(dir>0?from+i:from-i-.75,y+f*B*.20+j,.82,ph+f*B*.8);}
+      const q=g.createLinearGradient(from,0,from+dir*w,0);q.addColorStop(0,'rgba(35,28,17,.33)');q.addColorStop(.2,'rgba(35,28,17,.06)');q.addColorStop(.8,'rgba(35,28,17,.04)');q.addColorStop(1,'rgba(35,28,17,.28)');g.fillStyle=q;g.fillRect(dir>0?from:from-w,y,w,ph+B);
+    };side(right,R,1);if(two)side(x,L,-1);
+    // Exposed bottom edges: each sheet travels down the shallow center crease.
+    const front=(left,outer,inner,dir)=>{
+      for(let i=B;i>=0;i-=.58){const f=i/B,j=(rnd()-.5)*.35, edge=left+dir*outer*f;g.strokeStyle=col(f);g.lineWidth=.99;
+        g.beginPath();g.moveTo(edge,y+ph+i+j);g.bezierCurveTo(edge-dir*pw*.46,y+ph+i+j,inner+dir*pw*.10,y+ph+i+j,inner,y+ph+i-curve*.4+j);g.stroke();}
     };
-    side(x + bw, R, 1); if (two) side(x, L, -1);
-    const q = g.createLinearGradient(0, y + ph, 0, y + ph + B); q.addColorStop(0, 'rgba(40,22,5,.5)'); q.addColorStop(.3, 'rgba(40,22,5,.08)'); q.addColorStop(1, 'rgba(40,22,5,.22)'); g.fillStyle = q; g.fillRect(two ? x - L : -O, y + ph, bw + R + (two ? L : x + O), B);
-    const gut = g.createLinearGradient(mid - 40, 0, mid + 40, 0); gut.addColorStop(0, 'rgba(20,10,2,0)'); gut.addColorStop(.5, 'rgba(20,10,2,.85)'); gut.addColorStop(1, 'rgba(20,10,2,0)'); g.fillStyle = gut; g.fillRect(mid - 40, y + ph, 80, B);
-    // With one page showing, the left page runs off the side of the screen.
-    if (!two) { g.fillStyle = p.page; g.fillRect(-O, y, x + O, ph); const e = g.createLinearGradient(x, 0, x - 60, 0); e.addColorStop(0, 'rgba(48,27,8,.66)'); e.addColorStop(.12, 'rgba(48,27,8,.36)'); e.addColorStop(.5, 'rgba(48,27,8,.13)'); e.addColorStop(1, 'rgba(48,27,8,.03)'); g.fillStyle = e; g.fillRect(-O, y, x + O, ph); }
+    if(two)front(x,L,mid,-1);else{g.fillStyle=p.page;g.fillRect(-O,y,x+O,ph+B);}
+    front(right,R,mid,1);
+    const sh=g.createLinearGradient(mid-26,0,mid+26,0);sh.addColorStop(0,'rgba(22,18,12,0)');sh.addColorStop(.48,'rgba(22,18,12,.55)');sh.addColorStop(.5,'rgba(22,18,12,.72)');sh.addColorStop(.54,'rgba(22,18,12,.36)');sh.addColorStop(1,'rgba(22,18,12,0)');g.fillStyle=sh;g.fillRect(mid-26,y+ph-curve*.4,52,B+curve*.4+1);
+    // Under the tiny curved paper margin, show the binding, not the desk beneath it.
+    const spine=g.createLinearGradient(mid-18,0,mid+18,0);spine.addColorStop(0,'#9b9078');spine.addColorStop(.46,'#493e30');spine.addColorStop(.5,'#322c23');spine.addColorStop(.54,'#534839');spine.addColorStop(1,'#b4a68b');g.fillStyle=spine;
+    g.beginPath();g.moveTo(mid-(two?pw*.23:2),y);g.lineTo(mid+(two?pw*.23:2),y);g.quadraticCurveTo(mid+pw*.06,y+curve,mid,y+curve+1);if(two)g.quadraticCurveTo(mid-pw*.06,y+curve,mid-pw*.23,y);g.closePath();g.fill();
+    if(!two){const q=g.createLinearGradient(x,0,x-46,0);q.addColorStop(0,'rgba(44,34,19,.63)');q.addColorStop(.14,'rgba(44,34,19,.33)');q.addColorStop(.62,'rgba(44,34,19,.10)');q.addColorStop(1,'rgba(44,34,19,0)');g.fillStyle=q;g.fillRect(-O,y,x+O,ph);}
   }
   function dress() {
     const lab = (c, i, s) => { drawPaper(c, s, i); furniture(c.getContext('2d'), i, s); };
