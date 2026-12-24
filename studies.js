@@ -120,6 +120,7 @@ function openEntry(r,why){
   const gut=/gutenberg\.org/.test(r.source);
   if(r.internal){const n=link('',r.internal,'btn btn-play');n.innerHTML=PLAY+'Read now';a.append(n)}
   const src=r.source&&link(r.internal&&r.licenseUrl?'Original source':r.sourceName?'Read the full PDF':r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
+    const pdf=r.pdf&&link('Original PDF',r.pdf,'btn btn-more');if(pdf)a.append(pdf);
     const save=offlineText(r.internal);if(save)a.append(save);
   a.append(offlineCard('studies',r.id,r.known||r.title,r.author,r.year,[r.found,r.changed].filter(Boolean).join(" ")));
   body.append(a);if(!r.internal)body.append(el('p','access-note',`Free to read. It opens at ${r.sourceName||(gut?'Project Gutenberg':'the Internet Archive')}.`));

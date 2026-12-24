@@ -8,13 +8,14 @@
 <script>
 /* The page has nothing to show without a book. Text size and colors are set before anything is drawn. */
 if(!/^#read\/./.test(location.hash))location.replace('./home.html');
-try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');if(s.theme==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#faf6ec'}if(s.size>=0&&s.size<=6)document.documentElement.dataset.size=s.size}catch{}
+try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.view!=='scroll',paper=/^(?:aged|white|night)$/.test(s.paper)?s.paper:'aged';if(book)document.documentElement.classList.add('book');document.documentElement.dataset.paper=paper;if(book?paper!=='night':s.theme==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content=book?'#dfddd4':'#faf6ec'}if(s.size>=0&&s.size<=6)document.documentElement.dataset.size=s.size}catch{}
 </script>
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
 <link rel="stylesheet" href="./stream.css?v=6">
 <link rel="stylesheet" href="./read.css?v=2">
+<link rel="stylesheet" href="./book-view.css?v=1">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
 </head>
@@ -30,9 +31,11 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');if(s.theme==='li
 </header>
 
 <main class="r-main" id="main">
-  <section class="r-head" id="head" hidden></section>
   <p class="r-wait" id="wait" role="status">Opening book…</p>
-  <article class="r-text" id="body" tabindex="-1"></article>
+  <div class="b-stage" id="stage"><div class="b-window"><div class="b-flow">
+    <section class="r-head" id="head" hidden></section>
+    <article class="r-text" id="body" tabindex="-1"></article>
+  </div></div></div>
   <nav class="r-end" id="end" aria-label="End of page" hidden><button class="btn btn-play" id="endNext" type="button">Next page</button><a class="btn btn-more" id="endHome" href="./home.html" hidden>Find another book</a></nav>
   <aside class="r-related" id="related" aria-label="Related cards and illustrations" hidden></aside>
 </main>
@@ -47,6 +50,6 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');if(s.theme==='li
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" inert></section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <noscript><p class="r-wait">This page needs JavaScript to open a book.</p></noscript>
-<script type="module" src="./read.js?v=23-offline"></script>
+<script type="module" src="./read.js?v=26-studies"></script>
 </body>
 </html>
