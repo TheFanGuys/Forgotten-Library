@@ -105,11 +105,11 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool, me
 }
 
 // The desk and the reading lamp. b: brightness 0 to 100. w: warmth 0 to 100. x: where the lamp stands, -100 left to 100 right.
-const LAMP = {b: 80, w: 55, x: 72, style:'bronze'}, STYLES = [['bronze','Vintage','lamp-real.webp'],['green','Banker','lamp-2.webp'],['black','Modern','lamp-modern.webp'],['brass','Brass','lamp-brass.webp'],['none','Hidden',null]], LOOKS = [['Daylight', {b: 100, w: 8}], ['Evening', {b: 80, w: 55}], ['Night', {b: 42, w: 82}]];
+const LAMP = {b: 80, w: 55, x: 72, style:'bronze'}, STYLES = [['bronze','Vintage','lamp-real.webp'],['green','Banker','lamp-2.webp'],['black','Modern','lamp-modern.webp'],['brass','Brass','lamp-brass.webp'],['bar','Linear','lamp-bar.webp'],['spot','Spot','lamp-spot.webp'],['shade','Arc','lamp-shade.webp'],['twin','Twin','lamp-twin.webp'],['none','Hidden',null]], LOOKS = [['Daylight', {b: 100, w: 8}], ['Evening', {b: 80, w: 55}], ['Night', {b: 42, w: 82}]];
 const clean = v => { const o = {}; for (const k of ['b','w','x']) { const n = Number(v?.[k]); o[k] = Number.isFinite(n) ? Math.max(k === 'x' ? -100 : 0, Math.min(100, n)) : LAMP[k]; } o.style=STYLES.some(a=>a[0]===v?.style)?v.style:LAMP.style;return o; };
 function createLamp(scene) {
-  const room = el('div', 'b-room'), foot = el('i', 'b-foot'), light = el('div', 'b-light'), glow = el('div', 'b-glow');
-  for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow, foot); scene.prepend(room); scene.append(light);
+  const room = el('div', 'b-room'), foot = el('button', 'b-foot'), light = el('div', 'b-light'), glow = el('div', 'b-glow');
+  for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow);scene.prepend(room);scene.append(light,foot);foot.type='button';foot.setAttribute('aria-label','Adjust reading lamp');foot.title='Adjust reading lamp';foot.onclick=()=>scene.dispatchEvent(new Event('reader-lamp-open'));
   return v => {
     const {b, w, x, style} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
     // A reading lamp illuminates a finite area. Add neutral ambient reflection and
@@ -122,8 +122,40 @@ function createLamp(scene) {
     const c=(k,warm)=>'rgb('+[k*255,k*mix(253,232,h*warm),k*mix(250,180,h*warm)].map(n=>Math.round(n)).join(',')+')';
     light.style.background=`radial-gradient(ellipse 76% 137% at ${px}% -5%, ${c(near,1)} 0%, ${c(mix(near,far,.015),.90)} 17%, ${c(mix(near,far,.26),.65)} 38%, ${c(mix(near,far,.80),.24)} 76%, ${c(far,.08)} 100%)`;
     glow.style.background=`radial-gradient(ellipse 82% 95% at ${px}% 3%, rgba(255,${Math.round(mix(250,210,h))},${Math.round(mix(243,151,h))},${mix(.04,.18,t)}), rgba(210,177,121,${mix(.02,.08,t)}) 43%, transparent 100%)`;
+    // A linear light is a broad strip, a spot is tightly focused and a twin fixture
+    // blends two pools of illumination. These affect both the desk and printed pages.
+    const field=(rx,ry,cx,cy,stops)=>`radial-gradient(ellipse ${rx}% ${ry}% at ${cx}% ${cy}%,${stops})`;
+    const pStops=`${c(near,1)} 0%,${c(mix(near,far,.14),.72)} 35%,${c(mix(near,far,.68),.25)} 76%,${c(far,.08)} 100%`;
+    const dStops=`${dist(0)} 0%,${dist(.1)} 28%,${dist(.55)} 73%,${dist(1)} 100%`;
+    let anchor=50+x*.60;
+    if(style==='bar'){
+      anchor=50+x*.24;
+      room.style.backgroundImage=field(126,90,anchor,0,`${dist(0)} 0%,${dist(.16)} 39%,${dist(.78)} 88%,${dist(1)} 100%`);
+      light.style.background=field(132,116,anchor,2,pStops);
+      glow.style.background=field(130,52,anchor,0,`rgba(255,${Math.round(mix(250,221,h))},${Math.round(mix(249,177,h))},${.20*t}),transparent 92%`);
+    }else if(style==='spot'){
+      anchor=50+x*.56; const aim=50+x*.32;
+      room.style.backgroundImage=field(35,70,aim,33,`${dist(0)} 0%,${dist(.11)} 23%,${dist(.76)} 69%,${dist(1)} 100%`);
+      const ambient=Math.max(.48,far),spotStops=`${c(near,1)} 0%,${c(mix(near,ambient,.16),.82)} 25%,${c(mix(near,ambient,.78),.32)} 68%,${c(ambient,.1)} 100%`;
+      light.style.background=field(40,76,aim,39,spotStops);
+      glow.style.background=field(34,64,aim,27,`rgba(255,${Math.round(mix(250,212,h))},${Math.round(mix(243,151,h))},${.22*t}),transparent 94%`);
+    }else if(style==='shade'){
+      anchor=50+x*.44;
+      room.style.backgroundImage=field(108,145,anchor,5,dStops);
+      light.style.background=field(120,158,anchor,4,`${c(near,.78)} 0%,${c(mix(near,far,.08),.55)} 35%,${c(mix(near,far,.48),.23)} 77%,${c(far,.08)} 100%`);
+      glow.style.background=field(110,122,anchor,8,`rgba(255,${Math.round(mix(250,226,h))},${Math.round(mix(247,175,h))},${.16*t}),transparent`);
+    }else if(style==='twin'){
+      anchor=50+x*.18;const a=anchor-22,z=anchor+22;
+      const dg=q=>field(52,98,q,8,`${dist(0)} 0%,${dist(.20)} 27%,transparent 92%`);
+      room.style.backgroundImage=dg(a)+','+dg(z)+','+field(120,120,anchor,6,`${dist(.57)},${dist(1)}`);
+      const translucent=(k,alpha)=>`rgba(${Math.round(k*255)},${Math.round(k*mix(253,234,h))},${Math.round(k*mix(251,188,h))},${alpha})`;
+      const lp=q=>field(49,108,q,6,`${translucent(near,.96)} 0%,${translucent(mix(near,far,.18),.88)} 36%,${translucent(mix(near,far,.72),.30)} 78%,transparent`);
+      light.style.background=lp(a)+','+lp(z)+','+c(Math.max(.48,far),.12);
+      const gp=q=>field(44,86,q,6,`rgba(255,${Math.round(mix(250,220,h))},${Math.round(mix(244,175,h))},${.23*t}),transparent`);
+      glow.style.background=gp(a)+','+gp(z);
+    }
     foot.dataset.style=style;foot.hidden=style==='none';
-    foot.style.left = (50+x*.60)+'%'; foot.style.setProperty('--flip',x<0?-1:1); foot.style.setProperty('--lamp-lit',t.toFixed(3));
+    foot.style.left = anchor+'%'; foot.style.setProperty('--flip',x<0?-1:1);foot.style.setProperty('--lamp-lit',t.toFixed(3));
   };
 }
 function lampPanel(value, on, zoom) {
@@ -134,9 +166,9 @@ function lampPanel(value, on, zoom) {
   const heading=el('div','m-style-head'), reset=el('button','m-style-reset','Reset');reset.type='button';reset.setAttribute('aria-label','Reset lamp appearance and lighting');reset.onclick=()=>{change({...LAMP});};heading.append(el('span','','Lamp style'),reset);
   styles.setAttribute('role','group');styles.setAttribute('aria-label','Lamp style');
   for(const [id,name,file] of STYLES){const b=el('button','m-style'),i=el('i');b.type='button';b.dataset.style=id;b.setAttribute('aria-label',name+' lamp');if(file){const img=new Image();img.alt='';img.src='reader-art/'+file;img.width=54;img.height=54;img.decoding='async';i.append(img);}else{i.innerHTML='<svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="20" cy="20" r="10"/><path d="M20 3v5m0 24v5M3 20h5m24 0h5M8 8l4 4m16 16 4 4M32 8l-4 4M12 28l-4 4"/></svg>';}b.append(i,el('span','',name));b.onclick=()=>change({style:id});styles.append(b);}
-  box.append(el('b', '', zoom ? 'Lamp and desk' : 'Reading lamp'),heading,styles,looks);syncStyles();
+  box.append(el('b', '', zoom ? 'Lamp and desk' : 'Reading lamp'));syncStyles();
   for (const [k, name, a, z, lo] of [['b', 'Brightness', 'Dim', 'Bright', 0], ['w', 'Warmth', 'White', 'Amber', 0], ['x', 'Lamp position', 'Left', 'Right', -100]]) {
-    const l = el('label', 'm-' + k), i = inputs[k] = el('input'), ends = el('span'); i.type = 'range'; i.min = lo; i.max = 100; i.step = 1; i.setAttribute('aria-label', name); i.oninput = () => change({[k]: Number(i.value)}); ends.append(el('small', '', a), el('small', '', z)); l.append(el('em', '', name), i, ends); box.append(l);
+    const l = el('label', 'm-' + k), i = inputs[k] = el('input'), ends = el('span'); i.type = 'range'; i.min = lo; i.max = 100; i.step = 1; i.setAttribute('aria-label', name); i.oninput = () => change({[k]: Number(i.value)}); ends.append(el('small', '', a), el('small', '', z)); l.append(el('em', '', name), i, ends);box.append(l);if(k==='b')box.append(looks,heading,styles);
   }
   for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w);
   if (zoom) { // zoom: {get, set}. The slider runs from the whole desk to up close, with the usual size in the middle.

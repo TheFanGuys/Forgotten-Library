@@ -64,3 +64,22 @@ html.book[data-paper=night] .b-light,html.book[data-theme=dark] .b-light{opacity
 .m-style img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(-1px 2px 2px #0008)}
 .m-style[aria-pressed=true]{background:#3f372b;border-color:#f1c572;color:#ffe4b3;box-shadow:inset 0 0 0 1px #f1c572}
 .m-style:focus-visible,.m-style-reset:focus-visible{outline:2px solid #f5ce83;outline-offset:2px}
+/* Shape-aware optical fixtures. The button occupies the visible lamp only and sits above the stage, below toolbars. */
+.b-foot{z-index:5;pointer-events:auto;cursor:pointer;border:0;padding:0;background-color:transparent;background-position:center;background-repeat:no-repeat;background-size:contain;top:auto;bottom:calc(100% - max(35px,var(--free,0px)));clip-path:polygon(3% 5%,96% 1%,100% 38%,97% 94%,76% 100%,18% 100%,0 74%)}
+.b-foot:focus-visible{outline:2px solid #f5ce83;outline-offset:-4px}
+html:not(.book) .b-foot{display:none!important}
+.b-foot[data-style=bar]{--l:min(57vw,680px);aspect-ratio:3.56;background-image:url(reader-art/lamp-bar.webp);clip-path:polygon(36% 0,64% 0,64% 79%,100% 79%,100% 100%,0 100%,0 79%,36% 79%)}
+.b-foot[data-style=spot]{--l:clamp(158px,17vw,235px);aspect-ratio:.944;background-image:url(reader-art/lamp-spot.webp);clip-path:polygon(63% 0,100% 0,100% 40%,65% 52%,31% 100%,0 90%,14% 69%,50% 27%,52% 7%)}
+.b-foot[data-style=shade]{--l:clamp(220px,29vw,380px);aspect-ratio:1.165;background-image:url(reader-art/lamp-shade.webp)}
+.b-foot[data-style=twin]{--l:min(50vw,590px);aspect-ratio:1.342;background-image:url(reader-art/lamp-twin.webp);clip-path:polygon(32% 0,68% 0,68% 30%,100% 88%,100% 100%,65% 65%,50% 42%,35% 65%,0 100%,0 88%,32% 30%)}
+.b-foot:is([data-style=bar],[data-style=twin]){transform:translateX(-50%)}
+@media(max-width:599px){.b-foot[data-style=bar]{--l:min(72vw,340px)}.b-foot[data-style=twin]{--l:min(66vw,310px)}.b-foot[data-style=shade]{--l:clamp(175px,45vw,240px)}}
+.m-lamp{width:min(350px,calc(100vw - 20px));background:rgba(32,26,21,.985)}
+.m-lamp .m-b{margin-top:0;margin-bottom:10px}.m-lamp .m-looks{margin-bottom:10px}
+.m-styles{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:10px}
+.m-style{gap:2px;flex-direction:row;padding:4px;min-height:43px;align-items:center;justify-content:flex-start;text-align:left;font-size:11px}
+.m-style i{width:35px;min-width:35px;height:35px;aspect-ratio:1;border-radius:6px}
+.m-style img{object-fit:contain}
+/* The alpha channel already defines the fixture outline; avoid clipping its soft cast shadow.
+   The lamp button ends above the book so the rectangular target never blocks reading. */
+.b-foot[data-style]{clip-path:none}
