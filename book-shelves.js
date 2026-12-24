@@ -36,7 +36,10 @@ const onShelf = {
     // documents in full, Dec 15, 2026
     'walsh-report-1','walsh-report-2','walsh-report-3','mkultra-hearing','northwoods-1962','church-foreign-intelligence','chile-covert-action','agenda-21','agenda-2030','nssm-200','cia-ig-911','nist-wtc7','nist-towers','fema-wtc','fisa-review-2019','katrina-report','wmd-commission','ferguson-report','fast-and-furious-oig','covid-origins-2021','crimson-contagion','bcci-affair','surveillance-program-2009','kemeny-report','katyn-hearings-1','katyn-hearings-2','hard-lessons-iraq','deepwater-report','guatemala-std','pentagon-papers-air-war','detainee-hearing','55343','54899','54905'
   ],
-  3: []
+  3: [
+    // old trades manuals, Dec 24, 2026
+    '38384','48846','49769','49512','49675','49252','49253','50068','26535','57391','63207','67844','13510','30983','7969','52074','20282','69488','39225','53139','49273','21531','25269','61880','36936'
+  ]
 };
 
 const shelfById = new Map();
