@@ -111,12 +111,14 @@ function createLamp(scene) {
   const room = el('div', 'b-room'), foot = el('i', 'b-foot'), light = el('div', 'b-light'), glow = el('div', 'b-glow');
   for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow, foot); scene.prepend(room); scene.append(light);
   return v => {
-    const {b, w, x} = clean(v), t = b / 100, h = w / 100, mix = (p, q, k) => p + (q - p) * k, day = Math.max(0, (t - .8) / .2);
-    const near = [mix(250, 255, h), mix(252, 214, h), mix(255, 146, h)], far = [mix(226, 240, h), mix(232, 164, h), mix(245, 84, h)], top = mix(.42, 1, t ** .8), low = mix(.05, .97, t ** 1.9);
-    const c = (k, warm) => 'rgb(' + near.map((n, i) => Math.round(mix(n, far[i], warm * (1 - day)) * k)).join(',') + ')', px = 50 + x * .34;
-    light.style.background = `radial-gradient(ellipse 105% 135% at ${px}% 6%, ${c(top, 0)}, ${c(mix(top, low, .1), .1)} 22%, ${c(mix(top, low, .36), .4)} 48%, ${c(mix(top, low, .7), .75)} 74%, ${c(low, 1)})`;
-    glow.style.background = `radial-gradient(ellipse 46% 58% at ${50 + x * .42}% -4%, rgba(${near.map(Math.round)},${(.34 * (1 - day) * mix(.5, 1, t)).toFixed(3)}), transparent)`;
-    foot.style.left = 50 + x * .4 + '%'; foot.style.setProperty('--flip', x < 0 ? -1 : 1);
+    const {b, w, x} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
+    // Warm key light and broad neutral ambient light. All shadows stay legible;
+    // the same falloff crosses desk, paper, ink, and moving page.
+    const px=50+x*.48, near=mix(.46,1,t**.58), far=mix(.24,.98,t**1.9), soft=mix(.13,.035,t);
+    const c=(k,warm)=>'rgb('+[k*255,k*mix(252,226,h*warm),k*mix(249,181,h*warm)].map(n=>Math.round(n)).join(',')+')';
+    light.style.background=`radial-gradient(ellipse 94% 121% at ${px}% 4%, ${c(near,1)} 0%, ${c(mix(near,far,.10),.92)} 24%, ${c(mix(near,far,.42),.72)} 61%, ${c(far,.40)} 100%)`;
+    glow.style.background=`radial-gradient(ellipse 48% 68% at ${px}% 2%, rgba(255,${Math.round(mix(253,221,h))},${Math.round(mix(250,166,h))},${soft}), transparent)`;
+    foot.style.left = (50+x*.53)+'%'; foot.style.setProperty('--flip',x<0?-1:1);
   };
 }
 function lampPanel(value, on, zoom) {
@@ -146,3 +148,4 @@ function popover(button, panel) {
 }
 globalThis.ReaderMarks = {createMarks, createLamp, lampPanel, fromOld, popover};
 })();
+

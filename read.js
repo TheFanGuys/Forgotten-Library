@@ -6,8 +6,8 @@ import {getSaved} from './offline-store.js?v=picks-25';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=picks-25';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=picks-25';
-import {createBook} from './book-view.js?v=6';
-import './marks.js?v=3';
+import {createBook} from './book-view.js?v=7-real';
+import './marks.js?v=4-real';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -410,3 +410,4 @@ new ResizeObserver(() => { if (!view.on) marks.draw(); }).observe($('body'));
 addEventListener('scroll', () => { if (!view.on) showRibbon(); }, {passive: true});
 addEventListener('storage', e => { if (e.key === MARKS) { marks.draw(); showRibbon(); } });
 addEventListener('hashchange', route); route();
+

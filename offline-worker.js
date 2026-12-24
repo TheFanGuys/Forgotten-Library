@@ -1,13 +1,13 @@
 const root = new URL(self.registration.scope);
 const prefix = 'fl-offline-shell:' + root.pathname + ':';
-const name = prefix + '12';
+const name = prefix + '13';
 const ABSENT = new URL('offline.html', root).href;
 const assets = [
   'offline.html','offline-ui.js?v=picks-25','offline-store.js?v=picks-25','offline.css?v=1',
-  'read.html','read.js?v=picks-25','library.js?v=1','book-load.js?v=picks-25',
+  'read.html','read.js?v=real-book-1','library.js?v=1','book-load.js?v=picks-25',
   'book-text.js?v=1','book-shelves.js?v=picks-25','book-pictures.js?v=picks-25',
   'notes-shared.js?v=picks-25','search.js?v=legal-reference-1',
-  'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=2','book-view.css?v=4','marks.js?v=3','marks.css?v=3','reader-art/desk.webp','reader-art/lamp-2.webp','reader-art/cloth.png','book-view.js?v=6'
+  'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=2','book-view.css?v=5-real','marks.js?v=4-real','marks.css?v=4-real','reader-art/desk.webp','reader-art/lamp-2.webp','reader-art/cloth.png','book-view.js?v=7-real'
 ];
 const shell = new Set(assets.map(p => new URL(p,root).href));
 self.addEventListener('install', e => e.waitUntil((async()=>{
@@ -35,3 +35,4 @@ self.addEventListener('fetch', e => {
     e.respondWith(fetch(r).catch(async()=> (await (await caches.open(name)).match(r)) || Response.error()));
   }
 });
+

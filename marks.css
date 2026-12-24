@@ -40,3 +40,7 @@ html:not(.book) .b-marks+.b-flow>*{position:relative;z-index:1}
 .m-b{--t:linear-gradient(90deg,#2a1c0e,#a8773a,#fff1cf)}.m-w{--t:linear-gradient(90deg,#eaf2ff,#ffe3ad,#ff9d3c)}.m-x,.m-z{--t:rgba(255,255,255,.2)}
 /* dark paper already saves the eyes, so the lamp only tints it */
 html.book[data-paper=night] .b-light,html.book[data-theme=dark] .b-light{opacity:.38}
+
+/* Real-desktop material: finely grained warm-grey laminate, rather than exaggerated plank seams. */
+.b-room{background:linear-gradient(115deg,rgba(96,96,93,.96),rgba(185,177,157,.95)),url(reader-art/desk.webp) 50% 40%/cover;background-color:#a8a297}
+.b-foot{--l:clamp(160px,22vw,300px);top:calc(var(--free,0px) - var(--l)*.80);filter:drop-shadow(0 10px 12px rgba(15,12,8,.15))}
