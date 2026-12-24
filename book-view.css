@@ -1,0 +1,56 @@
+/* The open-book view. book-view.js sets the sizes. Without the "book" class none of this applies and the page scrolls as before. */
+html:not(.book) :is(.b-stage,.b-window,.b-flow){display:contents}
+html:not(.book) :is(.b-desk,.b-paper,.b-hold,.b-air){display:none}
+html.book,html.book body{height:100%;overflow:hidden;overscroll-behavior:none}
+html.book[data-paper=aged],html.book[data-paper=white],html.book:not([data-paper]){--bg:#dfddd4;--bar:rgba(232,230,222,.96)}
+html.book[data-paper=night]{--bg:#0e0d0c;--bar:rgba(14,13,12,.96)}
+html.book .r-main{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 53px);bottom:calc(env(safe-area-inset-bottom) + 58px);max-width:none;margin:0;padding:0}
+html.book.finding .r-main{top:calc(env(safe-area-inset-top) + 104px)}
+html.book .r-top,html.book .r-bar{transform:none}
+html.book :is(.r-end,.r-related){display:none}
+html.book .r-wait{position:absolute;inset:0;z-index:5;margin:0;background:var(--bg)}
+.book .b-stage{position:absolute;inset:0;touch-action:pan-y pinch-zoom}
+.book .b-desk{position:absolute;left:0;top:0}
+.book .b-window{position:absolute;overflow:hidden}
+.book .b-paper,.book .b-hold{position:absolute;top:0;pointer-events:none}
+.book .b-air{position:absolute;left:0;top:0;pointer-events:none;visibility:hidden;z-index:3}
+.book .b-air.on{visibility:visible}
+.book .b-flow{position:absolute;left:var(--px);top:var(--pt);width:var(--tw);height:var(--th);column-width:var(--tw);column-gap:calc(var(--px)*2);column-fill:auto}
+
+/* type on paper */
+.book .r-text{--ink:#2b2015;line-height:1.5;text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3;orphans:2;widows:2}
+.book[data-paper=white] .r-text{--ink:#211d17}
+.book[data-paper=night] .r-text{--ink:#cfc5b3}
+.book .r-text>*{margin-bottom:0}
+.book .r-text>p:not([class]){text-indent:1.3em}
+.book .r-text>:is(.h,figure,.table,.verse,.mid,.inset)+p:not([class]),.book .r-text>p:first-child{text-indent:0}
+.book .r-text :is(.verse,.mid,.inset,.table,.cap){margin:.7em 0}
+.book .r-text .inset{margin-left:1.2em}
+.book .r-text :is(.h,.mid,.verse,.table,.cap){hyphens:manual;-webkit-hyphens:manual}
+.book .r-text :is(.verse,.table){text-align:left}
+.book .r-text .h{margin:1.3em 0 .9em;break-after:avoid;break-inside:avoid}
+.book .r-text .h:first-child{margin-top:0}
+.book .r-text .table{border:0;padding:0;border-radius:0;overflow:visible}
+.book .r-text .table.wide{overflow:auto;max-height:calc(var(--th) - 2em)}
+.book .r-text .pic{margin:.9em 0;break-inside:avoid;text-indent:0}
+.book .r-text .pic img{max-height:calc(var(--th) - 7.5em);padding:0;border-radius:0}
+.book[data-paper=night] .r-text .pic img{background:#cfc5b3}
+.book .r-text .pic figcaption{color:inherit;opacity:.8}
+.book .r-text .passage{margin-left:0;margin-right:0;text-indent:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.book .research-plate{break-inside:avoid}.book .research-plate img{max-height:calc(var(--th)*.6)}
+
+/* title page */
+.book .r-head{height:var(--th);margin:0;padding:0;border:0;justify-content:center;break-after:column;color:#2b2015;overflow:hidden}
+.book .r-head[hidden]{display:none}
+.book[data-paper=night] .r-head{color:#cfc5b3}
+.book .r-head .by,.book .r-head .ed{color:inherit;opacity:1}
+.book .r-cover{width:min(52%,calc(var(--th)*.34))}
+.book .r-head h1{font-size:clamp(20px,calc(var(--tw)*.085),36px)}
+
+.r-look{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 10px}
+.r-papers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.r-look button,.r-papers button{height:52px;border-radius:8px;background:var(--card);font:600 15px var(--sans);border:2px solid transparent}
+.r-papers button{box-shadow:0 0 0 1px var(--line)}
+.r-papers button:nth-child(1){background:#e6d0a6;color:#2b2015}.r-papers button:nth-child(2){background:#fbf8f0;color:#211d17}.r-papers button:nth-child(3){background:#1d1a16;color:#cfc5b3}
+.r-look button[aria-pressed=true],.r-papers button[aria-pressed=true]{border-color:var(--red)}
+.book .preview-tag{bottom:auto;top:calc(env(safe-area-inset-top) + 46px);font-size:9px;padding:4px 9px}

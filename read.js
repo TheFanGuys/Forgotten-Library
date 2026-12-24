@@ -6,6 +6,7 @@ import {getSaved} from './offline-store.js?v=3';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=13';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
+import {createBook} from './book-view.js?v=1';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -42,6 +43,18 @@ function load(book, saved) {
   loaded = {id: book.id, data};
   data.full.catch(() => { if (loaded?.data === data) loaded = null; });
   return data;
+}
+
+// ---- the open book. "Scroll" in the text sheet goes back to one long page.
+let shown = null; // what the open book last reported
+const view = createBook({main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
+view.use(root.classList.contains('book'));
+const unit = () => view.on ? 'Part ' : 'Page ';
+function showPlace() {
+  const total = data.total, part = view.on && shown ? shown.last / shown.leaves : 1;
+  $('pageLabel').textContent = unit() + page + ' of ' + total + (view.on && shown ? ' · ' + (shown.leaf + 1) + '/' + shown.leaves : '');
+  $('line').style.width = 100 * (page - 1 + part) / total + '%';
+  $('prev').disabled = view.on ? !view.can(-1) : page === 1; $('next').disabled = view.on ? !view.can(1) : page === total;
 }
 
 // ---- drawing the text
@@ -148,21 +161,28 @@ async function openMore(part) {
 function settings() { try { return JSON.parse(localStorage.getItem('fl-reader') || '{}'); } catch { return {}; } }
 function openType() {
   const body = openSheet('Text size and colors'), sizes = el('div', 'r-sizes'), themes = el('div', 'r-themes');
-  body.append(el('h2', '', 'Text'), sizes, themes);
+  const look = el('div', 'r-look'), papers = el('div', 'r-papers');
+  body.append(el('h2', '', 'Text'), look, sizes, themes, papers);
   const set = change => {
     // Keep the line being read where it is while the size changes.
-    const line = [...$('body').children].find(p => p.getBoundingClientRect().bottom > 90), was = line?.getBoundingClientRect().top;
-    const s = {size: Number(root.dataset.size ?? 2), theme: root.dataset.theme || 'dark', ...change};
-    root.dataset.size = s.size; if (s.theme === 'light') root.dataset.theme = 'light'; else delete root.dataset.theme;
-    document.querySelector('meta[name=theme-color]').content = s.theme === 'light' ? '#faf6ec' : '#0b0b0d';
+    const line = view.on ? null : [...$('body').children].find(p => p.getBoundingClientRect().bottom > 90), was = line?.getBoundingClientRect().top;
+    const s = {theme: 'dark', paper: 'aged', ...settings(), size: Number(root.dataset.size ?? 2), view: view.on ? 'book' : 'scroll', ...change}, flip = (s.view === 'book') !== view.on, bright = s.view === 'book' ? s.paper !== 'night' : s.theme === 'light';
+    if (root.dataset.paper !== s.paper) root.dataset.paper = s.paper;
+    root.dataset.size = s.size; if (bright) root.dataset.theme = 'light'; else delete root.dataset.theme;
+    document.querySelector('meta[name=theme-color]').content = s.view === 'book' ? (bright ? '#dfddd4' : '#0e0d0c') : bright ? '#faf6ec' : '#0b0b0d';
     try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), ...s})); } catch {}
     if (line && scrollY > 0) scrollBy(0, line.getBoundingClientRect().top - was);
+    if (flip) { view.use(s.view === 'book'); shown = null; draw(); }
+    themes.hidden = view.on; papers.hidden = !view.on; themes.style.display = view.on ? 'none' : ''; papers.style.display = view.on ? '' : 'none';
+    asBook.setAttribute('aria-pressed', view.on); asScroll.setAttribute('aria-pressed', !view.on); inks.forEach(([b, k]) => b.setAttribute('aria-pressed', s.paper === k));
     less.disabled = s.size <= 0; more.disabled = s.size >= 6; dark.setAttribute('aria-pressed', s.theme !== 'light'); light.setAttribute('aria-pressed', s.theme === 'light');
   };
   const size = () => Number(root.dataset.size ?? 2);
   const less = button('', 'A', () => set({size: Math.max(0, size() - 1)})), more = button('', 'A', () => set({size: Math.min(6, size() + 1)}));
   less.setAttribute('aria-label', 'Smaller text'); more.setAttribute('aria-label', 'Larger text');
   const dark = button('', 'Dark', () => set({theme: 'dark'})), light = button('', 'Light', () => set({theme: 'light'}));
+  const asBook = button('', 'Open book', () => set({view: 'book'})), asScroll = button('', 'Scroll', () => set({view: 'scroll'})); look.append(asBook, asScroll);
+  const inks = [['Aged', 'aged'], ['White', 'white'], ['Night', 'night']].map(([t, k]) => [button('', t, () => set({paper: k})), k]); papers.append(...inks.map(i => i[0]));
   sizes.append(less, more); themes.append(dark, light); set({});
 }
 function openFind(query = '') {
@@ -204,7 +224,8 @@ let hit = 0, hitCount = 0;
 function showHit() {
   if (!hitCount) return;
   let first; for (const m of $('body').querySelectorAll('mark')) { const on = Number(m.dataset.hit) === hit; m.classList.toggle('current', on); if (on) first ||= m; }
-  first?.scrollIntoView({block: 'center'}); $('findLabel').textContent = (hit + 1) + ' of ' + hitCount;
+  if (view.on) { if (first) view.reveal(first); } else first?.scrollIntoView({block: 'center'});
+  $('findLabel').textContent = (hit + 1) + ' of ' + hitCount;
 }
 for (const [id, step] of [['findPrev', -1], ['findNext', 1]]) $(id).onclick = () => { if (hitCount) { hit = (hit + step + hitCount) % hitCount; showHit(); } };
 
@@ -237,6 +258,7 @@ function drawRelated(x, query) {
 }
 
 let turn = 0;
+const draw = () => route();
 function failed(message, retry = true) {
   $('body').replaceChildren(); $('wait').hidden = false; $('wait').replaceChildren(message, el('br'));
   if (retry) $('wait').append(button('btn btn-play', 'Try again', route)); else { const a = el('a', 'btn btn-play', 'Go to the library'); a.href = './home.html'; $('wait').append(a); }
@@ -272,6 +294,8 @@ async function route() {
     pics = await Promise.race([coming, new Promise(r => setTimeout(r, 2500, null))]);
   } catch (e) { if (mine === turn) failed(e.message + ' '); return; }
   if (mine !== turn) return;
+  const same = book?.id === id && data === d, first = !book;
+  if (view.on && same && Math.abs(want - page) === 1 && !query && !note) view.before(want - page);
   book = b; data = d; page = want; const body = $('body');
   let passage = null, found = null;
   if (query) found = findInSection(section, query);
@@ -290,16 +314,23 @@ async function route() {
   if (pics) addPictures(id, pics, page, plain);
   $('head').hidden = page !== 1; if (page === 1 && !offlineMode) drawHead(b);
   if (offlineMode) { $('endHome').href = './offline.html'; if(page===1)$('head').replaceChildren(el('h1','',b.title),el('div','by',b.author||'')); }
-  if ($('part').options.length !== total) $('part').replaceChildren(...Array.from({length: total}, (_, i) => new Option('Page ' + (i + 1) + ' of ' + total, i + 1)));
-  $('part').value = page; $('part').disabled = total === 1; $('pageLabel').textContent = 'Page ' + page + ' of ' + total; $('line').style.width = 100 * page / total + '%';
-  $('prev').disabled = page === 1; $('next').disabled = page === total; $('rBar').hidden = $('end').hidden = false;
+  if ($('part').options.length !== total) $('part').replaceChildren(...Array.from({length: total}, (_, i) => new Option('', i + 1)));
+  if ($('part').dataset.unit !== unit() + total) { $('part').dataset.unit = unit() + total; for (const o of $('part').options) o.textContent = unit() + o.value + ' of ' + total; }
+  $('part').value = page; $('part').disabled = total === 1; shown = null; showPlace();
+  $('rBar').hidden = $('end').hidden = false;
   $('endNext').hidden = page === total; $('endHome').hidden = page !== total; $('openFind').disabled = $('openMore').disabled = false;
   if (query) {
     hitCount = found.ranges.length; hit = Math.max(0, Math.min(hitCount - 1, parseInt(params.get('m'), 10) || 0));
     $('findTerm').textContent = quote(query); $('findLabel').textContent = hitCount ? '' : 'Not on this page'; $('findPrev').hidden = $('findNext').hidden = hitCount < 2; $('findDone').href = address(id, page);
     getExtras().then(y => { if (mine === turn) drawRelated(y, query); }).catch(() => {});
   } else hitCount = 0;
+  if (view.on) {
+    let spot = 0; if (first && !query && !passage) try { const s = JSON.parse(sessionStorage.getItem('fl-spot')); if (s?.at === id + '/' + page) spot = s.spot; } catch {}
+    view.show({page, total, title: b.title, spot, at: hitCount ? body.querySelector('mark[data-hit="' + hit + '"]') : passage});
+    if (!offlineMode) getExtras().then(y => { if (book === b) view.cloth(y.bookCover(b).style.getPropertyValue('--jacket-cloth')); }).catch(() => {});
+  }
   if (hitCount) showHit();
+  else if (view.on) passage?.focus({preventScroll: true});
   else if (passage) { passage.focus({preventScroll: true}); (passage.previousElementSibling?.matches('figure') ? passage.previousElementSibling : passage).scrollIntoView({block: 'start'}); }
   else scrollTo(0, 0);
   still = scrollY;
@@ -315,16 +346,16 @@ $('findDone').onclick = e => {
 
 // ---- turning pages
 const go = n => { if (book && n >= 1 && n <= data.total && n !== page) { document.activeElement?.blur?.(); location.hash = address(book.id, n); } };
-$('prev').onclick = () => go(page - 1); $('next').onclick = $('endNext').onclick = () => go(page + 1); $('part').onchange = () => go(Number($('part').value));
+$('prev').onclick = () => view.on ? view.turn(-1) : go(page - 1); $('next').onclick = () => view.on ? view.turn(1) : go(page + 1); $('endNext').onclick = () => go(page + 1); $('part').onchange = () => go(Number($('part').value));
 addEventListener('keydown', e => {
   if (e.key === 'Escape') { closeSheet(); return; }
   if (e.metaKey || e.ctrlKey || e.altKey || $('sheet').classList.contains('open') || e.target.closest('input,select,.table')) return;
-  if (e.key === 'ArrowRight') go(page + 1); if (e.key === 'ArrowLeft') go(page - 1);
+  const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (dir) view.on ? view.turn(dir) : go(page + dir);
 });
 
 // ---- the bars step aside while reading and come back on a tap or a scroll up
 let still = 0;
-const quiet = on => root.classList.toggle('quiet', on && $('findBar').hidden);
+const quiet = on => root.classList.toggle('quiet', on && !view.on && $('findBar').hidden);
 addEventListener('scroll', () => {
   const y = scrollY, end = y + innerHeight > root.scrollHeight - 120;
   if (y < 80 || end) { quiet(false); still = y; } else if (y - still > 12) { quiet(true); still = y; } else if (still - y > 12) { quiet(false); still = y; }
