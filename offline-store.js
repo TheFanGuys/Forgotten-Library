@@ -1,5 +1,5 @@
 // Only explicitly selected texts go in this database. Metadata and every text part commit together.
-import {bookUrls} from './book-shelves.js?v=shelves-11';
+import {bookUrls} from './book-shelves.js?v=picks-25';
 export const retention = 14 * 24 * 60 * 60 * 1000;
 const BOOK_LIMIT = 64 * 1024 * 1024;
 const LIBRARY_LIMIT = 256 * 1024 * 1024;

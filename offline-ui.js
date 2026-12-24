@@ -1,5 +1,5 @@
 import {getLibrary,findBook} from './library.js?v=1';
-import {saveBook,saveCard,getSaved,removeSaved,sweep} from './offline-store.js?v=3';
+import {saveBook,saveCard,getSaved,removeSaved,sweep} from './offline-store.js?v=picks-25';
 const $ = id => document.getElementById(id);
 const e = (tag,text) => {const x=document.createElement(tag); if(text!=null)x.textContent=text; return x;};
 const makeButton = (name,fn) => {const x=e('button',name);x.type='button';x.className='btn btn-more';x.onclick=fn;return x;};

@@ -49,7 +49,7 @@ const rows = catalog.map(b => {
   if (b.source !== 'https://www.gutenberg.org/ebooks/' + id) r.source = b.source || '';
   if ((b.download || '') !== (b.source || '')) r.download = b.download || '';
   if (b.edition_source && b.edition_source !== b.source) r.edition_source = b.edition_source;
-  for (const k of ['parts', 'aliases', 'synopsis', 'facsimile', 'study']) if (b[k]) r[k] = b[k];
+  for (const k of ['parts', 'aliases', 'synopsis', 'facsimile', 'study', 'badge']) if (b[k]) r[k] = b[k];
   const w = widths[id]; if (w) { r.sections = w[1]; r.width = w[2]; }
   const h = historicCovers[id], c = h || illustratedCovers[id];
   if (c) r.c = [c.path.replace(/^assets\//, ''), h?.source || '', h ? (/title page|first page/i.test(h.edition || '') ? 2 : 1) : 0];
