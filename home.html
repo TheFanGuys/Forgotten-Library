@@ -40,14 +40,14 @@
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
-import {readingPaths,collections,scriptureStart} from './home-collections.js?v=trades-25';
+import {readingPaths,collections,scriptureStart} from './home-collections.js?v=west-25';
 import {curatedReadingEditions} from './curated-reading-editions.js?v=peat-art-1';
 import {pdfButton} from './book-pdf.js?v=13';
-import {bookEditions} from './book-editions.js?v=trades-25';
-import {addedBatches} from './just-added.js?v=trades-25';
-import {picturedBooks,isPictured} from './book-pictures.js?v=trades-25';
-import {insideSearch} from './inside-search.js?v=trades-25';
-import('./offline-store.js?v=trades-25').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
+import {bookEditions} from './book-editions.js?v=west-25';
+import {addedBatches} from './just-added.js?v=west-25';
+import {picturedBooks,isPictured} from './book-pictures.js?v=west-25';
+import {insideSearch} from './inside-search.js?v=west-25';
+import('./offline-store.js?v=west-25').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
@@ -56,7 +56,7 @@ if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('pr
 const {books:catalog,covers,byId}=await getLibrary();
 for(const b of curatedReadingEditions){byId.set(b.id,b);if(b.illustratedCover)covers.set(b.id,{path:b.illustratedCover,original:false,titlePage:false})}
 // The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
-let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=trades-25').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
+let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=west-25').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
 
 // Shelf names: fold spelling variants together for display only (catalog unchanged).
@@ -203,6 +203,7 @@ function renderRows(){
     rowsEl.lastElementChild.addEventListener('click',e=>{const c=e.target.closest('.card'),b=c&&keptBooks[[...c.parentElement.querySelectorAll('.card')].indexOf(c)];if(!b)return;const m=kept[b.id],bm=(m.bm||[]).at(-1),p=bm?0:Object.keys(m.hl||{})[0],h=p&&m.hl[p][0];e.stopPropagation();remember(b);location.href=`./read.html#read/${b.id}/`+(bm?`${bm.p}?at=${bm.u}.${bm.s}`:h?`${p}?at=${h.v}.${h.s}`:1)},true);
   }
   addRow('Top 10 in the Library',['1342','345','1661','11','23','76','1228','3300','2680','514'].map(id=>byId.get(id)).filter(Boolean),{top10:true});
+  colRow('old-west');
   colRow('old-trades');
   colRow('new-picks');
   addRow('Just added',justAdded(),{seeAll:true,tagline:'The newest books on the shelves.'});
