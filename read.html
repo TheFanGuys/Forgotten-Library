@@ -8,30 +8,36 @@
 <script>
 /* The page has nothing to show without a book. Text size and colors are set before anything is drawn. */
 if(!/^#read\/./.test(location.hash))location.replace('./home.html');
-try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.view!=='scroll',paper=/^(?:aged|white|night)$/.test(s.paper)?s.paper:'aged';if(book)document.documentElement.classList.add('book');document.documentElement.dataset.paper=paper;if(book?paper!=='night':s.theme==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content=book?'#dfddd4':'#faf6ec'}if(s.size>=0&&s.size<=6)document.documentElement.dataset.size=s.size}catch{}
+try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.view!=='scroll',paper=/^(?:aged|white|night)$/.test(s.paper)?s.paper:'aged';if(book)document.documentElement.classList.add('book');document.documentElement.dataset.paper=paper;if(book?paper!=='night':s.theme==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#faf6ec'}if(book)document.querySelector('meta[name=theme-color]').content='#20150d';if(s.size>=0&&s.size<=6)document.documentElement.dataset.size=s.size}catch{}
 </script>
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
 <link rel="stylesheet" href="./stream.css?v=7">
 <link rel="stylesheet" href="./read.css?v=2">
-<link rel="stylesheet" href="./book-view.css?v=2">
-<link rel="stylesheet" href="./marks.css?v=1">
+<link rel="stylesheet" href="./book-view.css?v=3">
+<link rel="stylesheet" href="./marks.css?v=2">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
 </head>
 <body class="reading">
 <header class="r-top" id="rTop"><div class="r-row">
+  <div class="r-pill">
   <a class="r-back" id="back" href="./home.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span id="backLabel">Library</span></a>
+  <button class="icon-btn" id="openFind" type="button" aria-label="Find in this book" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  </div>
   <button class="r-name" id="rName" type="button"></button>
+  <div class="r-pill">
   <button class="icon-btn" id="mark" type="button" aria-label="Bookmark this page" aria-pressed="false" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><path d="M6.500 4h11v16.500L12 16.200 6.500 20.500Z"/></svg></button>
   <button class="icon-btn" id="openMarks" type="button" aria-label="Highlighter" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M14.500 4.500 19.500 9.500 11 18H6v-5ZM11.500 7.500l5 5M4 21h16"/></svg></button>
-  <button class="icon-btn" id="openFind" type="button" aria-label="Find in this book" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  <button class="icon-btn" id="openLamp" type="button" aria-label="Reading lamp" aria-controls="lampPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.200 3h7.600l3.200 8.500H5z" fill="currentColor"/><path d="M12 11.500V20M8 20.500h8"/></svg><span id="lampLevel"></span></button>
   <button class="icon-btn r-aa" id="openType" type="button" aria-label="Text size and colors">A<small>a</small></button>
   <button class="icon-btn" id="openMore" type="button" aria-label="Book details and downloads" disabled><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
+  </div>
 </div>
 <div class="r-find" id="findBar" hidden><span class="r-what"><b id="findTerm"></b> <span id="findLabel" role="status"></span></span><button id="findPrev" type="button" aria-label="Previous match">↑</button><button id="findNext" type="button" aria-label="Next match">↓</button><button id="findAll" type="button">All</button><a id="findDone" href="#">Done</a></div>
 </header>
+<div id="lampPanel" hidden></div>
 
 <main class="r-main" id="main">
   <p class="r-wait" id="wait" role="status">Opening book…</p>
@@ -43,16 +49,16 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
   <aside class="r-related" id="related" aria-label="Related cards and illustrations" hidden></aside>
 </main>
 
-<nav class="r-bar" id="rBar" aria-label="Pages" hidden><div class="r-line"><i id="line"></i></div><div class="r-row">
-  <button id="prev" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+<nav class="r-bar" id="rBar" aria-label="Pages" hidden><div class="r-dock" id="dock"><div class="r-line"><i id="line"></i></div><div class="r-row">
+  <button id="prev" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span>Back</span></button>
   <label class="r-pick"><span id="pageLabel" aria-hidden="true"></span><select id="part" aria-label="Go to page"></select></label>
-  <button id="next" type="button">Next<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
-</div></nav>
+  <button id="next" type="button"><span>Next</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div></div></nav>
 
 <div class="scrim" id="scrim"></div>
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" inert></section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <noscript><p class="r-wait">This page needs JavaScript to open a book.</p></noscript>
-<script type="module" src="./read.js?v=28-marks"></script>
+<script type="module" src="./read.js?v=29-lamp"></script>
 </body>
 </html>

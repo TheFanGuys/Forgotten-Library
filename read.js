@@ -6,8 +6,8 @@ import {getSaved} from './offline-store.js?v=3';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=14';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=1';
-import {createBook} from './book-view.js?v=4';
-import './marks.js?v=1';
+import {createBook} from './book-view.js?v=5';
+import './marks.js?v=2';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -60,9 +60,11 @@ function saveMine(change) {
 }
 const layer = el('div', 'b-marks'); layer.setAttribute('aria-hidden', 'true');
 const marks = ReaderMarks.createMarks({stage: $('stage'), layer, skip: 'figure,.cap', units: () => [...$('body').querySelectorAll('[data-u]')], key: e => +e.dataset.u,
-  get: () => mine().hl?.[page] || [], set: list => saveMine(m => { (m.hl ||= {})[page] = list.map(h => ({...h, q: marks.textOf(h.v, h.s, h.e).slice(0, 160)})); }), turn: d => view.on ? view.turn(d) : go(page + d), onTool: t => { if (t) quiet(false); }});
-$('rBar').append(marks.makeTray());
-const setLight = ReaderMarks.createLight($('stage')); setLight(settings().light);
+  get: () => mine().hl?.[page] || [], set: list => saveMine(m => { (m.hl ||= {})[page] = list.map(h => ({...h, q: marks.textOf(h.v, h.s, h.e).slice(0, 160)})); }), turn: d => view.on ? view.turn(d) : go(page + d), onTool: t => { if (t) quiet(false); }, measure: f => view.flat(f), point: (x, y) => view.point(x, y)});
+$('dock').append(marks.makeTray());
+// The reading lamp: brightness, warmth and which side it stands on, kept as fl-reader.lamp.
+const setLamp = ReaderMarks.createLamp($('main')), lamp = settings().lamp || ReaderMarks.fromOld(settings().light), lit = v => { setLamp(v); $('lampLevel').textContent = Math.round(v.b) + '%'; };
+lit(lamp); $('lampPanel').append(ReaderMarks.lampPanel(lamp, v => { lit(v); try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), lamp: v})); } catch {} })); ReaderMarks.popover($('openLamp'), $('lampPanel'));
 const bmRange = b => marks.find(b.u, b.s);
 // The bookmark that is on the open page, if there is one.
 function hereMark() { const list = (mine().bm || []).filter(b => b.p === page); return view.on ? list.find(b => view.shows(bmRange(b))) : list.find(b => { const r = bmRange(b)?.getClientRects()[0]; return r && r.top > -20 && r.top < innerHeight; }); }
@@ -83,12 +85,14 @@ function markList() {
   for (const r of rows) { const li = el('li'), a = el('a'), dot = el('i'); a.href = placeOf(book.id, r); dot.style.background = r.kind === 'bm' ? '#c8262f' : r.c; if (r.kind === 'bm') dot.className = 'bm'; const small = el('small', '', (r.kind === 'bm' ? 'Bookmark · ' : 'Highlight · ') + unit() + r.p); small.prepend(dot); a.append(small, r.q || 'Open this spot'); li.append(a); list.append(li); }
   box.append(list); return box;
 }
-const view = createBook({layer, onLayout: () => marks.draw(), paint: marks.paint, main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); showRibbon(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
+const view = createBook({art: './reader-art/', layer, onLayout: () => marks.draw(), paint: marks.paint, main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); showRibbon(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
 view.use(root.classList.contains('book'));
 const unit = () => view.on ? 'Part ' : 'Page ';
 function showPlace() {
   const total = data.total, part = view.on && shown ? shown.last / shown.leaves : 1;
-  $('pageLabel').textContent = unit() + page + ' of ' + total + (view.on && shown ? ' · ' + (shown.leaf + 1) + '/' + shown.leaves : '');
+  const a = shown?.leaf + 1, z = Math.min(shown?.last, shown?.leaves);
+  $('pageLabel').textContent = view.on && shown ? (z > a ? a + '–' + z : a) + ' / ' + shown.leaves : unit() + page + ' of ' + total;
+  if (view.on && shown && total > 1) $('pageLabel').append(el('small', '', 'Part ' + page + ' of ' + total));
   $('line').style.width = 100 * (page - 1 + part) / total + '%';
   $('prev').disabled = view.on ? !view.can(-1) : page === 1; $('next').disabled = view.on ? !view.can(1) : page === total;
 }
@@ -197,20 +201,19 @@ async function openMore(part) {
 function settings() { try { return JSON.parse(localStorage.getItem('fl-reader') || '{}'); } catch { return {}; } }
 function openType() {
   const body = openSheet('Text size and colors'), sizes = el('div', 'r-sizes'), themes = el('div', 'r-themes');
-  const lightBox = ReaderMarks.lightSlider(settings().light, v => { setLight(v); try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), light: v})); } catch {} });
   const look = el('div', 'r-look'), papers = el('div', 'r-papers');
-  body.append(el('h2', '', 'Text'), look, sizes, themes, papers, lightBox);
+  body.append(el('h2', '', 'Text'), look, sizes, themes, papers);
   const set = change => {
     // Keep the line being read where it is while the size changes.
     const line = view.on ? null : [...$('body').children].find(p => p.getBoundingClientRect().bottom > 90), was = line?.getBoundingClientRect().top;
     const s = {theme: 'dark', paper: 'aged', ...settings(), size: Number(root.dataset.size ?? 2), view: view.on ? 'book' : 'scroll', ...change}, flip = (s.view === 'book') !== view.on, bright = s.view === 'book' ? s.paper !== 'night' : s.theme === 'light';
     if (root.dataset.paper !== s.paper) root.dataset.paper = s.paper;
     root.dataset.size = s.size; if (bright) root.dataset.theme = 'light'; else delete root.dataset.theme;
-    document.querySelector('meta[name=theme-color]').content = s.view === 'book' ? (bright ? '#dfddd4' : '#0e0d0c') : bright ? '#faf6ec' : '#0b0b0d';
+    document.querySelector('meta[name=theme-color]').content = s.view === 'book' ? '#20150d' : bright ? '#faf6ec' : '#0b0b0d';
     try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), ...s})); } catch {}
     if (line && scrollY > 0) scrollBy(0, line.getBoundingClientRect().top - was);
     if (flip) { view.use(s.view === 'book'); shown = null; draw(); }
-    themes.hidden = view.on; papers.hidden = !view.on; themes.style.display = view.on ? 'none' : ''; papers.style.display = view.on ? '' : 'none'; lightBox.style.display = view.on ? '' : 'none';
+    themes.hidden = view.on; papers.hidden = !view.on; themes.style.display = view.on ? 'none' : ''; papers.style.display = view.on ? '' : 'none';
     asBook.setAttribute('aria-pressed', view.on); asScroll.setAttribute('aria-pressed', !view.on); inks.forEach(([b, k]) => b.setAttribute('aria-pressed', s.paper === k));
     less.disabled = s.size <= 0; more.disabled = s.size >= 6; dark.setAttribute('aria-pressed', s.theme !== 'light'); light.setAttribute('aria-pressed', s.theme === 'light');
   };
