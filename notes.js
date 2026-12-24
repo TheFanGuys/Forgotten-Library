@@ -1,7 +1,7 @@
 // Every research note in one searchable list, and the books that have picture galleries.
 import {getLibrary, thumbImage} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
-import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=trades-25';
+import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=west-25';
 
 const $ = id => document.getElementById(id), el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
 const count = (n, one) => n.toLocaleString() + ' ' + one + (n === 1 ? '' : 's'), flat = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();

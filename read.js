@@ -1,11 +1,11 @@
 // The reading page. Addresses look like read.html#read/<book>/<page>/<note>/<panel>?find=words&m=0
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
-import {openBook} from './book-load.js?v=trades-25';
-import {getSaved} from './offline-store.js?v=trades-25';
+import {openBook} from './book-load.js?v=west-25';
+import {getSaved} from './offline-store.js?v=west-25';
 import {findBook} from './library.js?v=1';
-import {getPictures, addPictures, firstPage} from './book-pictures.js?v=trades-25';
-import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=trades-25';
+import {getPictures, addPictures, firstPage} from './book-pictures.js?v=west-25';
+import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=west-25';
 import {createBook} from './book-view.js?v=8-real';
 import './marks.js?v=8-lamps';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
@@ -33,7 +33,7 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const once = f => { let p; return () => p ||= f().catch(e => { p = undefined; throw e; }); };
 const getExtras = once(async () => {
   const [covers, editions, notes, plates, figures, gallery, pdf] = await Promise.all([
-    import('./book-covers.js?v=trades-25'), import('./book-editions.js?v=trades-25'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
+    import('./book-covers.js?v=west-25'), import('./book-editions.js?v=west-25'), import('./research-cards.js?v=moths-1'), import('./research-plates.js?v=moths-1'),
     import('./edition-figures.js?v=moths-1'), import('./edition-gallery.js?v=plain-words-1'), import('./book-pdf.js?v=13')]);
   return {bookCover: covers.bookCover, editions: editions.bookEditions, cards: notes.cards, plates: plates.plates, figures: figures.editionFigures, gallery: gallery.editionGallery, pdfButton: pdf.pdfButton};
 });
