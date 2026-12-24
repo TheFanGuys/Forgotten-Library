@@ -23,11 +23,11 @@ function grain() {
   return grainTile = c;
 }
 
-export function createBook({main, stage, body, head, go, onLeaf}) {
+export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint}) {
   const win = stage.querySelector('.b-window'), flow = stage.querySelector('.b-flow');
   const desk = make('b-desk'), left = make('b-paper'), right = make('b-paper'), hold = make('b-hold'), air = make('b-air');
-  stage.prepend(desk); win.prepend(left, right); win.append(hold); stage.append(air);
-  let on = false, G = null, leaf = 0, leaves = 1, meta = {page: 1, total: 1, title: ''}, cloth = '#5b2028', spot = 0, landing = '', busy = null, held = null;
+  stage.prepend(desk); win.prepend(left, right); if (layer) flow.before(layer); win.append(hold); stage.append(air);
+  let on = false, G = null, leaf = 0, leaves = 1, meta = {page: 1, total: 1, title: ''}, cloth = '#5b2028', spot = 0, landing = '', busy = null, held = null, aim = null; // aim: the verse or spot asked for, kept until the reader turns a page
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const paper = () => PAPER[root.dataset.paper] || PAPER.aged;
 
@@ -35,7 +35,7 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
   function measure() {
     const W = main.clientWidth, H = main.clientHeight, two = W >= 700 && W > H * 1.12;
     const m = two ? {l: 30, r: 30, t: 14, b: 24} : {l: 9, r: 16, t: 8, b: 18};
-    let ph = Math.floor(H - m.t - m.b), pw = two ? Math.floor(Math.min((W - m.l - m.r) / 2, Math.max(ph * .78, 380))) : Math.floor(Math.min(W - m.l - m.r, ph * .82 > 420 ? ph * .82 : W));
+    let ph = Math.floor(H - m.t - m.b), pw = two ? Math.floor(Math.min((W - m.l - m.r) / 2, Math.max(ph * .78, 380))) : Math.floor(W - m.l - m.r);
     const px = Math.round(clamp(pw * .085, 20, 64)), pt = Math.round(clamp(ph * .06, 30, 54)), pb = Math.round(clamp(ph * .06, 32, 54));
     const bw = two ? pw * 2 : pw, x = Math.round((W - bw + (two ? 0 : m.l - m.r)) / 2), y = Math.round(m.t + (H - m.t - m.b - ph) / 2);
     return {W, H, two, pw, ph, px, pt, pb, bw, x, y, tw: pw - 2 * px, th: ph - pt - pb, dpr: Math.min(devicePixelRatio || 1, pw * ph > 420000 ? 2 : 3)};
@@ -54,12 +54,12 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
     }
     // Pictures get their final size before they arrive, so the pages never reshuffle.
     for (const i of body.querySelectorAll('.pic img')) { const w = +i.getAttribute('width'), h = +i.getAttribute('height'); i.loading = 'eager'; if (!w || !h) continue; const k = Math.min(1, G.tw / w, Math.max(80, G.th - 7.5 * parseFloat(getComputedStyle(body).fontSize)) / h); i.style.width = Math.floor(w * k) + 'px'; i.style.height = Math.floor(h * k) + 'px'; }
-    flow.style.transform = 'none';
+    flow.style.transform = 'none'; if (layer) layer.style.transform = '';
     const at = win.getBoundingClientRect().left; let last = 0;
     for (const e of [...flow.children].flatMap(e => [e, ...[...e.children].slice(-3)])) for (const r of e.getClientRects()) last = Math.max(last, Math.floor((r.left - at + 1) / G.pw));
-    leaves = last + 1;
+    leaves = last + 1; onLayout?.();
   }
-  function place(k) { leaf = clamp(G.two ? k - k % 2 : k, 0, Math.max(0, G.two ? (leaves - 1) - (leaves - 1) % 2 : leaves - 1)); flow.style.transform = 'translate3d(' + -leaf * G.pw + 'px,0,0)'; }
+  function place(k) { leaf = clamp(G.two ? k - k % 2 : k, 0, Math.max(0, G.two ? (leaves - 1) - (leaves - 1) % 2 : leaves - 1)); flow.style.transform = 'translate3d(' + -leaf * G.pw + 'px,0,0)'; if (layer) layer.style.transform = flow.style.transform; }
   const pageOf = r => Math.floor((r.left + 1 - win.getBoundingClientRect().left) / G.pw) + leaf;
 
   // ---- remembering the place by its letter in the text, so it survives a new text size or a turned phone
@@ -130,6 +130,7 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
     size(c, G.pw, G.ph); const g = c.getContext('2d'); g.setTransform(G.dpr, 0, 0, G.dpr, 0, 0); sheet(g, side); furniture(g, i, side);
     if (i < 0 || i >= leaves) return c;
     const w = win.getBoundingClientRect(), ox = w.left + (i - leaf) * G.pw, oy = w.top, here = r => r.width > 0 && r.right > ox && r.left < ox + G.pw;
+    paint?.(g, ox, oy, G.pw);
     const range = document.createRange(), clear = /^(?:transparent|rgba\(.*, 0\))$/;
     const word = (n, a, b, st, A, D) => {
       range.setStart(n, a); range.setEnd(n, b); const rs = range.getClientRects(); if (!rs.length) return;
@@ -263,7 +264,7 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
     b.raf = requestAnimationFrame(tick);
   }
   function said() { spot = findSpot(); onLeaf({leaf, last: Math.min(leaves, leaf + step()), leaves, two: G.two, spot}); }
-  function settle() { dress(); said(); }
+  function settle() { aim = null; dress(); said(); }
   const edgeOf = dir => dir > 0 ? leaf + step() >= leaves : leaf === 0;
   function turn(dir, drag) {
     if (!on || !G) return false; finish();
@@ -277,10 +278,11 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
     meta = m; layout(); leaf = 0; let k = 0;
     if (landing === 'end') k = leaves - 1; else if (m.spot) k = pageOfSpot(m.spot);
     if (m.at) k = pageOf(m.at.getClientRects()[0] || win.getBoundingClientRect());
-    landing = ''; place(k); settle(); if (lift()) run(busy.dir > 0 ? 1 : 0, 780);
+    const end = landing === 'end'; landing = ''; place(k); settle(); if (m.at && (r => r && pageOf(r) === k)(m.at.getClientRects()[0])) aim = () => { const r = m.at.getClientRects()[0]; return r ? pageOf(r) : null; }; else if (m.spot && !m.at && !end) aim = () => pageOfSpot(m.spot);
+    if (lift()) run(busy.dir > 0 ? 1 : 0, 780);
   }
-  function reveal(e) { if (!on || !G) return; const r = e.getClientRects()[0]; if (!r) return; const k = pageOf(r); if (k < leaf || k >= leaf + step()) { finish(); place(k); settle(); } }
-  function refresh() { if (!on || !meta.title || !body.childNodes.length) return; finish(); held = null; const s = spot; layout(); leaf = 0; place(pageOfSpot(s)); dress(); onLeaf({leaf, last: Math.min(leaves, leaf + step()), leaves, two: G.two, spot}); }
+  function reveal(e) { if (!on || !G) return; const r = e.getClientRects()[0]; if (!r) return; const k = pageOf(r); if (k < leaf || k >= leaf + step()) { finish(); place(k); settle(); aim = () => { const r = e.getClientRects()[0]; return r ? pageOf(r) : null; }; } }
+  function refresh() { if (!on || !meta.title || !body.childNodes.length) return; finish(); held = null; const s = spot; layout(); leaf = 0; place(aim?.() ?? pageOfSpot(s)); dress(); onLeaf({leaf, last: Math.min(leaves, leaf + step()), leaves, two: G.two, spot}); }
   let later; const soon = () => { if (!on) return; clearTimeout(later); later = setTimeout(refresh, 60); };
   new ResizeObserver(() => { if (on && G && (main.clientWidth !== G.W || main.clientHeight !== G.H)) soon(); }).observe(main);
   new MutationObserver(soon).observe(root, {attributes: true, attributeFilter: ['data-size', 'data-paper']});
@@ -328,7 +330,8 @@ export function createBook({main, stage, body, head, go, onLeaf}) {
 
   return {
     get on() { return on; }, turn, before, show, reveal, refresh,
-    use(v) { on = v; root.classList.toggle('book', v); if (!v) { finish(); held = null; flow.style.transform = ''; for (const t of body.querySelectorAll('.table')) t.style.fontSize = ''; for (const i of body.querySelectorAll('.pic img')) i.style.width = i.style.height = ''; } },
+    use(v) { on = v; root.classList.toggle('book', v); if (!v) { finish(); held = null; flow.style.transform = ''; if (layer) layer.style.transform = ''; for (const t of body.querySelectorAll('.table')) t.style.fontSize = ''; for (const i of body.querySelectorAll('.pic img')) i.style.width = i.style.height = ''; } },
+    shows(r) { const q = r?.getClientRects()[0]; if (!q || !G) return false; const k = pageOf(q); return k >= leaf && k < leaf + step(); },
     cloth(c) { if (c && c !== cloth) { cloth = c; if (on && G) drawDesk(); } },
     can(dir) { return !on || !G || !edgeOf(dir) || (dir > 0 ? meta.page < meta.total : meta.page > 1); }
   };

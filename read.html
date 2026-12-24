@@ -13,9 +13,10 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
 <link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
-<link rel="stylesheet" href="./stream.css?v=6">
+<link rel="stylesheet" href="./stream.css?v=7">
 <link rel="stylesheet" href="./read.css?v=2">
-<link rel="stylesheet" href="./book-view.css?v=1">
+<link rel="stylesheet" href="./book-view.css?v=2">
+<link rel="stylesheet" href="./marks.css?v=1">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
 </head>
@@ -23,6 +24,8 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
 <header class="r-top" id="rTop"><div class="r-row">
   <a class="r-back" id="back" href="./home.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span id="backLabel">Library</span></a>
   <button class="r-name" id="rName" type="button"></button>
+  <button class="icon-btn" id="mark" type="button" aria-label="Bookmark this page" aria-pressed="false" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><path d="M6.500 4h11v16.500L12 16.200 6.500 20.500Z"/></svg></button>
+  <button class="icon-btn" id="openMarks" type="button" aria-label="Highlighter" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M14.500 4.500 19.500 9.500 11 18H6v-5ZM11.500 7.500l5 5M4 21h16"/></svg></button>
   <button class="icon-btn" id="openFind" type="button" aria-label="Find in this book" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
   <button class="icon-btn r-aa" id="openType" type="button" aria-label="Text size and colors">A<small>a</small></button>
   <button class="icon-btn" id="openMore" type="button" aria-label="Book details and downloads" disabled><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
@@ -32,7 +35,7 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
 
 <main class="r-main" id="main">
   <p class="r-wait" id="wait" role="status">Opening book…</p>
-  <div class="b-stage" id="stage"><div class="b-window"><div class="b-flow">
+  <div class="b-stage" id="stage"><div class="b-window"><b class="b-ribbon" id="ribbon" hidden aria-hidden="true"></b><div class="b-flow">
     <section class="r-head" id="head" hidden></section>
     <article class="r-text" id="body" tabindex="-1"></article>
   </div></div></div>
@@ -50,6 +53,6 @@ try{const s=JSON.parse(localStorage.getItem('fl-reader')||'{}');const book=s.vie
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" inert></section>
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 <noscript><p class="r-wait">This page needs JavaScript to open a book.</p></noscript>
-<script type="module" src="./read.js?v=26-studies"></script>
+<script type="module" src="./read.js?v=28-marks"></script>
 </body>
 </html>

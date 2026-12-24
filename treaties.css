@@ -1,7 +1,7 @@
 /* Treaties page extras. The shared look lives in stream.css. */
 :root{--poster:clamp(136px,37vw,184px)}
-.row{scroll-margin-top:calc(env(safe-area-inset-top) + 104px)}
-@media (min-width:761px){.row{scroll-margin-top:72px}}
+.row{scroll-margin-top:calc(env(safe-area-inset-top) + 158px)}
+@media (min-width:1101px){.row{scroll-margin-top:72px}}
 /* typeset plate for entries without a scan */
 .plate{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:13% 10% 11%;color:#f6ecd6;background:#1c1c20;background:linear-gradient(165deg,color-mix(in srgb,var(--tone) 40%,#17171a),color-mix(in srgb,var(--tone) 11%,#111113))}
 .plate::before{content:"";position:absolute;inset:6px;border:1px solid var(--tone);opacity:.5;border-radius:2px;pointer-events:none}

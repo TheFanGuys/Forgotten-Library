@@ -1,13 +1,13 @@
 const root = new URL(self.registration.scope);
 const prefix = 'fl-offline-shell:' + root.pathname + ':';
-const name = prefix + '7';
+const name = prefix + '9';
 const ABSENT = new URL('offline.html', root).href;
 const assets = [
   'offline.html','offline-ui.js?v=4','offline-store.js?v=3','offline.css?v=1',
-  'read.html','read.js?v=26-studies','library.js?v=1','book-load.js?v=10-offline',
+  'read.html','read.js?v=28-marks','library.js?v=1','book-load.js?v=10-offline',
   'book-text.js?v=1','book-shelves.js?v=shelves-11','book-pictures.js?v=14',
   'notes-shared.js?v=1','search.js?v=legal-reference-1',
-  'book-covers.css?v=edition-art-1','stream.css?v=6','read.css?v=2','book-view.css?v=1','book-view.js?v=2'
+  'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=2','book-view.css?v=2','marks.js?v=1','marks.css?v=1','book-view.js?v=4'
 ];
 const shell = new Set(assets.map(p => new URL(p,root).href));
 self.addEventListener('install', e => e.waitUntil((async()=>{

@@ -195,3 +195,31 @@ main{position:relative;z-index:1;padding-bottom:80px}
 .opinion h4{font:700 16px/1.3 var(--sans);margin:16px 0 0}
 .opinion p{font-size:15px;line-height:1.6;color:#e5e0d6;margin:11px 0 0;white-space:pre-line}
 .opinion .signed{font-size:13px;color:var(--muted)}
+
+/* The search box in the header of every page. */
+#openSearch{display:flex;align-items:center;gap:10px;width:100%;height:44px;order:3;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.28);background:rgba(20,20,24,.82);color:#e9e3d8;font-size:16px;text-align:left}
+#openSearch svg{flex:none;width:21px;height:21px;color:var(--gold)}
+#openSearch::after{content:attr(data-hint);flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#openSearch:active{background:#2a2a2f}
+.bar:has(#openSearch){flex-wrap:wrap;row-gap:8px}
+@media (min-width:1101px){
+  #openSearch{order:0;width:clamp(210px,24vw,360px)}
+  .bar:has(#openSearch){flex-wrap:nowrap}.bar .nav{min-width:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.bar .spacer{min-width:0}
+}
+@media (max-width:1100px){
+  .nav{display:none}.chips{display:flex}
+  .hero-inner{padding-top:178px}
+}
+/* search results */
+.q-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+.q-chips .chip{padding:8px 13px}
+.chip-gold{border-color:var(--gold);color:var(--gold)}
+.in-picks.q-picks{grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px}
+.q-list{display:grid;gap:2px;max-width:860px;margin-bottom:18px}
+.q-row{display:flex;gap:14px;width:100%;padding:12px 0;text-align:left;border-bottom:1px solid var(--line)}
+.q-row .poster{flex:none;width:66px;align-self:flex-start}.q-row .poster .book-jacket{font-size:5px}
+.q-text{min-width:0;display:grid;gap:3px;align-content:start;overflow-wrap:anywhere}
+.q-text strong{font:700 17px/1.22 var(--serif)}
+.q-by{font-size:13px;color:var(--gold)}.q-syn{font-size:14px;line-height:1.42;color:#cfc8bc}
+.q-row mark{background:rgba(226,180,92,.32);color:#fff;border-radius:3px}
+.q-more{display:flex;margin:0 0 22px}

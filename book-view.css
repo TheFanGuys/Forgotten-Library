@@ -54,3 +54,15 @@ html.book .r-wait{position:absolute;inset:0;z-index:5;margin:0;background:var(--
 .r-papers button:nth-child(1){background:#e6d0a6;color:#2b2015}.r-papers button:nth-child(2){background:#fbf8f0;color:#211d17}.r-papers button:nth-child(3){background:#1d1a16;color:#cfc5b3}
 .r-look button[aria-pressed=true],.r-papers button[aria-pressed=true]{border-color:var(--red)}
 .book .preview-tag{bottom:auto;top:calc(env(safe-area-inset-top) + 46px);font-size:9px;padding:4px 9px}
+
+/* bookmark and highlighter */
+.b-ribbon{position:absolute;right:7px;top:0;z-index:2;width:15px;height:44px;background:linear-gradient(90deg,#8f1420,#c8262f 45%,#a01a26);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);filter:drop-shadow(0 2px 2px rgba(0,0,0,.4));pointer-events:none}
+.b-ribbon[hidden],html:not(.book) .b-ribbon,.b-window:has(~.b-air.on) .b-ribbon{display:none}
+#mark[aria-pressed=true]{color:#c8262f}#mark[aria-pressed=true] path{fill:currentColor}
+.marking #openMarks{color:var(--gold)}
+.marking .r-bar .r-row,.marking .r-bar .r-line{display:none}
+.marking .r-top,.marking .r-bar{transform:none!important}
+.r-top .r-row{gap:0}
+.r-marks i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.r-marks i.bm{width:9px;height:13px;border-radius:0;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+@media(max-width:430px){.r-back span{display:none}}
