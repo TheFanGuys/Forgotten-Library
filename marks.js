@@ -105,13 +105,13 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool, me
 }
 
 // The desk and the reading lamp. b: brightness 0 to 100. w: warmth 0 to 100. x: where the lamp stands, -100 left to 100 right.
-const LAMP = {b: 80, w: 55, x: 72}, LOOKS = [['Daylight', {b: 100, w: 8}], ['Evening', {b: 80, w: 55}], ['Night', {b: 42, w: 82}]];
-const clean = v => { const o = {}; for (const k in LAMP) { const n = Number(v?.[k]); o[k] = Number.isFinite(n) ? Math.max(k === 'x' ? -100 : 0, Math.min(100, n)) : LAMP[k]; } return o; };
+const LAMP = {b: 80, w: 55, x: 72, style:'bronze'}, STYLES = [['bronze','Vintage','lamp-real.webp'],['green','Banker','lamp-2.webp'],['black','Modern','lamp-modern.webp'],['brass','Brass','lamp-brass.webp'],['none','Hidden',null]], LOOKS = [['Daylight', {b: 100, w: 8}], ['Evening', {b: 80, w: 55}], ['Night', {b: 42, w: 82}]];
+const clean = v => { const o = {}; for (const k of ['b','w','x']) { const n = Number(v?.[k]); o[k] = Number.isFinite(n) ? Math.max(k === 'x' ? -100 : 0, Math.min(100, n)) : LAMP[k]; } o.style=STYLES.some(a=>a[0]===v?.style)?v.style:LAMP.style;return o; };
 function createLamp(scene) {
   const room = el('div', 'b-room'), foot = el('i', 'b-foot'), light = el('div', 'b-light'), glow = el('div', 'b-glow');
   for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow, foot); scene.prepend(room); scene.append(light);
   return v => {
-    const {b, w, x} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
+    const {b, w, x, style} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
     // A reading lamp illuminates a finite area. Add neutral ambient reflection and
     // a broad, asymmetrical key-light falloff. The dark edge is deliberately not black.
     const px=50+x*.52, near=mix(.60,1,t**.28), far=mix(.24,.91,t**3.0);
@@ -122,14 +122,19 @@ function createLamp(scene) {
     const c=(k,warm)=>'rgb('+[k*255,k*mix(253,232,h*warm),k*mix(250,180,h*warm)].map(n=>Math.round(n)).join(',')+')';
     light.style.background=`radial-gradient(ellipse 76% 137% at ${px}% -5%, ${c(near,1)} 0%, ${c(mix(near,far,.015),.90)} 17%, ${c(mix(near,far,.26),.65)} 38%, ${c(mix(near,far,.80),.24)} 76%, ${c(far,.08)} 100%)`;
     glow.style.background=`radial-gradient(ellipse 82% 95% at ${px}% 3%, rgba(255,${Math.round(mix(250,210,h))},${Math.round(mix(243,151,h))},${mix(.04,.18,t)}), rgba(210,177,121,${mix(.02,.08,t)}) 43%, transparent 100%)`;
+    foot.dataset.style=style;foot.hidden=style==='none';
     foot.style.left = (50+x*.60)+'%'; foot.style.setProperty('--flip',x<0?-1:1); foot.style.setProperty('--lamp-lit',t.toFixed(3));
   };
 }
 function lampPanel(value, on, zoom) {
-  let v = clean(value); const box = el('div', 'm-lamp'), looks = el('div', 'm-looks'), inputs = {};
-  const change = p => { v = clean({...v, ...p}); for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w); on(v); };
+  let v = clean(value); const box = el('div', 'm-lamp'), looks = el('div', 'm-looks'), styles=el('div','m-styles'), inputs = {};
+  const syncStyles=()=>{for(const b of styles.children)b.setAttribute('aria-pressed',b.dataset.style===v.style);};
+  const change = p => { v = clean({...v, ...p}); for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w); syncStyles();on(v); };
   for (const [name, look] of LOOKS) { const b = el('button', '', name); b.type = 'button'; b.look = look; b.onclick = () => change(look); looks.append(b); }
-  box.append(el('b', '', zoom ? 'Lamp and desk' : 'Reading lamp'), looks);
+  const heading=el('div','m-style-head'), reset=el('button','m-style-reset','Reset');reset.type='button';reset.setAttribute('aria-label','Reset lamp appearance and lighting');reset.onclick=()=>{change({...LAMP});zoom?.set(1);};heading.append(el('span','','Lamp style'),reset);
+  styles.setAttribute('role','group');styles.setAttribute('aria-label','Lamp style');
+  for(const [id,name,file] of STYLES){const b=el('button','m-style'),i=el('i');b.type='button';b.dataset.style=id;b.setAttribute('aria-label',name+' lamp');if(file){const img=new Image();img.alt='';img.src='reader-art/'+file;img.width=54;img.height=54;img.decoding='async';i.append(img);}else{i.innerHTML='<svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="20" cy="20" r="10"/><path d="M20 3v5m0 24v5M3 20h5m24 0h5M8 8l4 4m16 16 4 4M32 8l-4 4M12 28l-4 4"/></svg>';}b.append(i,el('span','',name));b.onclick=()=>change({style:id});styles.append(b);}
+  box.append(el('b', '', zoom ? 'Lamp and desk' : 'Reading lamp'),heading,styles,looks);syncStyles();
   for (const [k, name, a, z, lo] of [['b', 'Brightness', 'Dim', 'Bright', 0], ['w', 'Warmth', 'White', 'Amber', 0], ['x', 'Lamp position', 'Left', 'Right', -100]]) {
     const l = el('label', 'm-' + k), i = inputs[k] = el('input'), ends = el('span'); i.type = 'range'; i.min = lo; i.max = 100; i.step = 1; i.setAttribute('aria-label', name); i.oninput = () => change({[k]: Number(i.value)}); ends.append(el('small', '', a), el('small', '', z)); l.append(el('em', '', name), i, ends); box.append(l);
   }

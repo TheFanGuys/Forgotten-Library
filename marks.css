@@ -50,3 +50,17 @@ html.book[data-paper=night] .b-light,html.book[data-theme=dark] .b-light{opacity
 .b-glow{mix-blend-mode:screen}
 .b-foot{--l:clamp(200px,23vw,340px);top:calc(var(--free,0px) - var(--l)*.91);background-image:url(reader-art/lamp-real.webp);filter:drop-shadow(-13px 17px 17px rgba(0,0,0,.45)) brightness(calc(.66 + .35 * var(--lamp-lit, .80)));transform:translateX(-50%) scaleX(var(--flip,1))}
 @media(max-width:599px){.b-foot{--l:clamp(172px,38vw,230px);top:calc(var(--free,0px) - var(--l)*.91)}}
+/* A compact, visual fixture picker. Light and zoom still work when the fixture is hidden. */
+.b-foot[data-style=bronze]{background-image:url(reader-art/lamp-real.webp)}
+.b-foot[data-style=green]{background-image:url(reader-art/lamp-2.webp)}
+.b-foot[data-style=black]{background-image:url(reader-art/lamp-modern.webp)}
+.b-foot[data-style=brass]{background-image:url(reader-art/lamp-brass.webp)}
+.b-foot[hidden]{display:none!important}
+.m-lamp{width:min(330px,calc(100vw - 24px));max-height:calc(100dvh - 84px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain}
+.m-style-head{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:inherit;margin:0 0 6px}.m-style-reset{font:inherit;color:#e4bd76;background:none;border:0;padding:4px 6px;cursor:pointer}
+.m-styles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-bottom:14px}
+.m-style{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;border:1px solid rgba(255,255,255,.10);border-radius:9px;background:#252322;padding:4px 2px 6px;color:#dfd9ce;font:600 10px/1.2 system-ui,sans-serif;cursor:pointer}
+.m-style i{width:100%;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;border-radius:5px;background:radial-gradient(ellipse at 67% 28%,#76634c,#33312f)}
+.m-style img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(-1px 2px 2px #0008)}
+.m-style[aria-pressed=true]{background:#3f372b;border-color:#f1c572;color:#ffe4b3;box-shadow:inset 0 0 0 1px #f1c572}
+.m-style:focus-visible,.m-style-reset:focus-visible{outline:2px solid #f5ce83;outline-offset:2px}
