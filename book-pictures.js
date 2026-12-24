@@ -9,11 +9,14 @@ export const picturedBooks = ('army-plumbing-2001 army-well-drilling-1994 army-r
   '43867 27257 65618 72062 66702 69019 48173 61123 58391 24855 56776 76260 71669 60765 15460 41851 22107 66616 34701 39033 67166 23991 23666 38321 26598 ' +
   '43604 71855 43574 20763 41668 58452 61150 62312 78854 20776 15147 20386 9550 23319 34822 ' +
   '20846 70226 42949 53854 38681 44215 39053 22766 23770 22298').split(' ');
+// Studies that came from PDFs. Their pictures are kept beside the site.
+const here = 'inside-the-antisemitic-mind handel-dayan-2017 cook-war-on-palestine-2024 btselem-2021 monterescu-handel-terroir-2020 sparc-2020 stove-2023 ram-pump-2023 solar-chimneys-2025 pavement-energy-2026 uspto-mpep uspto-6545444 uspto-4936961'.split(' ');
+picturedBooks.push(...here);
 const has = new Set(picturedBooks), SIZE = 50;
 export const isPictured = id => has.has(String(id));
 
 // The preview site keeps its own copy. The live site uses shelf 3.
-const folder = id => (/preview/i.test(location.pathname) ? './pictures/' : shelves[3].replace(/books\/$/, 'pictures/')) + id + '/';
+const folder = id => (here.includes(String(id)) || /preview/i.test(location.pathname) ? './pictures/' : shelves[3].replace(/books\/$/, 'pictures/')) + id + '/';
 const asked = new Map();
 export function getPictures(book) {
   const id = String(book.id);

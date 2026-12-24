@@ -936,9 +936,10 @@
    "original": true,
    "kind": "cover"
   },
-  "internal": "./books/inside-the-antisemitic-mind-2017.pdf",
-  "license": "© 2017 Brandeis University. Brandeis University Press. Original PDF, unchanged.",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  "internal": "./read.html#read/inside-the-antisemitic-mind/1",
+  "license": "© 2017 Brandeis University. Brandeis University Press. Text version for reading, words unchanged. The original PDF is here too.",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "pdf": "./books/inside-the-antisemitic-mind-2017.pdf"
  },
  {
   "id": "amnesty-apartheid-2022",
@@ -962,14 +963,15 @@
   "shelf": "Race and civil rights",
   "found": "Handel and Dayan examine how surveillance affects Palestinians, Jewish Israeli citizens and supporters of Israel abroad. They argue that the same system can exclude some people while drawing others into political life.",
   "source": "https://ojs.library.queensu.ca/index.php/surveillance-and-society/article/view/6643",
-  "internal": "./books/handel-dayan-2017.pdf",
+  "internal": "./read.html#read/handel-dayan-2017/1",
   "cover": {
    "path": "./assets/studies/handel-dayan-2017.webp",
    "kind": "title page",
    "original": true
   },
-  "license": "© 2017 Ariel Handel and Hilla Dayan. Surveillance & Society 15(3/4), pp. 471–476. Original PDF, unchanged.",
-  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  "license": "© 2017 Ariel Handel and Hilla Dayan. Surveillance & Society 15(3/4), pp. 471–476. Text version for reading, words unchanged. The original PDF is here too.",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "pdf": "./books/handel-dayan-2017.pdf"
  },
  {
   "id": "cook-war-on-palestine-2024",
@@ -977,18 +979,19 @@
   "author": "Jonathan Cook",
   "year": 2024,
   "source": "https://ojs.aut.ac.nz/pacific-journalism-review/article/view/1345",
-  "license": "© 2024 Jonathan Cook. Pacific Journalism Review 30, pp. 14–21. Original PDF, unchanged.",
+  "license": "© 2024 Jonathan Cook. Pacific Journalism Review 30, pp. 14–21. Text version for reading, words unchanged. The original PDF is here too.",
   "known": "War on Palestine",
   "licenseName": "CC BY-NC 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
   "found": "In this commentary, Cook compares the treatment of journalists covering Gaza with the prosecution of WikiLeaks founder Julian Assange.",
   "shelf": "Race and civil rights",
-  "internal": "./books/cook-war-on-palestine-2024.pdf",
+  "internal": "./read.html#read/cook-war-on-palestine-2024/1",
   "cover": {
    "path": "./assets/studies/cook-war-on-palestine-2024.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "pdf": "./books/cook-war-on-palestine-2024.pdf"
  },
  {
   "id": "btselem-2021",
@@ -1001,13 +1004,14 @@
   "found": "In this position paper, B’Tselem compares rules governing land, citizenship, movement and political participation across Israel and the occupied territories. The organization argues that these policies form a single system of apartheid.",
   "known": "A regime of Jewish supremacy from the Jordan River to the Mediterranean Sea: This is apartheid",
   "shelf": "Race and civil rights",
-  "internal": "./books/btselem-2021.pdf",
+  "internal": "./read.html#read/btselem-2021/1",
   "cover": {
    "path": "./assets/studies/btselem-2021.webp",
    "original": true,
    "kind": "title page"
   },
-  "license": "From the B’Tselem website. Original January 2021 position paper, unchanged. B’Tselem permits noncommercial, unpaid sharing of individual materials with attribution, in context and without distortion. Third-party material is excluded."
+  "license": "From the B’Tselem website, January 2021 position paper. B’Tselem permits noncommercial, unpaid sharing of individual materials with attribution, in context and without distortion. Third-party material is excluded. Text version for reading, words unchanged. The original PDF is here too.",
+  "pdf": "./books/btselem-2021.pdf"
  },
  {
   "id": "handel-surveillance-space-2017",
@@ -1015,18 +1019,19 @@
   "author": "Ariel Handel",
   "year": 2017,
   "source": "https://gh.copernicus.org/articles/72/389/2017/",
-  "license": "© 2017 Ariel Handel. Geographica Helvetica 72, pp. 389–391. Original PDF, unchanged. CC BY 4.0.",
+  "license": "© 2017 Ariel Handel. Geographica Helvetica 72, pp. 389–391. CC BY 4.0. Text version for reading, words unchanged. The original PDF is here too.",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "found": "Handel uses a proposed camera network in Jerusalem to examine how surveillance affects people living in different parts of the city. He reviews Francisco Klauser’s book on the geography of surveillance.",
   "known": "Book review: Surveillance and Space",
   "shelf": "Race and civil rights",
-  "internal": "./books/handel-surveillance-space-2017.pdf",
+  "internal": "./read.html#read/handel-surveillance-space-2017/1",
   "cover": {
    "path": "./assets/studies/handel-surveillance-space-2017.webp",
    "original": true,
    "kind": "title page"
   },
-  "licenseName": "CC BY 4.0"
+  "licenseName": "CC BY 4.0",
+  "pdf": "./books/handel-surveillance-space-2017.pdf"
  },
  {
   "id": "monterescu-handel-terroir-2020",
@@ -1034,18 +1039,19 @@
   "author": "Daniel Monterescu and Ariel Handel",
   "year": 2020,
   "source": "https://doi.org/10.1017/S0010417520000043",
-  "license": "© 2020 Society for the Comparative Study of Society and History. Comparative Studies in Society and History 62(2), pp. 222–261. Original PDF, unchanged. CC BY 4.0.",
+  "license": "© 2020 Society for the Comparative Study of Society and History. Comparative Studies in Society and History 62(2), pp. 222–261. CC BY 4.0. Text version for reading, words unchanged. The original PDF is here too.",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "found": "Monterescu and Handel trace the geography of vineyards in Israel and the occupied West Bank. They examine how wine producers connect claims about soil, heritage and regional identity to disputes over land.",
   "known": "Terroir and Territory on the Colonial Frontier: Making New-Old World Wine in the Holy Land",
   "shelf": "Race and civil rights",
-  "internal": "./books/monterescu-handel-terroir-2020.pdf",
+  "internal": "./read.html#read/monterescu-handel-terroir-2020/1",
   "cover": {
    "path": "./assets/studies/monterescu-handel-terroir-2020.webp",
    "original": true,
    "kind": "title page"
   },
-  "licenseName": "CC BY 4.0"
+  "licenseName": "CC BY 4.0",
+  "pdf": "./books/monterescu-handel-terroir-2020.pdf"
  },
  {
   "id": "sparc-2020",
@@ -1055,15 +1061,16 @@
   "year": 2020,
   "found": "The team describes how high-field superconducting magnets could make a compact fusion reactor possible. The paper details the design and its projected performance in 2020.",
   "source": "https://doi.org/10.1017/S0022377820001257",
-  "license": "© The Authors, 2020. Journal of Plasma Physics 86, 865860502. Cambridge University Press. DOI 10.1017/S0022377820001257. Original PDF, unchanged.",
+  "license": "© The Authors, 2020. Journal of Plasma Physics 86, 865860502. Cambridge University Press. DOI 10.1017/S0022377820001257. Text version for reading, words unchanged. The original PDF is here too.",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
   "shelf": "Energy and engineering",
-  "internal": "./books/sparc-2020.pdf",
+  "internal": "./read.html#read/sparc-2020/1",
   "cover": {
    "path": "./assets/studies/sparc-2020.webp",
    "original": true,
    "kind": "title page"
-  }
+  },
+  "pdf": "./books/sparc-2020.pdf"
  },
  {
   "id": "amnesty-gaza-2024",
@@ -1096,17 +1103,18 @@
   "year": 2023,
   "found": "A wood stove prototype generated up to 15.9 watts during testing. The authors compare the costs of a retrofit with those of a new stove built around the generator.",
   "source": "https://doi.org/10.3390/mi14010145",
-  "license": "© 2023 the authors. MDPI. DOI 10.3390/mi14010145. Original PDF, unchanged.",
+  "license": "© 2023 the authors. MDPI. DOI 10.3390/mi14010145. Text version for reading, words unchanged. The original PDF is here too.",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "known": "Numerical and Experimental Analysis of a Prototypical Thermoelectric Generator Dedicated to Wood-Fired Heating Stove",
   "shelf": "Energy and engineering",
-  "internal": "./books/stove-2023.pdf",
+  "internal": "./read.html#read/stove-2023/1",
   "cover": {
    "path": "./assets/studies/stove-2023.webp",
    "original": true,
    "kind": "title page"
   },
-  "licenseName": "CC BY 4.0"
+  "licenseName": "CC BY 4.0",
+  "pdf": "./books/stove-2023.pdf"
  },
  {
   "id": "ram-pump-2023",
@@ -1115,17 +1123,18 @@
   "year": 2023,
   "found": "Laboratory tests and simulations show how the timing of a hydraulic ram pump’s waste valve affects water pressure and speed.",
   "source": "https://doi.org/10.3390/su151713104",
-  "license": "© 2023 the authors. MDPI. DOI 10.3390/su151713104. Original PDF, unchanged.",
+  "license": "© 2023 the authors. MDPI. DOI 10.3390/su151713104. Text version for reading, words unchanged. The original PDF is here too.",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "known": "Experimental and Numerical CFD Modelling of the Hydrodynamic Effects Induced by a Ram Pump Waste Valve",
   "shelf": "Energy and engineering",
-  "internal": "./books/ram-pump-2023.pdf",
+  "internal": "./read.html#read/ram-pump-2023/1",
   "cover": {
    "path": "./assets/studies/ram-pump-2023.webp",
    "original": true,
    "kind": "title page"
   },
-  "licenseName": "CC BY 4.0"
+  "licenseName": "CC BY 4.0",
+  "pdf": "./books/ram-pump-2023.pdf"
  },
  {
   "id": "solar-chimneys-2025",
@@ -1134,17 +1143,18 @@
   "year": 2025,
   "found": "The authors compare experimental solar updraft towers, including the Manzanares plant in Spain, and examine how the shapes of collectors and chimneys affect output.",
   "source": "https://doi.org/10.3390/en18174634",
-  "license": "© 2025 the authors. MDPI. DOI 10.3390/en18174634. Original PDF, unchanged.",
+  "license": "© 2025 the authors. MDPI. DOI 10.3390/en18174634. Text version for reading, words unchanged. The original PDF is here too.",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "known": "Experimental Studies of Solar Chimneys: A Survey of Performance, Design, and Applications for Power Generation",
   "shelf": "Energy and engineering",
-  "internal": "./books/solar-chimneys-2025.pdf",
+  "internal": "./read.html#read/solar-chimneys-2025/1",
   "cover": {
    "path": "./assets/studies/solar-chimneys-2025.webp",
    "original": true,
    "kind": "title page"
   },
-  "licenseName": "CC BY 4.0"
+  "licenseName": "CC BY 4.0",
+  "pdf": "./books/solar-chimneys-2025.pdf"
  },
  {
   "id": "pavement-energy-2026",
@@ -1153,17 +1163,18 @@
   "year": 2026,
   "found": "A review of 135 publications finds that piezoelectric road surfaces show the most promise for powering local sensors. The authors also assess solar and thermal systems.",
   "source": "https://doi.org/10.3390/app16083634",
-  "license": "© 2026 the authors. MDPI. DOI 10.3390/app16083634. Original PDF, unchanged.",
+  "license": "© 2026 the authors. MDPI. DOI 10.3390/app16083634. Text version for reading, words unchanged. The original PDF is here too.",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "known": "Advances in Technologies for Energy Harvesting from Pavements: A Comprehensive Review",
   "shelf": "Energy and engineering",
-  "internal": "./books/pavement-energy-2026.pdf",
+  "internal": "./read.html#read/pavement-energy-2026/1",
   "cover": {
    "path": "./assets/studies/pavement-energy-2026.webp",
    "original": true,
    "kind": "title page"
   },
-  "licenseName": "CC BY 4.0"
+  "licenseName": "CC BY 4.0",
+  "pdf": "./books/pavement-energy-2026.pdf"
  },
  {
   "title": "Manual of Patent Examining Procedure, Chapter 600: Parts, Form, and Content of Application",
@@ -1176,13 +1187,14 @@
   "licenseName": "USPTO terms of use",
   "known": "Manual of Patent Examining Procedure, Chapter 600: Parts, Form, and Content of Application",
   "shelf": "Energy and engineering",
-  "internal": "./books/uspto-mpep.pdf",
+  "internal": "./read.html#read/uspto-mpep/1",
   "cover": {
    "path": "./assets/studies/uspto-mpep.webp",
    "original": true,
    "kind": "title page"
   },
-  "license": "U.S. federal government work, public domain in the United States."
+  "license": "U.S. federal government work, public domain in the United States. Text version for reading, words unchanged. The original PDF is here too.",
+  "pdf": "./books/uspto-mpep.pdf"
  },
  {
   "title": "Device and Method for Utilizing a Monopole Motor to Create Back EMF to Charge Batteries (US 6545444 B2)",
@@ -1195,13 +1207,14 @@
   "licenseName": "USPTO terms of use",
   "known": "Device and Method for Utilizing a Monopole Motor to Create Back EMF to Charge Batteries (US 6545444 B2)",
   "shelf": "Energy and engineering",
-  "internal": "./books/uspto-6545444.pdf",
+  "internal": "./read.html#read/uspto-6545444/1",
   "cover": {
    "path": "./assets/studies/uspto-6545444.webp",
    "original": true,
    "kind": "title page"
   },
-  "license": "Original U.S. patent facsimile. See USPTO patent information and 37 CFR 1.71(d)–(e)."
+  "license": "Original U.S. patent facsimile. See USPTO patent information and 37 CFR 1.71(d)–(e). Text version for reading, words unchanged. The original PDF is here too.",
+  "pdf": "./books/uspto-6545444.pdf"
  },
  {
   "title": "Method for the Production of a Fuel Gas (US 4936961)",
@@ -1214,13 +1227,14 @@
   "licenseName": "USPTO terms of use",
   "known": "Method for the Production of a Fuel Gas (US 4936961)",
   "shelf": "Energy and engineering",
-  "internal": "./books/uspto-4936961.pdf",
+  "internal": "./read.html#read/uspto-4936961/1",
   "cover": {
    "path": "./assets/studies/uspto-4936961.webp",
    "original": true,
    "kind": "title page"
   },
-  "license": "Original U.S. patent facsimile. See USPTO patent information and 37 CFR 1.71(d)–(e)."
+  "license": "Original U.S. patent facsimile. See USPTO patent information and 37 CFR 1.71(d)–(e). Text version for reading, words unchanged. The original PDF is here too.",
+  "pdf": "./books/uspto-4936961.pdf"
  },
  {
   "title": "Charakterystyka Żyda",
@@ -1233,7 +1247,8 @@
   "licenseUrl": "https://pl.wikisource.org/wiki/Poznaj_%C5%BByda%21/Charakterystyka_%C5%BByda",
   "licenseName": "Public domain · Polish Wikisource",
   "shelf": "Studies that did harm",
-  "internal": "./books/jeske-1912.pdf",
-  "license": "1912 Polish text. Polish Wikisource explicitly states Tekst jest własnością publiczną (public domain). Source scan leaves 7–26. Transcription by Wikisource contributors, reformatted. English translation excluded."
+  "internal": "./read.html#read/jeske-1912/1",
+  "license": "1912 Polish text. Polish Wikisource explicitly states Tekst jest własnością publiczną (public domain). Source scan leaves 7–26. Transcription by Wikisource contributors, reformatted. English translation excluded. Text version for reading, words unchanged. The original PDF is here too.",
+  "pdf": "./books/jeske-1912.pdf"
  }
 ]
