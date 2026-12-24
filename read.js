@@ -2,11 +2,12 @@
 // The page numbers and note ids are the same ones the first reader used, so every old link still lands in the same place.
 import {isProse, joinLines} from './book-text.js?v=1';
 import {openBook} from './book-load.js?v=west-25';
+import {pageMap, cutParts} from './book-pages.js?v=1';
 import {getSaved} from './offline-store.js?v=west-25';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=west-25';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=west-25';
-import {createBook} from './book-view.js?v=8-real';
+import {createBook} from './book-view.js?v=9-pages';
 import './marks.js?v=8-lamps';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
@@ -83,17 +84,55 @@ function markList() {
   const m = mine(), rows = [...(m.bm || []).map(b => ({...b, kind: 'bm'})), ...Object.entries(m.hl || {}).flatMap(([p, l]) => l.map(h => ({p: +p, u: h.v, s: h.s, e: h.e, c: h.c, q: h.q, kind: 'hl'})))].sort((a, b) => a.p - b.p || a.u - b.u || a.s - b.s);
   if (!rows.length) return null; const box = el('div'), list = el('ol', 'r-hits r-marks');
   box.append(el('h3', '', 'Your bookmarks and highlights · ' + rows.length));
-  for (const r of rows) { const li = el('li'), a = el('a'), dot = el('i'); a.href = placeOf(book.id, r); dot.style.background = r.kind === 'bm' ? '#c8262f' : r.c; if (r.kind === 'bm') dot.className = 'bm'; const small = el('small', '', (r.kind === 'bm' ? 'Bookmark · ' : 'Highlight · ') + unit() + r.p); small.prepend(dot); a.append(small, r.q || 'Open this spot'); li.append(a); list.append(li); }
+  for (const r of rows) { const li = el('li'), a = el('a'), dot = el('i'); a.href = placeOf(book.id, r); dot.style.background = r.kind === 'bm' ? '#c8262f' : r.c; if (r.kind === 'bm') dot.className = 'bm'; const small = el('small', '', (r.kind === 'bm' ? 'Bookmark · ' : 'Highlight · ') + pageAt(r.p, r.u)); small.prepend(dot); a.append(small, r.q || 'Open this spot'); li.append(a); list.append(li); }
   box.append(list); return box;
 }
-const view = createBook({art: './reader-art/', onPinch: () => marks.cancel(), onZoom: z => { try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), zoom: z})); } catch {} lampBox.showZoom(); }, layer, onLayout: () => marks.draw(), paint: marks.paint, main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); showRibbon(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
+const view = createBook({folio: i => folio(i), art: './reader-art/', onPinch: () => marks.cancel(), onZoom: z => { try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), zoom: z})); } catch {} lampBox.showZoom(); }, layer, onLayout: () => marks.draw(), paint: marks.paint, main: $('main'), stage: $('stage'), body: $('body'), head: $('head'), go: n => go(n), onLeaf: l => { shown = l; showPlace(); showRibbon(); try { sessionStorage.setItem('fl-spot', JSON.stringify({at: book.id + '/' + page, spot: l.spot})); } catch {} }});
 view.zoomTo(settings().zoom, true); view.use(root.classList.contains('book'));
-const unit = () => view.on ? 'Part ' : 'Page ';
+// ---- page numbers. The same number shows in the contents, at the foot of the page and in the bar. When a book's
+// contents gives page numbers these are the printed book's own pages; otherwise they are counted from the amount of text.
+let map = null; // {data, ...pageMap}
+const PART = 50, spotOf = (p, u = 0) => (p - 1) * PART + +u;
+const named = n => n >= 1 ? 'Page ' + n.toLocaleString() : 'Front pages';
+const pageAt = (p, u) => map?.loose ? map.page(Math.min(spotOf(p, u), map.at.length - 2)) + '% in' : map ? named(map.page(Math.min(spotOf(p, u), map.at.length - 2))) : 'Part ' + p;
+async function numberPages(d) {
+  let whole; try { whole = await d.full; } catch { return; }
+  await new Promise(r => setTimeout(r, 30)); if (data !== d || map?.data === d) return;
+  try { map = {data: d, ...pageMap(cutParts(whole.chunks))}; } catch (e) { console.warn(e); return; }
+  if (linkContents()) { marks.reset(); if (view.on) view.refresh(); }
+  sheetOf = {}; view.refresh(); nameParts(); showPlace();
+}
+let sheetOf = {};
+// The page number of each side of paper in the part that is open.
+function numbers() {
+  if (sheetOf.stamp === view.stamp && sheetOf.page === page && sheetOf.map === map) return sheetOf.list;
+  const list = Array(view.leaves).fill(null), start = spotOf(page);
+  if (map) for (const e of $('body').querySelectorAll('[data-u]')) {
+    const k = start + +e.dataset.u, r = view.leavesOf(e); if (!r) continue; const [a, b] = r, n = map.exact.get(k);
+    if (n && list[a] !== undefined) list[a] = Math.max(list[a] ?? 0, n);
+    for (let i = Math.max(0, a); i <= b && i < list.length; i++) list[i] ??= map.page(k, i === a ? 0 : (i - a) / (b - a + 1));
+  }
+  let was = null; for (let i = 0; i < list.length; i++) { if (list[i] == null || (was != null && list[i] < was && was - list[i] < 40)) list[i] = was; was = list[i]; }
+  sheetOf = {stamp: view.stamp, page, map, list}; return list;
+}
+const folio = i => { const n = map && !map.loose && numbers()[i]; return n >= 1 ? String(n) : ''; };
+// In one long page, the paragraph at the top of the screen says where we are.
+function topSpot() { const e = [...$('body').querySelectorAll('[data-u]')].find(e => e.getBoundingClientRect().bottom > 90); return spotOf(page, e?.dataset.u || 0); }
+function nameParts() { const o = $('part').options; for (let i = 0; i < o.length; i++) o[i].textContent = pageAt(i + 1); }
 function showPlace() {
+  if (map?.data === data) {
+    const total = data.total; let a, z, k, share;
+    if (view.on) { if (!shown) return; const l = numbers(); a = l[shown.leaf]; z = l[Math.min(shown.last, shown.leaves) - 1] ?? a; k = spotOf(page); share = (page - 1 + shown.last / shown.leaves) / total; }
+    else { k = Math.min(topSpot(), map.at.length - 2); a = z = map.page(k); share = map.share(k); }
+    const pct = page === total && (!view.on || shown.last >= shown.leaves) ? 100 : Math.min(99, Math.round(100 * share));
+    if (map.loose) { $('pageLabel').textContent = (a ?? pct) + '%'; $('pageLabel').append(el('small', '', 'of the book')); }
+    else { $('pageLabel').textContent = !(a >= 1) ? 'Front' : z > a ? 'Pages ' + a.toLocaleString() + '–' + z.toLocaleString() : named(a);
+    const small = el('small', '', a >= 1 ? ' of ' + map.last(Math.min(k, map.at.length - 2)).toLocaleString() : ' pages'); small.append(el('i', 'pct', ' · ' + pct + '%')); $('pageLabel').append(small); }
+    $('line').style.width = 100 * share + '%';
+    $('prev').disabled = view.on ? !view.can(-1) : page === 1; $('next').disabled = view.on ? !view.can(1) : page === total; return;
+  }
   const total = data.total, part = view.on && shown ? shown.last / shown.leaves : 1;
-  const a = shown?.leaf + 1, z = Math.min(shown?.last, shown?.leaves);
-  $('pageLabel').textContent = view.on && shown ? (z > a ? a + '–' + z : a) + ' / ' + shown.leaves : unit() + page + ' of ' + total;
-  if (view.on && shown && total > 1) $('pageLabel').append(el('small', '', 'Part ' + page + ' of ' + total));
+  $('pageLabel').textContent = Math.round(100 * (page - 1 + part) / total) + '%';
   $('line').style.width = 100 * (page - 1 + part) / total + '%';
   $('prev').disabled = view.on ? !view.can(-1) : page === 1; $('next').disabled = view.on ? !view.can(1) : page === total;
 }
@@ -116,24 +155,37 @@ function kind(text, width) {
   return lines.length === 1 ? (least > 1 ? 'inset' : '') : 'verse';
 }
 // One block of text with its type marks turned into italics and bold, and any search matches marked.
-function block(text, width, ranges) {
+function block(text, width, ranges, links) {
   const type = kind(text, width), box = el('p', type);
   const joined = type === '' || type === 'inset' ? joinLines(text, width) : {text, at: i => i}, t = joined.text;
   const hits = ranges.map(([a, b, n]) => [joined.at(a), joined.at(b), n]);
+  // A contents line leads to its chapter. Its number is shown at the right, as printed.
+  const rows = links?.map(([a, z, n, to, num]) => ({a: joined.at(a), z: joined.at(z), n: n >= 0 ? joined.at(n) : -1, to, num})), listed = rows && !/^(?:h|mid)/.test(type);
+  if (rows) box.className = listed ? 'toc' : type;
   const styles = [], skip = [];
-  if (type !== 'table') for (const m of t.matchAll(MARK)) { const end = m.index + m[0].length; styles.push([m.index, end, m[1] != null ? 'em' : 'b']); skip.push([m.index, m.index + 1], [end - 1, end]); }
-  const cuts = [...new Set([0, t.length, ...hits.flatMap(h => [h[0], h[1]]), ...styles.flatMap(s => [s[0], s[1]]), ...skip.flat()])].sort((a, b) => a - b);
+  if (type !== 'table' || rows) for (const m of t.matchAll(MARK)) { const end = m.index + m[0].length; styles.push([m.index, end, m[1] != null ? 'em' : 'b']); skip.push([m.index, m.index + 1], [end - 1, end]); }
+  const cuts = [...new Set([0, t.length, ...hits.flatMap(h => [h[0], h[1]]), ...styles.flatMap(s => [s[0], s[1]]), ...skip.flat(), ...(rows || []).flatMap(r => [r.a, r.z, r.n]).filter(n => n >= 0)])].sort((a, b) => a - b);
+  let line = null, holder = box;
   for (let i = 0; i + 1 < cuts.length; i++) {
     const a = cuts[i], b = cuts[i + 1], within = r => r[0] <= a && r[1] >= b;
     if (skip.some(within)) continue;
     let node = document.createTextNode(t.slice(a, b));
+    if (rows) { const r = rows.find(r => r.a <= a && r.z >= b); if (r !== line) { line = r; if (r) { holder = r.to != null ? el('a', 'toc-row') : el('span', 'toc-row'); if (r.to != null) holder.href = address(book.id, Math.floor(r.to / PART) + 1, '?at=' + r.to % PART + '.0'); const n = r.to != null ? map.page(r.to) : 0; if (map.clash ? n >= 1 : n >= 1 && r.n < 0 && !r.num) { holder.dataset.n = n; } box.append(holder); } else holder = box; }
+      if (r && r.n >= 0 && a >= r.n) { const s = el('span', map.clash ? 'toc-n old' : 'toc-n'); s.append(node); node = s; }
+      else if (!r && listed) { const s = el('span', t.slice(a, b).trim() ? 'toc-row' : 'toc-gap'); s.append(node); node = s; } }
     const style = styles.find(within), hit = hits.find(within);
     if (style) { const e = el(style[2]); e.append(node); node = e; }
     if (hit) { const e = el('mark'); e.dataset.hit = hit[2]; e.append(node); node = e; }
-    box.append(node);
+    holder.append(node);
   }
-  if (type === 'table') box.tabIndex = 0; // so a keyboard can scroll it
+  if (type === 'table' && !rows) box.tabIndex = 0; // so a keyboard can scroll it
   return box;
+}
+// Turns the contents lines on the open page into links, once the whole book has been read.
+function linkContents(list = null, section = null) {
+  if (!map || map.data !== data || $('body').querySelector('mark')) return false; let any = false; const start = spotOf(page), parts = (section ?? data.whole.chunks[page - 1]).split(/\r?\n\s*\r?\n/);
+  for (const [k, row] of map.links) { const u = k - start; if (u < 0 || u >= parts.length) continue; const old = list ? list[u] : $('body').querySelector('[data-u="' + u + '"]'); if (!old || old.querySelector('.pic,.toc-row')) continue; const e = block(parts[u], data.width, [], row); e.dataset.u = u; if (list) list[u] = e; else old.replaceWith(e); any = true; }
+  return any;
 }
 function blocks(section, width, ranges = []) {
   const out = []; let at = 0;
@@ -165,6 +217,12 @@ async function openMore(part) {
   const b = book, body = openSheet('Book details and downloads');
   if(offlineMode){body.append(el('h2','',b.title),el('p','r-said','This is your saved text. Reconnect and open the regular reader for pictures and downloads.'));return;}
   body.append(el('h2', '', b.title), el('div', 'by', [b.author, years(b.year)].filter(Boolean).join(' · ')));
+  if (map?.data === data && map.toc.length) {
+    const box = el('details', 'r-toc'), list = el('ol'); box.append(el('summary', '', 'Contents'), list); if (map.toc.length < 15) box.open = true;
+    const here = spotOf(page, 49), now = map.toc.findLast(t => t.to <= here);
+    for (const t of map.toc) { const li = el('li'), a = el('a'), n = map.page(t.to); a.href = address(b.id, Math.floor(t.to / PART) + 1, '?at=' + t.to % PART + '.0'); a.append(el('span', '', t.title), el('b', '', map.loose ? n + '%' : n >= 1 ? n.toLocaleString() : '')); if (t === now) a.setAttribute('aria-current', 'true'); li.append(a); list.append(li); }
+    body.append(box); box.addEventListener('toggle', () => { if (box.open) box.querySelector('[aria-current]')?.scrollIntoView({block: 'nearest'}); }, {once: true});
+  }
   const wait = el('p', 'r-said', 'Loading…'); body.append(wait);
   let x, whole; try { [x, whole] = await Promise.all([getExtras(), data.full]); } catch { wait.textContent = 'The details could not load. Close this and try again.'; return; }
   if (!body.isConnected || book !== b) return;
@@ -239,7 +297,7 @@ function openFind(query = '') {
     if (!from.whole) { said.textContent = 'Getting the rest of the book…'; try { await from.full; } catch (e) { said.textContent = e.message; return; } if (!form.isConnected || input.value.trim() !== q) return; }
     const found = findInBook(from.whole.chunks, q, 100);
     said.textContent = !found.hits.length ? 'Not found in this book.' : (found.kind === 'phrase' ? count(found.total, 'match', 'matches') : count(found.total, 'place') + ' with these words close together') + (found.total > found.hits.length ? '. Showing ' + found.hits.length + '.' : '.');
-    list.append(...found.hits.map(h => { const li = el('li'), a = el('a'); a.href = address(book.id, h.section, '?' + new URLSearchParams({find: q, m: h.match})); a.append(el('small', '', 'Page ' + h.section), h.before ? '…' : '', marked(h.text, h.marks, {collapse: true}), h.after ? '…' : ''); li.append(a); return li; }));
+    list.append(...found.hits.map(h => { const li = el('li'), a = el('a'); a.href = address(book.id, h.section, '?' + new URLSearchParams({find: q, m: h.match})); a.append(el('small', '', pageAt(h.section)), h.before ? '…' : '', marked(h.text, h.marks, {collapse: true}), h.after ? '…' : ''); li.append(a); return li; }));
   };
   form.onsubmit = e => { e.preventDefault(); input.blur(); run(); };
   if (query) run(); else input.focus({preventScroll: true});
@@ -330,7 +388,7 @@ async function route() {
   let total, want, pics;
   try {
     const coming = offlineMode ? Promise.resolve(null) : getPictures(b); d = load(b, saved?.files); await d.known; total = d.total; want = Math.max(1, Math.min(total, Math.floor(Number(number)) || 1));
-    if (book?.id === id && !d.whole) $('pageLabel').textContent = 'Opening page ' + want + '…';
+    if (book?.id === id && !d.whole) $('pageLabel').textContent = 'Opening…';
     section = await d.section(want); if (note && !offlineMode) x = await getExtras();
     // The list of pictures is small. Wait for it briefly so the page does not jump, and go on without it if it is slow.
     pics = await Promise.race([coming, new Promise(r => setTimeout(r, 2500, null))]);
@@ -341,7 +399,7 @@ async function route() {
   book = b; data = d; page = want; const body = $('body');
   let passage = null, found = null;
   if (query) found = findInSection(section, query);
-  const list = blocks(section, d.width, found?.ranges), plain = list.slice(); list.forEach((e, i) => { e.dataset.u = i; }); marks.reset();
+  const list = blocks(section, d.width, found?.ranges), plain = list.slice(); list.forEach((e, i) => { e.dataset.u = i; }); if (!query && map?.data === d) { linkContents(list, section); plain.splice(0, plain.length, ...list); } marks.reset();
   const card = note && x?.cards.find(c => c.book === id && c.id === note && c.section === page);
   if (card) {
     const parts = section.split(/\r?\n\s*\r?\n/), p = parts[card.paragraph];
@@ -357,7 +415,7 @@ async function route() {
   $('head').hidden = page !== 1; if (page === 1 && !offlineMode) drawHead(b);
   if (offlineMode) { $('endHome').href = './offline.html'; if(page===1)$('head').replaceChildren(el('h1','',b.title),el('div','by',b.author||'')); }
   if ($('part').options.length !== total) $('part').replaceChildren(...Array.from({length: total}, (_, i) => new Option('', i + 1)));
-  if ($('part').dataset.unit !== unit() + total) { $('part').dataset.unit = unit() + total; for (const o of $('part').options) o.textContent = unit() + o.value + ' of ' + total; }
+  if (map?.data !== d) map = null; if ($('part').dataset.book !== id + total || !map) { $('part').dataset.book = id + total; nameParts(); } if (!map) numberPages(d);
   $('part').value = page; $('part').disabled = total === 1; shown = null; showPlace();
   $('rBar').hidden = $('end').hidden = false;
   $('endNext').hidden = page === total; $('endHome').hidden = page !== total; $('openFind').disabled = $('openMore').disabled = false;
@@ -408,6 +466,6 @@ addEventListener('scroll', () => {
 $('body').addEventListener('click', e => { if (!marks.on && !e.target.closest('a,button,.table') && !String(getSelection())) quiet(!root.classList.contains('quiet')); });
 
 new ResizeObserver(() => { if (!view.on) marks.draw(); }).observe($('body'));
-addEventListener('scroll', () => { if (!view.on) showRibbon(); }, {passive: true});
+let placing = 0; addEventListener('scroll', () => { if (view.on) return; showRibbon(); if (map && data && !placing) placing = setTimeout(() => { placing = 0; if (!view.on) showPlace(); }, 120); }, {passive: true});
 addEventListener('storage', e => { if (e.key === MARKS) { marks.draw(); showRibbon(); } });
 addEventListener('hashchange', route); route();
