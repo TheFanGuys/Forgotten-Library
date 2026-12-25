@@ -20,7 +20,7 @@ function read(flat) {
   if (count(w[0]) && !SPELLED.includes(w[0]) && !ORDINAL.includes(w[0]) && (w.length > 1 || w[0] !== 'c')) return {kind: '', n: count(w[0]), rest: w.slice(1).join(' ')};
   return {kind: null, n: 0, rest: flat};
 }
-const HEAD = /^(?:(?:the |general |detailed |table of |brief )*contents?(?: of .{0,40})?|contents .{0,30}|table)(?: (?:chap(?:ter)?|page|pages|no|pp|vol(?:ume)? \w+|guide no \d+))*$/;
+const HEAD = /^(?:(?:the |general |detailed |table of |brief )*contents?(?: of .{0,40})?|contents .{0,30}|synopsis|table)(?: (?:chap(?:ter)?|page|pages|no|pp|vol(?:ume)? \w+|guide no \d+))*$/;
 // A number at the end of a line, after dots or a space.
 const LAST = /^(.*?[^\s.·…_,])[\s.·…_=,—-]*?(?:[\s.·…]|--|—)[\s_=]*(?:(?:page|p\.?|pp\.?)\s*)?(\d,\d{3}|\d{1,4}|[ivxlc]{1,7})(?:\s*(?:[-–—]|to|and|,)+\s*(?:\d,\d{3}|\d{1,4}))*[\s._=)\]]*$/i;
 const words = s => (s.match(/\p{L}{2,}/gu) || []).length;
@@ -32,6 +32,8 @@ function contentsLists(parts) {
     const first = parts[i].trimStart().split(/\r?\n/)[0]; if (first.length > 90 || !HEAD.test(norm(first))) continue;
     if (/^table$/.test(norm(first))) continue;
     const list = {from: i, entries: [], to: i}, seen = new Set(); let idle = 0, open = null, k = i;
+    // A synopsis may open with a few words from the author; its list starts at the first chapter.
+    if (norm(first) === 'synopsis') { k = parts.slice(i + 1, i + 30).findIndex(p => /^chapter (?:1|i|one)\b/.test(norm(p.slice(0, 40)))) + i + 1; if (k === i) continue; }
     const close = num => { if (open && (words(open.text) || open.text.trim())) { open.num = num; open.flat = norm(open.text); if (open.flat) list.entries.push(open); } open = null; };
     outer: for (; k < parts.length && k < i + 900; k++) {
       const p = parts[k], lines = [...p.matchAll(/[^\r\n]+/g)], start = k === i ? 1 : 0, flat = norm(p.slice(0, 200));
@@ -68,6 +70,8 @@ function contentsLists(parts) {
     }
     if (open) close(null);
     while (list.entries.length && list.entries.at(-1).spans[0][0] > list.to) list.entries.pop();
+    // Some lists put the page in brackets after the first words: "Chapter 2.--Arabia and the Arabs (33) emigrations (35) ..."
+    if (!list.numbered) { const inside = e => /^([^()]{3,160}?)\s*\((\d{1,4})(?:\s*[-–—]\s*\d+)?\)/.exec(e.text.replace(/\s+/g, ' ').trim()), hit = list.entries.filter(inside); if (hit.length > 5 && hit.length > list.entries.length * .3) for (const e of hit) { const m = inside(e); e.num = m[2]; e.short = m[1]; e.alone = norm(m[1]); } }
     if (list.entries.length > 1) { lists.push(list); after = list.to + 1; }
   }
   return lists;
@@ -162,7 +166,7 @@ export function pageMap(parts) {
   for (const l of lists) for (const e of l.entries) {
     let to = null;
     for (const [k, a, z, num] of e.spans) { const row = links.get(k) || [], was = row.at(-1); if (was && was.e === e) { was[1] = z; if (num >= 0) was[2] = num; } else { const r = [a, z, num, e.to ?? null, e.num]; r.e = e; row.push(r); } links.set(k, row); to = k; }
-    if (e.to != null) { const t = tidy(e.text.length > 90 && words(e.short || '') > 1 ? e.short : e.text); toc.push({title: t.length > 120 ? t.slice(0, 118).replace(/\s\S*$/, '') + '…' : t, to: e.to, from: to}); }
+    if (e.to != null) { const t = tidy((e.text.length > 90 || /\(\d/.test(e.text)) && words(e.short || '') > 1 ? e.short : e.text); toc.push({title: t.length > 120 ? t.slice(0, 118).replace(/\s\S*$/, '') + '…' : t, to: e.to, from: to}); }
   }
   // When few lines could be matched, the list is left as printed and the reader shows how far along it is instead of a page.
   const rowsAll = lists.flatMap(l => l.entries), clash = !printed && asked >= 4 && asked >= rowsAll.length * .25, loose = clash && rowsAll.filter(e => e.to != null).length < rowsAll.length * .6;
