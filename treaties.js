@@ -60,13 +60,14 @@ function art(r,alt=''){
   const s=SCANS[r.id];if(!s)return plate(r);
   const i=new Image();i.alt=alt&&s.alt;i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.replaceWith(plate(r));i.src=s.path;return i;
 }
+const favKey=r=>'treaties:'+r.id,favInfo=r=>({t:r.title,a:who(r),y:year(r),c:SCANS[r.id]?.path||coverPath(r).split('?')[0]});
 function card(r,{note,why}={}){
-  const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.title}, ${year(r)}, ${who(r)}`);
+  const c=el('div','card');
   const p=el('div','poster');p.append(art(r));if(r.internal)readHere(p);
   if(r.voice)p.append(el('span','tag voice',r.voice));
   c.append(p,el('div','cap',SCANS[r.id]?r.title:who(r)));
   if(note)c.append(el('div','cap note',note));
-  c.onclick=()=>openEntry(r,why);return c;
+  return FLFav.put(c,favKey(r),favInfo(r),()=>openEntry(r,why),`${r.title}, ${year(r)}, ${who(r)}`);
 }
 const PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
 const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
@@ -75,7 +76,7 @@ const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 function renderHero(){
   const r=byId.get('treaty-of-paris-1783')||all[0],s=SCANS[r.id],h=$('hero');h.replaceChildren();
   const bg=el('div','hero-bg'),inner=el('div','hero-inner'),cv=el('div','hero-cover'),t=el('div','hero-text');
-  if(s)bg.style.backgroundImage=`url("${s.path}")`;cv.style.position='relative';cv.append(art(r,true));
+  if(s)bg.style.backgroundImage=`url("${s.path}")`;cv.style.position='relative';cv.append(art(r,true),FLFav.box(favKey(r),favInfo(r)));
   const k=el('div','kicker');k.append(el('b',null,'F'),document.createTextNode('Treaties · Start here'));
   const m=el('div','meta');m.append(el('span',null,r.signed?'Signed '+date(r.signed):year(r)));if(s)m.append(el('span','badge gold',s.badge));
   const a=el('div','actions'),read=r.internal&&link('',r.internal,'btn btn-play');if(read){read.innerHTML=PLAY+'Read';a.append(read)}
@@ -138,6 +139,7 @@ function openEntry(r,why){
   const body=el('div','d-body'),a=el('div','actions');
   const read=r.internal&&link('',r.internal,'btn btn-play');if(read){read.innerHTML=PLAY+'Read now';a.append(read)}
   const src=r.source&&link(read?'Open archival source':sourceName(r),r.source,read?'btn btn-more':'btn btn-play');if(src)a.append(src);
+  a.append(FLFav.wide(favKey(r),favInfo(r)));
   if(r.transcript_source&&r.transcript_source!==r.source){const t=link('Open transcription',r.transcript_source,'btn btn-more');if(t)a.append(t)}
   const save=offlineText(r.internal);if(save)a.append(save);
   a.append(offlineCard('treaties',r.id,r.title,who(r),r.year,r.synopsis));

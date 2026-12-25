@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d">
+<title>Your Favorites · The Forgotten Library</title>
+<link rel="apple-touch-icon" sizes="180x180" href="./site-icon-live-180-v3.png">
+<link rel="icon" type="image/png" sizes="512x512" href="./site-icon-live-512-v3.png">
+<link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
+<link rel="stylesheet" href="./stream.css?v=7">
+<link rel="stylesheet" href="./favorites.css?v=1">
+</head>
+<body>
+<header class="top solid"><div class="bar">
+  <a class="logo" href="./home.html">Forgotten Library<small>Your favorites</small></a>
+  <nav class="nav"><a href="./home.html">Home</a><a href="./documents.html">Documents</a><a href="./censored.html">Censored</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies</a><a href="./offline.html">Offline</a></nav>
+</div>
+<div class="chips"><a class="chip" href="./home.html">Home</a><a class="chip" href="./documents.html">Documents</a><a class="chip" href="./censored.html">Censored</a><a class="chip" href="./treaties.html">Treaties</a><a class="chip" href="./studies.html">Studies</a><a class="chip" href="./offline.html">Offline Library</a></div>
+</header>
+<main class="fav-main">
+<h1>Your Favorites</h1>
+<p id="said" hidden>Newest first. Tap a heart to take a title off the list. Favorites are kept on this device, in this browser.</p>
+<div class="pills" id="tabs" role="group" aria-label="Show"></div>
+<div class="grid" id="list"></div>
+<div class="fav-none" id="none" hidden><p>Nothing here yet. Tap the <span class="fav" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20.500S3.500 15.600 3.500 9.300A4.700 4.700 0 0 1 12 6.600a4.700 4.700 0 0 1 8.500 2.700C20.500 15.600 12 20.500 12 20.500Z"/></svg></span> heart box on any title and it will be saved on this page.</p><a class="btn btn-play" href="./home.html">Find something to read</a></div>
+<p class="empty" id="loading">Opening your favorites…</p>
+<noscript><p class="empty">Turn on JavaScript to see your favorites.</p></noscript>
+</main>
+<div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
+<script src="./favorites.js?v=1"></script>
+<script type="module" src="./favorites-page.js?v=1"></script>
+</body>
+</html>

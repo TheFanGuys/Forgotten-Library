@@ -35,11 +35,12 @@ const count=n=>n+(n===1?' document':' documents'),longDate=s=>new Date(s+'T12:00
 let docs=[],news=[],byId=new Map();
 
 const PAGE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 15.500h7M9 8.500h3"/></svg>';
+const favKey=d=>'documents:'+d.id,favInfo=d=>({t:d.title,y:d.year||d.date.slice(0,4),c:d.cover});
 function card(d,{note,big}={}){
-  const c=el('button','card'),p=el('div','poster'),plate=el('span','plate'),mark=el('span'),cap=el('div','cap');c.type='button';c.setAttribute('aria-label',d.title+', '+(d.year||longDate(d.date)));
+  const c=el('div','card'),p=el('div','poster'),plate=el('span','plate'),mark=el('span'),cap=el('div','cap');
   plate.style.setProperty('--tone',shelfOf(d)?.[2]||'#e2b45c');mark.innerHTML=PAGE;plate.append(el('span','yr',String(d.year||d.date.slice(0,4))),el('b',d.title.length>30?'long':'',d.title),mark);
   p.append(plate);if(d.cover){const i=new Image();i.alt='';i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>{i.onerror=()=>i.remove();i.src='./'+d.cover};i.src=thumb(d.cover);p.append(i)}
-  if(d.read)readHere(p);cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);if(note&&big)c.append(el('div','cap note',note));c.onclick=()=>openDoc(d,note);return c;
+  if(d.read)readHere(p);cap.append(d.title+' ',el('span',null,String(d.year||d.date.slice(0,4))));c.append(p,cap);if(note&&big)c.append(el('div','cap note',note));return FLFav.put(c,favKey(d),favInfo(d),()=>openDoc(d,note),d.title+', '+(d.year||longDate(d.date)));
 }
 function addRow(id,title,list,tagline,opts={}){
   const s=el('section','row'+(opts.big?' big':'')),hd=el('div','row-head'),tt=el('div','ttl'),h=el('h2',null,title),rail=el('div','rail'+(opts.big?' big':''));
@@ -51,7 +52,7 @@ function newsArt(d){
 function addNews(){
   const s=el('section','row'),hd=el('div','row-head'),tt=el('div','ttl'),grid=el('div','news');s.id='news';
   tt.append(el('span','kick','Right now'),el('h2',null,'In the News'),el('span','tagline','The actual documents behind the headlines.'));hd.append(tt);
-  for(const d of news){const c=el('button','news-card');c.type='button';if(d.cover)c.append(newsArt(d));c.append(el('span','status',d.status),el('h3',null,d.title),el('p',null,d.shows),el('span','go','What’s in it ›'));c.onclick=()=>openDoc(d);grid.append(c)}
+  for(const d of news){const c=el('button','news-card');c.type='button';if(d.cover)c.append(newsArt(d));c.append(el('span','status',d.status),el('h3',null,d.title),el('p',null,d.shows),el('span','go','What’s in it ›'));c.onclick=()=>openDoc(d);const w=el('div','news-host');w.append(c,FLFav.box(favKey(d),favInfo(d)));grid.append(w)}
   s.append(hd,grid);$('rows').append(s);
 }
 const inShelf=id=>docs.filter(d=>d.shelf===id).sort((a,b)=>a.year-b.year);
@@ -74,7 +75,7 @@ function openDoc(d,note){
   if(d.status&&d.cover)body.append(newsArt(d));
   if(d.status)body.append(el('span','status',d.status));
   body.append(el('h2',null,d.title),el('div','by',d.official||[d.year,shelfOf(d)[1]].join(' · ')),el('p',null,d.shows),opinionsOn('documents:'+d.id));
-  const offline=el('div','sources');
+  const offline=el('div','sources');offline.append(FLFav.wide(favKey(d),favInfo(d)));
   const snapshot=el('a','btn btn-more','Save card offline');snapshot.href='./offline.html?record='+encodeURIComponent(d.id);offline.append(snapshot);
   for(const r of d.read||[]){const save=el('a','btn btn-more',(d.read.length===1?'Save full text offline':'Save offline: '+r.label));save.href='./offline.html?book='+encodeURIComponent(r.id);offline.append(save);}
   body.insertBefore(offline,body.querySelector('p'));

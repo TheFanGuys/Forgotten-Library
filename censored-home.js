@@ -38,11 +38,8 @@ const artPath=b=>b.art?'./assets/censored-covers/'+b.art.file:'';
 // Shelves show the small copies; an opened book shows the full cover.
 const thumb=b=>artPath(b).replace('./assets/','./assets/thumbs/').replace(/\.(?:png|jpe?g)$/i,'.webp');
 
-// ---- my list (same saved stars as before, on this device)
-const FK='forgotten-library-special-favorites-v1';
-const saved=()=>{try{const f=JSON.parse(localStorage.getItem(FK)||'[]');return Array.isArray(f)?f.filter(x=>typeof x==='string'):[]}catch{return[]}};
-function toggle(id){const f=saved(),on=!f.includes(id);try{localStorage.setItem(FK,JSON.stringify(on?[...f,id]:f.filter(x=>x!==id)));$('say').textContent=on?'Added to My list.':'Removed from My list.'}catch{$('say').textContent='Could not save on this device.'}return saved().includes(id)}
-const myList=()=>saved().map(id=>byId.get(id)).filter(Boolean).reverse();
+// ---- favorites (favorites.js keeps them, with the stars saved here before)
+const favKey=b=>'censored:'+b.id,favInfo=b=>({t:b.title,a:b.author,y:b.year,c:artPath(b)});
 
 // ---- cards
 function plain(b){const p=el('span','poster plain');p.style.cssText=`position:absolute;inset:0;--j:${Array.from(b.title).reduce((v,c)=>v+c.charCodeAt(0),0)%360}`;p.append(el('small',null,b.room),el('b',null,b.title),el('small',null,b.author));return p}
@@ -51,10 +48,10 @@ function poster(b,lazy=true){
   const i=new Image();i.alt='';if(lazy)i.loading='lazy';i.decoding='async';i.onload=()=>i.classList.add('ok');i.onerror=()=>{i.onerror=()=>i.replaceWith(plain(b));i.src=artPath(b)};i.src=thumb(b);p.append(i);return p;
 }
 function card(b,{note,why}={}){
-  const c=el('button','card');c.type='button';c.setAttribute('aria-label',b.title+', '+b.byline);c.append(poster(b));if(b.read.length)readHere(c.firstChild);
+  const c=el('div','card');c.append(poster(b));if(b.read.length)readHere(c.firstChild);
   const cap=el('div','cap');cap.append(document.createTextNode(shortTitle(b.title)+' '),el('span',null,b.year));c.append(cap);
   if(note)c.append(el('div','cap note',note));
-  c.onclick=()=>openBook(b,why);return c;
+  return FLFav.put(c,favKey(b),favInfo(b),()=>openBook(b,why),b.title+', '+b.byline);
 }
 const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
 const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
@@ -67,7 +64,7 @@ function renderHero(){
   const pool=['ulysses','darwin','flaubert-madame-bovary','twain-huckleberry-finn','stowe-uncle-toms-cabin','paine-age-of-reason','sinclair-jungle','zamyatin-we','remarque-all-quiet-western-front','thoreau-civil-disobedience','machiavelli-prince','bly-ten-days-mad-house','joyce-dubliners','tarbell-standard-oil','baudelaire-fleurs','walker-appeal','well-of-loneliness','wilde-dorian-gray','erasmus-praise-folly','whitman-leaves'].map(id=>byId.get(id)).filter(b=>b&&b.read.length&&b.art);
   const b=pool[day%pool.length]||all[0],h=$('hero');h.innerHTML='';
   const bg=el('div','hero-bg');bg.style.backgroundImage=`url("${thumb(b)}")`;
-  const inner=el('div','hero-inner'),cv=el('div','hero-cover'),i=new Image();i.src=artPath(b);i.alt='';cv.append(i);
+  const inner=el('div','hero-inner'),cv=el('div','hero-cover'),i=new Image();i.src=artPath(b);i.alt='';cv.append(i,FLFav.box(favKey(b),favInfo(b)));cv.classList.add('fav-host');
   const t=el('div','hero-text'),k=el('div','kicker');k.append(el('b',null,'F'),document.createTextNode('Censored · Today’s pick'));
   const m=el('div','meta');m.append(el('span',null,b.author),el('span',null,b.year));if(b.original)m.append(el('span','badge gold',coverBadge(b)));
   const a=el('div','actions');
@@ -101,7 +98,6 @@ const rooms=new Map();for(const b of all){if(!rooms.has(b.room))rooms.set(b.room
 const school=all.filter(b=>/^school removals/i.test(b.sub));
 function renderRows(){
   rowsEl.innerHTML='';
-  addRow('My list',myList(),{id:'my-list'});
   const changed=()=>addRow('What changed between editions?',['doctor-zhivago','cia-cult-of-intelligence','snepp-decent-interval','wright-spycatcher','pentagon-papers','permanent-record','school-index-23484801'].map(id=>byId.get(id)).filter(Boolean),{big:true,notes:true,kick:'Start here',tagline:'Some books were smuggled, some went to court, and some had pages cut before they reached the shelf.'});
   const rest=[];
   rest.push(()=>addRow('Read free, right here',mix(all.filter(b=>b.read.length),1),{tagline:'The full book opens in our reader.'}));
@@ -120,11 +116,10 @@ const X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 const clearHash=()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)};
 function closeSheet(){
   back=null;onShelf=false;sheet.classList.remove('open');scrim.classList.remove('open');if(!$('search').classList.contains('open'))document.body.classList.remove('locked');clearHash();
-  const row=$('my-list');if(!!row!==!!myList().length||(row&&row.dataset.n!==undefined))renderRows();
   if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true});
 }
 // Closing a book that was opened from a full shelf goes back to that shelf.
-function closeTop(){if(!back)return closeSheet();const b=back;back=null;onShelf=true;sheet.replaceChildren(...b.nodes);sheet.scrollTop=b.y;sheet.setAttribute('aria-label',b.label);clearHash();if(b.focus?.isConnected)b.focus.focus({preventScroll:true})}
+function closeTop(){if(!back)return closeSheet();const b=back;back=null;onShelf=true;sheet.replaceChildren(...b.nodes);FLFav.paint(sheet);sheet.scrollTop=b.y;sheet.setAttribute('aria-label',b.label);clearHash();if(b.focus?.isConnected)b.focus.focus({preventScroll:true})}
 scrim.onclick=closeSheet;
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(sheet.classList.contains('open'))closeTop();else if($('search').classList.contains('open'))closeSearch()});
 function shell(label){
@@ -148,6 +143,7 @@ function openBook(b,why){
   if(b.read.length===1)a.append(play(b.read[0],'Read now'));
   else if(!b.read.length&&outside)a.append(play(outside,'Read free'));
   else if(!b.read.length)b.buy.forEach(n=>{used.add(n);a.append(link(n,'btn btn-buy'))});
+  a.append(FLFav.wide(favKey(b),favInfo(b)));
   const offlineIds=[...new Set(b.read.map(n=>{
     const u=new URL(n.href,location.href);
     return u.origin===location.origin && /^(?:read|index)\.html$/.test(u.pathname.split('/').pop()) ? u.hash.match(/^#read\/([\w-]+)(?:\/|$)/)?.[1] : '';
@@ -157,8 +153,7 @@ function openBook(b,why){
     save.href='./offline.html?book='+encodeURIComponent(id);a.append(save);
   }
   a.append(offlineCard('censored',b.id,b.title,b.author,b.year,b.desc.join(' ')));
-  const star=el('button','btn btn-more btn-list');const paint=on=>{star.setAttribute('aria-pressed',String(on));star.textContent=on?'★ On my list':'☆ My list'};
-  paint(saved().includes(b.id));star.onclick=()=>{paint(toggle(b.id));const row=$('my-list');if(row)row.dataset.n='1'};a.append(star);body.append(a);
+  body.append(a);
   if(b.read.length>1){const v=el('div','vols');b.read.forEach(n=>v.append(play(n,n.textContent.trim().replace(/^Read /i,'').replace(/^./,c=>c.toUpperCase()))));body.append(v)}
   if(why){const w=el('div','why');w.append(el('b',null,'Why it’s on this list'),document.createTextNode(why));body.append(w)}
   if(b.history){const w=el('div','why');w.append(el('b',null,'What happened'),document.createTextNode(b.history));body.append(w)}
@@ -210,8 +205,7 @@ function openCategories(){
 const go={
   surprise(){const pool=all.filter(b=>b.original&&!recordOnly(b));back=null;onShelf=false;openBook(pool[Math.floor(Math.random()*pool.length)]);sheet.querySelector('.d-cover')?.classList.add('surprise-spin')},
   free(){openShelf('Read free',mix(all.filter(b=>b.access!=='record'),1))},
-  categories:openCategories,
-  list(){const l=myList();openShelf('My list',l);if(!l.length)sheet.querySelector('.empty').textContent='Tap ☆ My list on any book to save it here.'}
+  categories:openCategories
 };
 document.querySelectorAll('[data-go]').forEach(n=>n.onclick=()=>go[n.dataset.go]());
 

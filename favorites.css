@@ -1,0 +1,55 @@
+/* Heart boxes, the Favorites button in the header, and the Favorites page. Colors come from stream.css. */
+.fav-host{position:relative}
+.fav-open{position:absolute;inset:0;z-index:5;border-radius:5px}
+.fav{position:absolute;z-index:6;top:5px;right:5px;width:32px;height:32px;display:grid;place-items:center;border-radius:8px;border:1.5px solid rgba(255,255,255,.75);background:rgba(10,10,12,.72);color:#fff;touch-action:manipulation}
+/* A finger needs more room than the box shows. */
+.fav::after{content:"";position:absolute;inset:-6px}
+.fav svg{width:19px;height:19px;fill:none}
+.fav[aria-pressed=true]{background:var(--red);border-color:#fff}
+.fav[aria-pressed=true] svg,.fav-wide[aria-pressed=true] svg{fill:currentColor}
+.fav:active{transform:scale(.9)}
+.card:has(.fav:active) .poster{transform:none}
+.rail .card>.fav{top:5px}
+.fav-wide svg{fill:none}
+.fav-wide[aria-pressed=true]{background:var(--red)}
+.fav-wide{touch-action:manipulation}
+.sources .fav-wide{justify-content:center}.sources .fav-wide::after{content:none}
+/* rows with a heart at the side */
+.q-row .fav,.in-book .fav{top:12px;right:2px}
+.q-row .q-text{padding-right:44px;flex:1}
+.in-book{position:relative}.in-book .fav{right:12px}.in-book .in-head{padding-right:58px}
+.s-other .fav-line{position:relative}.s-other .fav-line a{padding-right:50px}.s-other .fav-line .fav{top:50%;right:2px;margin-top:-16px}
+.news-host{position:relative;display:grid}.news-host .fav{top:10px;right:10px}
+.n-book>summary{position:relative;padding-right:58px}.n-book>summary .fav{top:50%;right:12px;margin-top:-16px}.n-book>summary::after{margin-right:0}
+/* header */
+.fav-link{display:flex;align-items:center;gap:6px;flex:none;height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(20,20,24,.6);font-size:14px;font-weight:600;white-space:nowrap;margin-left:auto}
+.spacer+.fav-link{margin-left:0}
+.fav-link svg{width:17px;height:17px;fill:var(--red);color:var(--red)}
+.fav-link[aria-current]{border-color:var(--gold)}
+.fav-count{min-width:18px;padding:3px 5px;border-radius:9px;background:var(--red);font:700 11px/1 var(--sans);text-align:center}
+.fav-count[hidden]{display:none}
+/* On a phone it sits at the end of the title line, so the header stays the same height. */
+@media (max-width:1100px){
+  .top .bar{position:relative}
+  .fav-link{position:absolute;right:var(--pad);top:8px;height:34px;padding:0 10px;gap:5px;font-size:13px}
+  .fav-link .fav-count{position:absolute;top:-6px;right:-7px}
+}
+@media (max-width:384px){.fav-word{display:none}}
+/* the message after a tap */
+.fav-note{position:fixed;z-index:60;left:50%;bottom:calc(env(safe-area-inset-bottom) + 22px);display:flex;align-items:center;gap:16px;width:max-content;max-width:calc(100vw - 32px);padding:13px 18px;border-radius:10px;background:#f2ede4;color:#17140f;font-size:15px;font-weight:600;box-shadow:0 10px 34px rgba(0,0,0,.6);transform:translate(-50%,20px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+.fav-note.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+.fav-note a,.fav-note button{padding:6px 0;color:#a51b23;font-weight:700;white-space:nowrap}
+/* the Favorites page */
+.fav-main{padding:calc(env(safe-area-inset-top) + 112px) var(--pad) 80px;min-height:75vh}
+.fav-main h1{font:700 clamp(30px,6vw,48px)/1.05 var(--serif);margin:0 0 6px}
+.fav-main>p{margin:0 0 18px;color:var(--muted);max-width:60ch}
+.fav-main .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.fav-main .pills:empty{display:none}
+.fav-main .pills .chip{padding:9px 14px;font-size:14px}
+.fav-main .pills .chip[aria-pressed=true]{background:#fff;border-color:#fff;color:#000}
+.fav-main .grid{gap:20px 10px}
+.fav-kind{display:block;margin-top:4px;font:700 10px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.fav-read{position:relative;z-index:6;display:inline-block;padding:8px 12px 8px 0;color:var(--gold);font-size:14px;font-weight:700}
+.fav-none{max-width:440px;margin:30px auto;text-align:center;color:#ddd7cc;font-size:16px}
+.fav-none .fav{position:relative;inset:auto;display:inline-grid;vertical-align:middle;margin:0 3px}
+.fav-none .btn{margin-top:18px}

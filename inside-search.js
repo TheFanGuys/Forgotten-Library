@@ -21,7 +21,7 @@ export function insideSearch({el, eras, eraOf, byId, catalog, shelfOf, openBook,
     const box = el('article', 'in-book'), head = el('button', 'in-head'), text = el('span', 'in-name'), list = el('ol', 'in-hits');
     box.dataset.book = b.id; head.type = 'button'; head.onclick = () => openBook(b);
     text.append(el('strong', null, b.title), el('span', null, [b.author, years(b.year)].filter(Boolean).join(' · ')), el('small', null, terms.length > 1 ? 'Has every word' : count(hit.mentions, 'mention')));
-    head.append(cover(b), text); list.append(el('li', 'in-wait', 'Finding the passage…')); box.append(head, list); return box;
+    head.append(cover(b), text); list.append(el('li', 'in-wait', 'Finding the passage…')); box.append(head, FLFav.box('book:' + b.id, {t: b.title, a: b.author, y: b.year}), list); return box;
   }
   function fill(box, b, found, query) {
     const list = box.querySelector('.in-hits'); list.replaceChildren();
