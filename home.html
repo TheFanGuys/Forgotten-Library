@@ -46,7 +46,7 @@ import {pdfButton} from './book-pdf.js?v=13';
 import {bookEditions} from './book-editions.js?v=west-25';
 import {addedBatches} from './just-added.js?v=west-25';
 import {picturedBooks,isPictured} from './book-pictures.js?v=west-25';
-import {insideSearch} from './inside-search.js?v=west-25';
+import {insideSearch} from './inside-search.js?v=pages-1';
 import('./offline-store.js?v=west-25').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
 
 const $=id=>document.getElementById(id);

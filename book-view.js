@@ -23,11 +23,11 @@ function grain() {
   return grainTile = c;
 }
 
-export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint, art, onZoom, onPinch}) {
+export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint, art, onZoom, onPinch, folio}) {
   const win = stage.querySelector('.b-window'), flow = stage.querySelector('.b-flow');
   const desk = make('b-desk'), left = make('b-paper'), right = make('b-paper'), hold = make('b-hold'), air = make('b-air');
   stage.prepend(desk); win.prepend(left, right); if (layer) flow.before(layer); win.append(hold); stage.append(air);
-  let on = false, G = null, leaf = 0, leaves = 1, meta = {page: 1, total: 1, title: ''}, cloth = '#5b2028', spot = 0, landing = '', busy = null, held = null, aim = null; // aim: the verse or spot asked for, kept until the reader turns a page
+  let stamp = 0, on = false, G = null, leaf = 0, leaves = 1, meta = {page: 1, total: 1, title: ''}, cloth = '#5b2028', spot = 0, landing = '', busy = null, held = null, aim = null; // aim: the verse or spot asked for, kept until the reader turns a page
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   // The book lies tilted on the desk. Places are always measured with it laid flat for a moment, which never reaches the screen.
   let level = 0;
@@ -83,7 +83,7 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
     flow.style.transform = 'none'; if (layer) layer.style.transform = '';
     const at = win.getBoundingClientRect().left; let last = 0;
     for (const e of [...flow.children].flatMap(e => [e, ...[...e.children].slice(-3)])) for (const r of e.getClientRects()) last = Math.max(last, Math.floor((r.left - at + 1) / G.pw));
-    leaves = last + 1; onLayout?.();
+    leaves = last + 1; stamp++; onLayout?.();
   }
   function place(k) { leaf = clamp(G.two ? k - k % 2 : k, 0, Math.max(0, G.two ? (leaves - 1) - (leaves - 1) % 2 : leaves - 1)); flow.style.transform = 'translate3d(' + -leaf * G.pw + 'px,0,0)'; if (layer) layer.style.transform = flow.style.transform; }
   const pageOf = r => Math.floor((r.left + 1 - win.getBoundingClientRect().left) / G.pw) + leaf;
@@ -160,7 +160,7 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
       if (g.measureText(t).width > most) { while (t && g.measureText(t + '…').width > most) t = t.slice(0, -1); t = t.trimEnd() + '…'; }
       g.fillText(t, G.pw / 2, G.pt * .5);
     }
-    g.font = '11px ' + serif; g.fillText(String(i + 1), G.pw / 2, y);
+    g.font = '11px ' + serif; g.fillText(folio ? folio(i) : String(i + 1), G.pw / 2, y);
   }
   function drawDesk() {
     const O = Math.max(80, G.W);
@@ -466,6 +466,7 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
   return {
     get on() { return on; }, turn, before, show, reveal, refresh,
     use(v) { on = v; root.classList.toggle('book', v); if (!v) { finish(); held = null; clearTimeout(idle); for (const k of ['transform', 'width', 'height', 'right', 'bottom', 'transformOrigin', 'touchAction']) stage.style[k] = ''; flow.style.transform = ''; if (layer) layer.style.transform = ''; for (const t of body.querySelectorAll('.table')) t.style.fontSize = ''; for (const i of body.querySelectorAll('.pic img')) i.style.width = i.style.height = ''; } },
+    get stamp() { return stamp; }, get leaves() { return leaves; }, leavesOf(e) { return flat(() => { const r = e.getClientRects(); return r.length ? [pageOf(r[0]), pageOf(r[r.length - 1])] : null; }); },
     zoomTo, get zoom() { return zoom; }, flat, point, get two() { return !!G?.two; }, shows(r) { return flat(() => this.shows_(r)); }, shows_(r) { const q = r?.getClientRects()[0]; if (!q || !G) return false; const k = pageOf(q); return k >= leaf && k < leaf + step(); },
     cloth(c) { if (c && c !== cloth) { cloth = c; if (on && G) drawDesk(); } },
     can(dir) { return !on || !G || !edgeOf(dir) || (dir > 0 ? meta.page < meta.total : meta.page > 1); }

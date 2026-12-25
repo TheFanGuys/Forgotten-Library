@@ -31,7 +31,7 @@ export function insideSearch({el, eras, eraOf, byId, catalog, shelfOf, openBook,
     for (const h of found.hits) {
       const li = el('li'), a = el('a'), text = el('span'); a.href = address(b.id, h.section, '?' + new URLSearchParams({find: query, m: h.match})); open(a, b.id, query);
       text.append(h.before ? '…' : '', marked(h.text, h.marks, {collapse: true}), h.after ? '…' : '');
-      a.append(el('small', null, 'Page ' + h.section + (h.kind === 'nearby' ? ' · words close together' : '')), text); li.append(a); list.append(li);
+      a.append(el('small', null, 'Part ' + h.section + (h.kind === 'nearby' ? ' · words close together' : '')), text); li.append(a); list.append(li);
     }
     if (found.total > found.hits.length) {
       const li = el('li', 'in-all'), a = el('a', null, 'All ' + count(found.total, 'match', 'matches') + ' in this book ›'), first = found.hits[0];

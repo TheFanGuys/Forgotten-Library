@@ -128,3 +128,21 @@ html[data-theme=light] .close{background:var(--card)}
 .r-hits mark{background:rgba(226,180,92,.35);color:inherit}
 .r-said{color:var(--muted);font-size:14px;margin:0 0 10px}
 @media (max-width:760px){.r-sheet .actions{max-width:none}.r-sheet .actions .btn{flex:1 1 40%}}
+/* Contents pages: each line leads to its chapter, with the page number at the right. */
+.r-text .toc{white-space:normal;text-align:left;text-indent:0;hyphens:manual;-webkit-hyphens:manual}
+.r-text .toc-gap{display:none}
+.r-text .toc .toc-row{display:block;padding:.22em 2.9em .22em 1.1em;text-indent:-1.1em;position:relative}
+.r-text a.toc-row{color:inherit;text-decoration:none}
+.r-text .toc a.toc-row{border-bottom:1px solid rgba(140,110,60,.28)}
+.r-text .toc .toc-n,.r-text .toc .toc-row[data-n]::after{position:absolute;right:.1em;bottom:.22em;text-indent:0;font-variant-numeric:lining-nums}
+.r-text .toc-row[data-n]::after{content:attr(data-n)}
+.r-text :is(.h,.mid) a.toc-row[data-n]::after{content:" · " attr(data-n);font-weight:400}
+.r-text .toc-row[data-n] .toc-n.old{display:none}
+.r-text .toc-row:not([data-n]) .toc-n.old{opacity:.55;font-size:.8em}.r-text .toc-row:not([data-n]) .toc-n.old::before{content:"printed p. "}
+.r-text .toc .toc-row:not([data-n]):has(.old){padding-right:6.5em}
+.r-toc{margin:16px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.r-toc summary{padding:13px 14px;font:700 16px/1.2 var(--sans);cursor:pointer}
+.r-toc ol{list-style:none;margin:0;padding:0;max-height:46vh;overflow:auto;-webkit-overflow-scrolling:touch}
+.r-toc a{display:flex;gap:14px;justify-content:space-between;padding:11px 14px;border-top:1px solid var(--line);font:15px/1.35 var(--serif);color:inherit}
+.r-toc b{font:600 14px/1.45 var(--sans);color:var(--gold)}.r-toc [aria-current]{background:var(--card)}
+#pageLabel .pct{font-style:normal}#pageLabel small{font-size:inherit}html.book #pageLabel small{font-size:10px}@media(max-width:430px){#pageLabel .pct{display:none!important}}

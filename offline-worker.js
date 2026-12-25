@@ -1,13 +1,13 @@
 const root = new URL(self.registration.scope);
 const prefix = 'fl-offline-shell:' + root.pathname + ':';
-const name = prefix + '19';
+const name = prefix + '20';
 const ABSENT = new URL('offline.html', root).href;
 const assets = [
   'offline.html','offline-ui.js?v=west-25','offline-store.js?v=west-25','offline.css?v=1',
-  'read.html','read.js?v=lamp-styles-3','library.js?v=1','book-load.js?v=west-25',
+  'read.html','read.js?v=pages-1','library.js?v=1','book-load.js?v=west-25','book-pages.js?v=1',
   'book-text.js?v=1','book-shelves.js?v=west-25','book-pictures.js?v=west-25',
   'notes-shared.js?v=west-25','search.js?v=legal-reference-1',
-  'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=2','book-view.css?v=6-real','marks.js?v=8-lamps','marks.css?v=8-lamps','reader-art/desk.webp','reader-art/lamp-2.webp','reader-art/cloth.png','reader-art/desk-real.webp','reader-art/paper-real.webp','reader-art/lamp-real.webp','reader-art/lamp-modern.webp','reader-art/lamp-brass.webp','reader-art/lamp-bar.webp','reader-art/lamp-spot.webp','reader-art/lamp-shade.webp','reader-art/lamp-twin.webp','book-view.js?v=8-real'
+  'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=3','book-view.css?v=6-real','marks.js?v=8-lamps','marks.css?v=8-lamps','reader-art/desk.webp','reader-art/lamp-2.webp','reader-art/cloth.png','reader-art/desk-real.webp','reader-art/paper-real.webp','reader-art/lamp-real.webp','reader-art/lamp-modern.webp','reader-art/lamp-brass.webp','reader-art/lamp-bar.webp','reader-art/lamp-spot.webp','reader-art/lamp-shade.webp','reader-art/lamp-twin.webp','book-view.js?v=9-pages'
 ];
 const shell = new Set(assets.map(p => new URL(p,root).href));
 self.addEventListener('install', e => e.waitUntil((async()=>{
