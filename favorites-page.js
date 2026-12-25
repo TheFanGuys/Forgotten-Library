@@ -15,7 +15,7 @@ const SOURCES = {
   documents: async () => { const d = await json('./data/documents.json'), m = byId([...d.documents, ...d.news]); return id => { const r = m.get(id); return r && {t: r.title, y: r.year || r.date?.slice(0, 4), c: r.cover}; }; },
   studies: async () => { const m = byId(await json('./data/studies.json')); return id => { const r = m.get(id); return r && {t: r.known, a: r.author, y: r.year, c: r.cover?.path}; }; },
   treaties: async () => { const [a, b, art] = await Promise.all([json('./data/treaty-reference.json?v=2'), json('./data/current-events.json'), json('./data/treaty-covers.json')]), m = byId([...a, ...b]); return id => { const r = m.get(id); return r && {t: r.title, a: r.author || r.parties, y: r.display_year || r.year, c: art[id] ? 'assets/treaty-covers/' + art[id].file : ''}; }; },
-  censored: async () => { await script('./censored-cover-originals.js?v=47'); return id => { const art = window.ForgottenCensoredOriginals?.[id]; return art && {c: 'assets/censored-covers/' + art.file}; }; }
+  censored: async () => { await script('./censored-cover-originals.js?v=48'); return id => { const art = window.ForgottenCensoredOriginals?.[id]; return art && {c: 'assets/censored-covers/' + art.file}; }; }
 };
 const found = {}, asked = new Set(), kindOf = x => x.k.split(':')[0], idOf = x => x.k.slice(x.k.indexOf(':') + 1);
 const fresh = x => { const now = found[kindOf(x)]?.(idOf(x)) || {}, out = {...x}; for (const k in now) if (now[k] != null && now[k] !== '') out[k] = now[k]; return out; };

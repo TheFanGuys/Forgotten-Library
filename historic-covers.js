@@ -17153,3 +17153,95 @@ Object.assign(historicCovers, {
     "alt": "First page of Wind Energy: Technologies and Approaches to Help Address Environmental Effects"
   }
 });
+
+// December 24, 2026 cover batch.
+Object.assign(historicCovers, {
+  "treaty-of-paris-1783": {
+    "path": "assets/covers/treaty-of-paris-1783-reused.webp",
+    "width": 500,
+    "height": 746,
+    "alt": "Historical cover of Treaty of Paris (1783)",
+    "source": "https://catalog.archives.gov/id/299805",
+    "edition": "Original first page of the 1783 Treaty of Paris",
+    "credit": "Existing library archival record",
+    "rights": "Existing archival record",
+    "date": 1783
+  },
+  "36098": {
+    "path": "assets/censored-covers/baudelaire-fleurs-original.webp",
+    "width": 272,
+    "height": 460,
+    "alt": "Historical cover of The Flowers of Evil",
+    "source": "https://archive.org/details/lesfleursdum00baud",
+    "edition": "Poulet-Malassis et De Broise, Paris, 1857 (first edition, the one prosecuted)",
+    "credit": "Public domain in the U.S.; Internet Archive scan",
+    "rights": "Public domain in the U.S.; Internet Archive scan",
+    "date": 1857
+  },
+  "61364": {
+    "path": "assets/censored-covers/bernays-crystallizing-public-opinion-original.webp",
+    "width": 306,
+    "height": 460,
+    "alt": "Historical cover of Crystallizing Public Opinion",
+    "source": "https://archive.org/details/bernays-edward-l.-crystallizing-public-opinion-1923-1934_202107",
+    "edition": "Liveright Publishing, New York, 1934 reprint of the 1923 Boni and Liveright first edition (no 1923 copy found); dark cloth with boxed title",
+    "credit": "Public domain in the U.S.; Internet Archive scan",
+    "rights": "Public domain in the U.S.; Internet Archive scan",
+    "date": 1923
+  },
+  "8578": {
+    "path": "assets/censored-covers/dostoevsky-grand-inquisitor-original.webp",
+    "width": 299,
+    "height": 460,
+    "alt": "Historical cover of The Grand Inquisitor",
+    "source": "https://archive.org/details/in.ernet.dli.2015.154654",
+    "edition": "William Heinemann, London (first English translation by Constance Garnett; contains The Grand Inquisitor) title page",
+    "credit": "Public domain in the U.S.; Internet Archive scan",
+    "rights": "Public domain in the U.S.; Internet Archive scan",
+    "date": 1880
+  },
+  "6852": {
+    "path": "assets/censored-covers/sacher-masoch-venus-in-furs-original.webp",
+    "width": 279,
+    "height": 460,
+    "alt": "Historical cover of Venus in Furs",
+    "source": "https://archive.org/details/11722313bsb",
+    "edition": "J. G. Cotta, Stuttgart, 1878 edition of Das Vermaechtniss Kains part 1, the cycle containing Venus im Pelz (first 1870); Bavarian State Library",
+    "credit": "Public domain in the U.S.; Internet Archive scan",
+    "rights": "Public domain in the U.S.; Internet Archive scan",
+    "date": 1870
+  },
+  "grant-passing-great-race": {
+    "path": "assets/censored-covers/grant-passing-great-race.webp",
+    "width": 431,
+    "height": 690,
+    "alt": "Historical cover of The Passing of the Great Race",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Passing_of_the_Great_Race_book_cover.jpg",
+    "edition": "1916 Charles Scribner’s Sons first U.S. edition",
+    "credit": "Explicit U.S. public domain. Commons identifies first edition. Keep existing eugenics context; historical source not endorsement. Dealer-origin image cropped square to binding.",
+    "rights": "Explicit U.S. public domain. Commons identifies first edition. Keep existing eugenics context; historical source not endorsement. Dealer-origin image cropped square to binding.",
+    "date": 1916
+  },
+  "stoddard-rising-tide": {
+    "path": "assets/censored-covers/stoddard-rising-tide-original.webp",
+    "width": 600,
+    "height": 850,
+    "alt": "Historical cover of The Rising Tide of Color Against White World-Supremacy",
+    "source": "https://commons.wikimedia.org/wiki/File:Dust_jacket,_first_edition_of_The_Rising_Tide_of_Color_Against_White_World-Supremacy.jpg",
+    "edition": "1920 Charles Scribner’s Sons, first edition",
+    "credit": "US public domain: published in 1920. Shown as a historical artifact.",
+    "rights": "US public domain: published in 1920. Shown as a historical artifact.",
+    "date": 1920
+  },
+  "abramelin-mathers-1900": {
+    "path": "assets/censored-covers/book-abramelin-original.webp",
+    "width": 307,
+    "height": 460,
+    "alt": "Historical cover of The Book of the Sacred Magic of Abramelin the Mage",
+    "source": "https://archive.org/details/dli.ministry.10516",
+    "edition": "John M. Watkins, London, 1898 (first English edition, Mathers translation)",
+    "credit": "Public domain in the U.S.; Internet Archive scan",
+    "rights": "Public domain in the U.S.; Internet Archive scan",
+    "date": 1898
+  }
+});
