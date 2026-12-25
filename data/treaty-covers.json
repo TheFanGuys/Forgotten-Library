@@ -263,5 +263,85 @@
     "file": "treaty-of-rome-1957.webp",
     "shows": "Six intersecting trade flows show six founding countries creating a common market.",
     "jacket": true
+  },
+  "kyiv-agreement-2014": {
+    "file": "kyiv-agreement-2014-dec24.webp",
+    "shows": "Original interpretive library cover for Agreement on the Crisis in Ukraine.",
+    "jacket": true
+  },
+  "budapest-memorandum-1994": {
+    "file": "budapest-memorandum-1994-dec24.webp",
+    "shows": "Original interpretive library cover for Budapest Memorandum.",
+    "jacket": true
+  },
+  "istanbul-drafts-2022": {
+    "file": "istanbul-drafts-2022-dec24.webp",
+    "shows": "Original interpretive library cover for The Istanbul Peace Drafts.",
+    "jacket": true
+  },
+  "minsk-agreement-2015": {
+    "file": "minsk-agreement-2015-dec24.webp",
+    "shows": "Original interpretive library cover for Minsk Agreement (Minsk II).",
+    "jacket": true
+  },
+  "nato-russia-founding-act-1997": {
+    "file": "nato-russia-founding-act-1997-dec24.webp",
+    "shows": "Original interpretive library cover for NATO–Russia Founding Act.",
+    "jacket": true
+  },
+  "bucharest-declaration-2008": {
+    "file": "bucharest-declaration-2008-dec24.webp",
+    "shows": "Original interpretive library cover for NATO’s Bucharest Summit Declaration.",
+    "jacket": true
+  },
+  "nuland-pyatt-call-2014": {
+    "file": "nuland-pyatt-call-2014-dec24.webp",
+    "shows": "Original interpretive library cover for The Nuland–Pyatt Phone Call.",
+    "jacket": true
+  },
+  "nyet-means-nyet-2008": {
+    "file": "nyet-means-nyet-2008-dec24.webp",
+    "shows": "Original interpretive library cover for “Nyet Means Nyet” Cable.",
+    "jacket": true
+  },
+  "putin-historical-unity-2021": {
+    "file": "putin-historical-unity-2021-dec24.webp",
+    "shows": "Original interpretive library cover for On the Historical Unity of Russians and Ukrainians.",
+    "jacket": true
+  },
+  "putin-war-address-2022": {
+    "file": "putin-war-address-2022-dec24.webp",
+    "shows": "Original interpretive library cover for Putin’s Address Announcing the Invasion.",
+    "jacket": true
+  },
+  "putin-munich-2007": {
+    "file": "putin-munich-2007-dec24.webp",
+    "shows": "Original interpretive library cover for Putin’s Munich Speech.",
+    "jacket": true
+  },
+  "russia-draft-treaties-2021": {
+    "file": "russia-draft-treaties-2021-dec24.webp",
+    "shows": "Original interpretive library cover for Russia’s Draft Security Treaties.",
+    "jacket": true
+  },
+  "us-ukraine-charter-2021": {
+    "file": "us-ukraine-charter-2021-dec24.webp",
+    "shows": "Original interpretive library cover for U.S.–Ukraine Charter on Strategic Partnership.",
+    "jacket": true
+  },
+  "ukraine-russia-friendship-1997": {
+    "file": "ukraine-russia-friendship-1997-dec24.webp",
+    "shows": "Original interpretive library cover for Ukraine–Russia Friendship Treaty.",
+    "jacket": true
+  },
+  "un-aggression-ukraine-2022": {
+    "file": "un-aggression-ukraine-2022-dec24.webp",
+    "shows": "Original interpretive library cover for UN Resolution: Aggression Against Ukraine.",
+    "jacket": true
+  },
+  "nato-talks-gorbachev-1990": {
+    "file": "nato-talks-gorbachev-1990-dec24.webp",
+    "shows": "Original interpretive library cover for The “Not One Inch” Talks.",
+    "jacket": true
   }
 }

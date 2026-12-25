@@ -8,7 +8,8 @@ export const curatedReadingEditions = [
     "subject": "Personal development",
     "external": "https://www.hachettebookgroup.com/titles/hope-edelman/motherless-daughters-20th-anniversary-edition/9780738217734/",
     "access": "publisher",
-    "synopsis": "Mother loss in childhood can shape identity, relationships, confidence and later milestones. Edelman brings together her own story and the experiences of other daughters."
+    "synopsis": "Mother loss in childhood can shape identity, relationships, confidence and later milestones. Edelman brings together her own story and the experiences of other daughters.",
+    "illustratedCover": "assets/covers/motherless-daughters-dec24.webp"
   },
   {
     "id": "motherless-mothers",
@@ -18,7 +19,8 @@ export const curatedReadingEditions = [
     "subject": "Personal development",
     "external": "https://www.hopeedelman.com/books/",
     "access": "publisher",
-    "synopsis": "Explores parenting after the loss of a mother, including grief that resurfaces when raising children and building a family."
+    "synopsis": "Explores parenting after the loss of a mother, including grief that resurfaces when raising children and building a family.",
+    "illustratedCover": "assets/covers/motherless-mothers-dec24.webp"
   },
   {
     "id": "loss-that-is-forever",
@@ -28,7 +30,8 @@ export const curatedReadingEditions = [
     "subject": "Psychology",
     "external": "https://www.penguinrandomhouse.com/books/328082/the-loss-that-is-forever-by-maxine-harris/",
     "access": "publisher",
-    "synopsis": "Interviews and clinical observations explore how early parental death can shape adult attachment, grief and identity."
+    "synopsis": "Interviews and clinical observations explore how early parental death can shape adult attachment, grief and identity.",
+    "illustratedCover": "assets/covers/loss-that-is-forever-dec24.webp"
   },
   {
     "id": "let-me-be-a-woman",
@@ -38,7 +41,8 @@ export const curatedReadingEditions = [
     "subject": "Christianity",
     "external": "https://www.tyndale.com/p/let-me-be-a-woman/9780842321617",
     "access": "publisher",
-    "synopsis": "Written to her daughter, Elliot reflects on Christian identity, love, marriage, discipline and vocation."
+    "synopsis": "Written to her daughter, Elliot reflects on Christian identity, love, marriage, discipline and vocation.",
+    "illustratedCover": "assets/covers/let-me-be-a-woman-dec24.webp"
   },
   {
     "id": "hidden-art-homemaking",
@@ -48,7 +52,8 @@ export const curatedReadingEditions = [
     "subject": "Homesteading",
     "external": "https://www.tyndale.com/p/the-hidden-art-of-homemaking/9780842313988",
     "access": "publisher",
-    "synopsis": "Practical reflections on creating a welcoming home through cooking, art, music, gardening and everyday creativity."
+    "synopsis": "Practical reflections on creating a welcoming home through cooking, art, music, gardening and everyday creativity.",
+    "illustratedCover": "assets/covers/hidden-art-homemaking-dec24.webp"
   },
   {
     "id": "taking-charge-fertility",
@@ -58,7 +63,8 @@ export const curatedReadingEditions = [
     "subject": "Medicine",
     "external": "https://www.tcoyf.com/taking-charge-of-your-fertility/",
     "access": "publisher",
-    "synopsis": "Explains menstrual cycles, ovulation and signs of fertility, with charting methods for understanding reproductive patterns."
+    "synopsis": "Explains menstrual cycles, ovulation and signs of fertility, with charting methods for understanding reproductive patterns.",
+    "illustratedCover": "assets/covers/taking-charge-fertility-dec24.webp"
   },
   {
     "id": "doing-harm",
@@ -68,7 +74,8 @@ export const curatedReadingEditions = [
     "subject": "Medicine",
     "external": "https://www.mayadusenbery.com/book/",
     "access": "publisher",
-    "synopsis": "Investigates gaps in medical research and the treatment of women’s symptoms, particularly chronic pain, autoimmune disease and delayed diagnosis."
+    "synopsis": "Investigates gaps in medical research and the treatment of women’s symptoms, particularly chronic pain, autoimmune disease and delayed diagnosis.",
+    "illustratedCover": "assets/covers/doing-harm-dec24.webp"
   },
   {
     "id": "estrogen-matters",
@@ -78,7 +85,8 @@ export const curatedReadingEditions = [
     "subject": "Medicine",
     "external": "https://www.hachettebookgroup.com/titles/avrum-bluming/estrogen-matters/9780316578905/",
     "access": "publisher",
-    "synopsis": "Revisits the interpretation of menopause hormone research. The authors argue for reassessing the benefits and harms of estrogen therapy; individual risks still matter. Revised 2024."
+    "synopsis": "Revisits the interpretation of menopause hormone research. The authors argue for reassessing the benefits and harms of estrogen therapy; individual risks still matter. Revised 2024.",
+    "illustratedCover": "assets/covers/estrogen-matters-dec24.webp"
   },
   {
     "id": "menopause-brain",
@@ -88,7 +96,8 @@ export const curatedReadingEditions = [
     "subject": "Medicine",
     "external": "https://www.penguinrandomhouse.com/books/712561/the-menopause-brain-by-lisa-mosconi-phd-foreword-by-maria-shriver/9780593541241/",
     "access": "publisher",
-    "synopsis": "Examines menopause through neuroscience, including changes in sleep, cognition and brain health."
+    "synopsis": "Examines menopause through neuroscience, including changes in sleep, cognition and brain health.",
+    "illustratedCover": "assets/covers/menopause-brain-dec24.webp"
   },
   {
     "id": "roar-sims",
@@ -98,7 +107,8 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://www.drstacysims.com/roar",
     "access": "publisher",
-    "synopsis": "Explores women’s exercise physiology, nutrition and recovery, with attention to reproductive life stages and strength. Revised edition available."
+    "synopsis": "Explores women’s exercise physiology, nutrition and recovery, with attention to reproductive life stages and strength. Revised edition available.",
+    "illustratedCover": "assets/covers/roar-sims-dec24.webp"
   },
   {
     "id": "next-level-sims",
@@ -108,7 +118,8 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://www.penguinrandomhouse.com/books/667685/next-level-by-stacy-t-sims-phd-with-selene-yeager/",
     "access": "publisher",
-    "synopsis": "Examines training, nutrition and recovery for women navigating perimenopause and menopause."
+    "synopsis": "Examines training, nutrition and recovery for women navigating perimenopause and menopause.",
+    "illustratedCover": "assets/covers/next-level-sims-dec24.webp"
   },
   {
     "id": "real-food-pregnancy",
@@ -118,7 +129,8 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://realfoodforpregnancy.com/book/",
     "access": "publisher",
-    "synopsis": "A dietitian examines prenatal nutrition research and argues for nutrient-dense foods, discussing disagreements with standard guidance."
+    "synopsis": "A dietitian examines prenatal nutrition research and argues for nutrient-dense foods, discussing disagreements with standard guidance.",
+    "illustratedCover": "assets/covers/real-food-pregnancy-dec24.webp"
   },
   {
     "id": "real-food-fertility",
@@ -128,7 +140,8 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://realfoodforfertility.com/",
     "access": "publisher",
-    "synopsis": "Explores preconception nutrition, reproductive cycles and lifestyle questions for both partners."
+    "synopsis": "Explores preconception nutrition, reproductive cycles and lifestyle questions for both partners.",
+    "illustratedCover": "assets/covers/real-food-fertility-dec24.webp"
   },
   {
     "id": "ultra-processed-people",
@@ -138,7 +151,8 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://www.penguinrandomhouse.com/books/744755/ultra-processed-people-by-chris-van-tulleken/",
     "access": "publisher",
-    "synopsis": "Examines how industrial food production, marketing and formulation shape eating patterns and health."
+    "synopsis": "Examines how industrial food production, marketing and formulation shape eating patterns and health.",
+    "illustratedCover": "assets/covers/ultra-processed-people-dec24.webp"
   },
   {
     "id": "nutrition-physical-degeneration",
@@ -148,7 +162,8 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp26566",
     "access": "source",
-    "synopsis": "Historical comparisons of traditional and industrialized diets, dental health and nutrition. Observational evidence does not establish all of the author’s conclusions."
+    "synopsis": "Historical comparisons of traditional and industrialized diets, dental health and nutrition. Observational evidence does not establish all of the author’s conclusions.",
+    "illustratedCover": "assets/covers/nutrition-physical-degeneration-dec24.webp"
   },
   {
     "id": "peat-nutrition-women",
@@ -186,7 +201,8 @@ export const curatedReadingEditions = [
     "subject": "Medicine",
     "external": "https://raypeat.com/products.shtml",
     "access": "publisher",
-    "synopsis": "Discusses Peat’s theories about progesterone, thyroid function and hormone-related symptoms. This is an author’s perspective, not a validated treatment protocol."
+    "synopsis": "Discusses Peat’s theories about progesterone, thyroid function and hormone-related symptoms. This is an author’s perspective, not a validated treatment protocol.",
+    "illustratedCover": "assets/covers/peat-progesterone-dec24.webp"
   },
   {
     "id": "peat-generative-energy",
@@ -196,6 +212,7 @@ export const curatedReadingEditions = [
     "subject": "Nutrition",
     "external": "https://raypeat.com/products.shtml",
     "access": "publisher",
-    "synopsis": "Explores the author’s biological energy framework, metabolism, thyroid function and reproductive health. Its therapeutic claims are not established clinical guidance."
+    "synopsis": "Explores the author’s biological energy framework, metabolism, thyroid function and reproductive health. Its therapeutic claims are not established clinical guidance.",
+    "illustratedCover": "assets/covers/peat-generative-energy-dec24.webp"
   }
 ];

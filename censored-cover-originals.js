@@ -10857,3 +10857,424 @@ Object.assign(window.ForgottenCensoredOriginals, {
     "sameWorkAs": "sitchin-twelfth-planet"
   }
 });
+
+// December 24, 2026 cover batch.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "johnson-all-boys-arent-blue": {
+    "file": "johnson-all-boys-arent-blue-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "leland-aradia": {
+    "file": "leland-aradia-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "ars-notoria": {
+    "file": "ars-notoria-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "trial-naked-lunch-mass": {
+    "file": "trial-naked-lunch-mass-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "autobiography-of-a-flea": {
+    "file": "autobiography-of-a-flea-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "kuznetsov-babi-yar": {
+    "file": "kuznetsov-babi-yar-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "hirschfeld-berlin-third-sex": {
+    "file": "hirschfeld-berlin-third-sex-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "brown-book-reichstag-fire": {
+    "file": "brown-book-reichstag-fire-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "ostrovsky-by-way-of-deception": {
+    "file": "ostrovsky-by-way-of-deception-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "voltaire-candide": {
+    "file": "voltaire-candide-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "rybakov-children-arbat": {
+    "file": "rybakov-children-arbat-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "guazzo-compendium": {
+    "file": "guazzo-compendium-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "gellman-dark-mirror": {
+    "file": "gellman-dark-mirror-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "vesalius-fabrica": {
+    "file": "vesalius-fabrica-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "walter-map-de-nugis": {
+    "file": "walter-map-de-nugis-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "yan-dream-ding-village": {
+    "file": "yan-dream-ding-village-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "chan-fat-years": {
+    "file": "chan-fat-years-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "trial-baudelaire-1857": {
+    "file": "trial-baudelaire-1857-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "nider-formicarius": {
+    "file": "nider-formicarius-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "rabelais-gargantua-pantagruel": {
+    "file": "rabelais-gargantua-pantagruel-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "grimorium-verum": {
+    "file": "grimorium-verum-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "trial-grove-press-gerstein": {
+    "file": "trial-grove-press-gerstein-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "navarre-heptameron": {
+    "file": "navarre-heptameron-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "hitler-table-talk": {
+    "file": "hitler-table-talk-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "shalamov-kolyma-tales": {
+    "file": "shalamov-kolyma-tales-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "evison-lawn-boy": {
+    "file": "evison-lawn-boy-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "laclos-dangerous-liaisons": {
+    "file": "laclos-dangerous-liaisons-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "lin-zhao-prison-writings": {
+    "file": "lin-zhao-prison-writings-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "lustful-turk": {
+    "file": "lustful-turk-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "mann-man-of-straw": {
+    "file": "mann-man-of-straw-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "spiegelman-maus": {
+    "file": "spiegelman-maus-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "cleland-coxcomb": {
+    "file": "cleland-coxcomb-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "trial-memoirs-massachusetts": {
+    "file": "trial-memoirs-massachusetts-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "klaus-mann-mephisto": {
+    "file": "klaus-mann-mephisto-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "defoe-moll-flanders": {
+    "file": "defoe-moll-flanders-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "restif-monsieur-nicolas": {
+    "file": "restif-monsieur-nicolas-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "erofeev-moscow-petushki": {
+    "file": "erofeev-moscow-petushki-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "galeano-open-veins": {
+    "file": "galeano-open-veins-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "feuchtwanger-oppermanns": {
+    "file": "feuchtwanger-oppermanns-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "picatrix": {
+    "file": "picatrix-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "akhmatova-requiem": {
+    "file": "akhmatova-requiem-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "romance-of-lust": {
+    "file": "romance-of-lust-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "glanvill-saducismus": {
+    "file": "glanvill-saducismus-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "daudet-sapho": {
+    "file": "daudet-sapho-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "yan-serve-people": {
+    "file": "yan-serve-people-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "seghers-seventh-cross": {
+    "file": "seghers-seventh-cross-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "sins-cities-plain": {
+    "file": "sins-cities-plain-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "schulz-street-crocodiles": {
+    "file": "schulz-street-crocodiles-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "levine-surveillance-valley": {
+    "file": "levine-surveillance-valley-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "sworn-book-honorius": {
+    "file": "sworn-book-honorius-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "teleny-1893": {
+    "file": "teleny-1893-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "mayer-they-thought-free": {
+    "file": "mayer-they-thought-free-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "dawson-this-book-is-gay": {
+    "file": "dawson-this-book-is-gay-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "rockwell-this-time-the-world": {
+    "file": "rockwell-this-time-the-world-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "tiananmen-may-13-declaration": {
+    "file": "tiananmen-may-13-declaration-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "parenti-to-kill-a-nation": {
+    "file": "parenti-to-kill-a-nation-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "trial-lady-chatterley-penguin": {
+    "file": "trial-lady-chatterley-penguin-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "turner-diaries-historical-record": {
+    "file": "turner-diaries-historical-record-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "trial-ulysses-little-review": {
+    "file": "trial-ulysses-little-review-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "cohn-warrant-for-genocide": {
+    "file": "cohn-warrant-for-genocide-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "dudintsev-white-garments": {
+    "file": "dudintsev-white-garments-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "rockwell-white-power": {
+    "file": "rockwell-white-power-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "zweig-world-of-yesterday": {
+    "file": "zweig-world-of-yesterday-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "solzhenitsyn-world-split-apart": {
+    "file": "solzhenitsyn-world-split-apart-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "voltaire-zadig": {
+    "file": "voltaire-zadig-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "finn-zhivago-affair": {
+    "file": "finn-zhivago-affair-dec24.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Original library artwork and typography; no publisher jacket reproduced."
+  },
+  "chopin-awakening": {
+    "file": "chopin-awakening-reused.webp",
+    "edition": "Chicago and New York: Herbert S. Stone & Company, 1899. Original front board for the title novel; the reader also includes selected stories.",
+    "kind": "Historical cover",
+    "rights": "Public domain in the U.S.",
+    "source": "https://www.loc.gov/exhibits/america-reads/1750-to-1899.html#obj012"
+  },
+  "dostoevsky-brothers-karamazov": {
+    "file": "dostoevsky-brothers-karamazov-reused.webp",
+    "edition": "Publisher not recorded, 1912, vol. 1 title page",
+    "kind": "Historical title page",
+    "rights": "Public domain in the U.S.",
+    "source": "https://archive.org/details/brotherskaramazo0001vari"
+  },
+  "dostoevsky-crime-punishment": {
+    "file": "dostoevsky-crime-punishment-reused.webp",
+    "edition": "P.F. Collier & Son, 1917 title page",
+    "kind": "Historical title page",
+    "rights": "Public domain in the U.S.",
+    "source": "https://archive.org/details/ost-english-crimepunishment00dostuoft"
+  }
+});
