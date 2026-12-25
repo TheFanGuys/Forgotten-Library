@@ -37,6 +37,8 @@ const onShelf = {
     'walsh-report-1','walsh-report-2','walsh-report-3','mkultra-hearing','northwoods-1962','church-foreign-intelligence','chile-covert-action','agenda-21','agenda-2030','nssm-200','cia-ig-911','nist-wtc7','nist-towers','fema-wtc','fisa-review-2019','katrina-report','wmd-commission','ferguson-report','fast-and-furious-oig','covid-origins-2021','crimson-contagion','bcci-affair','surveillance-program-2009','kemeny-report','katyn-hearings-1','katyn-hearings-2','hard-lessons-iraq','deepwater-report','guatemala-std','pentagon-papers-air-war','detainee-hearing','55343','54899','54905'
   ],
   3: [
+    // famous books of the 1920s, Dec 24, 2026
+    '67138','75201','75170','805','543','1156','541','69768','69730','1965','863','69087','77600','69700','70083','77924','67098','73011','11757','1154','69798','65688','79877','76911','58585',
     // Old West and Arizona, Dec 24, 2026
     '65863','65040','1049','11226','28670','48284','9661','55071','57507','60165','4316','13150','38039','38309','21634','65675','24585','12740','45075','7984','4671','42195','12236','23066','48972',
     // old trades manuals, Dec 24, 2026
