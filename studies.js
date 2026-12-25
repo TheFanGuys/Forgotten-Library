@@ -41,12 +41,13 @@ function art(r,alt=false){
   if(!r.cover)return plate(r);
   const i=new Image();i.alt=alt?`Original ${r.cover.kind||'cover'} of ${r.title}`:'';i.decoding='async';i.loading='lazy';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.replaceWith(plate(r));i.src=r.cover.path;return i;
 }
+const favKey=r=>'studies:'+r.id,favInfo=r=>({t:r.known,a:r.author,y:r.year,c:r.cover?.path});
 function card(r,{note,why}={}){
-  const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${r.known}, ${r.year}, ${r.author}`);
+  const c=el('div','card');
   const p=el('div','poster');p.append(art(r));if(harm(r))p.append(el('span','tag','Discredited'));if(r.internal)readHere(p);
   const cap=el('div','cap');cap.append(r.known+' ',el('span',null,String(r.year)));c.append(p,cap);
   if(note)c.append(el('div','cap note',note));
-  c.onclick=()=>openEntry(r,why);return c;
+  return FLFav.put(c,favKey(r),favInfo(r),()=>openEntry(r,why),`${r.known}, ${r.year}, ${r.author}`);
 }
 const PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
 const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
@@ -57,7 +58,7 @@ const badge=r=>r.cover?.original?(r.cover.kind==='title page'?'ORIGINAL TITLE PA
 function renderHero(){
   const pool=START.map(id=>byId.get(id)).filter(r=>r?.cover),r=pool[day%pool.length]||all[0],h=$('hero');h.replaceChildren();
   const bg=el('div','hero-bg'),inner=el('div','hero-inner'),cv=el('div','hero-cover'),t=el('div','hero-text');
-  if(r.cover)bg.style.backgroundImage=`url("${r.cover.path}")`;cv.style.position='relative';cv.append(art(r,true));
+  if(r.cover)bg.style.backgroundImage=`url("${r.cover.path}")`;cv.style.position='relative';cv.append(art(r,true),FLFav.box(favKey(r),favInfo(r)));
   const k=el('div','kicker');k.append(el('b',null,'F'),document.createTextNode('Studies · Today’s pick'));
   const m=el('div','meta');m.append(el('span',null,String(r.year)));if(badge(r))m.append(el('span','badge gold',badge(r)));
   const a=el('div','actions'),read=link('',r.internal||r.source,'btn btn-play');if(read){read.innerHTML=PLAY+'Read';a.append(read)}
@@ -120,6 +121,7 @@ function openEntry(r,why){
   const gut=/gutenberg\.org/.test(r.source);
   if(r.internal){const n=link('',r.internal,'btn btn-play');n.innerHTML=PLAY+'Read now';a.append(n)}
   const src=r.source&&link(r.internal&&r.licenseUrl?'Original source':r.sourceName?'Read the full PDF':r.internal?(gut?'Open at Project Gutenberg':'See the original scan'):gut?'Read at Project Gutenberg':'Read the full scan',r.source,r.internal?'btn btn-more':'btn btn-play');if(src)a.append(src);
+  a.append(FLFav.wide(favKey(r),favInfo(r)));
     const pdf=r.pdf&&link('Original PDF',r.pdf,'btn btn-more');if(pdf)a.append(pdf);
     const save=offlineText(r.internal);if(save)a.append(save);
   a.append(offlineCard('studies',r.id,r.known||r.title,r.author,r.year,[r.found,r.changed].filter(Boolean).join(" ")));

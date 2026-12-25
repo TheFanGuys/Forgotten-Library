@@ -224,7 +224,7 @@ async function openMore(part) {
     body.append(box); box.addEventListener('toggle', () => { if (box.open) box.querySelector('[aria-current]')?.scrollIntoView({block: 'nearest'}); }, {once: true});
   }
   const wait = el('p', 'r-said', 'Loading…'); body.append(wait);
-  let x, whole; try { [x, whole] = await Promise.all([getExtras(), data.full]); } catch { wait.textContent = 'The details could not load. Close this and try again.'; return; }
+  let x, whole; try { [x, whole] = await Promise.all([getExtras(), data.full, import('./favorites.js?v=1')]); } catch { wait.textContent = 'The details could not load. Close this and try again.'; return; }
   if (!body.isConnected || book !== b) return;
   wait.remove();
   if (pdf?.id !== b.id) {
@@ -236,7 +236,7 @@ async function openMore(part) {
   const actions = el('div', 'actions'), text = el('a', 'btn btn-more', 'Text file'), source = el('a', 'btn btn-more', 'Source');
   text.href = textUrl; text.download = (/^\d+$/.test(b.id) ? 'pg' : '') + b.id + '.txt';
   source.href = b.edition_source || b.source; source.target = '_blank'; source.rel = 'noopener';
-  actions.append(pdf.button, text, source); body.append(actions); const list = markList(); if (list) body.append(list);
+  actions.append(FLFav.wide('book:' + b.id, {t: b.title, a: b.author, y: b.year}), pdf.button, text, source); body.append(actions); const list = markList(); if (list) body.append(list);
   const facts = el('dl', 'facts'), fact = (k, v) => { if (v) facts.append(el('dt', '', k), el('dd', '', v)); };
   fact('Shelf', b.subject); fact('Edition', x.editions[b.id]); if (b.words) fact('Length', count(b.words, 'word')); body.append(facts);
   const notes = x.cards.filter(c => c.book === b.id), gallery = x.gallery(b);
@@ -314,7 +314,7 @@ function setBack(id) {
   // An old-style link passes through index.html, which notes the page it was on.
   const pageOf = s => { try { const u = new URL(s); return u.origin === location.origin ? u.pathname.split('/').pop() || 'index.html' : ''; } catch { return ''; } };
   let name = pageOf(document.referrer); if (name === 'index.html') try { name = pageOf(sessionStorage.getItem('fl-from')); } catch {}
-  const fromNotes = list?.list.startsWith('notes.html'), known = {'notes.html': 'Notes', 'documents.html': 'Documents', 'treaties.html': 'Treaties', 'studies.html': 'Studies', 'censored.html': 'Censored'};
+  const fromNotes = list?.list.startsWith('notes.html'), known = {'favorites.html': 'Favorites', 'notes.html': 'Notes', 'documents.html': 'Documents', 'treaties.html': 'Treaties', 'studies.html': 'Studies', 'censored.html': 'Censored'};
   $('back').href = list ? (fromNotes ? './' : './home.html') + list.list : known[name] ? './' + name : './home.html';
   $('backLabel').textContent = fromNotes ? 'Notes' : list ? 'Results' : known[name] || 'Library';
 }

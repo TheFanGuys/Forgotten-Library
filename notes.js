@@ -6,6 +6,7 @@ import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} fro
 const $ = id => document.getElementById(id), el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
 const count = (n, one) => n.toLocaleString() + ' ' + one + (n === 1 ? '' : 's'), flat = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 let covers; const poster = b => { const p = el('div', 'poster'), c = covers.get(b.id); p.append(c ? thumbImage(c.path, i => i.replaceWith(jacket(b))) : jacket(b)); return p; };
+const favInfo = b => ({t: b.title, a: b.author, y: b.year, c: covers.get(b.id)?.path});
 if (/preview/i.test(location.pathname)) { $('previewTag').hidden = false; document.title = 'PREVIEW · ' + document.title; }
 
 let groups = [], only = false;
@@ -47,13 +48,13 @@ try {
   const {byId} = library; covers = library.covers;
   for (const [id, record] of Object.entries(editionFigures)) {
     const b = byId.get(id); if (!b || !record.figures?.length) continue;
-    const a = el('a', 'card'), cap = el('div', 'cap', b.title.split(/[:;]/)[0] + ' '); cap.append(el('span', null, count(record.figures.length, 'picture'))); a.href = './read.html#read/' + id + '/1//illustrations'; a.onclick = () => leave(id); a.append(poster(b), cap); $('galleries').append(a);
+    const a = el('div', 'card'), cap = el('div', 'cap', b.title.split(/[:;]/)[0] + ' '); cap.append(el('span', null, count(record.figures.length, 'picture'))); a.append(poster(b), cap); FLFav.put(a, 'book:' + id, favInfo(b), './read.html#read/' + id + '/1//illustrations', b.title).querySelector('.fav-open').onclick = () => leave(id); $('galleries').append(a);
   }
   for (const id of new Set(cards.map(c => c.book))) {
     const book = byId.get(id); if (!book) continue;
     const g = {book, box: el('details', 'n-book'), said: el('span'), inside: el('div', 'n-in')}, top = el('summary'), name = el('span', 'n-name');
     g.notes = cards.filter(c => c.book === id).map(card => ({card, plate: plateOf(plates, card), text: flat([book.title, book.author, card.title, card.summary, card.source].join(' '))}));
-    name.append(el('strong', null, book.title), g.said); top.append(poster(book), name); g.box.append(top, g.inside); g.box.addEventListener('toggle', () => { if (g.box.open && !g.inside.children.length) draw(g); }); groups.push(g);
+    name.append(el('strong', null, book.title), g.said); top.append(poster(book), name, FLFav.box('book:' + book.id, favInfo(book))); g.box.append(top, g.inside); g.box.addEventListener('toggle', () => { if (g.box.open && !g.inside.children.length) draw(g); }); groups.push(g);
   }
   groups.sort((a, b) => b.notes.length - a.notes.length); $('books').append(...groups.map(g => g.box));
   $('loading').hidden = true; $('pictures').hidden = $('notes').hidden = false;

@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
 <link rel="stylesheet" href="./stream.css?v=7">
 <link rel="stylesheet" href="./inside-search.css?v=2">
+<link rel="stylesheet" href="./favorites.css?v=1">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
 <link rel="modulepreload" href="./jacket.js?v=1">
@@ -37,16 +38,18 @@
 <div class="preview-tag" id="previewTag" hidden>Preview · not the live site</div>
 
 <script src="./shelf-order.js?v=3"></script>
+<script src="./favorites.js?v=1"></script>
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
+import {favCard} from './favorites-card.js?v=1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=twenties-25';
 import {curatedReadingEditions} from './curated-reading-editions.js?v=peat-art-1';
 import {pdfButton} from './book-pdf.js?v=13';
 import {bookEditions} from './book-editions.js?v=twenties-25';
 import {addedBatches} from './just-added.js?v=twenties-25';
 import {picturedBooks,isPictured} from './book-pictures.js?v=twenties-25';
-import {insideSearch} from './inside-search.js?v=twenties-25';
+import {insideSearch} from './inside-search.js?v=fav-1';
 import('./offline-store.js?v=twenties-25').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
 
 const $=id=>document.getElementById(id);
@@ -93,6 +96,8 @@ function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return
 function shuffle(a,seed){const r=rng(seed),x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
 const coversFirst=list=>[...list.filter(isOriginal),...list.filter(b=>!isOriginal(b)&&cover(b)),...list.filter(b=>!cover(b))];
 
+// What a favorite keeps about a book, so it can be shown later.
+const favKey=b=>'book:'+b.id,favInfo=b=>({t:b.title,a:b.author,y:b.year,c:cover(b)?.path,h:b.id==='bible'?b.external:''});
 function poster(b,{tag}={}){
   const p=el('div','poster');const c=cover(b);
   p.append(c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
@@ -100,11 +105,11 @@ function poster(b,{tag}={}){
   return p;
 }
 function card(b,{tag,note,big}={}){
-  const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${b.title}, ${b.author||''} ${yr(b.year)}`);
+  const c=el('div','card');
   c.append(poster(b,{tag:tag||(b.access==='publisher'?'PUBLISHER':b.access==='source'?'SOURCE':undefined)}));
   const cap=el('div','cap');cap.append(document.createTextNode(shortTitle(b.title)+' '),el('span',null,yr(b.year)));c.append(cap);
   if(big&&note){const n=el('div','cap note',note);c.append(n)}
-  c.onclick=()=>openBook(b,note);return c;
+  return FLFav.put(c,favKey(b),favInfo(b),()=>openBook(b,note),`${b.title}, ${b.author||''} ${yr(b.year)}`);
 }
 const playIcon='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
 
@@ -117,6 +122,7 @@ function renderHero(){
   const bg=el('div','hero-bg');if(c)bg.style.backgroundImage=`url("${thumb(c.path)}")`;h.append(bg);
   const inner=el('div','hero-inner'),cv=el('div','hero-cover');
   if(c){const i=new Image();i.src='./'+c.path;i.alt='';i.fetchPriority='high';cv.append(i)}else cv.append(jacket(b));
+  cv.classList.add('fav-host');cv.append(FLFav.box(favKey(b),favInfo(b)));
   const t=el('div','hero-text');
   const k=el('div','kicker');k.append(el('b',null,'F'),document.createTextNode('Today’s pick'));
   const m=el('div','meta');
@@ -184,8 +190,25 @@ function addBillboard(kick,title,text,books,{button='Explore the collection',onO
   s.append(bg,cs,t);rowsEl.append(s);
 }
 
+// ---- your favorites, from every page of the library
+const favSlot=el('div');
+function drawFavorites(){
+  const list=FLFav.list().filter(x=>x.t||byId.has(x.k.slice(5))),was=favSlot.querySelector('.rail')?.scrollLeft||0;
+  favSlot.replaceChildren();if(!list.length)return;
+  const s=el('section','row'),hd=el('div','row-head'),tt=el('div','ttl'),r=el('div','rail'),all=el('a','see',`See all ${list.length} ›`);
+  s.style.contentVisibility='visible';all.href='./favorites.html';tt.append(el('h2',null,'Your favorites'));hd.append(tt,all);s.append(hd,r);favSlot.append(s);
+  fillRail(r,list.slice(0,24).map(x=>()=>{const b=x.k.startsWith('book:')&&byId.get(x.k.slice(5));return b?card(b):favCard(x)}));r.scrollLeft=was;
+}
+// The row can appear or go away above the shelf being looked at. Hold that shelf where it is.
+addEventListener('fl-favorites',()=>{
+  const next=favSlot.nextElementSibling,at=next?.getBoundingClientRect().top,root=document.documentElement;
+  root.style.overflowAnchor='none';drawFavorites();
+  if(at<0||scrollY>innerHeight){const by=next.getBoundingClientRect().top-at;if(by)scrollBy({top:by,behavior:'instant'})}
+  requestAnimationFrame(()=>root.style.overflowAnchor='');
+});
+
 function renderRows(){
-  rowsEl.innerHTML='';
+  rowsEl.replaceChildren(favSlot);drawFavorites();
   const P=Object.fromEntries(readingPaths.map(p=>[p.key,p]));
   const C=Object.fromEntries(collections.map(c=>[c.key,c]));
   const colItems=k=>C[k].books.map(([id])=>byId.get(id)).filter(Boolean);
@@ -200,7 +223,7 @@ function renderRows(){
   if(keptBooks.length){
     addRow('Your bookmarks and highlights',keptBooks,{tagline:'Kept on this device. Open a book’s ••• menu to see them all.'});
     // A card opens at the newest bookmark in that book.
-    rowsEl.lastElementChild.addEventListener('click',e=>{const c=e.target.closest('.card'),b=c&&keptBooks[[...c.parentElement.querySelectorAll('.card')].indexOf(c)];if(!b)return;const m=kept[b.id],bm=(m.bm||[]).at(-1),p=bm?0:Object.keys(m.hl||{})[0],h=p&&m.hl[p][0];e.stopPropagation();remember(b);location.href=`./read.html#read/${b.id}/`+(bm?`${bm.p}?at=${bm.u}.${bm.s}`:h?`${p}?at=${h.v}.${h.s}`:1)},true);
+    rowsEl.lastElementChild.addEventListener('click',e=>{if(e.target.closest('.fav'))return;const c=e.target.closest('.card'),b=c&&keptBooks[[...c.parentElement.querySelectorAll('.card')].indexOf(c)];if(!b)return;const m=kept[b.id],bm=(m.bm||[]).at(-1),p=bm?0:Object.keys(m.hl||{})[0],h=p&&m.hl[p][0];e.stopPropagation();remember(b);location.href=`./read.html#read/${b.id}/`+(bm?`${bm.p}?at=${bm.u}.${bm.s}`:h?`${p}?at=${h.v}.${h.s}`:1)},true);
   }
   addRow('Top 10 in the Library',['1342','345','1661','11','23','76','1228','3300','2680','514'].map(id=>byId.get(id)).filter(Boolean),{top10:true});
   colRow('the-1920s');
@@ -276,7 +299,7 @@ function openBook(b,note){
   const body=el('div','d-body'),a=el('div','actions');
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.access==='publisher'?'Publisher / reading options':b.access==='source'?'View source':b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
   if(b.external){play.target='_blank';play.rel='noopener'}
-  a.append(play);
+  a.append(play,FLFav.wide(favKey(b),favInfo(b)));
   if(b.borrow){const borrow=el('a','btn btn-more','Borrow at Open Library');borrow.href=b.borrow;borrow.target='_blank';borrow.rel='noopener';a.append(borrow)}
   const save=el('a','btn btn-more',b.external?'Save card offline':'Save full text offline');
   const extra = new URLSearchParams({entry:'book:'+b.id,title:b.title,author:b.author||'',year:b.year||'',summary:(b.synopsis||'')+' External edition. The full text is not hosted in this library.'});
@@ -376,7 +399,7 @@ async function otherPages(words,box){
   const terms=plainWords(words.join(' ')).split(' ').filter(Boolean);if(!terms.length)return;
   const hits=all.map(r=>{let s=0;for(const w of terms){if(r.t.includes(' '+w))s+=4;else if(r.x.includes(' '+w))s+=1;else return null}return{r,s}}).filter(Boolean).sort((a,b)=>b.s-a.s).map(h=>h.r);
   if(!hits.length)return;
-  const line=r=>{const a=el('a',null,r.title+' ');a.href=r.href;a.append(el('span',null,[r.page,r.year].filter(Boolean).join(' · ')));return a};
+  const line=r=>{const a=el('a',null,r.title+' ');a.href=r.href;a.append(el('span',null,[r.page,r.year].filter(Boolean).join(' · ')));const w=el('div','fav-line');w.append(a,FLFav.box(r.page.toLowerCase()+':'+r.href.split('#')[1],{t:r.title,y:r.page==='Censored'?r.year.split(' · ').at(-1):r.year}));return w};
   box.append(el('h3',null,`On the other pages (${hits.length})`));
   const show=(from,to)=>{box.append(...hits.slice(from,to).map(line));if(hits.length>to){const m=el('button',null,`Show more (${hits.length-to} left)`);m.type='button';m.onclick=()=>{m.remove();show(to,to+40)};box.append(m)}};
   show(0,5);
@@ -407,10 +430,10 @@ function snippet(text,terms){
   return (a?'…':'')+text.slice(a,b)+(b<text.length?'…':'');
 }
 function resultRow(h,terms){
-  const b=h.b,c=el('button','q-row'),t=el('span','q-text'),syn=b.synopsis||h.x.syn||'';c.type='button';
+  const b=h.b,c=el('div','q-row'),t=el('span','q-text'),syn=b.synopsis||h.x.syn||'';
   const st=el('strong');st.append(marked(b.title,terms));const by=el('span','q-by');by.append(marked([b.author,yr(b.year),shelfOf(b)].filter(Boolean).join(' · '),terms));t.append(st,by);
   if(syn){const d=el('span','q-syn');d.append(marked(snippet(syn,terms),terms));t.append(d)}
-  c.append(poster(b),t);c.onclick=()=>openBook(b);return c;
+  c.append(poster(b),t);return FLFav.put(c,favKey(b),favInfo(b),()=>openBook(b),[b.title,b.author,yr(b.year)].filter(Boolean).join(', '));
 }
 // For a misspelled word: the closest words that are in the library.
 let vocab=null;
