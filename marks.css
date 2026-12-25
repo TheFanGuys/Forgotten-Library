@@ -83,3 +83,8 @@ html:not(.book) .b-foot{display:none!important}
 /* The alpha channel already defines the fixture outline; avoid clipping its soft cast shadow.
    The lamp button ends above the book so the rectangular target never blocks reading. */
 .b-foot[data-style]{clip-path:none}
+/* Tap the lamp for brightness, hold and slide to move it. */
+.b-foot{touch-action:pan-y;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;transition:scale .15s}
+.b-foot.held{scale:1.05;cursor:grabbing}
+.lamp-touch .b-stage,.lamp-touch .b-stage *{-webkit-user-select:none;user-select:none}
+.b-foot:not(:focus-visible){outline:0!important}

@@ -8,7 +8,7 @@ import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=twenties-25';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=twenties-25';
 import {createBook} from './book-view.js?v=10-touch';
-import './marks.js?v=9-touch';
+import './marks.js?v=10-lamp-touch';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
@@ -66,7 +66,7 @@ $('dock').append(marks.makeTray());
 // The reading lamp: brightness, warmth and which side it stands on, kept as fl-reader.lamp.
 const setLamp = ReaderMarks.createLamp($('main')), lamp = settings().lamp || ReaderMarks.fromOld(settings().light), lit = v => { setLamp(v); $('lampLevel').textContent = Math.round(v.b) + '%'; };
 const lampBox = ReaderMarks.lampPanel(lamp, v => { lit(v); try { localStorage.setItem('fl-reader', JSON.stringify({...settings(), lamp: v})); } catch {} }, {get: () => settings().zoom || 1, set: z => view.zoomTo(z)});
-lit(lamp); $('lampPanel').append(lampBox); const showLamp=ReaderMarks.popover($('openLamp'), $('lampPanel')); $('main').addEventListener('reader-lamp-open',()=>showLamp(true));
+lit(lamp); $('lampPanel').append(lampBox); ReaderMarks.popover($('openLamp'), $('lampPanel')); setLamp.touch(lampBox);
 const bmRange = b => marks.find(b.u, b.s);
 // The bookmark that is on the open page, if there is one.
 function hereMark() { const list = (mine().bm || []).filter(b => b.p === page); return view.on ? list.find(b => view.shows(bmRange(b))) : list.find(b => { const r = bmRange(b)?.getClientRects()[0]; return r && r.top > -20 && r.top < innerHeight; }); }
