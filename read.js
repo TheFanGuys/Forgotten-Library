@@ -7,8 +7,8 @@ import {getSaved} from './offline-store.js?v=twenties-25';
 import {findBook} from './library.js?v=1';
 import {getPictures, addPictures, firstPage} from './book-pictures.js?v=twenties-25';
 import {chapterOf, chapterRank, chapterName, noteLink, plateOf, plateFigure} from './notes-shared.js?v=twenties-25';
-import {createBook} from './book-view.js?v=9-pages';
-import './marks.js?v=8-lamps';
+import {createBook} from './book-view.js?v=10-touch';
+import './marks.js?v=9-touch';
 import {findInBook, findInSection, marked, forms, words} from './search.js?v=legal-reference-1';
 
 const $ = id => document.getElementById(id), root = document.documentElement;

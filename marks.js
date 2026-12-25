@@ -82,8 +82,10 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool, me
     const ws = words(), at = near(ws, ...point(e.clientX, e.clientY)); if (at < 0) return; drag = {id: e.pointerId, ws, from: at, to: at}; show();
   }, true);
   const show = () => { preview = change(get(), spans(drag.ws, drag.from, drag.to), tool); draw(); };
-  addEventListener('pointermove', e => { if (!drag || e.pointerId !== drag.id) return; e.stopImmediatePropagation(); const at = near(drag.ws, ...point(e.clientX, e.clientY)); if (at >= 0 && at !== drag.to) { drag.to = at; show(); } }, true);
-  addEventListener('pointerup', e => { if (!drag || e.pointerId !== drag.id) return; e.stopImmediatePropagation(); const d = drag; drag = null; commit(spans(d.ws, d.from, d.to)); }, true);
+  // These stop the page from turning but still let the book view hear that a finger moved or left. If it does not,
+  // it goes on counting that finger and takes the next touch for a pinch.
+  addEventListener('pointermove', e => { if (!drag || e.pointerId !== drag.id) return; e.stopPropagation(); const at = near(drag.ws, ...point(e.clientX, e.clientY)); if (at >= 0 && at !== drag.to) { drag.to = at; show(); } }, true);
+  addEventListener('pointerup', e => { if (!drag || e.pointerId !== drag.id) return; e.stopPropagation(); const d = drag; drag = null; commit(spans(d.ws, d.from, d.to)); }, true);
   addEventListener('pointercancel', e => { if (!drag || e.pointerId !== drag.id) return; drag = null; preview = null; draw(); }, true);
   stage.addEventListener('click', e => { if (tool) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
 

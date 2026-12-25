@@ -402,7 +402,7 @@ export function createBook({main, stage, body, head, go, onLeaf, layer, onLayout
   const fingers = new Map(); let pinch = null;
   const spread = () => { const [a, b] = [...fingers.values()], r = main.getBoundingClientRect(); return {d: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, x: (a[0] + b[0]) / 2 - r.left, y: (a[1] + b[1]) / 2 - r.top}; };
   main.addEventListener('pointerdown', e => {
-    if (!on || !G || e.pointerType === 'mouse' || !stage.contains(e.target)) return; fingers.set(e.pointerId, [e.clientX, e.clientY]);
+    if (!on || !G || e.pointerType === 'mouse' || !stage.contains(e.target)) return; if (e.isPrimary) { fingers.clear(); pinch = null; } fingers.set(e.pointerId, [e.clientX, e.clientY]);
     if (fingers.size === 2) { if (busy?.drag) busy.undo = true; finish(); grab = null; sweep = null; onPinch?.(); getSelection()?.removeAllRanges(); cancelAnimationFrame(gliding); pinch = {...spread(), z: zoom, raf: 0}; slid = true; }
     if (fingers.size > 1) { e.stopPropagation(); e.preventDefault(); }
   }, true);
