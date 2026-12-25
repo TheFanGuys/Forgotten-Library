@@ -39,7 +39,7 @@ function plate(r){
 }
 function art(r,alt=false){
   if(!r.cover)return plate(r);
-  const i=new Image();i.alt=alt?`Original ${r.cover.kind||'cover'} of ${r.title}`:'';i.decoding='async';i.loading='lazy';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.replaceWith(plate(r));i.src=r.cover.path;return i;
+  const i=new Image();i.alt=alt?`${r.cover.original?'Original':'Illustrated'} ${r.cover.kind||'cover'} of ${r.title}`:'';i.decoding='async';i.loading='lazy';i.onload=()=>i.classList.add('ok');i.onerror=()=>i.replaceWith(plate(r));i.src=r.cover.path;return i;
 }
 const favKey=r=>'studies:'+r.id,favInfo=r=>({t:r.known,a:r.author,y:r.year,c:r.cover?.path});
 function card(r,{note,why}={}){

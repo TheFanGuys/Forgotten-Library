@@ -1,5 +1,5 @@
-import {historicCovers} from './historic-covers.js?v=twenties-25';
-import {illustratedCovers} from './illustrated-covers.js?v=documents-137';
+import {historicCovers} from './historic-covers.js?v=dec24-covers';
+import {illustratedCovers} from './illustrated-covers.js?v=dec24-covers';
 
 import {jacket} from './jacket.js?v=1';
 
