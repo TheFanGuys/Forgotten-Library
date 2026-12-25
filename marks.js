@@ -108,11 +108,13 @@ function createMarks({stage, layer, units, key, skip, get, set, turn, onTool, me
 
 // The desk and the reading lamp. b: brightness 0 to 100. w: warmth 0 to 100. x: where the lamp stands, -100 left to 100 right.
 const LAMP = {b: 80, w: 55, x: 72, style:'bronze'}, STYLES = [['bronze','Vintage','lamp-real.webp'],['green','Banker','lamp-2.webp'],['black','Modern','lamp-modern.webp'],['brass','Brass','lamp-brass.webp'],['bar','Linear','lamp-bar.webp'],['spot','Spot','lamp-spot.webp'],['shade','Arc','lamp-shade.webp'],['twin','Twin','lamp-twin.webp'],['none','Hidden',null]], LOOKS = [['Daylight', {b: 100, w: 8}], ['Evening', {b: 80, w: 55}], ['Night', {b: 42, w: 82}]];
+const LEVELS = [30, 50, 65, 80, 100];
 const clean = v => { const o = {}; for (const k of ['b','w','x']) { const n = Number(v?.[k]); o[k] = Number.isFinite(n) ? Math.max(k === 'x' ? -100 : 0, Math.min(100, n)) : LAMP[k]; } o.style=STYLES.some(a=>a[0]===v?.style)?v.style:LAMP.style;return o; };
 function createLamp(scene) {
   const room = el('div', 'b-room'), foot = el('button', 'b-foot'), light = el('div', 'b-light'), glow = el('div', 'b-glow');
-  for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow);scene.prepend(room);scene.append(light,foot);foot.type='button';foot.setAttribute('aria-label','Adjust reading lamp');foot.title='Adjust reading lamp';foot.onclick=()=>scene.dispatchEvent(new Event('reader-lamp-open'));
-  return v => {
+  for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow);scene.prepend(room);scene.append(light,foot);foot.type='button';foot.title='Tap for brightness. Hold and slide to move.';
+  let reach = .6; // how far the lamp travels for each step of x, in percent of the desk
+  const draw = v => {
     const {b, w, x, style} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
     // A reading lamp illuminates a finite area. Add neutral ambient reflection and
     // a broad, asymmetrical key-light falloff. The dark edge is deliberately not black.
@@ -156,14 +158,36 @@ function createLamp(scene) {
       const gp=q=>field(44,86,q,6,`rgba(255,${Math.round(mix(250,220,h))},${Math.round(mix(244,175,h))},${.23*t}),transparent`);
       glow.style.background=gp(a)+','+gp(z);
     }
+    reach={bar:.24,spot:.56,shade:.44,twin:.18}[style]||.6;foot.setAttribute('aria-label','Reading lamp, brightness '+Math.round(b)+'%. Tap to change, arrow keys to move.');
     foot.dataset.style=style;foot.hidden=style==='none';
     foot.style.left = anchor+'%'; foot.style.setProperty('--flip',x<0?-1:1);foot.style.setProperty('--lamp-lit',t.toFixed(3));
   };
+  // On the lamp itself: a tap steps through five levels, dimmest again after the brightest. Touch and hold, then slide, moves it.
+  // box is the lampPanel, which keeps the settings. The full menu opens from the lamp button in the top bar.
+  draw.touch = box => {
+    let g = null, spent = false;
+    const move = x => { const most = Math.min(100, 45 / reach); box.change({x: Math.round(Math.max(-most, Math.min(most, x)))}); };
+    const hold = () => { if (!g || g.held) return; g.held = true; g.from = g.x; g.at = box.value.x; spent = true; foot.classList.add('held'); };
+    const end = () => { if (!g) return; clearTimeout(g.wait); g = null; foot.classList.remove('held'); document.documentElement.classList.remove('lamp-touch'); };
+    foot.addEventListener('pointerdown', e => { if (!e.isPrimary || e.button) return; spent = false; g = {id: e.pointerId, x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, mouse: e.pointerType === 'mouse', wait: setTimeout(hold, 320)}; document.documentElement.classList.add('lamp-touch'); try { foot.setPointerCapture(e.pointerId); } catch {} });
+    foot.addEventListener('pointermove', e => {
+      if (!g || e.pointerId !== g.id) return; g.x = e.clientX; g.y = e.clientY;
+      if (!g.held) { if (Math.hypot(g.x - g.sx, g.y - g.sy) < 9) return; spent = true; if (!g.mouse) { end(); return; } g.x = g.sx; hold(); g.x = e.clientX; }
+      move(g.at + (g.x - g.from) / scene.clientWidth * 100 / reach);
+    });
+    foot.addEventListener('pointerup', end); foot.addEventListener('pointercancel', () => { spent = true; end(); });
+    foot.addEventListener('touchmove', e => { if (g?.held && e.cancelable) e.preventDefault(); }, {passive: false});
+    foot.addEventListener('contextmenu', e => e.preventDefault());
+    foot.addEventListener('click', e => { if (spent && e.detail) return; box.change({b: LEVELS.find(n => n > box.value.b) || LEVELS[0]}); });
+    foot.addEventListener('keydown', e => { const d = e.key === 'ArrowLeft' ? -10 : e.key === 'ArrowRight' ? 10 : 0; if (d) { e.preventDefault(); e.stopPropagation(); move(box.value.x + d); } });
+  };
+  return draw;
 }
 function lampPanel(value, on, zoom) {
   let v = clean(value); const box = el('div', 'm-lamp'), looks = el('div', 'm-looks'), styles=el('div','m-styles'), inputs = {};
   const syncStyles=()=>{for(const b of styles.children)b.setAttribute('aria-pressed',b.dataset.style===v.style);};
   const change = p => { v = clean({...v, ...p}); for (const k in inputs) inputs[k].value = v[k]; for (const b of looks.children) b.setAttribute('aria-pressed', b.look.b === v.b && b.look.w === v.w); syncStyles();on(v); };
+  box.change = change; Object.defineProperty(box, 'value', {get: () => v});
   for (const [name, look] of LOOKS) { const b = el('button', '', name); b.type = 'button'; b.look = look; b.onclick = () => change(look); looks.append(b); }
   const heading=el('div','m-style-head'), reset=el('button','m-style-reset','Reset');reset.type='button';reset.setAttribute('aria-label','Reset lamp appearance and lighting');reset.onclick=()=>{change({...LAMP});};heading.append(el('span','','Lamp style'),reset);
   styles.setAttribute('role','group');styles.setAttribute('aria-label','Lamp style');
