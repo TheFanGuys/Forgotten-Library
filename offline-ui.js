@@ -1,5 +1,6 @@
 import {getLibrary,findBook} from './library.js?v=1';
 import {saveBook,saveCard,getSaved,removeSaved,sweep} from './offline-store.js?v=twenties-25';
+import {getLocalBooks} from './local-import-ui.js?v=1';
 const $ = id => document.getElementById(id);
 const e = (tag,text) => {const x=document.createElement(tag); if(text!=null)x.textContent=text; return x;};
 const makeButton = (name,fn) => {const x=e('button',name);x.type='button';x.className='btn btn-more';x.onclick=fn;return x;};
@@ -97,3 +98,5 @@ addEventListener('pageshow',()=>shelf().then(search).catch(()=>say('Device stora
 addEventListener('online',search);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)shelf().then(search).catch(()=>{});});
 shelf().then(search).catch(()=>say('Device storage is unavailable.'));
+
+getLocalBooks().then(rows=>{if(!rows.length)return;$('local-imports').hidden=false;const groups=new Map();for(const b of rows){if(!groups.has(b.subject))groups.set(b.subject,[]);groups.get(b.subject).push(b)}for(const [name,books] of groups){const h=e('h3',name),ul=e('ul');for(const b of books){const li=e('li'),about=e('div'),read=e('a','Read offline');about.append(e('strong',b.title),e('small',[b.author,b.format].filter(Boolean).join(' · ')));read.className='btn btn-play';read.href='./local-read.html?id='+encodeURIComponent(b.localId);li.append(about,read);ul.append(li)}$('local-import-list').append(h,ul)}}).catch(()=>{});

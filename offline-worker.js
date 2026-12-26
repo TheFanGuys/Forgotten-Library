@@ -1,9 +1,9 @@
 const root = new URL(self.registration.scope);
 const prefix = 'fl-offline-shell:' + root.pathname + ':';
-const name = prefix + '25';
+const name = prefix + '26-imports';
 const ABSENT = new URL('offline.html', root).href;
 const assets = [
-  'offline.html','offline-ui.js?v=twenties-25','offline-store.js?v=twenties-25','offline.css?v=1',
+  'offline.html','offline-ui.js?v=imports-1','local-import-ui.js?v=1','local-books.js?v=1','local-import.css?v=1','local-read.html','local-reader.js?v=1','local-reader/cookbook-reader.css?v=1','local-reader/pdf.min.mjs','local-reader/pdf.worker.min.mjs','offline-store.js?v=twenties-25','offline.css?v=1',
   'read.html','read.js?v=covers-lamp-1','library.js?v=1','book-load.js?v=twenties-25','book-pages.js?v=2',
   'book-text.js?v=1','book-shelves.js?v=twenties-25','book-pictures.js?v=twenties-25',
   'notes-shared.js?v=twenties-25','search.js?v=legal-reference-1',
@@ -24,8 +24,8 @@ self.addEventListener('fetch', e => {
   if (r.method !== 'GET' || u.origin !== root.origin || !u.pathname.startsWith(root.pathname)) return;
   const relative = u.pathname.slice(root.pathname.length);
   if (r.mode === 'navigate') {
-    if (!['','index.html','home.html','read.html','offline.html'].includes(relative)) return;
-    const target = ['read.html','offline.html'].includes(relative) ? new URL(relative,root).href : ABSENT;
+    if (!['','index.html','home.html','read.html','offline.html','local-read.html'].includes(relative)) return;
+    const target = ['read.html','offline.html','local-read.html'].includes(relative) ? new URL(relative,root).href : ABSENT;
     e.respondWith(fetch(r).catch(async()=>{
       // Homepage failures redirect so relative links and the address bar stay consistent.
       if (target === ABSENT && relative !== 'offline.html') return Response.redirect(ABSENT,302);
