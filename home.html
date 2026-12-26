@@ -109,7 +109,7 @@ const coversFirst=list=>[...list.filter(b=>b.localId),...list.filter(b=>!b.local
 const favKey=b=>'book:'+b.id,favInfo=b=>({t:b.title,a:b.author,y:b.year,c:cover(b)?.path,h:b.localId?'./home.html#book/'+b.id:b.id==='bible'?b.external:''});
 function poster(b,{tag}={}){
   const p=el('div','poster');const c=cover(b);
-  p.append(b.localCover?Object.assign(new Image(),{src:b.localCover,alt:'',loading:'lazy'}):c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
+  p.append(b.localCover?Object.assign(new Image(),{src:b.localCover,alt:'',loading:'lazy',className:'ok'}):c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
   if(tag)p.append(el('span','tag',tag));
   return p;
 }
@@ -312,7 +312,7 @@ function openBook(b,note){
   if(b.localId){
     const edit=el('button','btn btn-more','Change details / shelf');edit.onclick=()=>editDialog(b,shelfNames,()=>location.reload());
     const exp=el('button','btn btn-more','Export original');exp.onclick=()=>exportLocal(b).catch(e=>alert(e.message));
-    const del=el('button','btn btn-more','Remove local copy');del.onclick=()=>removeLocal(b).then(ok=>{if(ok){if(FLFav.has(favKey(b)))FLFav.toggle?.(favKey(b),favInfo(b));location.replace('./home.html')}}).catch(e=>alert(e.message));
+    const del=el('button','btn btn-more','Remove local copy');del.onclick=()=>removeLocal(b).then(ok=>{if(ok){if(FLFav.has(favKey(b)))a.querySelector('[data-fav]')?.click();location.replace('./home.html')}}).catch(e=>alert(e.message));
     a.append(edit,exp,del);body.append(a,el('p','syn',b.synopsis),el('p','syn',shelfOf(b)+' · '+b.format+' · '+(b.size/1048576).toFixed(1)+' MB · Kept until you remove it.'));sheet.append(body);return;
   }
   if(b.borrow){const borrow=el('a','btn btn-more','Borrow at Open Library');borrow.href=b.borrow;borrow.target='_blank';borrow.rel='noopener';a.append(borrow)}
